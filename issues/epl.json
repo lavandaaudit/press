@@ -1,0 +1,60 @@
+{
+ "ok": true,
+ "updated": "00:53, 14.12.2026",
+ "season": "2026/27",
+ "table": [
+  {
+   "rank": 1,
+   "team": "Арсенал",
+   "played": 15,
+   "pts": 34
+  },
+  {
+   "rank": 2,
+   "team": "Манчестер Сіті",
+   "played": 15,
+   "pts": 28
+  },
+  {
+   "rank": 3,
+   "team": "Брайтон",
+   "played": 15,
+   "pts": 27
+  },
+  {
+   "rank": 4,
+   "team": "Ліверпуль",
+   "played": 15,
+   "pts": 26
+  },
+  {
+   "rank": 5,
+   "team": "Брентфорд",
+   "played": 15,
+   "pts": 25
+  },
+  {
+   "rank": 6,
+   "team": "Лідс",
+   "played": 15,
+   "pts": 24
+  }
+ ],
+ "news": [
+  {
+   "t": "Поч: «Манчестер Юнайтед» «достатньо хороший», щоб залишатися на місці, незважаючи на те, що впав у нижню позицію",
+   "s": "Sky Sports",
+   "u": "https://www.skysports.com/football/news/12040/13623511/manchester-united-mauricio-pochettino-says-squad-good-enough-to-avoid-premier-league-relegation-despite-crystal-palace-defeat"
+  },
+  {
+   "t": "«Ніхто не вкладає ідеї в мою голову» - Бернем зустрівся з Сіті перед відкритим листом Прем'єр-ліги",
+   "s": "Sky Sports",
+   "u": "https://www.skysports.com/football/live-blog/12040/13593363/man-city-charges-latest-live-updates-appeal-news-and-reaction-after-guilty-verdict-from-independent-commission"
+  },
+  {
+   "t": "Документи: Легенда Манчестер Юнайтед каже, що гравці борються за виліт",
+   "s": "Sky Sports",
+   "u": "https://www.skysports.com/football/news/12040/13623544/manchester-united-legend-bryan-robson-says-the-players-are-in-a-relegation-dogfight-paper-talk"
+  }
+ ]
+}
