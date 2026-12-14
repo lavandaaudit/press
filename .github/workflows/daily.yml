@@ -1,1 +1,48 @@
+name: Щоденний випуск — 09:00 за київським часом
 
+on:
+  schedule:
+    # GitHub Actions запускає cron лише в UTC, тому берём обидва варіанти:
+    - cron: '0 6 * * *'   # 09:00 Київ, літній час (EEST, UTC+3)
+    - cron: '0 7 * * *'   # 09:00 Київ, зимовий час (EET, UTC+2)
+  workflow_dispatch: {}    # кнопка "Run workflow" для ручного запуску
+
+permissions:
+  contents: write
+
+concurrency:
+  group: edition
+  cancel-in-progress: false
+
+jobs:
+  edition:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Системні залежності (шрифти Liberation, poppler для прев'ю)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends fonts-liberation poppler-utils
+
+      - name: Python-залежності
+        run: pip install -r requirements.txt
+
+      - name: Генерація випуску (RSS → верстка → PDF → дані сайту)
+        run: python scripts/generate_newspaper.py
+
+      - name: Публікація (коміт у репозиторій → Pages оновиться сам)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add issues
+          if git diff --cached --quiet; then
+            echo "Немає змін — коміт не потрібен"
+          else
+            git commit -m "Випуск $(date -u +%F) [skip ci]"
+            git push
+          fi
