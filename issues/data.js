@@ -1,25 +1,33 @@
 window.IBONARIUM_DATA = {
- "generatedAt": "2026-12-14T12:24:35+02:00",
+ "generatedAt": "2026-12-14T12:40:33+02:00",
  "latest": {
   "date": "2026-12-14",
   "number": 1,
   "dateHuman": "Понеділок, 14 грудня 2026 року",
   "pdf": "issues/2026-12-14.pdf",
   "cover": "issues/cover-2026-12-14.png",
+  "coverCaption": "ОБКЛАДИНКА-МОЗАЇКА · ФОТО ДНЯ З РУБРИК ВИПУСКУ",
   "spreads": [
    "issues/previews/2026-12-14/spread-1.jpg",
    "issues/previews/2026-12-14/spread-2.jpg"
   ],
   "lead": {
-   "title": "Росіяни вдарили по електровозу та підприємству у Дніпрі: є загиблі та поранені",
+   "title": "Магнітні бурі в грудні 2026. Вчені повідомили, з якої геомагнітної ситуації розпочнеться зима в Україні",
    "category": "УКРАЇНА",
    "color": "#B42B1E",
-   "source": "Gazeta.ua",
-   "url": "https://gazeta.ua/articles/np/_rosiyani-vdarili-po-elektrovozu-ta-pidpriyemstvu-u-dnipri-ye-zagibli-ta-poraneni/1264164",
-   "text": "Сьогодні вранці під атакою ворога опинилася транспортна інфраструктуру та приватне підприємство Дніпра. Ці атаки вже забрали життя трьох людей, ще 11 поранені. Про це повідомив начальник Дніпропетровської ОВА Олександр Ганжа."
+   "source": "NV",
+   "url": "https://nv.ua/ukr/ukraine/events/magnitni-buri-gruden-2026-chi-bude-velika-kilkist-potuzhnih-geoshtormiv-prognoz-vchenih-50663754.html",
+   "text": "Протягом останніх днів осіннього сезону тривала потужна магнітна буря, яка завершилася до початку зими. Грудень розпочався зі спокійної геомагнітної обстановки, яка переважатиме й надалі."
   },
   "headlines": {
    "ukraine": [
+    {
+     "t": "Магнітні бурі в грудні 2026. Вчені повідомили, з якої геомагнітної ситуації розпочнеться зима в Україні",
+     "s": "NV",
+     "u": "https://nv.ua/ukr/ukraine/events/magnitni-buri-gruden-2026-chi-bude-velika-kilkist-potuzhnih-geoshtormiv-prognoz-vchenih-50663754.html",
+     "c": "#B42B1E",
+     "x": "Протягом останніх днів осіннього сезону тривала потужна магнітна буря, яка завершилася до початку зими."
+    },
     {
      "t": "Росіяни вдарили по електровозу та підприємству у Дніпрі: є загиблі та поранені",
      "s": "Gazeta.ua",
@@ -28,7 +36,7 @@ window.IBONARIUM_DATA = {
      "x": "Сьогодні вранці під атакою ворога опинилася транспортна інфраструктуру та приватне підприємство Дніпра."
     },
     {
-     "t": "Пєсков заявив, що Росія готує заяву щодо припинення вогню на Різдво 25 грудня",
+     "t": "Пєсков заявив, що Росія готує заяву щодо можливості припинення вогню на Різдво 25 грудня",
      "s": "NV",
      "u": "https://nv.ua/ukr/world/countries/peremir-ya-na-rizdvo-2026-rosiya-gotuye-zayavu-shchodo-pripinennya-vognyu-50667830.html",
      "c": "#B42B1E",
@@ -40,13 +48,6 @@ window.IBONARIUM_DATA = {
      "u": "https://nv.ua/ukr/ukraine/events/napad-na-policiyu-u-kam-yanskomu-zaginuli-maksim-sokol-ta-ivan-shchur-50667812.html",
      "c": "#B42B1E",
      "x": "У Кам’янському Дніпропетровської області під час виконання службових обов’язків загинули капітан Максим Сокол та старший сержант Іван Щур, повідомляє…"
-    },
-    {
-     "t": "Східний гороскоп на 2027 рік: кому Вогняна Вівця принесе шалений успіх, багатство і щасливі зміни",
-     "s": "Gazeta.ua",
-     "u": "https://gazeta.ua/articles/life/_shidnij-goroskop-na-2027-rik-komu-vognyana-vivcya-prinese-shalenij-uspih-bagatstvo-i-schaslivi-zmini/1263912",
-     "c": "#B42B1E",
-     "x": "2027 рік за східним календарем пройде під знаком Вогняної Вівці (Кози) - символу творчості, мудрості, душевної сили, добробуту та гармонії."
     }
    ],
    "war": [
@@ -56,6 +57,13 @@ window.IBONARIUM_DATA = {
      "u": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
      "c": "#37465B",
      "x": "Це буде перша зустріч із Трампом після того, як у четвер колишній начальник армії отримав достатню підтримку ізраїльських парламентарів для…"
+    },
+    {
+     "t": "Каллас заявила, що Зеленський мав би бути присутнім на саміті G20",
+     "s": "NV",
+     "u": "https://nv.ua/ukr/world/geopolitics/samit-g20-zelenskiy-ne-otrimav-zaproshennya-kallas-zaklikala-do-uchasti-50667820.html",
+     "c": "#37465B",
+     "x": "Висока представниця Європейського Союзу із закордонних справ і політики безпеки Кая Каллас заявила, що президент України Володимир Зеленський мав би…"
     },
     {
      "t": "Говорили про Україну: Сі Цзіньпін зустрівся з керівництвом ЄС на полях G20",
@@ -70,13 +78,6 @@ window.IBONARIUM_DATA = {
      "u": "https://techno.nv.ua/ukr/innovations/airbus-a330-mrtt-pershiy-polit-novogo-zapravnika-ta-harakteristiki-modeli-50667777.html",
      "c": "#37465B",
      "x": "Європейський авіаконцерн Airbus зробив важливий крок у розвитку нового покоління військових літаків-заправників."
-    },
-    {
-     "t": "Пошкоджено приватні будинки та квартири у Вінницькій області: росіяни атакували регіон реактивними БПЛА",
-     "s": "Gazeta.ua",
-     "u": "https://gazeta.ua/articles/np/_-poshkodzheno-privatni-budinki-ta-kvartiri-u-vinnickij-oblasti-rosiyani-atakuvali-region-reaktivnimi-bpla/1264158",
-     "c": "#37465B",
-     "x": "Протягом неділі, 13 грудня, та в ніч на 14 грудня росіяни вдарили по Вінниччині реактивними безпілотниками."
     }
    ],
    "world": [
@@ -86,6 +87,13 @@ window.IBONARIUM_DATA = {
      "u": "https://www.nytimes.com/2026/12/14/world/africa/stick-fighting-zulu-kwazulu-natal.html",
      "c": "#1D5F8A",
      "x": "Молоді чоловіки в Південній Африці дотримуються багатовікової практики, об’єднуючи свої громади та історію, незважаючи на те, що безробіття затьмарює…"
+    },
+    {
+     "t": "Новий кабінет міністрів Ізраїлю схвалив розслідування нападу 7 жовтня 2023 року",
+     "s": "BBC World",
+     "u": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+     "c": "#1D5F8A",
+     "x": "Це перший випадок, коли Ізраїль буде розслідувати помилки влади, які спричинили смертоносний напад під керівництвом ХАМАС."
     },
     {
      "t": "Картопля, труни, автомобілі: другий «китайський шок» тривожить Європу",
@@ -100,16 +108,16 @@ window.IBONARIUM_DATA = {
      "u": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
      "c": "#1D5F8A",
      "x": "Рятувальники боролися з ожеледицею після того, як землетрус магнітудою 5,4 стався у віддаленій провінції Ганьсу, пошкодивши тисячі будинків."
-    },
-    {
-     "t": "Новий кабінет міністрів Ізраїлю схвалив розслідування нападу 7 жовтня 2023 року",
-     "s": "BBC World",
-     "u": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-     "c": "#1D5F8A",
-     "x": "Це перший випадок, коли Ізраїль буде розслідувати помилки влади, які спричинили смертоносний напад під керівництвом ХАМАС."
     }
    ],
    "politics": [
+    {
+     "t": "Як Айзенкот міг порвати з Нетаньяху щодо підходу Ізраїлю до Ірану",
+     "s": "NYT World",
+     "u": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
+     "c": "#6B3FA0",
+     "x": "Новий прем'єр-міністр Ізраїлю все ще обіцяє не допустити ядерної зброї Ірану."
+    },
     {
      "t": "Нігерія посідає друге місце у світі за кількістю жертв після України",
      "s": "BBC World",
@@ -118,25 +126,18 @@ window.IBONARIUM_DATA = {
      "x": "Насильство також викликало занепокоєння напередодні президентських виборів у січні 2027 року."
     },
     {
-     "t": "Бернем викличе Путіна, якщо він приєднається до G20 через відео",
+     "t": "Бернем каже, що закликатиме Путіна, якщо той приєднається до G20 через відео",
      "s": "BBC World",
      "u": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
      "c": "#6B3FA0",
      "x": "Прем'єр каже, що на будь-якій зустрічі з президентом Росії вимагатиме негайного припинення вогню в Україні."
     },
     {
-     "t": "США критикували європейців за висловлювання про Путіна та закликали вплинути на риторику Зеленського",
-     "s": "NV",
-     "u": "https://nv.ua/ukr/world/geopolitics/ssha-zaklikali-yevropeyciv-vplinuti-na-publichnu-ritoriku-volodimira-zelenskogo-shcho-vidomo-50667821.html",
+     "t": "Одна помилка під час прання перетворює білі речі на сірі: як цього уникнути",
+     "s": "Gazeta.ua",
+     "u": "https://gazeta.ua/articles/house/_odna-pomilka-pid-chas-prannya-peretvoryuye-bili-rechi-na-siri-yak-cogo-uniknuti/1264161",
      "c": "#6B3FA0",
-     "x": "Американські посадовці намагалися переконати Росію погодитися на участь Європи в мирних переговорах, а європейців — вплинути на риторику президента…"
-    },
-    {
-     "t": "Обмеження вступає в дію у 2027 році. У Польщі заборонили рекламу і продаж алкоголю в магазинах вночі",
-     "s": "NV",
-     "u": "https://nv.ua/ukr/food/drink/zaborona-nichnogo-prodazhu-alkogolyu-v-polshchi-novi-pravila-vid-2027-roku-50667784.html",
-     "c": "#6B3FA0",
-     "x": "Польський президент підписав регламент, згідно з яким у країні буде заборонено продаж алкоголю в нічний час, а також пропаганду його вживання в медіа."
+     "x": "Навіть улюблений білий одяг з часом може втратити свій первісний вигляд, пожовтіти або набути неприємного сірого відтінку."
     }
    ],
    "society": [
@@ -171,11 +172,11 @@ window.IBONARIUM_DATA = {
      "x": "Сі Цзіньпін применшив торговельні скарги Європи як тимчасові труднощі, незважаючи на те, що торговельний дефіцит регіону перевищує 1 мільярд доларів…"
     },
     {
-     "t": "Замовляйте спецвипуск Світ попереду 2027 за ексклюзивною ліцензією The Economist — передпродаж зі знижкою 15%",
+     "t": "Ставка на приватний бізнес. Україні потрібна нова економічна стратегія — член Ради НБУ",
      "s": "NV",
-     "u": "https://nv.ua/ukr/ukraine/events/svit-poperedu-2027-specvipusk-zhurnalu-nv-mozhna-pridbati-zi-znizhkoyu-do-16-grudnya-50667818.html",
+     "u": "https://biz.nv.ua/ukr/economics/ekonomika-ukrajini-perehid-do-privatnih-investiciy-i-nova-strategiya-rozvitku-50667834.html",
      "c": "#1E7A45",
-     "x": "Редакція журналу NV анонсує старт передпродажу спецвипуску прогнозів Світ попереду 2027 за ексклюзивною ліцензією The Economist."
+     "x": "Україні необхідно перейти від економічної моделі, яка переважно підтримується державними ресурсами, до системи, у якій приватний бізнес стане…"
     }
    ],
    "tech": [
@@ -185,6 +186,13 @@ window.IBONARIUM_DATA = {
      "u": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
      "c": "#0F7F91",
      "x": "Ціни на деякі метали зросли більш ніж у 100 разів, ніж у Китаї, і перебої з поставками можуть загрожувати виробництву передових чіпів Nvidia."
+    },
+    {
+     "t": "Ранній Всесвіт. Астрономи виявили найтіснішу пару надмасивних чорних дір",
+     "s": "NV",
+     "u": "https://techno.nv.ua/ukr/popscience/para-nadmasivnih-chornih-dir-astronomi-pidtverdili-unikalnu-vidstan-570-svitlovih-rokiv-50667788.html",
+     "c": "#0F7F91",
+     "x": "Астрономи за допомогою рентгенівської обсерваторії NASA Chandra підтвердили існування пари надмасивних чорних дір, розташованих на відстані лише 570…"
     },
     {
      "t": "Як хостинг впливає на роботу вебресурсу",
@@ -199,13 +207,6 @@ window.IBONARIUM_DATA = {
      "u": "https://dev.ua/news/open-source-instrument-interview-review-dlia-analizu-tekhnichnykh-spivbesid-1797241459",
      "c": "#0F7F91",
      "x": "Влад Маслянко, бекенд-першопрохідний фулстек-інженер, розробив та виклав у відкритий код інструмент для перевірки відповідей на інтерв'ю, що є…"
-    },
-    {
-     "t": "Як AI допоміг мені оцінити ефективність команди й перейти від спостережень до рішень",
-     "s": "Dev.ua",
-     "u": "https://dev.ua/news/yak-ai-dopomih-meni-otsinyty-efektyvnist-komandy-i-pereity-vid-sposterezhen-do-rishen-1797241492",
-     "c": "#0F7F91",
-     "x": "Останні пів року я вибудовую маркетингову функцію в KSE Business School."
     }
    ],
    "science": [
@@ -271,6 +272,13 @@ window.IBONARIUM_DATA = {
    ],
    "sport": [
     {
+     "t": "Відвідали хокейний матч. Крістіна Агілера поділилася рідкісним фото зі своєю донькою Саммер і коханим Метью Ратлером",
+     "s": "NV",
+     "u": "https://life.nv.ua/ukr/znamenitosti/kristina-agilera-pokazala-ridkisne-foto-z-donkoyu-sammer-reyn-i-kohanim-metyu-ratlerom-foto-50667838.html",
+     "c": "#C2570B",
+     "x": "Американська співачка Крістіна Агілера поділилася рідкісним фото, на якому вона позує разом зі своїм партнером Метью Ратлером та їхньою 12-річною…"
+    },
+    {
      "t": "Карс відкликаний і претендує на перше випробування",
      "s": "BBC Sport",
      "u": "https://www.bbc.co.uk/sport/cricket/articles/cw074l53g5plo?at_medium=RSS&at_campaign=rss",
@@ -290,13 +298,6 @@ window.IBONARIUM_DATA = {
      "u": "https://sport.nv.ua/ukr/other-sport/lindsi-vonn-perenesla-operaciyu-na-povici-podrobici-pro-bazalnoklitinniy-rak-50667782.html",
      "c": "#C2570B",
      "x": "Олімпійська чемпіонка з гірськолижного спорту Ліндсі Вонн повідомила, що перенесла операцію з видалення базальноклітинних ракових клітин на повіці."
-    },
-    {
-     "t": "\"Ман Сіті\" подає апеляцію на вердикт про фінансові порушення",
-     "s": "BBC Sport",
-     "u": "https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo?at_medium=RSS&at_campaign=rss",
-     "c": "#C2570B",
-     "x": "У центрі Лондона починається апеляція \"Манчестер Сіті\" на вердикт незалежної комісії про порушення ним фінансових правил Прем'єр-ліги."
     }
    ],
    "crypto": [
@@ -322,27 +323,27 @@ window.IBONARIUM_DATA = {
      "x": "Американські спотові біткойн-ETF припинили шеститижневу серію відтоку, хоча інвестори відновили вилучення коштів після підвищення процентної ставки…"
     },
     {
-     "t": "Ось що сталося сьогодні з криптовалютою",
+     "t": "Японський SBI та банківський партнер Upbit розглядають транскордонні платежі в стейблкойнах",
      "s": "Cointelegraph",
-     "u": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "u": "https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "c": "#B7791F",
-     "x": "Хочете знати, що сьогодні сталося з криптовалютою?"
+     "x": "SBI та Kbank вивчатимуть стейблкойни, деноміновані в ієнах і вонах, для здійснення транскордонних платежів між двома найбільшими економіками Азії."
     }
    ]
   },
   "counts": {
-   "ukraine": 21,
+   "ukraine": 17,
    "war": 12,
    "world": 9,
-   "politics": 11,
+   "politics": 12,
    "society": 1,
-   "economy": 20,
+   "economy": 21,
    "tech": 17,
    "science": 4,
    "health": 0,
    "culture": 11,
-   "sport": 10,
-   "crypto": 4
+   "sport": 11,
+   "crypto": 5
   },
   "total": 120,
   "sources": [
@@ -364,13 +365,13 @@ window.IBONARIUM_DATA = {
    "p3": "C"
   },
   "space": {
-   "updated": "12:24, 14.12.2026",
+   "updated": "12:40, 14.12.2026",
    "source": "NOAA SWPC",
    "lines": [
     "<b>Kp зараз</b> — 2,3 · спокійно",
     "<b>Kp максимум за добу</b> — 2,7 · спокійно",
-    "<b>Сонячний вітер</b> — 414 км/с · помірний",
-    "<b>Спалахи (GOES, 6 год)</b> — помірний спалах класу C1,0",
+    "<b>Сонячний вітер</b> — 386 км/с · помірний",
+    "<b>Спалахи (GOES, 6 год)</b> — слабкий спалах класу B9,3",
     "<b>Потік F10.7</b> — 105 sfu · помірна сонячна активність",
     "<b>Попередження NOAA</b> — сплеск електронів у радіаційних поясах",
     "<b>Попередження NOAA</b> — геомагнітний індекс K4"
@@ -378,7 +379,7 @@ window.IBONARIUM_DATA = {
    "conclusion": "Геомагнітне поле спокійне: збурень зв’язку та GPS не очікується, сяйва — лише у полярних широтах."
   },
   "epl": {
-   "updated": "12:24, 14.12.2026",
+   "updated": "12:40, 14.12.2026",
    "season": "2026/27",
    "table": [
     {
@@ -436,7 +437,7 @@ window.IBONARIUM_DATA = {
     }
    ]
   },
-  "generatedAt": "2026-12-14T12:24:35+02:00"
+  "generatedAt": "2026-12-14T12:40:33+02:00"
  },
  "issues": [
   {
@@ -445,20 +446,28 @@ window.IBONARIUM_DATA = {
    "dateHuman": "Понеділок, 14 грудня 2026 року",
    "pdf": "issues/2026-12-14.pdf",
    "cover": "issues/cover-2026-12-14.png",
+   "coverCaption": "ОБКЛАДИНКА-МОЗАЇКА · ФОТО ДНЯ З РУБРИК ВИПУСКУ",
    "spreads": [
     "issues/previews/2026-12-14/spread-1.jpg",
     "issues/previews/2026-12-14/spread-2.jpg"
    ],
    "lead": {
-    "title": "Росіяни вдарили по електровозу та підприємству у Дніпрі: є загиблі та поранені",
+    "title": "Магнітні бурі в грудні 2026. Вчені повідомили, з якої геомагнітної ситуації розпочнеться зима в Україні",
     "category": "УКРАЇНА",
     "color": "#B42B1E",
-    "source": "Gazeta.ua",
-    "url": "https://gazeta.ua/articles/np/_rosiyani-vdarili-po-elektrovozu-ta-pidpriyemstvu-u-dnipri-ye-zagibli-ta-poraneni/1264164",
-    "text": "Сьогодні вранці під атакою ворога опинилася транспортна інфраструктуру та приватне підприємство Дніпра. Ці атаки вже забрали життя трьох людей, ще 11 поранені. Про це повідомив начальник Дніпропетровської ОВА Олександр Ганжа."
+    "source": "NV",
+    "url": "https://nv.ua/ukr/ukraine/events/magnitni-buri-gruden-2026-chi-bude-velika-kilkist-potuzhnih-geoshtormiv-prognoz-vchenih-50663754.html",
+    "text": "Протягом останніх днів осіннього сезону тривала потужна магнітна буря, яка завершилася до початку зими. Грудень розпочався зі спокійної геомагнітної обстановки, яка переважатиме й надалі."
    },
    "headlines": {
     "ukraine": [
+     {
+      "t": "Магнітні бурі в грудні 2026. Вчені повідомили, з якої геомагнітної ситуації розпочнеться зима в Україні",
+      "s": "NV",
+      "u": "https://nv.ua/ukr/ukraine/events/magnitni-buri-gruden-2026-chi-bude-velika-kilkist-potuzhnih-geoshtormiv-prognoz-vchenih-50663754.html",
+      "c": "#B42B1E",
+      "x": "Протягом останніх днів осіннього сезону тривала потужна магнітна буря, яка завершилася до початку зими."
+     },
      {
       "t": "Росіяни вдарили по електровозу та підприємству у Дніпрі: є загиблі та поранені",
       "s": "Gazeta.ua",
@@ -467,7 +476,7 @@ window.IBONARIUM_DATA = {
       "x": "Сьогодні вранці під атакою ворога опинилася транспортна інфраструктуру та приватне підприємство Дніпра."
      },
      {
-      "t": "Пєсков заявив, що Росія готує заяву щодо припинення вогню на Різдво 25 грудня",
+      "t": "Пєсков заявив, що Росія готує заяву щодо можливості припинення вогню на Різдво 25 грудня",
       "s": "NV",
       "u": "https://nv.ua/ukr/world/countries/peremir-ya-na-rizdvo-2026-rosiya-gotuye-zayavu-shchodo-pripinennya-vognyu-50667830.html",
       "c": "#B42B1E",
@@ -479,13 +488,6 @@ window.IBONARIUM_DATA = {
       "u": "https://nv.ua/ukr/ukraine/events/napad-na-policiyu-u-kam-yanskomu-zaginuli-maksim-sokol-ta-ivan-shchur-50667812.html",
       "c": "#B42B1E",
       "x": "У Кам’янському Дніпропетровської області під час виконання службових обов’язків загинули капітан Максим Сокол та старший сержант Іван Щур, повідомляє…"
-     },
-     {
-      "t": "Східний гороскоп на 2027 рік: кому Вогняна Вівця принесе шалений успіх, багатство і щасливі зміни",
-      "s": "Gazeta.ua",
-      "u": "https://gazeta.ua/articles/life/_shidnij-goroskop-na-2027-rik-komu-vognyana-vivcya-prinese-shalenij-uspih-bagatstvo-i-schaslivi-zmini/1263912",
-      "c": "#B42B1E",
-      "x": "2027 рік за східним календарем пройде під знаком Вогняної Вівці (Кози) - символу творчості, мудрості, душевної сили, добробуту та гармонії."
      }
     ],
     "war": [
@@ -495,6 +497,13 @@ window.IBONARIUM_DATA = {
       "u": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
       "c": "#37465B",
       "x": "Це буде перша зустріч із Трампом після того, як у четвер колишній начальник армії отримав достатню підтримку ізраїльських парламентарів для…"
+     },
+     {
+      "t": "Каллас заявила, що Зеленський мав би бути присутнім на саміті G20",
+      "s": "NV",
+      "u": "https://nv.ua/ukr/world/geopolitics/samit-g20-zelenskiy-ne-otrimav-zaproshennya-kallas-zaklikala-do-uchasti-50667820.html",
+      "c": "#37465B",
+      "x": "Висока представниця Європейського Союзу із закордонних справ і політики безпеки Кая Каллас заявила, що президент України Володимир Зеленський мав би…"
      },
      {
       "t": "Говорили про Україну: Сі Цзіньпін зустрівся з керівництвом ЄС на полях G20",
@@ -509,13 +518,6 @@ window.IBONARIUM_DATA = {
       "u": "https://techno.nv.ua/ukr/innovations/airbus-a330-mrtt-pershiy-polit-novogo-zapravnika-ta-harakteristiki-modeli-50667777.html",
       "c": "#37465B",
       "x": "Європейський авіаконцерн Airbus зробив важливий крок у розвитку нового покоління військових літаків-заправників."
-     },
-     {
-      "t": "Пошкоджено приватні будинки та квартири у Вінницькій області: росіяни атакували регіон реактивними БПЛА",
-      "s": "Gazeta.ua",
-      "u": "https://gazeta.ua/articles/np/_-poshkodzheno-privatni-budinki-ta-kvartiri-u-vinnickij-oblasti-rosiyani-atakuvali-region-reaktivnimi-bpla/1264158",
-      "c": "#37465B",
-      "x": "Протягом неділі, 13 грудня, та в ніч на 14 грудня росіяни вдарили по Вінниччині реактивними безпілотниками."
      }
     ],
     "world": [
@@ -525,6 +527,13 @@ window.IBONARIUM_DATA = {
       "u": "https://www.nytimes.com/2026/12/14/world/africa/stick-fighting-zulu-kwazulu-natal.html",
       "c": "#1D5F8A",
       "x": "Молоді чоловіки в Південній Африці дотримуються багатовікової практики, об’єднуючи свої громади та історію, незважаючи на те, що безробіття затьмарює…"
+     },
+     {
+      "t": "Новий кабінет міністрів Ізраїлю схвалив розслідування нападу 7 жовтня 2023 року",
+      "s": "BBC World",
+      "u": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+      "c": "#1D5F8A",
+      "x": "Це перший випадок, коли Ізраїль буде розслідувати помилки влади, які спричинили смертоносний напад під керівництвом ХАМАС."
      },
      {
       "t": "Картопля, труни, автомобілі: другий «китайський шок» тривожить Європу",
@@ -539,16 +548,16 @@ window.IBONARIUM_DATA = {
       "u": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
       "c": "#1D5F8A",
       "x": "Рятувальники боролися з ожеледицею після того, як землетрус магнітудою 5,4 стався у віддаленій провінції Ганьсу, пошкодивши тисячі будинків."
-     },
-     {
-      "t": "Новий кабінет міністрів Ізраїлю схвалив розслідування нападу 7 жовтня 2023 року",
-      "s": "BBC World",
-      "u": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-      "c": "#1D5F8A",
-      "x": "Це перший випадок, коли Ізраїль буде розслідувати помилки влади, які спричинили смертоносний напад під керівництвом ХАМАС."
      }
     ],
     "politics": [
+     {
+      "t": "Як Айзенкот міг порвати з Нетаньяху щодо підходу Ізраїлю до Ірану",
+      "s": "NYT World",
+      "u": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
+      "c": "#6B3FA0",
+      "x": "Новий прем'єр-міністр Ізраїлю все ще обіцяє не допустити ядерної зброї Ірану."
+     },
      {
       "t": "Нігерія посідає друге місце у світі за кількістю жертв після України",
       "s": "BBC World",
@@ -557,25 +566,18 @@ window.IBONARIUM_DATA = {
       "x": "Насильство також викликало занепокоєння напередодні президентських виборів у січні 2027 року."
      },
      {
-      "t": "Бернем викличе Путіна, якщо він приєднається до G20 через відео",
+      "t": "Бернем каже, що закликатиме Путіна, якщо той приєднається до G20 через відео",
       "s": "BBC World",
       "u": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
       "c": "#6B3FA0",
       "x": "Прем'єр каже, що на будь-якій зустрічі з президентом Росії вимагатиме негайного припинення вогню в Україні."
      },
      {
-      "t": "США критикували європейців за висловлювання про Путіна та закликали вплинути на риторику Зеленського",
-      "s": "NV",
-      "u": "https://nv.ua/ukr/world/geopolitics/ssha-zaklikali-yevropeyciv-vplinuti-na-publichnu-ritoriku-volodimira-zelenskogo-shcho-vidomo-50667821.html",
+      "t": "Одна помилка під час прання перетворює білі речі на сірі: як цього уникнути",
+      "s": "Gazeta.ua",
+      "u": "https://gazeta.ua/articles/house/_odna-pomilka-pid-chas-prannya-peretvoryuye-bili-rechi-na-siri-yak-cogo-uniknuti/1264161",
       "c": "#6B3FA0",
-      "x": "Американські посадовці намагалися переконати Росію погодитися на участь Європи в мирних переговорах, а європейців — вплинути на риторику президента…"
-     },
-     {
-      "t": "Обмеження вступає в дію у 2027 році. У Польщі заборонили рекламу і продаж алкоголю в магазинах вночі",
-      "s": "NV",
-      "u": "https://nv.ua/ukr/food/drink/zaborona-nichnogo-prodazhu-alkogolyu-v-polshchi-novi-pravila-vid-2027-roku-50667784.html",
-      "c": "#6B3FA0",
-      "x": "Польський президент підписав регламент, згідно з яким у країні буде заборонено продаж алкоголю в нічний час, а також пропаганду його вживання в медіа."
+      "x": "Навіть улюблений білий одяг з часом може втратити свій первісний вигляд, пожовтіти або набути неприємного сірого відтінку."
      }
     ],
     "society": [
@@ -610,11 +612,11 @@ window.IBONARIUM_DATA = {
       "x": "Сі Цзіньпін применшив торговельні скарги Європи як тимчасові труднощі, незважаючи на те, що торговельний дефіцит регіону перевищує 1 мільярд доларів…"
      },
      {
-      "t": "Замовляйте спецвипуск Світ попереду 2027 за ексклюзивною ліцензією The Economist — передпродаж зі знижкою 15%",
+      "t": "Ставка на приватний бізнес. Україні потрібна нова економічна стратегія — член Ради НБУ",
       "s": "NV",
-      "u": "https://nv.ua/ukr/ukraine/events/svit-poperedu-2027-specvipusk-zhurnalu-nv-mozhna-pridbati-zi-znizhkoyu-do-16-grudnya-50667818.html",
+      "u": "https://biz.nv.ua/ukr/economics/ekonomika-ukrajini-perehid-do-privatnih-investiciy-i-nova-strategiya-rozvitku-50667834.html",
       "c": "#1E7A45",
-      "x": "Редакція журналу NV анонсує старт передпродажу спецвипуску прогнозів Світ попереду 2027 за ексклюзивною ліцензією The Economist."
+      "x": "Україні необхідно перейти від економічної моделі, яка переважно підтримується державними ресурсами, до системи, у якій приватний бізнес стане…"
      }
     ],
     "tech": [
@@ -624,6 +626,13 @@ window.IBONARIUM_DATA = {
       "u": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
       "c": "#0F7F91",
       "x": "Ціни на деякі метали зросли більш ніж у 100 разів, ніж у Китаї, і перебої з поставками можуть загрожувати виробництву передових чіпів Nvidia."
+     },
+     {
+      "t": "Ранній Всесвіт. Астрономи виявили найтіснішу пару надмасивних чорних дір",
+      "s": "NV",
+      "u": "https://techno.nv.ua/ukr/popscience/para-nadmasivnih-chornih-dir-astronomi-pidtverdili-unikalnu-vidstan-570-svitlovih-rokiv-50667788.html",
+      "c": "#0F7F91",
+      "x": "Астрономи за допомогою рентгенівської обсерваторії NASA Chandra підтвердили існування пари надмасивних чорних дір, розташованих на відстані лише 570…"
      },
      {
       "t": "Як хостинг впливає на роботу вебресурсу",
@@ -638,13 +647,6 @@ window.IBONARIUM_DATA = {
       "u": "https://dev.ua/news/open-source-instrument-interview-review-dlia-analizu-tekhnichnykh-spivbesid-1797241459",
       "c": "#0F7F91",
       "x": "Влад Маслянко, бекенд-першопрохідний фулстек-інженер, розробив та виклав у відкритий код інструмент для перевірки відповідей на інтерв'ю, що є…"
-     },
-     {
-      "t": "Як AI допоміг мені оцінити ефективність команди й перейти від спостережень до рішень",
-      "s": "Dev.ua",
-      "u": "https://dev.ua/news/yak-ai-dopomih-meni-otsinyty-efektyvnist-komandy-i-pereity-vid-sposterezhen-do-rishen-1797241492",
-      "c": "#0F7F91",
-      "x": "Останні пів року я вибудовую маркетингову функцію в KSE Business School."
      }
     ],
     "science": [
@@ -710,6 +712,13 @@ window.IBONARIUM_DATA = {
     ],
     "sport": [
      {
+      "t": "Відвідали хокейний матч. Крістіна Агілера поділилася рідкісним фото зі своєю донькою Саммер і коханим Метью Ратлером",
+      "s": "NV",
+      "u": "https://life.nv.ua/ukr/znamenitosti/kristina-agilera-pokazala-ridkisne-foto-z-donkoyu-sammer-reyn-i-kohanim-metyu-ratlerom-foto-50667838.html",
+      "c": "#C2570B",
+      "x": "Американська співачка Крістіна Агілера поділилася рідкісним фото, на якому вона позує разом зі своїм партнером Метью Ратлером та їхньою 12-річною…"
+     },
+     {
       "t": "Карс відкликаний і претендує на перше випробування",
       "s": "BBC Sport",
       "u": "https://www.bbc.co.uk/sport/cricket/articles/cw074l53g5plo?at_medium=RSS&at_campaign=rss",
@@ -729,13 +738,6 @@ window.IBONARIUM_DATA = {
       "u": "https://sport.nv.ua/ukr/other-sport/lindsi-vonn-perenesla-operaciyu-na-povici-podrobici-pro-bazalnoklitinniy-rak-50667782.html",
       "c": "#C2570B",
       "x": "Олімпійська чемпіонка з гірськолижного спорту Ліндсі Вонн повідомила, що перенесла операцію з видалення базальноклітинних ракових клітин на повіці."
-     },
-     {
-      "t": "\"Ман Сіті\" подає апеляцію на вердикт про фінансові порушення",
-      "s": "BBC Sport",
-      "u": "https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo?at_medium=RSS&at_campaign=rss",
-      "c": "#C2570B",
-      "x": "У центрі Лондона починається апеляція \"Манчестер Сіті\" на вердикт незалежної комісії про порушення ним фінансових правил Прем'єр-ліги."
      }
     ],
     "crypto": [
@@ -761,27 +763,27 @@ window.IBONARIUM_DATA = {
       "x": "Американські спотові біткойн-ETF припинили шеститижневу серію відтоку, хоча інвестори відновили вилучення коштів після підвищення процентної ставки…"
      },
      {
-      "t": "Ось що сталося сьогодні з криптовалютою",
+      "t": "Японський SBI та банківський партнер Upbit розглядають транскордонні платежі в стейблкойнах",
       "s": "Cointelegraph",
-      "u": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "u": "https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "c": "#B7791F",
-      "x": "Хочете знати, що сьогодні сталося з криптовалютою?"
+      "x": "SBI та Kbank вивчатимуть стейблкойни, деноміновані в ієнах і вонах, для здійснення транскордонних платежів між двома найбільшими економіками Азії."
      }
     ]
    },
    "counts": {
-    "ukraine": 21,
+    "ukraine": 17,
     "war": 12,
     "world": 9,
-    "politics": 11,
+    "politics": 12,
     "society": 1,
-    "economy": 20,
+    "economy": 21,
     "tech": 17,
     "science": 4,
     "health": 0,
     "culture": 11,
-    "sport": 10,
-    "crypto": 4
+    "sport": 11,
+    "crypto": 5
    },
    "total": 120,
    "sources": [
@@ -803,13 +805,13 @@ window.IBONARIUM_DATA = {
     "p3": "C"
    },
    "space": {
-    "updated": "12:24, 14.12.2026",
+    "updated": "12:40, 14.12.2026",
     "source": "NOAA SWPC",
     "lines": [
      "<b>Kp зараз</b> — 2,3 · спокійно",
      "<b>Kp максимум за добу</b> — 2,7 · спокійно",
-     "<b>Сонячний вітер</b> — 414 км/с · помірний",
-     "<b>Спалахи (GOES, 6 год)</b> — помірний спалах класу C1,0",
+     "<b>Сонячний вітер</b> — 386 км/с · помірний",
+     "<b>Спалахи (GOES, 6 год)</b> — слабкий спалах класу B9,3",
      "<b>Потік F10.7</b> — 105 sfu · помірна сонячна активність",
      "<b>Попередження NOAA</b> — сплеск електронів у радіаційних поясах",
      "<b>Попередження NOAA</b> — геомагнітний індекс K4"
@@ -817,7 +819,7 @@ window.IBONARIUM_DATA = {
     "conclusion": "Геомагнітне поле спокійне: збурень зв’язку та GPS не очікується, сяйва — лише у полярних широтах."
    },
    "epl": {
-    "updated": "12:24, 14.12.2026",
+    "updated": "12:40, 14.12.2026",
     "season": "2026/27",
     "table": [
      {
@@ -875,7 +877,7 @@ window.IBONARIUM_DATA = {
      }
     ]
    },
-   "generatedAt": "2026-12-14T12:24:35+02:00"
+   "generatedAt": "2026-12-14T12:40:33+02:00"
   }
  ]
 };

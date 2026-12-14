@@ -33,7 +33,7 @@ from datetime import datetime, timedelta, timezone
 
 import feedparser
 import requests
-from PIL import Image, ImageDraw, ImageEnhance, ImageFont
+from PIL import Image, ImageDraw, ImageEnhance, ImageFont, ImageOps
 
 try:
     from zoneinfo import ZoneInfo
@@ -1310,6 +1310,56 @@ def _halftone(d, box, color, rng, step=9, r0=1.2, r1=3.4):
                 d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=color)
 
 
+def _cover_badge(d, W, H, m, S, number, date_d):
+    """Бейдж випуску в куті обкладинки (спільний для мозаїки й генеративки)."""
+    fpath = _find_font('liberationsans-bold.ttf', 'dejavusans-bold.ttf')
+    f_big = ImageFont.truetype(fpath, int(30 * S)) if fpath else ImageFont.load_default()
+    f_sm = ImageFont.truetype(fpath, int(13 * S)) if fpath else ImageFont.load_default()
+    bh_ = int(64 * S)
+    bx1, by1 = W - m - int(250 * S), H - m - bh_
+    d.rectangle((bx1 - int(4 * S), by1 - int(4 * S), W - m + int(4 * S), H - m + int(4 * S)),
+                outline=(249, 246, 238), width=max(2, int(1.6 * S)))
+    d.rectangle((bx1, by1, W - m, H - m), fill=(24, 21, 17))
+    d.text((bx1 + int(14 * S), by1 + int(7 * S)),
+           f'ВИПУСК № {number:03d}', font=f_big, fill=(249, 246, 238))
+    d.text((bx1 + int(14 * S), by1 + int(44 * S)),
+           date_d.strftime('%d.%m.%Y').upper() + ' · КИЇВ · 09:00',
+           font=f_sm, fill=(236, 233, 225))
+
+
+def make_cover_mosaic(date_d, number, w_pt, h_pt, out_path, tiles):
+    """Мозаїка дня: сітка 4×2 із фото сьогоднішніх матеріалів. Кожне фото —
+    з легким дуетон-відтінком кольору своєї рубрики, чорнильна сітка між
+    плитками і бейдж випуску. tiles — [(шлях_до_jpg, колір_рубрики), …]."""
+    S = COVER_SCALE
+    W, H = int(w_pt * S), int(h_pt * S)
+    cols, rows = 4, 2
+    tw, th = W // cols, H // rows
+    ink = (24, 21, 17)
+    rng = random.Random(f'mosaic-{date_d.isoformat()}-{number}')
+    order = list(range(len(tiles)))
+    rng.shuffle(order)
+    canvas = Image.new('RGB', (W, H), ink)
+    for i, ti in enumerate(order[:cols * rows]):
+        path, color = tiles[ti]
+        im = Image.open(path).convert('RGB')
+        im = ImageOps.fit(im, (tw, th), Image.LANCZOS, centering=(0.5, 0.42))
+        # дуетон: трохи кольору рубрики, щоб мозаїка не була випадковою
+        im = Image.blend(im, Image.new('RGB', im.size, _hx(color)), 0.16)
+        im = ImageEnhance.Contrast(im).enhance(1.05)
+        canvas.paste(im, ((i % cols) * tw, (i // cols) * th))
+    d = ImageDraw.Draw(canvas)
+    lw = max(2, int(1.6 * S))
+    for cix in range(1, cols):
+        d.line((cix * tw, 0, cix * tw, H), fill=ink, width=lw)
+    for rix in range(1, rows):
+        d.line((0, rix * th, W, rix * th), fill=ink, width=lw)
+    d.rectangle((0, 0, W - 1, H - 1), outline=ink, width=lw)
+    _cover_badge(d, W, H, int(26 * S), S, number, date_d)
+    canvas.save(out_path, 'PNG', optimize=True)
+    return out_path
+
+
 def make_cover_art(date_d, number, w_pt, h_pt, out_path):
     """Генеративна обкладинка випуску. Щодня — нова композиція в дусі
     українського конструктивізму: арки, сонце, смуги, півтонові точки,
@@ -1403,18 +1453,7 @@ def make_cover_art(date_d, number, w_pt, h_pt, out_path):
         _halftone(d, (W - int(W * 0.20), m, W - m, int(H * 0.5)), ink, rng)
 
     # бейдж випуску: номер і дата прямо в обкладинці
-    fpath = _find_font('liberationsans-bold.ttf', 'dejavusans-bold.ttf')
-    f_big = ImageFont.truetype(fpath, int(30 * S)) if fpath else ImageFont.load_default()
-    f_sm = ImageFont.truetype(fpath, int(13 * S)) if fpath else ImageFont.load_default()
-    bh_ = int(64 * S)
-    bx1, by1 = W - m - int(250 * S), H - m - bh_
-    bx2, by2 = W - m, H - m
-    d.rectangle((bx1, by1, bx2, by2), fill=ink)
-    d.text((bx1 + int(14 * S), by1 + int(7 * S)),
-           f'ВИПУСК № {number:03d}', font=f_big, fill=paper)
-    d.text((bx1 + int(14 * S), by1 + int(44 * S)),
-           date_d.strftime('%d.%m.%Y').upper() + ' · КИЇВ · 09:00',
-           font=f_sm, fill=(236, 233, 225))
+    _cover_badge(d, W, H, m, S, number, date_d)
     im.save(out_path, 'PNG', optimize=True)
     return out_path
 
@@ -1503,7 +1542,7 @@ def build_index_entries(ctx, mapping):
 WB_FRONT = 52 + 92 + 12   # низ робочої зони передньої смуги (абс. y)
 
 
-def draw_cover_band(c, date_d, num_label, cover_path):
+def draw_cover_band(c, date_d, num_label, cover_path, caption=None):
     """Обкладинка дня під логотипом на стор. 1: зображення + підпис.
     Повертає верх робочої зони (y) для матеріалів."""
     ytop = PH - OT
@@ -1515,17 +1554,16 @@ def draw_cover_band(c, date_d, num_label, cover_path):
         cap_y = ct - COVER_H - 11
         c.setFont('Sans', 7.0)
         c.setFillColor(GRAY)
-        _spaced(c, M, cap_y, 'ОБКЛАДИНКА ВИПУСКУ · КОМПОЗИЦІЮ ГЕНЕРОВАНО АЛГОРИТМОМ ЗА ДАТОЮ',
-                'Sans', 7.0, 1.1)
+        _spaced(c, M, cap_y, (caption or 'ОБКЛАДИНКА ВИПУСКУ').upper(), 'Sans', 7.0, 1.1)
         c.drawRightString(PW - M, cap_y, 'ПАЛІТРА — КОЛЬОРИ РУБРИК ДНЯ')
         c.setFillColor(INK)
         return ct - COVER_H - 26
     return ct
 
 
-def draw_front(c, ctx, date_d, num_label, layout, cover_path=None):
+def draw_front(c, ctx, date_d, num_label, layout, cover_path=None, cover_caption=None):
     page_furniture(c, date_d, num_label, 'ГОЛОВНЕ', 1, accent=cat_color('ukraine'))
-    wt = draw_cover_band(c, date_d, num_label, cover_path)
+    wt = draw_cover_band(c, date_d, num_label, cover_path, cover_caption)
     H = wt - WB_FRONT
     W = PW - 2 * M
     if layout == 'F1':
@@ -1924,11 +1962,32 @@ def main():
     register_fonts()
     make_styles()
     cover_path = None
+    cover_caption = 'ОБКЛАДИНКА ВИПУСКУ · КОМПОЗИЦІЮ ГЕНЕРОВАНО АЛГОРИТМОМ ЗА ДАТОЮ'
     if not args.no_cover:
         try:
-            cover_path = make_cover_art(date_d, number, PW - 2 * M, COVER_H,
-                                        os.path.join(ISSUES, f'cover-{date_str}.png'))
-            print(f'    обкладинка: {cover_path}')
+            # спершу пробуємо мозаїку з фото дня: топ-матеріали з зображеннями
+            tiles = []
+            cands = [st for st in sorted(pool, key=lambda s: s['score'], reverse=True)
+                     if st['images']][:8]
+            if cands:
+                with ThreadPoolExecutor(max_workers=8) as ex:
+                    futs = {ex.submit(prep_image, st['images'][0], 1.60, 900): st
+                            for st in cands}
+                    for fut, st in futs.items():
+                        p = fut.result()
+                        if p:
+                            tiles.append((p, CAT_COLOR.get(st['category'], '#B42B1E')))
+                            ctx.used_urls.add(st['images'][0])   # фото не повториться у статті
+            if len(tiles) >= 4:
+                cover_path = make_cover_mosaic(date_d, number, PW - 2 * M, COVER_H,
+                                               os.path.join(ISSUES, f'cover-{date_str}.png'),
+                                               tiles)
+                cover_caption = 'ОБКЛАДИНКА-МОЗАЇКА · ФОТО ДНЯ З РУБРИК ВИПУСКУ'
+                print(f'    обкладинка-мозаїка: {len(tiles)} фото дня → {cover_path}')
+            else:
+                cover_path = make_cover_art(date_d, number, PW - 2 * M, COVER_H,
+                                            os.path.join(ISSUES, f'cover-{date_str}.png'))
+                print(f'    обкладинка генеративна (фото дня: {len(tiles)}) → {cover_path}')
         except Exception as e:
             print(f'  [!] обкладинку пропущено: {str(e)[:140]}')
             cover_path = None
@@ -1948,7 +2007,7 @@ def main():
         return st
 
     ctx.take = take_wrapped
-    draw_front(c, ctx, date_d, num_label, lay_front, cover_path)
+    draw_front(c, ctx, date_d, num_label, lay_front, cover_path, cover_caption)
     ctx.take = orig_take
     page2(c, ctx, date_d, num_label, combo['p2'], lay2)
     page3(c, ctx, date_d, num_label, combo['p3'], lay3)
@@ -1968,6 +2027,7 @@ def main():
         dateHuman=fmt_date_uk(date_d),
         pdf=f'issues/{date_str}.pdf',
         cover=f'issues/cover-{date_str}.png' if cover_path else '',
+        coverCaption=cover_caption,
         spreads=spreads,
         lead=dict(
             title=lead_st['title'] if lead_st else '',
