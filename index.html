@@ -460,9 +460,9 @@ setInterval(tickClock, 1000);
 function renderIssue(latest) {
   const body = $('issueBody');
   const small = latest.spreads && latest.spreads.length ? smallPreview(latest.spreads[0]) : '';
-  const fig = (src, n) =>
-    '<figure><img loading="lazy" src="' + esc(src) + '" alt="Сторінки ' + n + '—' + (n + 1) + ' випуску">' +
-    '<figcaption><span>Розворот ' + n + '–' + (n + 1) + '</span><span>A3 · PDF</span></figcaption></figure>';
+  const fig = (src, a, b) =>
+    '<figure><img loading="lazy" src="' + esc(src) + '" alt="Сторінки ' + a + '—' + b + ' випуску">' +
+    '<figcaption><span>Розворот ' + a + '–' + b + '</span><span>A3 · PDF</span></figcaption></figure>';
   let html = '<div class="issuemeta">' +
     '<span>№ <b>' + String(latest.number).padStart(3, '0') + '</b></span>' +
     '<span><b>' + esc(latest.dateHuman || latest.date) + '</b></span>' +
@@ -470,8 +470,8 @@ function renderIssue(latest) {
     '<span>шаблон верстки: <b>' + esc((latest.layout || {}).front || '—') + '</b></span>' +
     '<span>згенеровано: <b>' + esc((latest.generatedAt || '').replace('T', ' · ')) + '</b></span></div>';
   html += '<div class="spreads">' +
-    (latest.spreads && latest.spreads[0] ? fig(latest.spreads[0], 1) : '') +
-    (latest.spreads && latest.spreads[1] ? fig(latest.spreads[1], 3) : '') + '</div>';
+    (latest.spreads && latest.spreads[0] ? fig(latest.spreads[0], 4, 1) : '') +
+    (latest.spreads && latest.spreads[1] ? fig(latest.spreads[1], 2, 3) : '') + '</div>';
   html += '<div class="pdfpanel"><object data="' + esc(latest.pdf) + '" type="application/pdf">' +
     '<p style="padding:30px;color:#94939c">Перегляд PDF недоступний у цьому браузері — ' +
     '<a class="btn small" href="' + esc(latest.pdf) + '">завантажити випуск</a></p></object></div>';

@@ -712,8 +712,11 @@ def story_slot(c, st, x, y, w, h, role='mid', img='auto', ctx=None):
     return used
 
 
-def briefs_block(c, label, x, y, w, h, ctx, items_cap=14):
+def briefs_block(c, label, x, y, w, h, ctx, items_cap=None):
+    """Колонка коротких новин: заповнюємо всю висоту, ліміт залежить від h."""
     _dbg(c, x, y, w, h)
+    if items_cap is None:
+        items_cap = max(6, int(h / 24))
     used = 0.0
     if label:
         used += section_label(c, label, x, y, w, size=12.5, compact=True)
@@ -808,59 +811,71 @@ def photo_card(c, st, x, y, w, h, ctx):
 
 
 def digest_block(c, x, y, w, h, ctx, cols=3):
-    """Індекс випуску: заголовки дня за рубриками у колонках (усі матеріали номера)."""
+    """Індекс випуску: усі матеріали номера за рубриками, колонки заповнюються
+    повністю (розподіл збалансований, зайві записи просто не вміщаються)."""
     _dbg(c, x, y, w, h)
     segs = []
     for cat in CATS:
-        items = ctx.queues[cat][:10]
-        if not items:
-            continue
-        segs.append(('h', CAT_LABEL[cat]))
-        for s in items:
-            segs.append(('i', s))
+        if ctx.counts.get(cat):
+            segs.append(('h', cat, CAT_LABEL[cat]))
+            for s in ctx.queues[cat]:
+                segs.append(('i', cat, s))
     col_w = (w - (cols - 1) * GUT) / cols
     positions = [(x + i * (col_w + GUT), col_w) for i in range(cols)]
+
+    def entry_html(s, cat):
+        hhmm = s['published'].astimezone(KYIV).strftime('%H:%M') if s['published'] else '--:--'
+        pg = (f' <font color="#6f6a60">· Стор. {CURRENT_MAP.get(cat, "?")}</font>'
+              if s['id'] in ctx.used_ids and cat in CURRENT_MAP else '')
+        return (f'<font color="#6f6a60">{hhmm}</font>  <b>{esc(s["title"])}</b>'
+                f' <font color="#6f6a60">· {esc(s["source"])}{pg}</font>')
+
     # попередній обмір: збалансувати колонки
     heights = []
-    for kind, val in segs:
+    for kind, cat, val in segs:
         if kind == 'h':
             heights.append(24.0)
         else:
-            hhmm = val['published'].astimezone(KYIV).strftime('%H:%M') if val['published'] else '--:--'
-            txt = (f'<font color="#6f6a60">{hhmm}</font>  <b>{esc(val["title"])}</b>'
-                   f' <font color="#6f6a60">· {esc(val["source"])}</font>')
-            p, ph = make_par(txt, ST['digest'], col_w)
+            p, ph = make_par(entry_html(val, cat), ST['digest'], col_w)
             heights.append(ph + 3.5)
     total = sum(heights)
-    per_col = total / cols
-    # розкладка за цільовими висотами
+    # ціль на колонку: баланс за обсягом, але не більший за фізичну висоту
+    per_col = min(total / cols, h - 8)
     targets = [min(per_col * (i + 1), total) for i in range(cols)]
     ci = 0
     acc = 0.0
     cy = y
-    seg_idx = 0
-    for kind, val in segs:
-        if ci >= cols or seg_idx >= len(segs):
+    for seg_idx, (kind, cat, val) in enumerate(segs):
+        if ci >= cols:
             break
         hh = heights[seg_idx]
-        seg_idx += 1
         if acc + hh > targets[ci] + 14 and ci < cols - 1 and acc > 0:
             ci += 1
             cy = y
-        if ci >= cols:
-            break
         cx, cw = positions[ci]
         if cy - hh < y - h + 4:
-            continue
+            # колонка фізично заповнена — переходимо в наступну
+            if ci >= cols - 1:
+                continue
+            ci += 1
+            cy = y
+            cx, cw = positions[ci]
+            if cy - hh < y - h + 4:
+                continue
         if kind == 'h':
+            if cy - 92 < y - h + 4:
+                if ci < cols - 1:
+                    # рубрика не повинна висіти самотньо внизу колонки
+                    ci += 1
+                    cy = y
+                    cx, cw = positions[ci]
+                else:
+                    # в останній колонці місця на рубрику + записи немає — пропустити
+                    continue
             hh2 = section_label(c, val, cx, cy, cw, size=10.5, compact=True)
             cy -= hh2 + 5
         else:
-            s = val
-            hhmm = s['published'].astimezone(KYIV).strftime('%H:%M') if s['published'] else '--:--'
-            txt = (f'<font color="#6f6a60">{hhmm}</font>  <b>{esc(s["title"])}</b>'
-                   f' <font color="#6f6a60">· {esc(s["source"])}</font>')
-            p, ph = make_par(txt, ST['digest'], cw)
+            p, ph = make_par(entry_html(val, cat), ST['digest'], cw)
             draw_par(c, p, cx, cy)
             cy -= ph + 3.5
         acc += hh
@@ -1188,11 +1203,20 @@ def draw_front(c, ctx, date_d, num_label, layout):
         t1, _ = trim(' '.join(words), style, bw, rem)
         k = len(t1.split()) - (1 if t1.endswith('…') else 0)
         t2, _ = trim(' '.join(words[k:]), style, bw, rem)
+        ytxt = wt - used
         p1, ph1 = make_par(t1 or ' ', style, bw)
-        draw_par(c, p1, bx1, wt - used)
+        draw_par(c, p1, bx1, ytxt)
         if t2:
             p2, ph2 = make_par(t2, style, bw)
-            draw_par(c, p2, bx2, wt - used)
+            draw_par(c, p2, bx2, ytxt)
+        # якщо анотація коротка — заповнюємо обидві колонки рубрикою «також»
+        if rem - ph1 > 44:
+            fill_more(c, bx1, ytxt - ph1, bw, rem - ph1, ctx, max_items=12)
+        if t2:
+            if rem - ph2 > 44:
+                fill_more(c, bx2, ytxt - ph2, bw, rem - ph2, ctx, max_items=12)
+        elif rem > 44:
+            fill_more(c, bx2, ytxt, bw, rem, ctx, max_items=12)
         row_y = wt - lead_h - 14
         row_h = row_y - WB_FRONT
         sw = (W - 2 * GUT) / 3
@@ -1381,7 +1405,10 @@ def make_previews(pdf_path, date_str):
     pages = sorted(f for f in os.listdir(TMP) if f.startswith('pg') and f.endswith('.jpg'))
     spreads = []
     if len(pages) >= 4:
-        for pair, name in (((pages[0], pages[1]), 'spread-1.jpg'), ((pages[2], pages[3]), 'spread-2.jpg')):
+        # газетна логіка розворотів: зовнішній розворот — зліва стор. 4,
+        # справа стор. 1 (обкладинка); внутрішній — стор. 2 | 3
+        for pair, name in (((pages[3], pages[0]), 'spread-1.jpg'),
+                           ((pages[1], pages[2]), 'spread-2.jpg')):
             ia = Image.open(os.path.join(TMP, pair[0]))
             ib = Image.open(os.path.join(TMP, pair[1]))
             gap = 26
@@ -1448,7 +1475,7 @@ def main():
     ap = argparse.ArgumentParser(description='IBONARIUM PRESS — генерація щоденного випуску')
     ap.add_argument('--date', default=None, help='дата випуску YYYY-MM-DD')
     ap.add_argument('--no-images', action='store_true', help='не завантажувати фотографії')
-    ap.add_argument('--max-stories', type=int, default=90)
+    ap.add_argument('--max-stories', type=int, default=120)
     ap.add_argument('--debug-frames', action='store_true', help='малювати рамки блоків (контроль верстки)')
     args = ap.parse_args()
     DEBUG_ON = args.debug_frames
