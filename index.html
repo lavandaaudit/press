@@ -4,186 +4,211 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>IBONARIUM PRESS — щоденна автоматична газета</title>
-<meta name="description" content="IBONARIUM PRESS — щоденна газета, що створюється автоматично: новини України та світу, два розвороти A3 у PDF, генерація щодня о 09:00 за київським часом.">
-<link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="%230a0a0b"/><circle cx="32" cy="32" r="24" fill="none" stroke="%23ece9e1" stroke-width="2"/><text x="32" y="39" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="19" fill="%23ece9e1">IP</text></svg>'>
+<meta name="description" content="IBONARIUM PRESS — щоденна газета, що створюється автоматично: новини України та світу, 12 рубрик, два розвороти A3 у PDF, генерація щодня о 09:00 за київським часом.">
+<link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="%23181511"/><rect x="8" y="40" width="48" height="6" fill="%23B42B1E"/><rect x="8" y="46" width="16" height="6" fill="%231E7A45"/><rect x="24" y="46" width="16" height="6" fill="%231D5F8A"/><rect x="40" y="46" width="16" height="6" fill="%23C2570B"/><circle cx="32" cy="24" r="14" fill="none" stroke="%23f9f6ee" stroke-width="2"/><text x="32" y="30" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="15" fill="%23f9f6ee">IP</text></svg>'>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#0a0a0b; --panel:#121214; --panel2:#17171a; --line:#26262b; --line2:#1c1c20;
-  --ink:#ece9e1; --mut:#94939c; --dim:#66656e; --acc:#e8e3d5; --live:#4cd97b;
+  --paper:#f9f6ee; --paper2:#f2eee2; --ink:#181511; --mut:#6f6a60; --dim:#a09a8c;
+  --line:#d9d3c2; --line2:#e5e0d0;
   --serif:'Playfair Display', Georgia, 'Times New Roman', serif;
   --sans:'Inter', system-ui, sans-serif;
   --mono:'JetBrains Mono', ui-monospace, monospace;
 }
 *{box-sizing:border-box; margin:0; padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg); color:var(--ink); font-family:var(--sans); font-size:16px; line-height:1.6;
+body{background:var(--paper); color:var(--ink); font-family:var(--sans); font-size:16px; line-height:1.6;
   -webkit-font-smoothing:antialiased}
 img{max-width:100%; height:auto; display:block}
 a{color:inherit; text-decoration:none}
 .wrap{max-width:1180px; margin-inline:auto; padding-inline:clamp(16px,4vw,32px)}
 .mono{font-family:var(--mono)}
 .muted{color:var(--mut)}
-.kick{font-family:var(--mono); font-size:.72rem; letter-spacing:.22em; text-transform:uppercase; color:var(--dim)}
-h2{font-family:var(--serif); font-weight:700; font-size:clamp(1.7rem,4vw,2.7rem); line-height:1.12; letter-spacing:-.01em}
-section{padding-block:clamp(56px,9vw,104px); border-top:1px solid var(--line2)}
+.kick{font-family:var(--mono); font-size:.72rem; letter-spacing:.22em; text-transform:uppercase; color:var(--mut)}
+h2{font-family:var(--serif); font-weight:800; font-size:clamp(1.7rem,4vw,2.7rem); line-height:1.12; letter-spacing:-.01em}
+section{padding-block:clamp(48px,8vw,92px); border-top:1px solid var(--line2)}
+section:first-of-type{border-top:none}
 .sechead{display:flex; align-items:flex-end; justify-content:space-between; gap:16px; margin-bottom:clamp(24px,4vw,44px)}
 .sechead .kick{display:block; margin-bottom:12px}
-.btn{display:inline-flex; align-items:center; gap:10px; background:var(--acc); color:#0a0a0b;
+.btn{display:inline-flex; align-items:center; gap:10px; background:var(--ink); color:var(--paper);
   font-family:var(--mono); font-size:.8rem; letter-spacing:.08em; text-transform:uppercase; font-weight:500;
-  padding:14px 22px; border-radius:2px; transition:opacity .2s}
-.btn:hover{opacity:.85}
-.btn.ghost{background:transparent; color:var(--ink); border:1px solid var(--line)}
+  padding:14px 22px; border-radius:2px; transition:transform .15s, box-shadow .15s; border:none; cursor:pointer}
+.btn:hover{transform:translateY(-1px); box-shadow:0 3px 0 var(--line)}
+.btn.ghost{background:transparent; color:var(--ink); border:1.5px solid var(--ink)}
+.btn.ghost:hover{box-shadow:0 3px 0 var(--ink)}
 .btn.small{padding:9px 14px; font-size:.72rem}
 .btn svg{width:14px; height:14px; flex:none}
 
 /* ── навігація ── */
-.nav{position:sticky; top:0; z-index:50; background:rgba(10,10,11,.86);
-  background:color-mix(in srgb, var(--bg) 86%, transparent);
-  backdrop-filter:blur(10px); border-bottom:1px solid var(--line2)}
-.nav .wrap{display:flex; align-items:center; gap:16px; height:64px}
-.seal{width:38px; height:38px; color:var(--acc); flex:none}
+.nav{position:sticky; top:0; z-index:50; background:rgba(249,246,238,.9);
+  backdrop-filter:blur(10px); border-bottom:2px solid var(--ink)}
+.nav .wrap{display:flex; align-items:center; gap:16px; height:66px}
+.seal{width:40px; height:40px; color:var(--ink); flex:none}
 .brand{display:flex; flex-direction:column; line-height:1.1; margin-right:auto}
-.brand b{font-family:var(--serif); font-weight:700; font-size:1.06rem; letter-spacing:.01em}
-.brand span{font-family:var(--mono); font-size:.6rem; letter-spacing:.28em; color:var(--dim); text-transform:uppercase}
-.nav nav{display:flex; gap:clamp(14px,2.5vw,30px); font-size:.86rem; color:var(--mut)}
-.nav nav a:hover{color:var(--ink)}
-.clock{font-family:var(--mono); font-size:.72rem; color:var(--dim); letter-spacing:.06em; white-space:nowrap}
-@media (max-width:760px){ .nav nav{display:none} }
+.brand b{font-family:var(--serif); font-weight:800; font-size:1.1rem; letter-spacing:.01em}
+.brand span{font-family:var(--mono); font-size:.58rem; letter-spacing:.28em; color:var(--mut); text-transform:uppercase}
+.nav nav{display:flex; gap:clamp(14px,2.5vw,30px); font-size:.87rem; color:var(--mut); font-weight:500}
+.nav nav a:hover{color:var(--ink); box-shadow:0 2px 0 var(--ink)}
+.clock{font-family:var(--mono); font-size:.72rem; color:var(--mut); letter-spacing:.06em; white-space:nowrap}
+@media (max-width:860px){ .nav nav{display:none} }
 
 /* ── бігуча стрічка ── */
-.ticker{border-bottom:1px solid var(--line2); overflow:hidden; background:var(--panel)}
+.ticker{border-bottom:1px solid var(--line); overflow:hidden; background:var(--ink); color:var(--paper)}
 .tk-inner{display:flex; width:max-content; animation:tick 90s linear infinite}
 .ticker:hover .tk-inner{animation-play-state:paused}
 @keyframes tick{to{transform:translateX(-50%)}}
-.tk{display:inline-flex; gap:8px; align-items:baseline; padding:9px 26px; font-size:.8rem; color:var(--mut);
-  border-right:1px solid var(--line2); white-space:nowrap}
-.tk b{font-family:var(--mono); font-weight:500; color:var(--live); font-size:.72rem}
-.tk em{font-style:normal; color:var(--dim); font-size:.74rem}
-.tk i{font-style:normal; font-family:var(--mono); font-size:.66rem; letter-spacing:.12em; color:var(--acc);
-  text-transform:uppercase; border:1px solid var(--line); padding:1px 6px; border-radius:2px}
+.tk{display:inline-flex; gap:9px; align-items:baseline; padding:9px 26px; font-size:.8rem; color:#d8d2c4;
+  border-right:1px solid #3a352c; white-space:nowrap}
+.tk b{font-family:var(--mono); font-weight:500; color:#f9f6ee; font-size:.72rem}
+.tk em{font-style:normal; color:#8f897b; font-size:.74rem}
+.tk i{font-style:normal; font-family:var(--mono); font-size:.64rem; letter-spacing:.12em; color:#fff;
+  text-transform:uppercase; padding:2px 8px; border-radius:2px}
 
-/* ── герой ── */
-.hero{border-top:none; padding-block:clamp(48px,7vw,92px) clamp(48px,7vw,80px)}
-.hero .wrap{display:grid; grid-template-columns:1.25fr .85fr; gap:clamp(28px,5vw,64px); align-items:center}
+/* ── обкладинка дня під логотипом ── */
+.coverband{padding-top:clamp(14px,2.4vw,22px)}
+.coverband .frame{border:2px solid var(--ink); background:var(--paper2); overflow:hidden; box-shadow:6px 6px 0 var(--line)}
+.coverband img{width:100%; height:clamp(170px,30vw,330px); object-fit:cover; display:block}
+.coverband .ph{width:100%; height:clamp(170px,30vw,330px)}
+.cover-cap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; padding:10px 2px 0;
+  font-family:var(--mono); font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--mut)}
+
+/* ── герой: матеріал дня ── */
+.hero{border-top:none; padding-block:clamp(28px,4vw,48px) clamp(40px,6vw,72px)}
+.hero .wrap{display:grid; grid-template-columns:1.35fr .8fr; gap:clamp(24px,4.5vw,56px); align-items:start}
 @media (max-width:920px){ .hero .wrap{grid-template-columns:1fr} }
-.hero h1{font-family:var(--serif); font-weight:800; font-size:clamp(3rem,10vw,6.4rem); line-height:.98;
-  letter-spacing:-.02em; margin:18px 0 14px}
-.hero .sub{color:var(--mut); font-size:clamp(1rem,1.6vw,1.15rem); max-width:34em; margin-bottom:28px}
+.chip{display:inline-flex; align-items:center; gap:8px; font-family:var(--mono); font-size:.68rem;
+  letter-spacing:.16em; text-transform:uppercase; color:#fff; padding:5px 11px; border-radius:2px}
+.hero h1{font-family:var(--serif); font-weight:800; font-size:clamp(1.8rem,4.6vw,3.3rem); line-height:1.08;
+  letter-spacing:-.01em; margin:16px 0 14px}
+.hero .leadtext{color:var(--mut); font-size:clamp(1rem,1.5vw,1.12rem); max-width:36em; margin-bottom:10px}
+.hero .leadmeta{font-family:var(--mono); font-size:.74rem; color:var(--dim); letter-spacing:.08em;
+  text-transform:uppercase; margin-bottom:24px}
+.hero .leadmeta a{color:var(--ink); text-decoration:underline; text-underline-offset:3px}
 .hero .cta{display:flex; gap:12px; flex-wrap:wrap}
-.today-card{border:1px solid var(--line); background:var(--panel); border-radius:3px; overflow:hidden}
-.tc-media{aspect-ratio:16/9; background:var(--panel2); overflow:hidden; border-bottom:1px solid var(--line)}
-.tc-media img{width:100%; height:100%; object-fit:cover; filter:grayscale(12%) contrast(1.02)}
+.today-card{border:2px solid var(--ink); background:#fff; border-radius:2px; overflow:hidden; box-shadow:6px 6px 0 var(--line)}
+.tc-media{aspect-ratio:16/9.6; background:var(--paper2); overflow:hidden; border-bottom:2px solid var(--ink)}
+.tc-media img{width:100%; height:100%; object-fit:cover; object-position:top}
 .tc-body{padding:18px 20px; display:flex; flex-direction:column; gap:10px}
 .tc-row{display:flex; justify-content:space-between; align-items:center; font-family:var(--mono); font-size:.74rem}
-.status{display:inline-flex; align-items:center; gap:8px; letter-spacing:.14em; color:var(--live); font-size:.66rem}
-.status i{width:7px; height:7px; border-radius:50%; background:var(--live); box-shadow:0 0 10px var(--live);
-  animation:pulse 2.4s infinite}
-.status.wait{color:var(--dim)} .status.wait i{background:var(--dim); box-shadow:none; animation:none}
-@keyframes pulse{50%{opacity:.35}}
-.tc-date{font-family:var(--serif); font-size:1.35rem; font-weight:600}
+.status{display:inline-flex; align-items:center; gap:8px; letter-spacing:.14em; color:#1E7A45; font-size:.66rem}
+.status i{width:7px; height:7px; border-radius:50%; background:#1E7A45; animation:pulse 2.4s infinite}
+.status.wait{color:var(--dim)} .status.wait i{background:var(--dim); animation:none}
+@keyframes pulse{50%{opacity:.3}}
+.tc-date{font-family:var(--serif); font-size:1.35rem; font-weight:700}
 .tc-count{font-size:.72rem; color:var(--dim); letter-spacing:.08em}
 .tc-count b{color:var(--ink); font-weight:500}
-.tc-actions{display:flex; gap:10px}
-.stats{border:1px solid var(--line2); border-block:1px solid var(--line2); background:var(--panel)}
+.tc-actions{display:flex; gap:10px; flex-wrap:wrap}
+.stats{border-block:2px solid var(--ink); background:var(--paper2)}
 .stats .wrap{display:grid; grid-template-columns:repeat(4,1fr)}
 @media (max-width:720px){ .stats .wrap{grid-template-columns:1fr 1fr} }
-.stat{padding:clamp(16px,3vw,28px); border-left:1px solid var(--line2)}
+.stat{padding:clamp(16px,3vw,28px); border-left:2px solid var(--ink)}
 .stat:first-child{border-left:none}
-@media (max-width:720px){ .stat:nth-child(3){border-left:none} .stat:nth-child(n+3){border-top:1px solid var(--line2)} }
-.stat b{display:block; font-family:var(--serif); font-size:clamp(1.5rem,3.4vw,2.3rem); font-weight:700; line-height:1.1}
-.stat span{font-family:var(--mono); font-size:.64rem; letter-spacing:.18em; text-transform:uppercase; color:var(--dim)}
+@media (max-width:720px){ .stat:nth-child(3){border-left:none} .stat:nth-child(n+3){border-top:2px solid var(--ink)} }
+.stat b{display:block; font-family:var(--serif); font-size:clamp(1.5rem,3.4vw,2.3rem); font-weight:800; line-height:1.1}
+.stat span{font-family:var(--mono); font-size:.64rem; letter-spacing:.18em; text-transform:uppercase; color:var(--mut)}
+.stat .bar{height:5px; width:44px; margin-bottom:10px}
 
 /* ── механізм ── */
-.steps{display:grid; grid-template-columns:repeat(5,1fr); gap:1px; background:var(--line2); border:1px solid var(--line2)}
+.steps{display:grid; grid-template-columns:repeat(5,1fr); gap:1px; background:var(--line); border:1px solid var(--line)}
 @media (max-width:1020px){ .steps{grid-template-columns:repeat(2,1fr)} }
 @media (max-width:560px){ .steps{grid-template-columns:1fr} }
-.step{background:var(--bg); padding:clamp(18px,2.6vw,30px)}
-.step b{font-family:var(--mono); font-size:.66rem; letter-spacing:.2em; color:var(--dim); display:block; margin-bottom:40px}
+.step{background:var(--paper); padding:clamp(18px,2.6vw,30px)}
+.step b{font-family:var(--mono); font-size:.66rem; letter-spacing:.2em; color:#fff; display:inline-block;
+  padding:3px 9px; margin-bottom:26px}
 .step h3{font-family:var(--serif); font-size:1.18rem; font-weight:700; margin-bottom:10px}
 .step p{font-size:.86rem; color:var(--mut)}
-.spec{display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--line2); border:1px solid var(--line2);
+.spec{display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--line); border:1px solid var(--line);
   border-top:none; margin-bottom:clamp(28px,4vw,44px)}
 @media (max-width:860px){ .spec{grid-template-columns:1fr 1fr} }
-.spec div{background:var(--bg); padding:16px 20px; font-size:.86rem; color:var(--mut); display:flex; gap:12px; align-items:center}
-.spec svg{width:16px; height:16px; color:var(--acc); flex:none}
+.spec div{background:var(--paper); padding:16px 20px; font-size:.86rem; color:var(--mut); display:flex; gap:12px; align-items:center}
+.spec svg{width:16px; height:16px; color:var(--ink); flex:none}
 
 /* ── випуск ── */
 .spreads{display:grid; grid-template-columns:1fr 1fr; gap:clamp(14px,2.5vw,24px)}
 @media (max-width:760px){ .spreads{grid-template-columns:1fr} }
-.spreads figure{border:1px solid var(--line); background:var(--panel); padding:10px}
-.spreads img{width:100%; background:#f7f4ec}
+.spreads figure{border:1.5px solid var(--ink); background:#fff; padding:10px; box-shadow:5px 5px 0 var(--line2)}
+.spreads img{width:100%; background:var(--paper)}
 .spreads figcaption{font-family:var(--mono); font-size:.66rem; letter-spacing:.16em; text-transform:uppercase;
-  color:var(--dim); padding:10px 4px 2px; display:flex; justify-content:space-between}
-.pdfpanel{margin-top:clamp(14px,2.5vw,24px); border:1px solid var(--line); background:var(--panel); padding:10px}
+  color:var(--mut); padding:10px 4px 2px; display:flex; justify-content:space-between}
+.pdfpanel{margin-top:clamp(14px,2.5vw,24px); border:1.5px solid var(--ink); background:#fff; padding:10px}
 .pdfpanel object, .pdfpanel iframe{width:100%; height:min(78vh,900px); border:0; display:block}
 .issuemeta{display:flex; flex-wrap:wrap; gap:10px 28px; font-family:var(--mono); font-size:.72rem; color:var(--mut);
   letter-spacing:.06em; margin-bottom:clamp(18px,3vw,28px)}
 .issuemeta b{color:var(--ink); font-weight:500}
-.heads{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:1px; background:var(--line2);
-  border:1px solid var(--line2); margin-top:clamp(14px,2.5vw,24px)}
-.hcol{background:var(--bg); padding:18px 20px}
-.hcol h4{font-family:var(--mono); font-size:.66rem; letter-spacing:.22em; color:var(--acc); text-transform:uppercase;
-  margin-bottom:12px; padding-bottom:8px; border-bottom:1px solid var(--line2)}
-.hcol ul{list-style:none}
-.hcol li{padding:7px 0; border-bottom:1px dashed var(--line2); font-size:.82rem; color:var(--mut)}
+.heads{display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:clamp(12px,1.6vw,18px);
+  margin-top:clamp(18px,3vw,28px)}
+.hcol{background:#fff; border:1.5px solid var(--ink); box-shadow:5px 5px 0 var(--line2)}
+.hcol h4{font-family:var(--mono); font-size:.7rem; letter-spacing:.18em; text-transform:uppercase; color:#fff;
+  padding:9px 14px; display:flex; justify-content:space-between; align-items:center}
+.hcol ul{list-style:none; padding:6px 14px 10px}
+.hcol li{padding:9px 0; border-bottom:1px dashed var(--line); font-size:.84rem; color:var(--ink)}
 .hcol li:last-child{border-bottom:none}
-.hcol li a:hover{color:var(--ink)}
-.hcol li em{font-style:normal; color:var(--dim); font-size:.72rem}
-
-/* ── архів і категорії ── */
-.arcgrid{display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:clamp(12px,2vw,20px)}
-.arc{border:1px solid var(--line); background:var(--panel); overflow:hidden; transition:border-color .2s}
-.arc:hover{border-color:var(--dim)}
-.arc .th{aspect-ratio:16/9.4; background:var(--panel2); overflow:hidden}
-.arc .th img{width:100%; height:100%; object-fit:cover; object-position:top; filter:grayscale(15%)}
-.arc .bd{padding:14px 16px}
-.arc .r1{display:flex; justify-content:space-between; font-family:var(--mono); font-size:.68rem; color:var(--dim);
-  letter-spacing:.1em; margin-bottom:6px}
-.arc .lead{font-family:var(--serif); font-size:.98rem; font-weight:600; line-height:1.3;
-  display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden}
-.catgrid{display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:1px; background:var(--line2);
-  border:1px solid var(--line2)}
-@media (min-width:1040px){ .catgrid{grid-template-columns:repeat(7,1fr)} }
-.cat{background:var(--bg); padding:20px; display:flex; flex-direction:column; gap:8px; min-height:132px}
-.cat b{font-family:var(--mono); font-size:.66rem; letter-spacing:.2em; color:var(--acc); text-transform:uppercase}
-.cat .n{font-family:var(--serif); font-size:2rem; font-weight:700; line-height:1}
-.cat .n small{font-size:.8rem; color:var(--dim); font-family:var(--mono); font-weight:400}
-.cat p{font-size:.78rem; color:var(--mut); line-height:1.45; display:-webkit-box; -webkit-line-clamp:3;
-  -webkit-box-orient:vertical; overflow:hidden}
-.nodata{color:var(--dim); font-size:.9rem; border:1px dashed var(--line); padding:26px; text-align:center}
-.nodata code{font-family:var(--mono); font-size:.8rem; color:var(--mut)}
+.hcol li a{font-weight:600; line-height:1.35}
+.hcol li a:hover{text-decoration:underline; text-underline-offset:3px}
+.hcol li p{color:var(--mut); font-size:.78rem; margin-top:3px; line-height:1.45}
+.hcol li em{font-style:normal; color:var(--dim); font-size:.7rem; font-family:var(--mono)}
 
 /* ── стрічка live ── */
-.feedlist{border:1px solid var(--line2); background:var(--panel)}
-.feedlist .fi{display:grid; grid-template-columns:64px 96px 1fr auto; gap:14px; align-items:baseline;
+.feedlist{border:1.5px solid var(--ink); background:#fff}
+.feedlist .fi{display:grid; grid-template-columns:64px 110px 1fr auto; gap:14px; align-items:baseline;
   padding:11px clamp(14px,2.5vw,22px); border-bottom:1px solid var(--line2); font-size:.86rem}
 .feedlist .fi:last-child{border-bottom:none}
-.feedlist .t{font-family:var(--mono); color:var(--live); font-size:.72rem}
-.feedlist .c{font-family:var(--mono); font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--dim)}
-.feedlist a:hover{color:var(--acc)}
+.feedlist .t{font-family:var(--mono); color:var(--mut); font-size:.72rem}
+.feedlist .c{font-family:var(--mono); font-size:.62rem; letter-spacing:.14em; text-transform:uppercase; color:#fff;
+  padding:2px 8px; text-align:center; border-radius:2px}
+.feedlist a:hover{text-decoration:underline; text-underline-offset:3px}
 .feedlist .s{color:var(--dim); font-size:.76rem; white-space:nowrap}
 @media (max-width:640px){ .feedlist .fi{grid-template-columns:52px 1fr auto} .feedlist .c{display:none} }
+
+/* ── архів ── */
+.arcgrid{display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:clamp(12px,2vw,20px)}
+.arc{border:1.5px solid var(--ink); background:#fff; overflow:hidden; transition:transform .15s, box-shadow .15s;
+  box-shadow:4px 4px 0 var(--line2)}
+.arc:hover{transform:translateY(-2px); box-shadow:5px 7px 0 var(--line)}
+.arc .th{aspect-ratio:16/9.4; background:var(--paper2); overflow:hidden; border-bottom:1.5px solid var(--ink)}
+.arc .th img{width:100%; height:100%; object-fit:cover; object-position:top}
+.arc .bd{padding:14px 16px}
+.arc .r1{display:flex; justify-content:space-between; font-family:var(--mono); font-size:.68rem; color:var(--mut);
+  letter-spacing:.1em; margin-bottom:6px}
+.arc .lead{font-family:var(--serif); font-size:.98rem; font-weight:700; line-height:1.3;
+  display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden}
+
+/* ── категорії: кольорові блоки ── */
+.catgrid{display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:clamp(12px,1.6vw,18px)}
+@media (min-width:1060px){ .catgrid{grid-template-columns:repeat(6,1fr)} }
+.cat{background:#fff; border:1.5px solid var(--ink); min-height:150px; display:flex; flex-direction:column;
+  box-shadow:5px 5px 0 var(--line2); overflow:hidden}
+.cat .top{height:10px}
+.cat .bd{padding:14px 16px 16px; display:flex; flex-direction:column; gap:6px; flex:1}
+.cat b{font-family:var(--mono); font-size:.64rem; letter-spacing:.18em; text-transform:uppercase; color:var(--ink)}
+.cat .n{font-family:var(--serif); font-size:2.1rem; font-weight:800; line-height:1}
+.cat .n small{font-size:.76rem; color:var(--dim); font-family:var(--mono); font-weight:400}
+.cat p{font-size:.76rem; color:var(--mut); line-height:1.45; display:-webkit-box; -webkit-line-clamp:3;
+  -webkit-box-orient:vertical; overflow:hidden}
+.cat .top.nodata-top{background:var(--line)}
+.nodata{color:var(--mut); font-size:.9rem; border:1.5px dashed var(--line); padding:26px; text-align:center; background:#fff}
+.nodata code{font-family:var(--mono); font-size:.8rem; color:var(--ink)}
 
 /* ── про видання ── */
 .about .cols{display:grid; grid-template-columns:1.1fr .9fr; gap:clamp(28px,5vw,64px)}
 @media (max-width:880px){ .about .cols{grid-template-columns:1fr} }
 .about p{color:var(--mut); margin-bottom:16px; font-size:.98rem}
-.about p b{color:var(--ink); font-weight:600}
+.about p b{color:var(--ink); font-weight:700}
 .srcs{display:flex; flex-wrap:wrap; gap:8px; margin-top:18px}
-.srcs span{font-family:var(--mono); font-size:.7rem; color:var(--mut); border:1px solid var(--line);
-  padding:5px 10px; border-radius:2px}
-.note{border-left:2px solid var(--acc); padding:14px 18px; background:var(--panel); color:var(--mut); font-size:.88rem}
+.srcs span{font-family:var(--mono); font-size:.7rem; color:var(--ink); border:1px solid var(--line);
+  background:#fff; padding:5px 10px; border-radius:2px}
+.note{border-left:4px solid var(--ink); padding:14px 18px; background:#fff; color:var(--mut); font-size:.88rem}
 
-footer{border-top:1px solid var(--line2); padding:34px 0 44px}
+footer{border-top:2px solid var(--ink); padding:34px 0 44px}
 footer .wrap{display:flex; gap:16px; align-items:center; flex-wrap:wrap}
 footer .seal{width:32px; height:32px}
-footer .fbrand b{font-family:var(--serif); font-weight:700; display:block; line-height:1.1}
-footer .fbrand span{font-family:var(--mono); font-size:.62rem; letter-spacing:.24em; color:var(--dim); text-transform:uppercase}
+footer .fbrand b{font-family:var(--serif); font-weight:800; display:block; line-height:1.1}
+footer .fbrand span{font-family:var(--mono); font-size:.62rem; letter-spacing:.24em; color:var(--mut); text-transform:uppercase}
 footer .flinks{margin-left:auto; display:flex; gap:22px; font-size:.82rem; color:var(--mut)}
 footer .flinks a:hover{color:var(--ink)}
+footer .rainbow{width:100%; height:6px; display:flex}
 @media (max-width:640px){ footer .flinks{margin-left:0} }
 </style>
 </head>
@@ -201,6 +226,7 @@ footer .flinks a:hover{color:var(--ink)}
     <div class="brand"><b>ibonarium press</b><span>щоденна газета · automated</span></div>
     <nav>
       <a href="#issue">Випуск</a>
+      <a href="#feed">Стрічка</a>
       <a href="#archive">Архів</a>
       <a href="#categories">Категорії</a>
       <a href="#about">Про видання</a>
@@ -216,20 +242,36 @@ footer .flinks a:hover{color:var(--ink)}
 
 <main>
 
-<!-- ГОЛОВНА -->
+<!-- ОБКЛАДИНКА ДНЯ — під логотипом -->
+<div class="coverband" id="coverband">
+  <div class="wrap">
+    <div class="frame">
+      <img id="coverImg" alt="Генеративна обкладинка випуску" hidden>
+      <div class="ph" id="coverPh"></div>
+    </div>
+    <div class="cover-cap">
+      <span id="coverCapL">ОБКЛАДИНКА ВИПУСКУ — КОМПОЗИЦІЮ ГЕНЕРОВАНО АЛГОРИТМОМ ЗА ДАТОЮ</span>
+      <span id="coverCapR">ПАЛІТРА — КОЛЬОРИ РУБРИК</span>
+    </div>
+  </div>
+</div>
+
+<!-- МАТЕРІАЛ ДНЯ -->
 <section class="hero" id="home">
   <div class="wrap">
-    <div>
-      <span class="kick">Automated daily · A3 · 09:00 Київ</span>
-      <h1>ibonarium<br>press</h1>
-      <p class="sub">Щоденна газета, що створюється автоматично. Новини України та світу —
-        зібрані, відсортовані за категоріями й верстані у два розвороти A3 з заголовками,
-        статтями та фотографіями. Щодня о 09:00, без людського редактора.</p>
+    <div id="leadBlock">
+      <span class="chip" id="leadChip" style="background:#B42B1E">МАТЕРІАЛ ДНЯ</span>
+      <h1 id="leadTitle">Щоденна газета, яку збирає машина</h1>
+      <p class="leadtext" id="leadText">Щодня о 09:00 за київським часом генератор збирає новини України
+        та світу з відкритих RSS-джерел, сортує за 12 рубриками, перекладає, верстає
+        два розвороти A3 і публікує PDF з обкладинкою, яку алгоритм малює заново щодня.</p>
+      <p class="leadmeta" id="leadMeta">IBONARIUM PRESS · АВТОМАТИЧНА РЕДАКЦІЯ</p>
       <div class="cta">
         <a class="btn" href="#issue">Сьогоднішній випуск
           <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 2v9m0 0l-3.5-3.5M8 11l3.5-3.5M3 14h10"/></svg>
         </a>
         <a class="btn ghost" id="heroPdf" href="#" style="display:none">Завантажити PDF</a>
+        <a class="btn ghost" id="leadSrc" href="#" target="_blank" rel="noopener" style="display:none">Джерело ↗</a>
       </div>
     </div>
     <aside class="today-card" id="todayCard">
@@ -252,10 +294,10 @@ footer .flinks a:hover{color:var(--ink)}
 
 <div class="stats">
   <div class="wrap">
-    <div class="stat"><b>2</b><span>розвороти A3</span></div>
-    <div class="stat"><b>4</b><span>сторінки у PDF</span></div>
-    <div class="stat"><b>7</b><span>категорій новин</span></div>
-    <div class="stat"><b>09:00</b><span>щодня, Київ</span></div>
+    <div class="stat"><div class="bar" style="background:#B42B1E"></div><b>12</b><span>рубрик-категорій</span></div>
+    <div class="stat"><div class="bar" style="background:#1D5F8A"></div><b>4</b><span>сторінки A3 у PDF</span></div>
+    <div class="stat"><div class="bar" style="background:#1E7A45"></div><b id="statTotal">120+</b><span>матеріалів щодня</span></div>
+    <div class="stat"><div class="bar" style="background:#C2570B"></div><b>09:00</b><span>щодня, Київ</span></div>
   </div>
 </div>
 
@@ -273,14 +315,14 @@ footer .flinks a:hover{color:var(--ink)}
       <div><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="3" width="12" height="11" rx="1"/><path d="M2 6.5h12M5 1.5v3M11 1.5v3"/></svg>Оновлення щодня о 9:00</div>
       <div><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 2h7l3 3v9H3z"/><path d="M10 2v3h3M5.5 8h5M5.5 11h5"/></svg>2 розвороти A3 (PDF)</div>
       <div><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 3h12M2 6.5h12M2 10h8M2 13.5h6"/></svg>Новини України та світу</div>
-      <div><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M9 1L3 9h4l-1 6 6-8H8z"/></svg>Автоматична генерація</div>
+      <div><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M9 1L3 9h4l-1 6 6-8H8z"/></svg>Обкладинка малюється щодня</div>
     </div>
     <div class="steps">
-      <div class="step"><b>01</b><h3>Збір новин</h3><p>Українські та міжнародні джерела, RSS, інформаційні агентства.</p></div>
-      <div class="step"><b>02</b><h3>Сортування за категоріями</h3><p>Україна, світ, політика, економіка, технології, культура, спорт.</p></div>
-      <div class="step"><b>03</b><h3>Редакційна обробка</h3><p>Заголовки, короткі статті, перевірка джерел, підбір фотографій.</p></div>
-      <div class="step"><b>04</b><h3>Верстка</h3><p>Два розвороти A3, газетна сітка, фотографії, підписи, колонки.</p></div>
-      <div class="step"><b>05</b><h3>Публікація</h3><p>Генерація PDF та автоматичне оновлення GitHub Pages.</p></div>
+      <div class="step"><b style="background:#B42B1E">01</b><h3>Збір новин</h3><p>Українські та міжнародні джерела, RSS, інформаційні агентства — і дедуплікація схожих заголовків.</p></div>
+      <div class="step"><b style="background:#C2570B">02</b><h3>Сортування за категоріями</h3><p>Україна, оборона, світ, політика, суспільство, економіка, технології, наука, здоровʼя, культура, спорт, крипто.</p></div>
+      <div class="step"><b style="background:#1E7A45">03</b><h3>Редакційна обробка</h3><p>Заголовки, короткі статті з текстом, посилання на джерела, підбір фотографій.</p></div>
+      <div class="step"><b style="background:#1D5F8A">04</b><h3>Верстка</h3><p>Два розвороти A3, кольорові блоки рубрик, генеративна обкладинка дня, фото й колонки.</p></div>
+      <div class="step"><b style="background:#6B3FA0">05</b><h3>Публікація</h3><p>Генерація PDF та автоматичне оновлення GitHub Pages.</p></div>
     </div>
   </div>
 </section>
@@ -343,7 +385,7 @@ footer .flinks a:hover{color:var(--ink)}
         <span class="kick">Categories</span>
         <h2>Категорії</h2>
       </div>
-      <span class="mono muted" style="font-size:.72rem">7 РУБРИК · ЩОДЕННО</span>
+      <span class="mono muted" style="font-size:.72rem">12 РУБРИК · ЩОДЕННО</span>
     </div>
     <div class="catgrid" id="catGrid">
       <div class="nodata">Дані зʼявляться після першої генерації випуску.</div>
@@ -364,12 +406,15 @@ footer .flinks a:hover{color:var(--ink)}
       <div>
         <p><b>IBONARIUM PRESS</b> — щоденна газета, яку збирає і верстує машина. Щодня о 09:00
           за київським часом генератор збирає новини з відкритих RSS-джерел України та світу,
-          сортує їх за сімома категоріями, складає короткі статті з посиланнями на першоджерела,
+          сортує їх за дванадцятьма категоріями, складає короткі статті з посиланнями на першоджерела,
           підбирає фотографії та верстає два розвороти A3 — світлу класичну газетну сітку
-          з антиквою, колонками і газетними колонтитулами.</p>
-        <p>Верстка ніколи не повторюється: шаблон передньої смуги, комбінації рубрик на смугах 2–4
-          і розклад матеріалів обираються детерміновано за датою випуску — залежно від того,
-          які новини надійшли за день. Архів усіх номерів зберігається у PDF на цьому сайті.</p>
+          з антиквою, кольоровими блоками рубрик і газетними колонтитулами.</p>
+        <p>Обкладинка випуску — окремий жанр: алгоритм щодня малює нову композицію в дусі
+          конструктивізму (арки, сонце, смуги, півтонові точки), а палітра береться з кольорів
+          рубрик дня. Малюнок детермінований за датою, тому кожен день має власний твір.</p>
+        <p>Схожі заголовки з різних джерел (той самий сюжет у двох агенцій) зливаються в один
+          матеріал: у газеті та на сайті кожна новина зʼявляється один раз. Верстка при цьому
+          ніколи не повторюється: шаблони смуг обираються детерміновано за датою випуску.</p>
         <p>Стрічка новин у верхній частині сторінки оновлюється щогодини окремим workflow —
           це максимум «реального часу», який можливий на статичному GitHub Pages без сервера.</p>
         <div class="note">Видання не має людського редактора. Кожен матеріал — автоматичний короткий
@@ -382,7 +427,7 @@ footer .flinks a:hover{color:var(--ink)}
         <span class="kick" style="display:block; margin:26px 0 14px">Технічний стек</span>
         <div class="srcs">
           <span>python · reportlab</span><span>rss / feedparser</span>
-          <span>pillow</span><span>github actions</span><span>github pages</span>
+          <span>pillow · генеративна графіка</span><span>github actions</span><span>github pages</span>
         </div>
       </div>
     </div>
@@ -392,7 +437,8 @@ footer .flinks a:hover{color:var(--ink)}
 </main>
 
 <footer>
-  <div class="wrap">
+  <div class="rainbow" id="footRainbow"></div>
+  <div class="wrap" style="padding-top:22px">
     <svg class="seal" viewBox="0 0 64 64" aria-hidden="true">
       <circle cx="32" cy="32" r="30" fill="none" stroke="currentColor" stroke-width="1.5"/>
       <circle cx="32" cy="32" r="20.5" fill="none" stroke="currentColor" stroke-width=".7"/>
@@ -412,15 +458,30 @@ footer .flinks a:hover{color:var(--ink)}
 <script src="issues/data.js"></script>
 <script src="issues/ticker.js"></script>
 <script>
-/* IBONARIUM PRESS — клієнтська логика сайту */
+/* IBONARIUM PRESS — клієнтська логіка сайту */
 'use strict';
 const DATA = window.IBONARIUM_DATA || null;
 const TICKER = window.IBONARIUM_TICKER || null;
-const CATS_UK = {ukraine:'Україна', world:'Світ', politics:'Політика', economy:'Економіка',
-  tech:'Технології', culture:'Культура', sport:'Спорт'};
+const CATS_UK = {ukraine:'Україна', war:'Оборона', world:'Світ', politics:'Політика',
+  society:'Суспільство', economy:'Економіка', tech:'Технології', science:'Наука',
+  health:"Здоровʼя", culture:'Культура', sport:'Спорт', crypto:'Крипто'};
+const CAT_COLOR = {ukraine:'#B42B1E', war:'#37465B', world:'#1D5F8A', politics:'#6B3FA0',
+  society:'#8D5B2C', economy:'#1E7A45', tech:'#0F7F91', science:'#66801C',
+  health:'#B03A67', culture:'#9A4E9E', sport:'#C2570B', crypto:'#B7791F'};
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s || '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const smallPreview = (p) => p.replace(/(spread-\d)\.jpg$/, '$1-small.jpg');
+const catColor = (c) => CAT_COLOR[c] || '#37465B';
+
+/* кольорова стрічка рубрик у футері + плейсхолдер обкладинки */
+(function paintRainbow(){
+  const cols = Object.keys(CATS_UK).map(catColor);
+  const strip = (el) => { if (el) el.innerHTML = cols.map(c =>
+    '<span style="flex:1;background:' + c + '"></span>').join(''); };
+  strip($('footRainbow'));
+  const ph = $('coverPh');
+  if (ph) ph.style.background = 'linear-gradient(100deg,' + cols.join(',') + ')';
+})();
 
 /* ── київський час ── */
 function kyivParts() {
@@ -448,7 +509,8 @@ setInterval(tickClock, 1000);
 /* ── стрічка (бігучий рядок) ── */
 (function renderTicker() {
   if (!TICKER || !TICKER.items || !TICKER.items.length) return;
-  const mk = (it) => '<span class="tk"><b>' + esc(it.ts) + '</b><i>' + esc(CATS_UK[it.c] || it.c) +
+  const mk = (it) => '<span class="tk"><b>' + esc(it.ts) + '</b><i style="background:' +
+    catColor(it.c) + '">' + esc(CATS_UK[it.c] || it.c) +
     '</i><a href="' + esc(it.u) + '" target="_blank" rel="noopener">' + esc(it.t) +
     '</a><em>— ' + esc(it.s) + '</em></span>';
   const half = TICKER.items.map(mk).join('');
@@ -456,10 +518,36 @@ setInterval(tickClock, 1000);
   $('ticker').hidden = false;
 })();
 
+/* ── матеріал дня + обкладинка ── */
+function renderLead(latest) {
+  const lead = latest.lead || {};
+  if (!lead.title) return;
+  const col = lead.color || catColor(Object.keys(CATS_UK).find(k => CATS_UK[k] === lead.category));
+  $('leadChip').textContent = lead.category || 'МАТЕРІАЛ ДНЯ';
+  $('leadChip').style.background = col;
+  $('leadTitle').textContent = lead.title;
+  if (lead.text) $('leadText').textContent = lead.text;
+  $('leadMeta').innerHTML = 'ДЖЕРЕЛО: ' + esc(lead.source || '') +
+    (lead.url ? ' · <a href="' + esc(lead.url) + '" target="_blank" rel="noopener">читати першоджерело ↗</a>' : '');
+  if (lead.url) { $('leadSrc').href = lead.url; $('leadSrc').style.display = ''; }
+}
+
+function renderCover(latest) {
+  const img = $('coverImg'), ph = $('coverPh');
+  if (latest.cover) {
+    img.src = latest.cover;
+    img.hidden = false;
+    ph.style.display = 'none';
+    img.onerror = function () { img.hidden = true; ph.style.display = ''; };
+  }
+  $('coverCapL').textContent = 'ОБКЛАДИНКА ВИПУСКУ № ' + String(latest.number).padStart(3, '0') +
+    ' — КОМПОЗИЦІЮ ГЕНЕРОВАНО АЛГОРИТМОМ ЗА ДАТОЮ';
+  $('coverCapR').textContent = (latest.dateHuman || latest.date || '').toUpperCase();
+}
+
 /* ── сьогоднішній випуск ── */
 function renderIssue(latest) {
   const body = $('issueBody');
-  const small = latest.spreads && latest.spreads.length ? smallPreview(latest.spreads[0]) : '';
   const fig = (src, a, b) =>
     '<figure><img loading="lazy" src="' + esc(src) + '" alt="Сторінки ' + a + '—' + b + ' випуску">' +
     '<figcaption><span>Розворот ' + a + '–' + b + '</span><span>A3 · PDF</span></figcaption></figure>';
@@ -473,15 +561,21 @@ function renderIssue(latest) {
     (latest.spreads && latest.spreads[0] ? fig(latest.spreads[0], 4, 1) : '') +
     (latest.spreads && latest.spreads[1] ? fig(latest.spreads[1], 2, 3) : '') + '</div>';
   html += '<div class="pdfpanel"><object data="' + esc(latest.pdf) + '" type="application/pdf">' +
-    '<p style="padding:30px;color:#94939c">Перегляд PDF недоступний у цьому браузері — ' +
+    '<p style="padding:30px;color:#6f6a60">Перегляд PDF недоступний у цьому браузері — ' +
     '<a class="btn small" href="' + esc(latest.pdf) + '">завантажити випуск</a></p></object></div>';
+  /* рубрики: заголовок дня не дублюється в колонках; у кожної новини — короткий текст */
+  const leadTitle = (latest.lead || {}).title || '';
   const heads = [];
   for (const cat of Object.keys(CATS_UK)) {
-    const items = (latest.headlines || {})[cat] || [];
+    let items = (latest.headlines || {})[cat] || [];
+    items = items.filter(it => it.t !== leadTitle);
     if (!items.length) continue;
-    heads.push('<div class="hcol"><h4>' + CATS_UK[cat] + '</h4><ul>' + items.map(it =>
-      '<li><a href="' + esc(it.u) + '" target="_blank" rel="noopener">' + esc(it.t) +
-      '</a> <em>· ' + esc(it.s) + '</em></li>').join('') + '</ul></div>');
+    heads.push('<div class="hcol"><h4 style="background:' + catColor(cat) + '"><span>' +
+      CATS_UK[cat] + '</span><span>' + ((latest.counts || {})[cat] || '') + '</span></h4><ul>' +
+      items.map(it =>
+        '<li><a href="' + esc(it.u) + '" target="_blank" rel="noopener">' + esc(it.t) + '</a>' +
+        (it.x ? '<p>' + esc(it.x) + '</p>' : '') +
+        ' <em>· ' + esc(it.s) + '</em></li>').join('') + '</ul></div>');
   }
   if (heads.length) html += '<div class="heads">' + heads.join('') + '</div>';
   body.innerHTML = html;
@@ -515,11 +609,12 @@ function renderTodayCard(latest) {
 /* ── стрічка-список ── */
 function renderFeed() {
   if (!TICKER || !TICKER.items || !TICKER.items.length) return;
-  $('feedEmpty').remove();
+  const empty = $('feedEmpty');
+  if (empty) empty.remove();
   const items = TICKER.items.slice(0, 9);
   $('feedList').innerHTML = items.map(it =>
     '<div class="fi"><span class="t">' + esc(it.ts) + '</span>' +
-    '<span class="c">' + esc(CATS_UK[it.c] || it.c) + '</span>' +
+    '<span class="c" style="background:' + catColor(it.c) + '">' + esc(CATS_UK[it.c] || it.c) + '</span>' +
     '<a href="' + esc(it.u) + '" target="_blank" rel="noopener">' + esc(it.t) + '</a>' +
     '<span class="s">' + esc(it.s) + '</span></div>').join('');
   $('feedMeta').textContent = 'ОНОВЛЕНО: ' + esc((TICKER.updatedAt || '').replace('T', ' · ')) +
@@ -532,25 +627,28 @@ function renderArchive(issues) {
   const grid = $('arcGrid');
   grid.innerHTML = issues.slice(0, 30).map(iss => {
     const th = iss.spreads && iss.spreads[0] ? smallPreview(iss.spreads[0]) : '';
+    const col = (iss.lead || {}).color || '#37465B';
     return '<a class="arc" href="' + esc(iss.pdf) + '">' +
       '<div class="th">' + (th ? '<img loading="lazy" src="' + esc(th) + '" alt="Випуск ' + esc(iss.date) + '">' : '') + '</div>' +
       '<div class="bd"><div class="r1"><span>№ ' + String(iss.number).padStart(3, '0') + '</span>' +
-      '<span>' + esc(iss.date) + '</span></div>' +
+      '<span style="color:' + col + '">' + esc(iss.date) + '</span></div>' +
       '<div class="lead">' + esc((iss.lead || {}).title || 'Випуск дня') + '</div></div></a>';
   }).join('');
   $('arcCount').textContent = issues.length + ' ВИПУСК(ІВ)';
 }
 
-/* ── категорії ── */
+/* ── категорії: кольорові блоки ── */
 function renderCats(latest) {
-  if (!latest) return;
   const grid = $('catGrid');
   let html = '';
   for (const cat of Object.keys(CATS_UK)) {
-    const n = (latest.counts || {})[cat] || 0;
-    const top = (latest.headlines || {})[cat] && latest.headlines[cat][0];
-    html += '<div class="cat"><b>' + CATS_UK[cat] + '</b><div class="n">' + n +
-      ' <small>мат.</small></div><p>' + (top ? esc(top.t) : '—') + '</p></div>';
+    const n = latest ? ((latest.counts || {})[cat] || 0) : 0;
+    const top = latest && (latest.headlines || {})[cat] && latest.headlines[cat][0];
+    const col = catColor(cat);
+    html += '<div class="cat"><div class="top" style="background:' + col + '"></div>' +
+      '<div class="bd"><b>' + CATS_UK[cat] + '</b>' +
+      '<div class="n">' + n + ' <small>мат.</small></div>' +
+      '<p>' + (top ? esc(top.t) : (latest ? '—' : 'Дані зʼявляться після першої генерації')) + '</p></div></div>';
   }
   grid.innerHTML = html;
 }
@@ -564,14 +662,18 @@ function renderSources(latest) {
 }
 
 if (DATA && DATA.latest) {
+  renderLead(DATA.latest);
+  renderCover(DATA.latest);
   renderIssue(DATA.latest);
   renderTodayCard(DATA.latest);
   renderCats(DATA.latest);
   renderSources(DATA.latest);
   renderFeed();
   if (DATA.issues) renderArchive(DATA.issues);
+  if (DATA.latest.total) $('statTotal').textContent = DATA.latest.total + '+';
   $('genStamp').textContent = 'ДАНІ ОНОВЛЕНО: ' + (DATA.generatedAt || '').replace('T', ' · ');
 } else {
+  renderCats(null);
   $('tcDate').textContent = 'Перший випуск готується';
 }
 </script>

@@ -20,6 +20,7 @@ import hashlib
 import html
 import io
 import json
+import math
 import os
 import random
 import re
@@ -32,7 +33,7 @@ from datetime import datetime, timedelta, timezone
 
 import feedparser
 import requests
-from PIL import Image, ImageEnhance
+from PIL import Image, ImageDraw, ImageEnhance, ImageFont
 
 try:
     from zoneinfo import ZoneInfo
@@ -49,14 +50,25 @@ TMP = os.path.join(ISSUES, '.tmp')
 for d in (ISSUES, PREVIEWS, META_DIR, TMP):
     os.makedirs(d, exist_ok=True)
 
-UA = 'Mozilla/5.0 (X11; Linux x86_64) IBONARIUM/1.0 (automated daily edition)'
+UA = ('Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) '
+      'Chrome/124.0 Safari/537.36 IBONARIUM/1.1')
 
 # ---------------------------------------------------------------- категорії
-CATS = ['ukraine', 'world', 'politics', 'economy', 'tech', 'culture', 'sport']
+# 12 рубрик: базові сім + оборона, суспільство, наука, здоровʼя, крипто.
+CATS = ['ukraine', 'war', 'world', 'politics', 'society', 'economy',
+        'tech', 'science', 'health', 'culture', 'sport', 'crypto']
 CAT_LABEL = {
-    'ukraine': 'УКРАЇНА', 'world': 'СВІТ', 'politics': 'ПОЛІТИКА',
-    'economy': 'ЕКОНОМІКА', 'tech': 'ТЕХНОЛОГІЇ', 'culture': 'КУЛЬТУРА',
-    'sport': 'СПОРТ',
+    'ukraine': 'УКРАЇНА', 'war': 'ОБОРОНА', 'world': 'СВІТ',
+    'politics': 'ПОЛІТИКА', 'society': 'СУСПІЛЬСТВО', 'economy': 'ЕКОНОМІКА',
+    'tech': 'ТЕХНОЛОГІЇ', 'science': 'НАУКА', 'health': "ЗДОРОВ'Я",
+    'culture': 'КУЛЬТУРА', 'sport': 'СПОРТ', 'crypto': 'КРИПТО',
+}
+# колір рубрики (кікери, рубрики, смуги, чіпи сайту) — друкований набір
+CAT_COLOR = {
+    'ukraine': '#B42B1E', 'war': '#37465B', 'world': '#1D5F8A',
+    'politics': '#6B3FA0', 'society': '#8D5B2C', 'economy': '#1E7A45',
+    'tech': '#0F7F91', 'science': '#66801C', 'health': '#B03A67',
+    'culture': '#9A4E9E', 'sport': '#C2570B', 'crypto': '#B7791F',
 }
 
 # RSS-джерела. cat — категорія за замовчуванням; force=True — фід тематичний,
@@ -72,11 +84,14 @@ FEEDS = [
     dict(url='https://tsn.ua/rss', name='ТСН', lang='uk', cat='ukraine', w=1),
     dict(url='https://hromadske.ua/rss', name='Hromadske', lang='uk', cat='ukraine', w=2),
     dict(url='https://24tv.ua/rss', name='24 канал', lang='uk', cat='ukraine', w=1),
+    dict(url='https://nv.ua/ukr/rss/all.xml', name='NV', lang='uk', cat='ukraine', w=2),
+    dict(url='https://gazeta.ua/rss', name='Gazeta.ua', lang='uk', cat='ukraine', w=2),
+    dict(url='https://mil.in.ua/uk/feed/', name='Мілітарний', lang='uk', cat='war', force=True, w=3),
+    dict(url='https://armyinform.com.ua/feed/', name='АрміяInform', lang='uk', cat='war', force=True, w=2),
     dict(url='https://dev.ua/rss', name='Dev.ua', lang='uk', cat='tech', force=True, w=2),
     dict(url='https://ain.ua/feed/', name='AIN.UA', lang='uk', cat='tech', force=True, w=1),
     # --- Україна (англійською) ---
     dict(url='https://euromaidanpress.com/feed/', name='Euromaidan Press', lang='en', cat='ukraine', w=2),
-    dict(url='https://kyivindependent.com/feed/', name='Kyiv Independent', lang='en', cat='ukraine', w=3),
     # --- Світ ---
     dict(url='https://feeds.bbci.co.uk/news/world/rss.xml', name='BBC World', lang='en', cat='world', w=3),
     dict(url='https://feeds.bbci.co.uk/news/politics/rss.xml', name='BBC Politics', lang='en', cat='politics', force=True, w=2),
@@ -84,6 +99,10 @@ FEEDS = [
     dict(url='https://feeds.bbci.co.uk/news/technology/rss.xml', name='BBC Technology', lang='en', cat='tech', force=True, w=2),
     dict(url='https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml', name='BBC Culture', lang='en', cat='culture', force=True, w=2),
     dict(url='https://feeds.bbci.co.uk/sport/rss.xml', name='BBC Sport', lang='en', cat='sport', force=True, w=2),
+    dict(url='https://feeds.bbci.co.uk/news/science_and_environment/rss.xml', name='BBC Science', lang='en', cat='science', force=True, w=2),
+    dict(url='https://feeds.bbci.co.uk/news/health/rss.xml', name='BBC Health', lang='en', cat='health', force=True, w=2),
+    dict(url='https://phys.org/rss-feed/', name='Phys.org', lang='en', cat='science', force=True, w=2),
+    dict(url='https://cointelegraph.com/rss', name='Cointelegraph', lang='en', cat='crypto', force=True, w=2),
     dict(url='https://www.theguardian.com/world/rss', name='The Guardian', lang='en', cat='world', w=3),
     dict(url='https://www.theguardian.com/uk/business/rss', name='Guardian Business', lang='en', cat='economy', force=True, w=2),
     dict(url='https://www.theguardian.com/uk/culture/rss', name='Guardian Culture', lang='en', cat='culture', force=True, w=2),
@@ -101,7 +120,9 @@ FEEDS = [
 ]
 
 # ключові слова категоризації для загальних фідів (у нижньому регістрі,
-# апострофи з тексту вилучаються перед пошуком)
+# апострофи з тексту вилучаються перед пошуком). Порядок перевірки — від
+# вузьких рубрик до широких: спорт → крипто → здоровʼя → тех → культура →
+# економіка → оборона → політика → Україна → наука → суспільство.
 KW = {
     'sport': [
         'футбол', 'матч', 'турнір', 'чемпіон', 'олімп', 'бокс', 'тенніс', 'теніс',
@@ -110,13 +131,23 @@ KW = {
         'championship', 'olympic', 'tennis', 'boxing', 'formula', 'nba', 'nhl',
         'cricket', 'rugby', 'f1 race', 'grand prix',
     ],
+    'crypto': [
+        'криптовал', 'биткоїн', 'біткоїн', 'стейблкоїн', 'блокчейн', 'blockchain',
+        'bitcoin', 'ethereum', 'crypto', 'stablecoin', 'binance', 'tether',
+        'web3', 'децентралізовані фінанси',
+    ],
+    'health': [
+        'здоров', 'медик', 'лікарн', 'хвороб', 'вакцин', 'епідем', 'медичн',
+        'пацієнт', 'лікар', 'діагноз', 'health', 'hospital', 'vaccine',
+        'disease', 'virus', 'cancer', 'patients', 'doctors', 'measles', 'flu',
+    ],
     'tech': [
         'технолог', 'штучний інтелект', 'смартфон', 'програм', 'стартап',
         'кібер', 'хакер', 'напівпровідник', 'чип', 'інтернет', 'додаток',
         'відеогра', 'геймер', 'чат-бот', 'нейромереж', 'openai', 'chatgpt',
         'artificial intelligence', 'chip', 'software', 'cyber', 'hacker',
         'startup', 'semiconductor', 'robot', 'quantum', 'app store', 'iphone',
-        'android', 'spaceX', 'nasa',
+        'android', 'spacex', 'nasa',
     ],
     'culture': [
         'фільм', 'серіал', 'фестивал', 'музик', 'концерт', 'альбом', 'книга',
@@ -132,6 +163,15 @@ KW = {
         'gdp', 'tariff', 'trade', 'oil', 'energy', 'currency', 'central bank',
         'interest rate', 'ipo', 'bank', 'prices', 'eurozone', 'recession',
     ],
+    'war': [
+        'війна', 'воєнн', 'оборон', 'зсу', 'збройн', 'генштаб', 'фронт',
+        'артилер', 'дрон', 'ракет', 'боєприпас', 'військов', 'бпла', 'пво',
+        'обстріл', 'зенітн', 'міномет', 'наступ', 'деокупац', 'окупант',
+        'гарнізон', 'флот', 'повітряні сили', 'мобілізац', 'партизон',
+        'war', 'military', 'defense', 'defence', 'drone', 'missile',
+        'artillery', 'front line', 'troops', 'shelling', 'airstrike',
+        'drone attack', 'armed forces',
+    ],
     'politics': [
         'парламент', 'рада', 'указ', 'санкц', 'вибор', 'президент', 'міністр',
         'закон', 'політич', 'дипломат', 'саміт', 'переговор', 'ратифікац',
@@ -140,11 +180,24 @@ KW = {
         'diplomat', 'government', 'policy', 'senate', 'congress', 'referendum',
     ],
     'ukraine': [
-        'україн', 'ukrain', 'київ', 'kyiv', 'зсу', 'збройні сили', 'генштаб',
-        'харків', 'одес', 'дніпр', 'львів', 'запоріж', 'донец', 'луган',
-        'крим', 'маріупол', 'бахмут', 'чернігів', 'сум', 'полтав', 'вінниц',
-        'миколаїв', 'херсон', 'обстріл', 'пвід', 'повітряна тривога',
-        'мобілізац', 'ракет', 'дрон', 'пвлрк', 'оборонн', 'deoccup', 'front line',
+        'україн', 'ukrain', 'київ', 'kyiv', 'харків', 'одес', 'дніпр', 'львів',
+        'запоріж', 'донец', 'луган', 'крим', 'маріупол', 'бахмут', 'чернігів',
+        'сум', 'полтав', 'вінниц', 'миколаїв', 'херсон', 'повітряна тривога',
+        'пвід',
+    ],
+    'science': [
+        'науков', 'вчени', 'космос', 'фізик', 'біолог', 'археолог', 'клімат',
+        'дослідник', 'science', 'scientist', 'researchers', 'astronom',
+        'physics', 'biology', 'geology', 'archaeologist', 'study finds',
+        'superconductor', 'fossil',
+    ],
+    'society': [
+        'суддя', 'судов', 'поліц', 'погранич', 'населення', 'демограф',
+        'освіта', 'школ', 'університет', 'студент', 'пожеж', 'корупц',
+        'мітинг', 'протест', 'релігі', 'церква', 'евакуац', 'переселен',
+        'погода', 'безпека на дорогах', 'court', 'police', 'protest',
+        'school', 'university', 'education', 'weather', 'firefighter',
+        'arrested', 'prosecutor',
     ],
 }
 
@@ -187,6 +240,70 @@ def norm(s):
 
 def title_key(s):
     return re.sub(r'\s+', '', _PUNCT.sub('', (s or '').lower()))[:48]
+
+
+# ------------------------------------------------------- нечітке антидублювання
+_STOP = set('''a an and at by for from in into of on onto over the to with without
+that this these those what which who whom whose why how is are was were be been
+being have has had do does did will would can could should may might must not no
+nor so than then too very just also about after before between during through
+under above up down out off again further once here there when where both each
+і та й але але та щоб що це цей ця ці того тому цих цій як би чи або лібо
+без до для за з із йз ко між на про по о у в із-з через після раніше коли де
+нові нова новий всі весь уся свій його її їх наш ваш мій твій один два три
+report says said new latest update'''.split())
+_STEM_END = re.compile(r'(ами|ями|ові|еві|ому|ими|ими|ах|ях|ов|ів|ей|їй|ам|ям|'
+                       r'ий|ій|ая|ое|ые|ую|ою|ею|им|им|а|я|и|і|у|ю|е|о|ь|й|ї)$')
+_STEM_RE = re.compile(r'[^\W\d_]+', re.U)
+
+
+def title_stems(s, first=8):
+    """Ключові основи заголовка (без стоп-слів, з обрізаними закінченнями)."""
+    out, seen = [], set()
+    for w in _STEM_RE.findall((s or '').lower()):
+        if len(w) < 4 or w in _STOP:
+            continue
+        stem = _STEM_END.sub('', w)[:7]
+        if len(stem) < 3 or stem in seen:
+            continue
+        seen.add(stem)
+        out.append(stem)
+        if len(out) >= first:
+            break
+    return set(out)
+
+
+def is_dup_title(t1, t2):
+    """Один сюжет у різних джерелах: «Землетрус забрав життя десятків людей
+    на північному заході Китаю» vs «Землетрус у Китаї забрав життя 61 людини…».
+    Порівнюємо основи слів: коефіцієнт перетину ≥ 0.5 при ≥3 спільних."""
+    a, b = title_stems(t1), title_stems(t2)
+    if not a or not b:
+        return False
+    inter = len(a & b)
+    if inter < min(3, min(len(a), len(b))):
+        return False
+    return inter / min(len(a), len(b)) >= 0.5
+
+
+def dedupe_stories(stories):
+    """Жадібне вилучення дублікатів: сортуємо за оцінкою, лишаємо кращу версію
+    сюжету (спочатку точні збіги, потім нечіткі за основами заголовка)."""
+    pool = {}
+    for st in stories:
+        k = title_key(st['title'])
+        if not k:
+            continue
+        cur = pool.get(k)
+        if cur is None or st['score'] > cur['score']:
+            pool[k] = st
+    uniq = sorted(pool.values(), key=lambda s: s['score'], reverse=True)
+    kept = []
+    for st in uniq:
+        if any(is_dup_title(st['title'], k['title']) for k in kept):
+            continue
+        kept.append(st)
+    return kept
 
 
 def clean_text(raw):
@@ -303,7 +420,8 @@ def classify(st):
         return st['force_cat']
     text = (st['title'] + ' ' + st['summary'][:400]).lower()
     text = text.replace('’', '').replace("'", '').replace('ʼ', '')
-    for cat in ('sport', 'tech', 'culture', 'economy', 'politics', 'ukraine'):
+    for cat in ('sport', 'crypto', 'health', 'tech', 'culture', 'economy',
+                'war', 'politics', 'ukraine', 'science', 'society'):
         for kw in KW[cat]:
             if kw in text:
                 return cat
@@ -339,22 +457,13 @@ def collect_news(max_stories=90):
             print(f'  [+] {feed["name"]}: {n} записів')
     if not results:
         return []
-    seen_keys = set()
-    for st in results:
+    for i, st in enumerate(results):
         st['category'] = classify(st)
         st['score'] = score(st)
-        st['id'] = abs(hash(title_key(st['title'])))  # заміниться нижче на стабільний
-    for i, st in enumerate(results):
+        # матеріал має тіло статті? без анотації заголовок не стає «статтею»
+        st['has_body'] = len(st.get('summary') or '') >= 60
         st['id'] = f"{title_key(st['title'])[:40]}-{i}"
-    pool = {}
-    for st in results:
-        k = title_key(st['title'])
-        if not k:
-            continue
-        cur = pool.get(k)
-        if cur is None or st['score'] > cur['score']:
-            pool[k] = st
-    uniq = sorted(pool.values(), key=lambda s: s['score'], reverse=True)
+    uniq = dedupe_stories(results)
     return uniq[:max_stories]
 
 
@@ -412,6 +521,19 @@ OB = 52.0            # низ контенту
 INK = HexColor('#181511')
 PAPER = HexColor('#f9f6ee')
 GRAY = HexColor('#6f6a60')
+
+
+def cat_color(cat):
+    return HexColor(CAT_COLOR.get(cat, '#37465B'))
+
+
+def tint(hex_color, frac=0.14):
+    """Світла підкладка: колір рубрики, розведений папером (frac — частка кольору)."""
+    c = HexColor(hex_color) if isinstance(hex_color, str) else hex_color
+    r, g, b = c.red, c.green, c.blue
+    pr, pg, pb = PAPER.red, PAPER.green, PAPER.blue
+    mix = lambda a, b_: round(255 * (a + (b_ - a) * frac))
+    return HexColor('#%02x%02x%02x' % (mix(pr, r), mix(pg, g), mix(pb, b)))
 
 HEAD_SIZES = {
     'lead': [46, 42, 38, 34, 30, 27, 24],
@@ -594,12 +716,16 @@ def _spaced(c, x, y, text, font, size, cs):
     c.drawText(t)
 
 
-def draw_kicker(c, text, x, y):
+def draw_kicker(c, text, x, y, color=None):
+    """Кольоровий чіп рубрики: заливка кольором категорії, білий текст."""
+    col = color or INK
+    c.setFillColor(col)
+    c.rect(x, y - 13.5, 15, 13.5, stroke=0, fill=1)
+    _spaced(c, x + 21, y - 10.5, text, 'Sans-Bold', 7.6, 1.2)
+    c.setFillColor(col)
+    c.setLineWidth(2.2)
+    c.line(x + 14, y - 6.8, x + 17, y - 6.8)
     c.setFillColor(INK)
-    c.setStrokeColor(INK)
-    c.setLineWidth(2.4)
-    c.line(x, y - 6, x + 16, y - 6)
-    _spaced(c, x + 22, y - 9.5, text, 'Sans-Bold', 7.6, 1.2)
     return 15
 
 
@@ -628,13 +754,29 @@ def draw_img_block(c, st, x, y, w, h, ctx):
     return h + ph + 3
 
 
-def section_label(c, text, x, y, w, size=15, compact=False):
-    c.setStrokeColor(INK)
+def section_label(c, text, x, y, w, size=15, compact=False, color=None):
+    """Кольорова рубрика: жирна лінія кольором + назва кольором."""
+    col = color or INK
+    c.setStrokeColor(col)
+    c.setFillColor(col)
     c.setLineWidth(2.2 if not compact else 1.6)
     c.line(x, y - 2, x + w, y - 2)
     _spaced(c, x, y - 2 - 5 - size, text.upper(), 'Serif-Bold', size,
             1.6 if not compact else 1.0)
+    c.setFillColor(INK)
     return 9 + size + (6 if not compact else 3)
+
+
+def color_chip(c, text, x, y, color, size=7.6, pad=5.0):
+    """Заливний чіп з білим текстом — для блоків «КОРОТКО», дайджесту тощо."""
+    tw = stringWidth(text.upper(), 'Sans-Bold', size) + 1.1 * max(0, len(text) - 1)
+    hgt = size + 2 * pad * 0.62
+    c.setFillColor(color)
+    c.rect(x, y - hgt, tw + 2 * pad, hgt, stroke=0, fill=1)
+    c.setFillColor(PAPER)
+    _spaced(c, x + pad, y - hgt + pad * 0.58, text.upper(), 'Sans-Bold', size, 1.1)
+    c.setFillColor(INK)
+    return tw + 2 * pad, hgt
 
 
 def draw_stamp(c, x, y, w, h):
@@ -648,10 +790,10 @@ def draw_stamp(c, x, y, w, h):
     return hh
 
 
-def fill_more(c, x, y, w, h, ctx, max_items=3):
+def fill_more(c, x, y, w, h, ctx, max_items=3, color=None):
     """Хвіст слота: рубрика «також» з коротких новин."""
     used = 0.0
-    c.setStrokeColor(INK)
+    c.setStrokeColor(color or INK)
     c.setLineWidth(0.5)
     c.line(x, y - 3, x + w, y - 3)
     used += 8
@@ -673,14 +815,15 @@ def fill_more(c, x, y, w, h, ctx, max_items=3):
     return used
 
 
-def story_slot(c, st, x, y, w, h, role='mid', img='auto', ctx=None):
+def story_slot(c, st, x, y, w, h, role='mid', img='auto', ctx=None, color=None):
     """Матеріал у прямокутнику: кікер, заголовок, біллайн, фото, текст, «також»."""
     _dbg(c, x, y, w, h)
     if st is None:
         return briefs_block(c, None, x, y, w, h, ctx)
+    col = color or cat_color(st['category'])
     used = 0.0
-    if role in ('lead', 'big'):
-        used += draw_kicker(c, CAT_LABEL[st['category']], x, y - used)
+    if role in ('lead', 'big', 'mid'):
+        used += draw_kicker(c, CAT_LABEL[st['category']], x, y - used, col)
     hp, hph = fit_headline(st['title'], w, HEAD_MAXH[role], role)
     draw_par(c, hp, x, y - used)
     used += hph + 5
@@ -708,18 +851,25 @@ def story_slot(c, st, x, y, w, h, role='mid', img='auto', ctx=None):
             used += ph + 2
     leftover = h - used
     if leftover > 40 and ctx:
-        used += fill_more(c, x, y - used, w, leftover, ctx)
+        used += fill_more(c, x, y - used, w, leftover, ctx, color=col)
     return used
 
 
-def briefs_block(c, label, x, y, w, h, ctx, items_cap=None):
-    """Колонка коротких новин: заповнюємо всю висоту, ліміт залежить від h."""
+def briefs_block(c, label, x, y, w, h, ctx, items_cap=None, color=None):
+    """Колонка коротких новин: заповнюємо всю висоту, ліміт залежить від h.
+    З підписом малюємо світлу кольорову підкладку й чіп рубрики."""
     _dbg(c, x, y, w, h)
     if items_cap is None:
         items_cap = max(6, int(h / 24))
     used = 0.0
+    col = color or INK
     if label:
-        used += section_label(c, label, x, y, w, size=12.5, compact=True)
+        c.setFillColor(tint(col, 0.12))
+        c.rect(x - 4, y - h, w + 8, h, stroke=0, fill=1)
+        c.setFillColor(col)
+        c.rect(x - 4, y - h, 2.6, h, stroke=0, fill=1)
+        c.setFillColor(INK)
+        used += color_chip(c, label, x + 2, y, col)[1] + 8
     n = 0
     while n < items_cap:
         rem = h - used
@@ -730,6 +880,8 @@ def briefs_block(c, label, x, y, w, h, ctx, items_cap=None):
             break
         bst = ST.get(f'brief_{b.get("lang", "en")}', ST['brief'])
         body = first_sentence(b['summary'], 170)
+        if not body:
+            body = first_sentence(clean_title(b['title']), 170)
         got = fit_rich(esc(clean_title(b['title'])), body, bst, w, rem - 6)
         if not got:
             break
@@ -739,7 +891,7 @@ def briefs_block(c, label, x, y, w, h, ctx, items_cap=None):
         used += ph + 4
         n += 1
         if rem - ph > 16:
-            c.setStrokeColor(INK)
+            c.setStrokeColor(tint(col, 0.45))
             c.setLineWidth(0.4)
             c.line(x, y - used - 2, x + w, y - used - 2)
             used += 8
@@ -748,34 +900,49 @@ def briefs_block(c, label, x, y, w, h, ctx, items_cap=None):
     return used
 
 
-def quote_block(c, x, y, w, h, ctx):
+def quote_block(c, x, y, w, h, ctx, color=None):
     _dbg(c, x, y, w, h)
     if not ctx.quote:
         return briefs_block(c, None, x, y, w, h, ctx)
+    col = color or HexColor(CAT_COLOR['culture'])
     used_t, _ = trim(ctx.quote['text'], ST['quote'], w, h - 36)
     if not used_t:
         return briefs_block(c, None, x, y, w, h, ctx)
-    c.setStrokeColor(INK)
+    c.setFillColor(tint(col, 0.12))
+    c.rect(x - 4, y - h, w + 8, h, stroke=0, fill=1)
+    c.setStrokeColor(col)
     c.setLineWidth(1.6)
     c.line(x, y - 2, x + w, y - 2)
+    c.setFillColor(col)
+    c.rect(x - 4, y - h, 2.6, h, stroke=0, fill=1)
+    c.setFillColor(INK)
     p, ph = make_par('«' + esc(used_t) + '»', ST['quote'], w)
     draw_par(c, p, x, y - 16)
     c.setFont('Sans', 7.2)
-    c.setFillColor(GRAY)
+    c.setFillColor(col)
     c.drawRightString(x + w, y - 16 - ph - 13, '— ' + ctx.quote['source'].upper() + ' · IBONARIUM PRESS')
     c.setFillColor(INK)
     c.setLineWidth(0.8)
+    c.setStrokeColor(col)
     c.line(x, y - h + 5, x + w, y - h + 5)
     return h
 
 
-def number_block(c, x, y, w, h, ctx):
+def number_block(c, x, y, w, h, ctx, color=None):
     _dbg(c, x, y, w, h)
     if not ctx.number:
         return briefs_block(c, None, x, y, w, h, ctx)
-    used = draw_kicker(c, 'ЦИФРА ДНЯ', x, y)
+    col = color or HexColor(CAT_COLOR['economy'])
+    c.setFillColor(tint(col, 0.12))
+    c.rect(x - 4, y - h, w + 8, h, stroke=0, fill=1)
+    c.setFillColor(col)
+    c.rect(x - 4, y - h, 2.6, h, stroke=0, fill=1)
+    c.setFillColor(INK)
+    used = color_chip(c, 'ЦИФРА ДНЯ', x + 2, y, col)[1] + 8
     p, ph = make_par(esc(ctx.number['num']), ST['numbig'], w)
+    c.setFillColor(col)
     draw_par(c, p, x, y - used)
+    c.setFillColor(INK)
     used += ph + 4
     lab = ctx.number['label'] + f'  ({ctx.number["source"]})'
     used_t, _ = trim(lab, ST['small'], w, h - used - 6)
@@ -784,6 +951,7 @@ def number_block(c, x, y, w, h, ctx):
         draw_par(c, p, x, y - used)
         used += ph
     if h - used > 4:
+        c.setStrokeColor(col)
         c.setLineWidth(0.8)
         c.line(x, y - h + 4, x + w, y - h + 4)
     return used
@@ -834,7 +1002,7 @@ def digest_block(c, x, y, w, h, ctx, cols=3):
     heights = []
     for kind, cat, val in segs:
         if kind == 'h':
-            heights.append(24.0)
+            heights.append(23.0)
         else:
             p, ph = make_par(entry_html(val, cat), ST['digest'], col_w)
             heights.append(ph + 3.5)
@@ -872,8 +1040,8 @@ def digest_block(c, x, y, w, h, ctx, cols=3):
                 else:
                     # в останній колонці місця на рубрику + записи немає — пропустити
                     continue
-            hh2 = section_label(c, val, cx, cy, cw, size=10.5, compact=True)
-            cy -= hh2 + 5
+            _, chh = color_chip(c, val, cx, cy, cat_color(cat), size=8.2)
+            cy -= chh + 6
         else:
             p, ph = make_par(entry_html(val, cat), ST['digest'], cw)
             draw_par(c, p, cx, cy)
@@ -903,16 +1071,23 @@ def imprint_box(c, x, y, w, h, date_d, number, ctx):
 
 
 # ---------------------------------------------------------- щоденні колонки
-def daily_box(c, x, y, w, h, title):
+def daily_box(c, x, y, w, h, title, color=None):
     """Скринька постійної колонки внизу стор. 4 (космічна погода, АПЛ)."""
+    col = color or HexColor('#0F7F91')
     c.setStrokeColor(INK)
     c.setLineWidth(1.0)
     c.rect(x, y - h, w, h)
-    c.setLineWidth(2.2)
+    c.setFillColor(tint(col, 0.12))
+    c.rect(x, y - 26, w, 26, stroke=0, fill=1)
+    c.setFillColor(col)
+    c.setLineWidth(2.6)
     c.line(x, y - 2, x + w, y - 2)
-    _spaced(c, x + 10, y - 21, title.upper(), 'Serif-Bold', 11, 1.1)
+    _spaced(c, x + 10, y - 19, title.upper(), 'Serif-Bold', 11, 1.1)
+    c.setFillColor(INK)
     c.setLineWidth(0.5)
+    c.setStrokeColor(tint(col, 0.45))
     c.line(x + 10, y - 25.5, x + w - 10, y - 25.5)
+    c.setStrokeColor(INK)
     return 30
 
 
@@ -989,13 +1164,15 @@ def _epl_content(c, x, y, w, h, epl_data):
 
 
 def daily_strip(c, x, y, w, h, sw, epl_data):
-    """Нижня смуга стор. 4: «Космічна погода» + «АПЛ» (два бокси)."""
+    """Нижня смуга стор. 4: «Космічна погода» + «АПЛ» (два кольорові бокси)."""
     sw_w = 2 * CW + GUT
-    daily_box(c, x, y, sw_w, h, 'Космічна погода · NOAA SWPC')
+    daily_box(c, x, y, sw_w, h, 'Космічна погода · NOAA SWPC',
+              color=HexColor(CAT_COLOR['tech']))
     _sw_lines(c, x + 10, y - 32, sw_w - 20, h - 40, sw)
     ex = x + sw_w + GUT
     ew = w - sw_w - GUT
-    daily_box(c, ex, y, ew, h, f'АПЛ · {epl_data.get("season", "")} · ESPN')
+    daily_box(c, ex, y, ew, h, f'АПЛ · {epl_data.get("season", "")} · ESPN',
+              color=HexColor(CAT_COLOR['sport']))
     _epl_content(c, ex + 10, y - 32, ew - 20, h - 40, epl_data)
 
 
@@ -1005,7 +1182,7 @@ def letterspaced_center(c, text, font, size, y, cs):
     _spaced(c, (PW - w) / 2, y, text, font, size, cs)
 
 
-def page_furniture(c, date_d, num_label, section, page_no):
+def page_furniture(c, date_d, num_label, section, page_no, accent=None):
     c.setFillColor(INK)
     c.setFont('Sans-Bold', 7.6)
     c.drawString(M, PH - 22, num_label)
@@ -1014,6 +1191,12 @@ def page_furniture(c, date_d, num_label, section, page_no):
     c.drawRightString(PW - M, PH - 22, f'{section}  |  {page_no}')
     c.setLineWidth(0.9)
     c.line(M, PH - 30, PW - M, PH - 30)
+    if accent:
+        # короткий кольоровий акцент поверх лінії колонтитула
+        c.setStrokeColor(accent)
+        c.setLineWidth(2.6)
+        c.line(M, PH - 30, M + 150, PH - 30)
+        c.setFillColor(INK)
     c.setLineWidth(0.6)
     c.line(M, 40, PW - M, 40)
     c.setFont('Sans', 7.0)
@@ -1030,7 +1213,7 @@ def draw_masthead(c):
     cs = 3.0
     w = stringWidth(txt, 'Serif-Bold', 54) + cs * (len(txt) - 1)
     _spaced(c, (PW - w) / 2, ytop - 58, txt, 'Serif-Bold', 54, cs)
-    sub = 'ЩОДЕННА ГАЗЕТА · АВТОМАТИЧНИЙ ВИПУСК'
+    sub = 'ЩОДЕННА ГАЗЕТА · АВТОМАТИЧНИЙ ВИПУСК · 12 РУБРИК'
     cs2 = 3.4
     w2 = stringWidth(sub, 'Serif', 9) + cs2 * (len(sub) - 1)
     _spaced(c, (PW - w2) / 2, ytop - 76, sub, 'Serif', 9, cs2)
@@ -1038,13 +1221,24 @@ def draw_masthead(c):
     c.line(M, ytop - 84, PW - M, ytop - 84)
     c.setLineWidth(0.6)
     c.line(M, ytop - 89, PW - M, ytop - 89)
-    return 92
+    # кольорова стрічка рубрик під логотипом — візитівка нового дизайну
+    seg = (PW - 2 * M) / len(CATS)
+    for i, cat in enumerate(CATS):
+        c.setFillColor(cat_color(cat))
+        c.rect(M + i * seg, ytop - 99, seg, 5, stroke=0, fill=1)
+    c.setFillColor(INK)
+    return 108
 
 
-def section_title(c, text, ytop):
+def section_title(c, text, ytop, accent=None):
     c.setStrokeColor(INK)
     c.setLineWidth(2.6)
     c.line(M, ytop - 4, PW - M, ytop - 4)
+    if accent:
+        c.setStrokeColor(accent)
+        c.setLineWidth(2.6)
+        c.line(M, ytop - 4, M + 210, ytop - 4)
+        c.setFillColor(INK)
     c.setFillColor(INK)
     _spaced(c, M, ytop - 30, text.upper(), 'Serif-Bold', 21, 2.2)
     c.setLineWidth(0.6)
@@ -1063,22 +1257,166 @@ def draw_index_strip(c, entries):
         return
     cw = (PW - 2 * M - (n - 1) * GUT) / n
     stl = ParagraphStyle('idx', fontName='Serif', fontSize=8.4, leading=10.8, textColor=INK)
-    for i, (label, blurb, page_no) in enumerate(entries):
+    for i, (label, blurb, page_no, color) in enumerate(entries):
         ex = M + i * (cw + GUT)
         if i:
             c.setLineWidth(0.5)
             c.line(ex - GUT / 2, 56, ex - GUT / 2, top - 8)
+        icol = HexColor(color)
+        c.setFillColor(icol)
+        c.rect(ex, top - 15.5, 10, 10, stroke=0, fill=1)
         c.setFont('Serif-Bold', 11.5)
         c.setFillColor(INK)
-        c.drawString(ex, top - 16, label.upper())
+        c.drawString(ex + 15, top - 15.5, label.upper())
         used_t, _ = trim(blurb, stl, cw, 34)
         if used_t:
             p, _ = make_par(used_t, stl, cw)
             draw_par(c, p, ex, top - 20 - 13)
         c.setFont('Serif-Italic', 8.2)
-        c.setFillColor(GRAY)
+        c.setFillColor(icol)
         c.drawString(ex, 58, f'→ Стор. {page_no}')
         c.setFillColor(INK)
+
+
+# ---------------------------------------------------------- обкладинка дня
+COVER_H = 236.0          # висота обкладинки на смузі 1 (pt)
+COVER_SCALE = 2.0        # рендер у 2× для чіткості
+
+
+def _cover_palettes(rng):
+    """Палітра дня: 4 кольори з рубрик + папір і чорнило."""
+    keys = rng.sample(CATS, 4)
+    return [CAT_COLOR[k] for k in keys]
+
+
+def _hx(h):
+    h = h.lstrip('#')
+    return tuple(int(h[i:i + 2], 16) for i in (0, 2, 4))
+
+
+def _halftone(d, box, color, rng, step=9, r0=1.2, r1=3.4):
+    """Півтонове поле точок (щільність зростає вглиб блоку)."""
+    x0, y0, x1, y1 = box
+    n_rows = max(1, (y1 - y0) // step)
+    for iy in range(int(n_rows)):
+        t = iy / max(1, n_rows - 1)
+        r = r0 + (r1 - r0) * t
+        for ix in range(int((x1 - x0) // step) + 1):
+            cx = x0 + ix * step + (step // 2 if iy % 2 else 0)
+            cy = y0 + iy * step
+            if cx > x1:
+                break
+            if rng.random() < 0.94:
+                d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=color)
+
+
+def make_cover_art(date_d, number, w_pt, h_pt, out_path):
+    """Генеративна обкладинка випуску. Щодня — нова композиція в дусі
+    українського конструктивізму: арки, сонце, смуги, півтонові точки,
+    силуети міста. Детерміновано за датою: перегенерація дає той самий малюнок.
+    Повертає шлях до PNG (issues/cover-<дата>.png)."""
+    rng = random.Random(f'cover-{date_d.isoformat()}-{number}')
+    S = COVER_SCALE
+    W, H = int(w_pt * S), int(h_pt * S)
+    pal = _cover_palettes(rng)
+    cols = [_hx(c) for c in pal]
+    ink = (24, 21, 17)
+    paper = (249, 246, 238)
+    im = Image.new('RGB', (W, H), paper)
+    d = ImageDraw.Draw(im)
+    style = rng.choice(['arch', 'sunrise', 'ribbons', 'city', 'orbit'])
+    m = int(26 * S)                                  # внутрішні поля
+
+    if style == 'arch':
+        r = int(H * rng.uniform(0.52, 0.66))
+        cx = int(W * rng.uniform(0.22, 0.34))
+        cy = H - int(20 * S)
+        d.pieslice((cx - r, cy - r, cx + r, cy + r), 180, 360, fill=cols[0])
+        r2 = int(r * 0.62)
+        d.pieslice((cx - r2, cy - r2, cx + r2, cy + r2), 180, 360, fill=cols[1])
+        d.ellipse((W - int(W * 0.30) - r2 // 2, m, W - int(W * 0.30) + r2 // 2,
+                   m + r2), fill=cols[2])
+        bw = int(W * 0.10)
+        d.polygon([(int(W * 0.46), H), (int(W * 0.46) + bw, H),
+                   (int(W * 0.78), 0), (int(W * 0.78) - bw, 0)], fill=cols[3])
+        _halftone(d, (m, m, int(W * 0.20), int(H * 0.42)), ink, rng)
+    elif style == 'sunrise':
+        bands = 5
+        bh = (H - 2 * m) // bands
+        for i in range(bands):
+            y0 = m + i * bh
+            d.rectangle((m + i * int(14 * S), y0, W - m - i * int(14 * S),
+                         y0 + bh - int(3 * S)), fill=cols[i % 4])
+        r = int(H * rng.uniform(0.30, 0.38))
+        cx, cy = int(W * rng.uniform(0.68, 0.78)), int(H * 0.46)
+        d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=paper, outline=ink, width=max(3, int(2.4 * S)))
+        d.ellipse((cx - r * 0.55, cy - r * 0.55, cx + r * 0.55, cy + r * 0.55), fill=cols[0])
+        _halftone(d, (m, H - int(H * 0.22), int(W * 0.30), H - m), cols[1], rng)
+    elif style == 'ribbons':
+        n = 4
+        gap = int(W / (n + rng.uniform(2.4, 3.6)))
+        x0 = int(rng.uniform(0, 0.16) * W)
+        for i in range(n):
+            wbar = int(rng.uniform(0.045, 0.085) * W)
+            top = m + i * gap
+            d.polygon([(x0 + i * gap, H), (x0 + i * gap + wbar, H),
+                       (x0 + i * gap + int(W * 0.34), 0),
+                       (x0 + i * gap + int(W * 0.34) - wbar, 0)], fill=cols[i % 4])
+        r = int(H * 0.30)
+        cx, cy = int(W * 0.82), int(H * 0.34)
+        d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=cols[0], outline=ink, width=max(3, int(2 * S)))
+        _halftone(d, (int(W * 0.55), H - int(H * 0.30), W - m, H - m), ink, rng)
+    elif style == 'city':
+        r = int(H * rng.uniform(0.42, 0.55))
+        cx, cy = int(W * rng.uniform(0.62, 0.74)), int(H * 0.40)
+        d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=cols[0])
+        base = H - int(18 * S)
+        x = m
+        i = 0
+        while x < W - m:
+            bw = int(rng.uniform(0.05, 0.13) * W)
+            bh = int(rng.uniform(0.22, 0.52) * H)
+            col = cols[(i + 1) % 4] if i % 3 else cols[i % 4]
+            d.rectangle((x, base - bh, min(x + bw, W - m), base), fill=col)
+            if rng.random() < 0.6:
+                d.rectangle((x, base - bh, min(x + bw, W - m), base),
+                            outline=paper, width=max(2, int(1.4 * S)))
+            x += bw + int(rng.uniform(0.006, 0.03) * W)
+            i += 1
+        _halftone(d, (m, m, int(W * 0.16), int(H * 0.30)), ink, rng)
+    else:  # orbit
+        cx, cy = int(W * 0.40), int(H * 0.52)
+        for k, rr in enumerate((0.18, 0.30, 0.42, 0.54)):
+            r = int(H * rr * rng.uniform(0.92, 1.1))
+            ccol = cols[k % 4]
+            d.ellipse((cx - r, cy - r, cx + r, cy + r),
+                      outline=ccol, width=max(4, int(3.4 * S)))
+        r0 = int(H * 0.16)
+        d.ellipse((cx - r0, cy - r0, cx + r0, cy + r0), fill=cols[0])
+        for k in range(9):
+            ang = rng.uniform(0, 6.28)
+            rr = int(H * rng.choice((0.30, 0.42, 0.54)))
+            px, py = (cx + rr * 1.55 * math.cos(ang),
+                      cy + rr * math.sin(ang))
+            dr = int(rng.uniform(3, 7) * S)
+            d.ellipse((px - dr, py - dr, px + dr, py + dr), fill=cols[(k + 1) % 4])
+        _halftone(d, (W - int(W * 0.20), m, W - m, int(H * 0.5)), ink, rng)
+
+    # бейдж випуску: номер і дата прямо в обкладинці
+    fpath = _find_font('liberationsans-bold.ttf', 'dejavusans-bold.ttf')
+    f_big = ImageFont.truetype(fpath, int(30 * S)) if fpath else ImageFont.load_default()
+    f_sm = ImageFont.truetype(fpath, int(13 * S)) if fpath else ImageFont.load_default()
+    bh_ = int(64 * S)
+    bx1, by1 = W - m - int(250 * S), H - m - bh_
+    bx2, by2 = W - m, H - m
+    d.rectangle((bx1, by1, bx2, by2), fill=ink)
+    d.text((bx1 + int(14 * S), by1 + int(7 * S)),
+           f'ВИПУСК № {number:03d}', font=f_big, fill=paper)
+    d.text((bx1 + int(14 * S), by1 + int(44 * S)),
+           date_d.strftime('%d.%m.%Y').upper() + ' · КИЇВ · 09:00',
+           font=f_sm, fill=(236, 233, 225))
+    im.save(out_path, 'PNG', optimize=True)
+    return out_path
 
 
 # ---------------------------------------------------------- контекст випуску
@@ -1103,11 +1441,16 @@ class Ctx:
             pass
         return st
 
-    def take(self, cat=None, require_img=False):
+    def take(self, cat=None, require_img=False, require_body=True):
+        """Взяти наступний матеріал. За замовчуванням лише з тілом статті —
+        заголовок без тексту не може стати «матеріалом» смуги; порожні йдуть
+        у короткі блоки через brief()."""
         order = ([cat] if cat else []) + [c for c in CATS if c != cat]
         for c in order:
             for st in self.queues[c]:
                 if st['id'] in self.used_ids:
+                    continue
+                if require_body and not st.get('has_body', True):
                     continue
                 if require_img and not st['images']:
                     continue
@@ -1149,7 +1492,8 @@ def build_index_entries(ctx, mapping):
         nxt = next((s for s in ctx.queues[cat] if s['id'] not in ctx.used_ids), None)
         if nxt is None:
             continue
-        entries.append((CAT_LABEL[cat].capitalize(), nxt['title'], mapping.get(cat, 2)))
+        entries.append((CAT_LABEL[cat].capitalize(), nxt['title'],
+                        mapping.get(cat, 2), CAT_COLOR.get(cat, '#37465B')))
         if len(entries) >= 4:
             break
     return entries
@@ -1159,96 +1503,123 @@ def build_index_entries(ctx, mapping):
 WB_FRONT = 52 + 92 + 12   # низ робочої зони передньої смуги (абс. y)
 
 
-def draw_front(c, ctx, date_d, num_label, layout):
-    page_furniture(c, date_d, num_label, 'ГОЛОВНЕ', 1)
+def draw_cover_band(c, date_d, num_label, cover_path):
+    """Обкладинка дня під логотипом на стор. 1: зображення + підпис.
+    Повертає верх робочої зони (y) для матеріалів."""
     ytop = PH - OT
     mh = draw_masthead(c)
-    wt = ytop - mh - 14
+    ct = ytop - mh - 12
+    if cover_path and os.path.exists(cover_path):
+        cw_ = PW - 2 * M
+        c.drawImage(cover_path, M, ct - COVER_H, cw_, COVER_H)
+        cap_y = ct - COVER_H - 11
+        c.setFont('Sans', 7.0)
+        c.setFillColor(GRAY)
+        _spaced(c, M, cap_y, 'ОБКЛАДИНКА ВИПУСКУ · КОМПОЗИЦІЮ ГЕНЕРОВАНО АЛГОРИТМОМ ЗА ДАТОЮ',
+                'Sans', 7.0, 1.1)
+        c.drawRightString(PW - M, cap_y, 'ПАЛІТРА — КОЛЬОРИ РУБРИК ДНЯ')
+        c.setFillColor(INK)
+        return ct - COVER_H - 26
+    return ct
+
+
+def draw_front(c, ctx, date_d, num_label, layout, cover_path=None):
+    page_furniture(c, date_d, num_label, 'ГОЛОВНЕ', 1, accent=cat_color('ukraine'))
+    wt = draw_cover_band(c, date_d, num_label, cover_path)
     H = wt - WB_FRONT
     W = PW - 2 * M
     if layout == 'F1':
         lead_w = 4 * CW + 3 * GUT
-        lead_h = 520
+        lead_h = 305
         story_slot(c, ctx.take(), M, wt, lead_w, lead_h, 'lead', 'top', ctx)
         x5, w5 = colrect(4, 1)
-        briefs_block(c, 'КОРОТКО', x5, wt, w5, H, ctx)
+        briefs_block(c, 'КОРОТКО', x5, wt, w5, H, ctx, color=cat_color('world'))
         row_y = wt - lead_h - 14
-        row_h = wt - lead_h - 14 - WB_FRONT
+        row_h = row_y - WB_FRONT
         sw = (lead_w - GUT) / 2
         story_slot(c, ctx.take(), M, row_y, sw, row_h, 'big', 'top', ctx)
         story_slot(c, ctx.take(), M + sw + GUT, row_y, sw, row_h, 'big', 'top', ctx)
     elif layout == 'F2':
-        lead_h = 470
-        st = ctx.take() or ctx.take()
-        used = draw_kicker(c, CAT_LABEL[st['category']], M, wt)
-        hp, hph = fit_headline(st['title'], W, 66, 'lead')
-        draw_par(c, hp, M, wt - used)
-        used += hph + 5
-        used += draw_byline(c, st, M, wt - used)
-        rem = lead_h - used - 8
-        style = text_style(st, 'lead')
-        words = (st['summary'] or st['title']).split()
-        if st['images']:
-            ih = max(160, rem - 16)          # фото заповнює ліву частину повністю
-            got = draw_img_block(c, st, M, wt - used, 380, ih, ctx)
+        lead_h = 275
+        st = ctx.take()
+        if st:
+            used = draw_kicker(c, CAT_LABEL[st['category']], M, wt, cat_color(st['category']))
+            hp, hph = fit_headline(st['title'], W, 66, 'lead')
+            draw_par(c, hp, M, wt - used)
+            used += hph + 5
+            used += draw_byline(c, st, M, wt - used)
+            rem = lead_h - used - 8
+            style = text_style(st, 'lead')
+            words = (st['summary'] or st['title']).split()
+            if st['images']:
+                ih = max(120, rem - 16)          # фото заповнює ліву частину повністю
+                got = draw_img_block(c, st, M, wt - used, 380, ih, ctx)
+            else:
+                got = 0
+            if got:
+                bx1 = M + 380 + 18
+                bw = (PW - M - bx1 - GUT) / 2
+                bx2 = bx1 + bw + GUT
+            else:
+                bw = (W - GUT) / 2
+                bx1, bx2 = M, M + bw + GUT
+            t1, _ = trim(' '.join(words), style, bw, rem)
+            k = len(t1.split()) - (1 if t1.endswith('…') else 0)
+            t2, _ = trim(' '.join(words[k:]), style, bw, rem)
+            ytxt = wt - used
+            p1, ph1 = make_par(t1 or ' ', style, bw)
+            draw_par(c, p1, bx1, ytxt)
+            if t2:
+                p2, ph2 = make_par(t2, style, bw)
+                draw_par(c, p2, bx2, ytxt)
+            # якщо анотація коротка — заповнюємо обидві колонки рубрикою «також»
+            if rem - ph1 > 44:
+                fill_more(c, bx1, ytxt - ph1, bw, rem - ph1, ctx, max_items=12,
+                          color=cat_color(st['category']))
+            if t2:
+                if rem - ph2 > 44:
+                    fill_more(c, bx2, ytxt - ph2, bw, rem - ph2, ctx, max_items=12,
+                              color=cat_color(st['category']))
+            elif rem > 44:
+                fill_more(c, bx2, ytxt, bw, rem, ctx, max_items=12,
+                          color=cat_color(st['category']))
         else:
-            got = 0
-        if got:
-            bx1 = M + 380 + 18
-            bw = (PW - M - bx1 - GUT) / 2
-            bx2 = bx1 + bw + GUT
-        else:
-            bw = (W - GUT) / 2
-            bx1, bx2 = M, M + bw + GUT
-        t1, _ = trim(' '.join(words), style, bw, rem)
-        k = len(t1.split()) - (1 if t1.endswith('…') else 0)
-        t2, _ = trim(' '.join(words[k:]), style, bw, rem)
-        ytxt = wt - used
-        p1, ph1 = make_par(t1 or ' ', style, bw)
-        draw_par(c, p1, bx1, ytxt)
-        if t2:
-            p2, ph2 = make_par(t2, style, bw)
-            draw_par(c, p2, bx2, ytxt)
-        # якщо анотація коротка — заповнюємо обидві колонки рубрикою «також»
-        if rem - ph1 > 44:
-            fill_more(c, bx1, ytxt - ph1, bw, rem - ph1, ctx, max_items=12)
-        if t2:
-            if rem - ph2 > 44:
-                fill_more(c, bx2, ytxt - ph2, bw, rem - ph2, ctx, max_items=12)
-        elif rem > 44:
-            fill_more(c, bx2, ytxt, bw, rem, ctx, max_items=12)
+            briefs_block(c, 'ГОЛОВНЕ', M, wt, W, lead_h, ctx, color=cat_color('ukraine'))
         row_y = wt - lead_h - 14
         row_h = row_y - WB_FRONT
         sw = (W - 2 * GUT) / 3
         for i in range(3):
             story_slot(c, ctx.take(), M + i * (sw + GUT), row_y, sw, row_h, 'mid', 'top', ctx)
     else:  # F3
-        left_h = 640
+        left_h = 420
         story_slot(c, ctx.take(), M, wt, 2 * CW + GUT, left_h, 'lead', 'bottom', ctx)
         cx, cw3 = colrect(2, 3)
         ph_st = ctx.take(require_img=True)
         if ph_st:
-            got = draw_img_block(c, ph_st, cx, wt, cw3, 300, ctx)
+            got = draw_img_block(c, ph_st, cx, wt, cw3, 225, ctx)
             if not got:
-                briefs_block(c, 'У ФОКУСІ', cx, wt, cw3, left_h, ctx)
+                briefs_block(c, 'У ФОКУСІ', cx, wt, cw3, left_h, ctx,
+                             color=cat_color(ph_st['category']))
             else:
                 sm_h = left_h - got - 12
                 sw2 = (cw3 - GUT) / 2
                 story_slot(c, ctx.take(), cx, wt - got - 12, sw2, sm_h, 'small', 'none', ctx)
                 story_slot(c, ctx.take(), cx + sw2 + GUT, wt - got - 12, sw2, sm_h, 'small', 'none', ctx)
         else:
-            briefs_block(c, 'У ФОКУСІ', cx, wt, cw3, left_h, ctx)
+            briefs_block(c, 'У ФОКУСІ', cx, wt, cw3, left_h, ctx, color=cat_color('culture'))
         x5, w5 = colrect(4, 1)
-        briefs_block(c, 'КОРОТКО', x5, wt, w5, 446, ctx)
-        number_block(c, x5, wt - 446 - 14, w5, 180, ctx)
+        briefs_block(c, 'КОРОТКО', x5, wt, w5, 290, ctx, color=cat_color('society'))
+        number_block(c, x5, wt - 290 - 14, w5, left_h - 290 - 14, ctx,
+                     color=cat_color('economy'))
         band_y = wt - left_h - 14
         band_h = band_y - WB_FRONT
         bw = (W - 2 * GUT) / 3
-        for i, cat in enumerate(('economy', 'tech', 'sport')):
+        for i, cat in enumerate(FRONT_BAND):
             bx = M + i * (bw + GUT)
             st = ctx.take(cat)
             if st:
-                used = draw_kicker(c, CAT_LABEL[st['category']], bx, band_y)
+                used = draw_kicker(c, CAT_LABEL[st['category']], bx, band_y,
+                                   cat_color(st['category']))
                 hp, hph = fit_headline(st['title'], bw, 40, 'small')
                 draw_par(c, hp, bx, band_y - used)
                 used += hph + 4
@@ -1258,46 +1629,47 @@ def draw_front(c, ctx, date_d, num_label, layout):
                     p, _ = make_par(used_t, ST['small'], bw)
                     draw_par(c, p, bx, band_y - used)
             else:
-                briefs_block(c, CAT_LABEL[cat], bx, band_y, bw, band_h, ctx)
+                briefs_block(c, CAT_LABEL[cat], bx, band_y, bw, band_h, ctx,
+                             color=cat_color(cat))
     draw_index_strip(c, build_index_entries(ctx, CURRENT_MAP))
     c.showPage()
 
 
 def page2(c, ctx, date_d, num_label, title, layout):
-    page_furniture(c, date_d, num_label, title, 2)
+    page_furniture(c, date_d, num_label, title, 2, accent=cat_color('war'))
     wt = PH - OT
-    used_t = section_title(c, title, wt)
+    used_t = section_title(c, title, wt, accent=cat_color('war'))
     wt -= used_t + 12
     H = wt - OB
     W = PW - 2 * M
     if layout == 'A':
         big_w = 3 * CW + 2 * GUT
-        story_slot(c, ctx.take('ukraine') or ctx.take(), M, wt, big_w, 520, 'big', 'top', ctx)
+        story_slot(c, ctx.take('ukraine') or ctx.take('war') or ctx.take(), M, wt, big_w, 520, 'big', 'top', ctx)
         rx, rw = colrect(3, 2)
         story_slot(c, ctx.take('world') or ctx.take(), rx, wt, rw, 253, 'mid', 'top', ctx)
-        story_slot(c, ctx.take('world') or ctx.take('politics'), rx, wt - 267, rw, 253, 'mid', 'top', ctx)
+        story_slot(c, ctx.take('war') or ctx.take('world') or ctx.take('politics'), rx, wt - 267, rw, 253, 'mid', 'top', ctx)
         row_y = wt - 520 - 14
         row_h = 330
         story_slot(c, ctx.take('politics') or ctx.take(), M, row_y, 2 * CW + GUT, row_h, 'mid', 'top', ctx)
         bx, bw = colrect(2, 2)
-        briefs_block(c, 'ПОЛІТИКА ДНЯ', bx, row_y, bw, row_h, ctx)
+        briefs_block(c, 'ПОЛІТИКА ДНЯ', bx, row_y, bw, row_h, ctx, color=cat_color('politics'))
         qx, qw = colrect(4, 1)
-        briefs_block(c, 'КОРОТКО', qx, row_y, qw, row_h, ctx)
+        briefs_block(c, 'КОРОТКО', qx, row_y, qw, row_h, ctx, color=cat_color('world'))
         py = row_y - row_h - 12
         ph2 = H - 520 - 14 - row_h - 12
         photo_card(c, ctx.take(require_img=True), M, py, big_w, ph2, ctx)
         photo_card(c, ctx.take(require_img=True), M + big_w + GUT, py, W - big_w - GUT, ph2, ctx)
     elif layout == 'B':
         x1, w1 = colrect(0, 1)
-        briefs_block(c, 'УКРАЇНА', x1, wt, w1, H, ctx)
+        briefs_block(c, 'УКРАЇНА', x1, wt, w1, H, ctx, color=cat_color('ukraine'))
         cx, cw = colrect(1, 2)
         story_slot(c, ctx.take('world') or ctx.take(), cx, wt, cw, 460, 'big', 'top', ctx)
-        story_slot(c, ctx.take('ukraine') or ctx.take(), cx, wt - 474, cw, 300, 'mid', 'top', ctx)
-        briefs_block(c, 'СВІТ', cx, wt - 788, cw, H - 788, ctx)
+        story_slot(c, ctx.take('war') or ctx.take('ukraine') or ctx.take(), cx, wt - 474, cw, 300, 'mid', 'top', ctx)
+        briefs_block(c, 'СВІТ', cx, wt - 788, cw, H - 788, ctx, color=cat_color('world'))
         rx, rw = colrect(3, 2)
-        story_slot(c, ctx.take('ukraine') or ctx.take('politics'), rx, wt, rw, 500, 'big', 'top', ctx)
-        briefs_block(c, 'КОРОТКО', rx, wt - 514, rw, 300, ctx)
-        quote_block(c, rx, wt - 828, rw, H - 828, ctx)
+        story_slot(c, ctx.take('ukraine') or ctx.take('politics') or ctx.take(), rx, wt, rw, 500, 'big', 'top', ctx)
+        briefs_block(c, 'КОРОТКО', rx, wt - 514, rw, 300, ctx, color=cat_color('society'))
+        quote_block(c, rx, wt - 828, rw, H - 828, ctx, color=cat_color('culture'))
     else:  # C
         pw1 = 3 * CW + 2 * GUT
         photo_card(c, ctx.take(require_img=True), M, wt, pw1, 340, ctx)
@@ -1308,15 +1680,16 @@ def page2(c, ctx, date_d, num_label, title, layout):
             story_slot(c, ctx.take(), M + i * (sw + GUT), row2_y, sw, 300, 'mid', 'top', ctx)
         row3_y = row2_y - 300 - 12
         row3_h = H - 340 - 14 - 300 - 12
-        for i, lab in enumerate(('УКРАЇНА', 'СВІТ', 'ПОЛІТИКА')):
-            briefs_block(c, lab, M + i * (sw + GUT), row3_y, sw, row3_h, ctx)
+        for i, (lab, cat) in enumerate((('УКРАЇНА', 'ukraine'), ('ОБОРОНА', 'war'), ('СВІТ', 'world'))):
+            briefs_block(c, lab, M + i * (sw + GUT), row3_y, sw, row3_h, ctx,
+                         color=cat_color(cat))
     c.showPage()
 
 
 def page3(c, ctx, date_d, num_label, title, layout):
-    page_furniture(c, date_d, num_label, title, 3)
+    page_furniture(c, date_d, num_label, title, 3, accent=cat_color('economy'))
     wt = PH - OT
-    used_t = section_title(c, title, wt)
+    used_t = section_title(c, title, wt, accent=cat_color('economy'))
     wt -= used_t + 12
     H = wt - OB
     W = PW - 2 * M
@@ -1324,43 +1697,44 @@ def page3(c, ctx, date_d, num_label, title, layout):
         big_w = 3 * CW + 2 * GUT
         story_slot(c, ctx.take('economy') or ctx.take(), M, wt, big_w, 500, 'big', 'top', ctx)
         x5, w5 = colrect(4, 1)
-        briefs_block(c, 'РИНКИ', x5, wt, w5, 500, ctx)
+        briefs_block(c, 'РИНКИ', x5, wt, w5, 500, ctx, color=cat_color('economy'))
         row2_y = wt - 500 - 14
-        story_slot(c, ctx.take('tech') or ctx.take(), M, row2_y, 2 * CW + GUT, 330, 'mid', 'top', ctx)
-        story_slot(c, ctx.take('culture') or ctx.take(), M + (2 * CW + GUT) + GUT, row2_y, 2 * CW + GUT, 330, 'mid', 'top', ctx)
+        story_slot(c, ctx.take('tech') or ctx.take('science') or ctx.take(), M, row2_y, 2 * CW + GUT, 330, 'mid', 'top', ctx)
+        story_slot(c, ctx.take('crypto') or ctx.take('culture') or ctx.take(), M + (2 * CW + GUT) + GUT, row2_y, 2 * CW + GUT, 330, 'mid', 'top', ctx)
         qx, qw = colrect(4, 1)
-        briefs_block(c, 'КОРОТКО', qx, row2_y, qw, 330, ctx)
+        briefs_block(c, 'КОРОТКО', qx, row2_y, qw, 330, ctx, color=cat_color('tech'))
         row3_y = row2_y - 330 - 12
         row3_h = H - 500 - 14 - 330 - 12
         story_slot(c, ctx.take('sport') or ctx.take(), M, row3_y, 2 * CW + GUT, row3_h, 'mid', 'none', ctx)
         nx, nw = colrect(2, 2)
-        number_block(c, nx, row3_y, nw, row3_h, ctx)
+        number_block(c, nx, row3_y, nw, row3_h, ctx, color=cat_color('economy'))
         qbx, qbw = colrect(4, 1)
-        quote_block(c, qbx, row3_y, qbw, row3_h, ctx)
+        quote_block(c, qbx, row3_y, qbw, row3_h, ctx, color=cat_color('science'))
     elif layout == 'B':
-        story_slot(c, ctx.take('tech') or ctx.take(), M, wt, 3 * CW + 2 * GUT, 520, 'big', 'top', ctx)
+        story_slot(c, ctx.take('tech') or ctx.take('science') or ctx.take(), M, wt, 3 * CW + 2 * GUT, 520, 'big', 'top', ctx)
         rx, rw = colrect(3, 2)
         story_slot(c, ctx.take('economy') or ctx.take(), rx, wt, rw, 253, 'mid', 'top', ctx)
-        story_slot(c, ctx.take('economy') or ctx.take('world'), rx, wt - 267, rw, 253, 'mid', 'top', ctx)
+        story_slot(c, ctx.take('crypto') or ctx.take('economy') or ctx.take('world'), rx, wt - 267, rw, 253, 'mid', 'top', ctx)
         row2_y = wt - 520 - 14
         story_slot(c, ctx.take('culture') or ctx.take(), M, row2_y, 2 * CW + GUT, 320, 'mid', 'top', ctx)
-        story_slot(c, ctx.take('sport') or ctx.take(), M + (2 * CW + GUT) + GUT, row2_y, 2 * CW + GUT, 320, 'mid', 'top', ctx)
+        story_slot(c, ctx.take('science') or ctx.take('health') or ctx.take(), M + (2 * CW + GUT) + GUT, row2_y, 2 * CW + GUT, 320, 'mid', 'top', ctx)
         qx, qw = colrect(4, 1)
-        briefs_block(c, 'КОРОТКО', qx, row2_y, qw, 320, ctx)
+        briefs_block(c, 'КОРОТКО', qx, row2_y, qw, 320, ctx, color=cat_color('science'))
         row3_y = row2_y - 320 - 12
         row3_h = H - 520 - 14 - 320 - 12
         photo_card(c, ctx.take(require_img=True), M, row3_y, 3 * CW + 2 * GUT, row3_h, ctx)
-        briefs_block(c, 'РІЗНЕ', M + (3 * CW + 2 * GUT) + GUT, row3_y, W - (3 * CW + 2 * GUT) - GUT, row3_h, ctx)
+        briefs_block(c, 'РІЗНЕ', M + (3 * CW + 2 * GUT) + GUT, row3_y, W - (3 * CW + 2 * GUT) - GUT, row3_h, ctx,
+                     color=cat_color('society'))
     else:  # C
         big_w = 3 * CW + 2 * GUT
         story_slot(c, ctx.take('economy') or ctx.take(), M, wt, big_w, 440, 'big', 'top', ctx)
         rx, rw = colrect(3, 2)
         story_slot(c, ctx.take('culture') or ctx.take(), rx, wt, rw, 440, 'mid', 'top', ctx)
         row2_y = wt - 440 - 14
-        story_slot(c, ctx.take('tech') or ctx.take(), M, row2_y, 2 * CW + GUT, 300, 'mid', 'top', ctx)
+        story_slot(c, ctx.take('health') or ctx.take('society') or ctx.take(), M, row2_y, 2 * CW + GUT, 300, 'mid', 'top', ctx)
         story_slot(c, ctx.take('sport') or ctx.take(), M + (2 * CW + GUT) + GUT, row2_y, 2 * CW + GUT, 300, 'mid', 'top', ctx)
         qx, qw = colrect(4, 1)
-        briefs_block(c, 'КОРОТКО', qx, row2_y, qw, 300, ctx)
+        briefs_block(c, 'КОРОТКО', qx, row2_y, qw, 300, ctx, color=cat_color('health'))
         row3_y = row2_y - 300 - 12
         row3_h = H - 440 - 14 - 300 - 12
         photo_card(c, ctx.take(require_img=True), M, row3_y, big_w, row3_h, ctx)
@@ -1369,9 +1743,9 @@ def page3(c, ctx, date_d, num_label, title, layout):
 
 
 def page4(c, ctx, date_d, num_label, title, number, sw, epl_data):
-    page_furniture(c, date_d, num_label, title, 4)
+    page_furniture(c, date_d, num_label, title, 4, accent=cat_color('tech'))
     wt = PH - OT
-    used_t = section_title(c, title, wt)
+    used_t = section_title(c, title, wt, accent=cat_color('tech'))
     wt -= used_t + 12
     H = wt - OB
     W = PW - 2 * M
@@ -1460,21 +1834,32 @@ def write_site_data(current_meta):
 
 # ---------------------------------------------------------- головне
 COMBOS = [
-    dict(p2='УКРАЇНА ТА СВІТ', p3='ЕКОНОМІКА', p4='СУСПІЛЬСТВО',
-         map=dict(ukraine=2, world=2, politics=2, economy=3, tech=4, culture=4, sport=4)),
-    dict(p2='УКРАЇНА', p3='СВІТ ТА ЕКОНОМІКА', p4='ТЕХНОЛОГІЇ · КУЛЬТУРА · СПОРТ',
-         map=dict(ukraine=2, world=3, politics=2, economy=3, tech=4, culture=4, sport=4)),
-    dict(p2='СВІТ', p3='УКРАЇНА ТА ЕКОНОМІКА', p4='ТЕМАТИЧНА СМУГА',
-         map=dict(ukraine=3, world=2, politics=3, economy=3, tech=4, culture=4, sport=4)),
+    dict(p2='УКРАЇНА ТА ОБОРОНА', p3='СВІТ ТА ПОЛІТИКА',
+         p4='ЕКОНОМІКА · ТЕХНОЛОГІЇ · КУЛЬТУРА',
+         band=('economy', 'tech', 'sport'),
+         map=dict(ukraine=2, war=2, world=3, politics=3, society=3, economy=4,
+                  tech=4, science=4, health=4, culture=4, sport=4, crypto=4)),
+    dict(p2='УКРАЇНА', p3='СВІТ ТА ЕКОНОМІКА',
+         p4='НАУКА · КУЛЬТУРА · СПОРТ',
+         band=('science', 'crypto', 'culture'),
+         map=dict(ukraine=2, war=2, world=3, politics=3, society=2, economy=3,
+                  tech=4, science=4, health=4, culture=4, sport=4, crypto=3)),
+    dict(p2='ОБОРОНА ТА СУСПІЛЬСТВО', p3='УКРАЇНА ТА ЕКОНОМІКА',
+         p4='ТЕХНОЛОГІЇ · ЗДОРОВʼЯ · СПОРТ',
+         band=('health', 'society', 'crypto'),
+         map=dict(ukraine=3, war=2, world=3, politics=3, society=2, economy=3,
+                  tech=4, science=4, health=4, culture=4, sport=4, crypto=4)),
 ]
 CURRENT_MAP = COMBOS[0]['map']
+FRONT_BAND = COMBOS[0]['band']
 
 
 def main():
-    global CURRENT_MAP, DEBUG_ON
+    global CURRENT_MAP, FRONT_BAND, DEBUG_ON
     ap = argparse.ArgumentParser(description='IBONARIUM PRESS — генерація щоденного випуску')
     ap.add_argument('--date', default=None, help='дата випуску YYYY-MM-DD')
     ap.add_argument('--no-images', action='store_true', help='не завантажувати фотографії')
+    ap.add_argument('--no-cover', action='store_true', help='без генеративної обкладинки')
     ap.add_argument('--max-stories', type=int, default=120)
     ap.add_argument('--debug-frames', action='store_true', help='малювати рамки блоків (контроль верстки)')
     args = ap.parse_args()
@@ -1529,6 +1914,7 @@ def main():
     num_label = f'№ {number:03d}'
     combo = rng.choice(COMBOS)
     CURRENT_MAP = combo['map']
+    FRONT_BAND = combo['band']
     lay_front = rng.choice(['F1', 'F2', 'F3'])
     lay2 = rng.choice(['A', 'B', 'C'])
     lay3 = rng.choice(['A', 'B', 'C'])
@@ -1537,6 +1923,15 @@ def main():
           f'{combo["p2"]} / {combo["p3"]} / {combo["p4"]})…')
     register_fonts()
     make_styles()
+    cover_path = None
+    if not args.no_cover:
+        try:
+            cover_path = make_cover_art(date_d, number, PW - 2 * M, COVER_H,
+                                        os.path.join(ISSUES, f'cover-{date_str}.png'))
+            print(f'    обкладинка: {cover_path}')
+        except Exception as e:
+            print(f'  [!] обкладинку пропущено: {str(e)[:140]}')
+            cover_path = None
     pdf_path = os.path.join(ISSUES, f'{date_str}.pdf')
     c = pdfcanvas.Canvas(pdf_path, pagesize=A3)
     c.setTitle(f'IBONARIUM PRESS — випуск {fmt_date_uk(date_d)}')
@@ -1546,14 +1941,14 @@ def main():
 
     orig_take = ctx.take
 
-    def take_wrapped(cat=None, require_img=False):
-        st = orig_take(cat, require_img)
+    def take_wrapped(cat=None, require_img=False, require_body=True):
+        st = orig_take(cat, require_img, require_body)
         if st is not None and not lead_holder:
             lead_holder.append(st)
         return st
 
     ctx.take = take_wrapped
-    draw_front(c, ctx, date_d, num_label, lay_front)
+    draw_front(c, ctx, date_d, num_label, lay_front, cover_path)
     ctx.take = orig_take
     page2(c, ctx, date_d, num_label, combo['p2'], lay2)
     page3(c, ctx, date_d, num_label, combo['p3'], lay3)
@@ -1563,16 +1958,28 @@ def main():
 
     print("5/5 Превʼю та дані сайту…")
     spreads = make_previews(pdf_path, date_str)
-    lead_st = lead_holder[0] if lead_holder else pool[0]
+    lead_st = lead_holder[0] if lead_holder else (pool[0] if pool else None)
+    lead_text = ''
+    if lead_st:
+        lead_text = ' '.join(sentences(lead_st['summary'] or '')[:3])[:320]
     meta = dict(
         date=date_str,
         number=number,
         dateHuman=fmt_date_uk(date_d),
         pdf=f'issues/{date_str}.pdf',
+        cover=f'issues/cover-{date_str}.png' if cover_path else '',
         spreads=spreads,
-        lead=dict(title=lead_st['title'], category=CAT_LABEL[lead_st['category']],
-                  source=lead_st['source']),
-        headlines={cat: [dict(t=s['title'], s=s['source'], u=s['link'])
+        lead=dict(
+            title=lead_st['title'] if lead_st else '',
+            category=CAT_LABEL[lead_st['category']] if lead_st else '',
+            color=CAT_COLOR.get(lead_st['category'], '#37465B') if lead_st else '#37465B',
+            source=lead_st['source'] if lead_st else '',
+            url=lead_st['link'] if lead_st else '',
+            text=lead_text,
+        ),
+        headlines={cat: [dict(t=s['title'], s=s['source'], u=s['link'],
+                              c=CAT_COLOR.get(cat, '#37465B'),
+                              x=first_sentence(s['summary'], 150))
                          for s in ctx.queues[cat][:4]] for cat in CATS},
         counts=ctx.counts,
         total=len(pool),

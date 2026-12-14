@@ -19,7 +19,7 @@ from datetime import datetime, timedelta, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from generate_newspaper import (CATS, FEEDS, ISSUES, KYIV, classify,
-                                fetch_feed, parse_entries, title_key)
+                                dedupe_stories, fetch_feed, parse_entries)
 
 TICKER_MAX = 30        # скільки заголовків у стрічці
 HOURS_BACK = 30        # свіжість матеріалів
@@ -43,16 +43,12 @@ def main():
     cutoff = datetime.now(timezone.utc) - timedelta(hours=HOURS_BACK)
     fresh = [s for s in items if (not s['published'] or s['published'] >= cutoff)]
 
-    seen = set()
-    uniq = []
-    for s in sorted(fresh, key=lambda x: x['published'] or datetime.now(timezone.utc),
-                    reverse=True):
-        k = title_key(s['title'])
-        if not k or k in seen:
-            continue
-        seen.add(k)
+    for s in fresh:
         s['category'] = classify(s)
-        uniq.append(s)
+        s['score'] = 1.0 if s['published'] else 0.0
+    uniq = dedupe_stories(fresh)                 # точні + нечіткі дублікати
+    uniq.sort(key=lambda x: x['published'] or datetime.now(timezone.utc),
+              reverse=True)
 
     top = uniq[:TICKER_MAX]
 
