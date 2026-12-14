@@ -128,6 +128,7 @@ def alert_kind(msg):
 
 def collect():
     lines = []
+    stats = []   # компактні пари для «данового пульта»: [показник, значення]
     now = datetime.now(timezone.utc)
 
     # --- Kp: поточний та максимум за 24 год ---
@@ -149,6 +150,9 @@ def collect():
             fresh = [v for t, v in vals if now - t <= timedelta(hours=24)]
             max24 = max(fresh) if fresh else cur_kp
             lines.append(f'<b>Kp зараз</b> — {_uk(f"{cur_kp:.1f}")} · {kp_label(cur_kp)}')
+            stats.append(('KP ЗАРАЗ', _uk(f'{cur_kp:.1f}')))
+            if max24 is not None:
+                stats.append(('KP MAX 24Г', _uk(f'{max24:.1f}')))
             if max24 != cur_kp:
                 lines.append(f'<b>Kp максимум за добу</b> — {_uk(f"{max24:.1f}")} · '
                              f'{kp_label(max24)}')
@@ -161,6 +165,7 @@ def collect():
         lab = ('повільний' if speed < 350 else
                'помірний' if speed <= 450 else 'швидкий — можливі збурення')
         lines.append(f'<b>Сонячний вітер</b> — {speed} км/с · {lab}')
+        stats.append(('ВІТЕР', f'{speed} км/с'))
 
     # --- рентгенівські спалахи (GOES, вікно 6 годин) ---
     xr = _get('json/goes/primary/xrays-6-hour.json')
@@ -170,6 +175,7 @@ def collect():
         if fluxes:
             mx = max(fluxes)
             lines.append(f'<b>Спалахи (GOES, 6 год)</b> — {flare_phrase(mx)}')
+            stats.append(('СПАЛАХИ 6Г', flare_class(mx)))
 
     # --- потік F10.7 ---
     f10 = _get('products/summary/10cm-flux.json')
@@ -178,11 +184,13 @@ def collect():
         lab = ('низька' if f < 80 else 'помірна' if f < 150 else
                'підвищена' if f < 200 else 'висока')
         lines.append(f'<b>Потік F10.7</b> — {f} sfu · {lab} сонячна активність')
+        stats.append(('F10.7', f'{f} sfu'))
 
     # --- активні попередження NOAA (останні 72 год) ---
     al = _get('products/alerts.json')
     if isinstance(al, list):
         shown = 0
+        active = 0
         for a in al:
             try:
                 dt = datetime.strptime(a['issue_datetime'][:19], '%Y-%m-%d %H:%M:%S')
@@ -193,10 +201,14 @@ def collect():
             kind = alert_kind(a.get('message', ''))
             if not kind:
                 continue
-            lines.append(f'<b>{kind} NOAA</b> — {alert_body(a.get("message", ""))}')
-            shown += 1
-            if shown >= 2:
-                break
+            active += 1
+            if shown < 2:
+                lines.append(f'<b>{kind} NOAA</b> — {alert_body(a.get("message", ""))}')
+                shown += 1
+        if active:
+            stats.append(('NOAA', f'{active} поперед.'))
+        else:
+            stats.append(('NOAA', 'без попереджень'))
 
     # --- висновок ---
     if max24 and max24 >= 5:
@@ -215,6 +227,7 @@ def collect():
         updated=datetime.now(KYIV).strftime('%H:%M, %d.%m.%Y'),
         source='NOAA SWPC',
         lines=lines if ok else ['<b>Дані NOAA SWPC</b> — тимчасово недоступні'],
+        stats=(stats if ok else []),
         conclusion=(concl if ok
                     else 'Свіжі дані завжди на swpc.noaa.gov.'),
     )

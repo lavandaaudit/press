@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>IBONARIUM PRESS — щоденна автоматична газета</title>
-<meta name="description" content="IBONARIUM PRESS — щоденна газета, що створюється автоматично: новини України та світу, 12 рубрик, два розвороти A3 у PDF, генерація щодня о 09:00 за київським часом.">
+<meta name="description" content="IBONARIUM PRESS — щоденна газета, що створюється автоматично: новини України та світу, 14 рубрик, колонки кібератак і ШІ, два розвороти A3 у PDF, генерація щодня о 09:00 за київським часом.">
 <meta name="theme-color" content="#0a0907">
 <link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="%23181511"/><rect x="8" y="40" width="48" height="6" fill="%23B42B1E"/><rect x="8" y="46" width="16" height="6" fill="%231E7A45"/><rect x="24" y="46" width="16" height="6" fill="%231D5F8A"/><rect x="40" y="46" width="16" height="6" fill="%23C2570B"/><circle cx="32" cy="24" r="14" fill="none" stroke="%23f9f6ee" stroke-width="2"/><text x="32" y="30" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="15" fill="%23f9f6ee">IP</text></svg>'>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -269,7 +269,7 @@ footer .rainbow{width:100%; height:6px; display:flex}
       <span class="chip" id="leadChip" style="background:#B42B1E">МАТЕРІАЛ ДНЯ</span>
       <h1 id="leadTitle">Щоденна газета, яку збирає машина</h1>
       <p class="leadtext" id="leadText">Щодня о 09:00 за київським часом генератор збирає новини України
-        та світу з відкритих RSS-джерел, сортує за 12 рубриками, перекладає, верстає
+        та світу з відкритих RSS-джерел, сортує за 14 рубриками, перекладає, верстає
         два розвороти A3 і публікує PDF з обкладинкою-мозаїкою з фотографій дня.</p>
       <p class="leadmeta" id="leadMeta">IBONARIUM PRESS · АВТОМАТИЧНА РЕДАКЦІЯ</p>
       <div class="cta">
@@ -300,7 +300,7 @@ footer .rainbow{width:100%; height:6px; display:flex}
 
 <div class="stats">
   <div class="wrap">
-    <div class="stat"><div class="bar" style="background:#B42B1E"></div><b>12</b><span>рубрик-категорій</span></div>
+    <div class="stat"><div class="bar" style="background:#B42B1E"></div><b>14</b><span>рубрик-категорій</span></div>
     <div class="stat"><div class="bar" style="background:#1D5F8A"></div><b>4</b><span>сторінки A3 у PDF</span></div>
     <div class="stat"><div class="bar" style="background:#1E7A45"></div><b id="statTotal">120+</b><span>матеріалів щодня</span></div>
     <div class="stat"><div class="bar" style="background:#C2570B"></div><b>09:00</b><span>щодня, Київ</span></div>
@@ -325,9 +325,9 @@ footer .rainbow{width:100%; height:6px; display:flex}
     </div>
     <div class="steps">
       <div class="step"><b style="background:#B42B1E">01</b><h3>Збір новин</h3><p>Українські та міжнародні джерела, RSS, інформаційні агентства — і дедуплікація схожих заголовків.</p></div>
-      <div class="step"><b style="background:#C2570B">02</b><h3>Сортування за категоріями</h3><p>Україна, оборона, світ, політика, суспільство, економіка, технології, наука, здоровʼя, культура, спорт, крипто.</p></div>
+      <div class="step"><b style="background:#C2570B">02</b><h3>Сортування за категоріями</h3><p>Україна, оборона, світ, політика, суспільство, економіка, технології, наука, здоровʼя, культура, спорт, крипто, кібератаки, ШІ.</p></div>
       <div class="step"><b style="background:#1E7A45">03</b><h3>Редакційна обробка</h3><p>Заголовки, короткі статті з текстом, посилання на джерела, підбір фотографій.</p></div>
-      <div class="step"><b style="background:#1D5F8A">04</b><h3>Верстка</h3><p>Два розвороти A3, кольорові блоки рубрик, генеративна обкладинка дня, фото й колонки.</p></div>
+      <div class="step"><b style="background:#1D5F8A">04</b><h3>Верстка</h3><p>Два розвороти A3, кольорові блоки рубрик, обкладинка-мозаїка з фото дня, фото й чорна панель даних з чотирма колонками.</p></div>
       <div class="step"><b style="background:#6B3FA0">05</b><h3>Публікація</h3><p>Генерація PDF та автоматичне оновлення GitHub Pages.</p></div>
     </div>
   </div>
@@ -391,7 +391,7 @@ footer .rainbow{width:100%; height:6px; display:flex}
         <span class="kick">Categories</span>
         <h2>Категорії</h2>
       </div>
-      <span class="mono muted" style="font-size:.72rem">12 РУБРИК · ЩОДЕННО</span>
+      <span class="mono muted" style="font-size:.72rem">14 РУБРИК · ЩОДЕННО</span>
     </div>
     <div class="catgrid" id="catGrid">
       <div class="nodata">Дані зʼявляться після першої генерації випуску.</div>
@@ -412,12 +412,21 @@ footer .rainbow{width:100%; height:6px; display:flex}
       <div>
         <p><b>IBONARIUM PRESS</b> — щоденна газета, яку збирає і верстує машина. Щодня о 09:00
           за київським часом генератор збирає новини з відкритих RSS-джерел України та світу,
-          сортує їх за дванадцятьма категоріями, складає короткі статті з посиланнями на першоджерела,
-          підбирає фотографії та верстає два розвороти A3 — світлу класичну газетну сітку
-          з антиквою, кольоровими блоками рубрик і газетними колонтитулами.</p>
-        <p>Обкладинка випуску — окремий жанр: алгоритм щодня малює нову композицію в дусі
-          конструктивізму (арки, сонце, смуги, півтонові точки), а палітра береться з кольорів
-          рубрик дня. Малюнок детермінований за датою, тому кожен день має власний твір.</p>
+          сортує їх за чотирнадцятьма категоріями (від оборони до кібератак і ШІ), складає короткі
+          статті з посиланнями на першоджерела, підбирає фотографії та верстає два розвороти A3 —
+          світлу класичну газетну сітку з антиквою, кольоровими блоками рубрик і газетними
+          колонтитулами. Внизу стор. 4 — чорна «данова панель»: космічна погода NOAA,
+          таблиця АПЛ, моніторинг кібератак і новини ШІ.</p>
+        <p>Обкладинка випуску — мозаїка з фотографій дня: 4–8 найкращих матеріалів із фото
+          складаються в сітку з дуетон-відтінком кольору своєї рубрики й бейджем випуску.
+          Щодня поверх мозаїки детерміновано обираються 1–2 <b>арт-фільтри</b>: глітчі
+          зі зсувом RGB-каналів, конструктивістські полоси, сканлайни, ризограф,
+          зміщений друк, газетний растр, піксельне дроблення, розтяжки, сітка
+          модернізму, діагональні площини, зерно — обкладинка кожного дня має власний
+          характер. Якщо фото менше чотирьох — алгоритм малює генеративну композицію
+          в дусі конструктивізму. Пустельних клітин і блоків не буває: клітина без
+          нового фото заповнюється повтором з іншим кадруванням, а слот без матеріалу
+          в сітці газети — фотографією дня.</p>
         <p>Схожі заголовки з різних джерел (той самий сюжет у двох агенцій) зливаються в один
           матеріал: у газеті та на сайті кожна новина зʼявляється один раз. Верстка при цьому
           ніколи не повторюється: шаблони смуг обираються детерміновано за датою випуску.</p>
@@ -470,10 +479,12 @@ const DATA = window.IBONARIUM_DATA || null;
 const TICKER = window.IBONARIUM_TICKER || null;
 const CATS_UK = {ukraine:'Україна', war:'Оборона', world:'Світ', politics:'Політика',
   society:'Суспільство', economy:'Економіка', tech:'Технології', science:'Наука',
-  health:"Здоровʼя", culture:'Культура', sport:'Спорт', crypto:'Крипто'};
+  health:"Здоровʼя", culture:'Культура', sport:'Спорт', crypto:'Крипто',
+  cyber:'Кібератаки', ai:'ШІ'};
 const CAT_COLOR = {ukraine:'#B42B1E', war:'#37465B', world:'#1D5F8A', politics:'#6B3FA0',
   society:'#8D5B2C', economy:'#1E7A45', tech:'#0F7F91', science:'#66801C',
-  health:'#B03A67', culture:'#9A4E9E', sport:'#C2570B', crypto:'#B7791F'};
+  health:'#B03A67', culture:'#9A4E9E', sport:'#C2570B', crypto:'#B7791F',
+  cyber:'#3C3C8F', ai:'#C01F5C'};
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s || '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const smallPreview = (p) => p.replace(/(spread-\d)\.jpg$/, '$1-small.jpg');

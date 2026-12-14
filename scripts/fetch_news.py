@@ -19,7 +19,8 @@ from datetime import datetime, timedelta, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from generate_newspaper import (CATS, FEEDS, ISSUES, KYIV, classify,
-                                dedupe_stories, fetch_feed, parse_entries)
+                                dedupe_stories, fetch_feed, is_horoscope,
+                                parse_entries)
 
 TICKER_MAX = 30        # скільки заголовків у стрічці
 HOURS_BACK = 30        # свіжість матеріалів
@@ -46,6 +47,11 @@ def main():
     for s in fresh:
         s['category'] = classify(s)
         s['score'] = 1.0 if s['published'] else 0.0
+    # гороскопи й астрологія в стрічці не з'являються
+    astro = [s for s in fresh if is_horoscope(s)]
+    if astro:
+        fresh = [s for s in fresh if s['id'] not in {a['id'] for a in astro}]
+        print(f'  [~] гороскопи у стрічку не потраплять: {len(astro)} шт.')
     uniq = dedupe_stories(fresh)                 # точні + нечіткі дублікати
     uniq.sort(key=lambda x: x['published'] or datetime.now(timezone.utc),
               reverse=True)

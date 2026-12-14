@@ -1,0 +1,23 @@
+{
+ "ok": true,
+ "updated": "13:54, 14.12.2026",
+ "count24": 5,
+ "items": [
+  {
+   "t": "Зловмисне програмне забезпечення знайдено в офіційних інсталяторах поштового клієнта Mailbird та оновленнях програми для Windows",
+   "s": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html"
+  },
+  {
+   "t": "Etherscan каже, що зловмисники використовували недоліки ASP.NET і IIS для зламу деяких серверів",
+   "s": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html"
+  },
+  {
+   "t": "Зловмисники використовують критичну помилку Vite для створення бекдорів. Claude Code та Codex",
+   "s": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
+  }
+ ],
+ "note": "Моніторинг BleepingComputer · The Hacker News · без ключів."
+}

@@ -54,14 +54,17 @@ UA = ('Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) '
       'Chrome/124.0 Safari/537.36 IBONARIUM/1.1')
 
 # ---------------------------------------------------------------- категорії
-# 12 рубрик: базові сім + оборона, суспільство, наука, здоровʼя, крипто.
+# 14 рубрик: базові сім + оборона, суспільство, наука, здоровʼя, крипто,
+# кібератаки, ШІ.
 CATS = ['ukraine', 'war', 'world', 'politics', 'society', 'economy',
-        'tech', 'science', 'health', 'culture', 'sport', 'crypto']
+        'tech', 'science', 'health', 'culture', 'sport', 'crypto',
+        'cyber', 'ai']
 CAT_LABEL = {
     'ukraine': 'УКРАЇНА', 'war': 'ОБОРОНА', 'world': 'СВІТ',
     'politics': 'ПОЛІТИКА', 'society': 'СУСПІЛЬСТВО', 'economy': 'ЕКОНОМІКА',
     'tech': 'ТЕХНОЛОГІЇ', 'science': 'НАУКА', 'health': "ЗДОРОВ'Я",
     'culture': 'КУЛЬТУРА', 'sport': 'СПОРТ', 'crypto': 'КРИПТО',
+    'cyber': 'КІБЕРАТАКИ', 'ai': 'ШІ',
 }
 # колір рубрики (кікери, рубрики, смуги, чіпи сайту) — друкований набір
 CAT_COLOR = {
@@ -69,6 +72,7 @@ CAT_COLOR = {
     'politics': '#6B3FA0', 'society': '#8D5B2C', 'economy': '#1E7A45',
     'tech': '#0F7F91', 'science': '#66801C', 'health': '#B03A67',
     'culture': '#9A4E9E', 'sport': '#C2570B', 'crypto': '#B7791F',
+    'cyber': '#3C3C8F', 'ai': '#C01F5C',
 }
 
 # RSS-джерела. cat — категорія за замовчуванням; force=True — фід тематичний,
@@ -116,7 +120,15 @@ FEEDS = [
     dict(url='https://rss.nytimes.com/services/xml/rss/nyt/Sports.xml', name='NYT Sports', lang='en', cat='sport', force=True, w=2),
     dict(url='https://rss.dw.com/xml/rss-en-all', name='DW', lang='en', cat='world', w=2),
     dict(url='https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114', name='CNBC', lang='en', cat='economy', force=True, w=2),
+    # --- ШІ (спеціалізовані фіди — ПЕРЕД загальним TechCrunch, інакше
+    #     дедуплікація сховає AI-новини в основний фід) ---
+    dict(url='https://techcrunch.com/category/artificial-intelligence/feed/', name='TechCrunch AI', lang='en', cat='ai', force=True, w=2),
+    dict(url='https://venturebeat.com/category/ai/feed/', name='VentureBeat AI', lang='en', cat='ai', force=True, w=2),
     dict(url='https://techcrunch.com/feed/', name='TechCrunch', lang='en', cat='tech', force=True, w=2),
+    # --- Кібератаки / безпека ---
+    dict(url='https://www.bleepingcomputer.com/feed/', name='BleepingComputer', lang='en', cat='cyber', force=True, w=2),
+    dict(url='https://feeds.feedburner.com/TheHackersNews', name='The Hacker News', lang='en', cat='cyber', force=True, w=2),
+    dict(url='https://www.securityweek.com/feed/', name='SecurityWeek', lang='en', cat='cyber', force=True, w=2),
 ]
 
 # ключові слова категоризації для загальних фідів (у нижньому регістрі,
@@ -135,6 +147,21 @@ KW = {
         'криптовал', 'биткоїн', 'біткоїн', 'стейблкоїн', 'блокчейн', 'blockchain',
         'bitcoin', 'ethereum', 'crypto', 'stablecoin', 'binance', 'tether',
         'web3', 'децентралізовані фінанси',
+    ],
+    'cyber': [
+        'кібер', 'хакер', 'кібератак', 'кібербезпек', 'кіберполіц',
+        'ransomware', 'фішинг', 'phishing', 'малвер', 'malware',
+        'data breach', 'витік даних', 'ddos', 'ботнет', 'botnet',
+        'нульовий день', 'zero-day', 'zero day', 'cyberattack',
+        'cyber attack', 'cybersecurity', 'spyware', 'даркнет', 'dark web',
+        'шифр-вимагач', 'backdoor', 'бэкдор',
+    ],
+    'ai': [
+        'штучний інтелект', 'нейромереж', 'моделі штучного', 'машинне навчання',
+        'gpt', 'openai', 'chatgpt', 'gemini', 'claude', 'anthropic',
+        'midjourney', 'deepseek', 'llm', 'deepfake', 'дипфейк',
+        'artificial intelligence', 'ai model', 'ai agent', 'ai chatbot',
+        'генеративн',
     ],
     'health': [
         'здоров', 'медик', 'лікарн', 'хвороб', 'вакцин', 'епідем', 'медичн',
@@ -288,14 +315,25 @@ def is_dup_title(t1, t2):
 
 def dedupe_stories(stories):
     """Жадібне вилучення дублікатів: сортуємо за оцінкою, лишаємо кращу версію
-    сюжету (спочатку точні збіги, потім нечіткі за основами заголовка)."""
+    сюжету (спочатку точні збіги, потім нечіткі за основами заголовка).
+    Виняток: той самий сюжет у спеціалізованому фіді (ШІ, кібератаки) виграє
+    у версії з загального фіду, навіть якщо та набрала трохи більше балів —
+    інакше вузькі рубрики залишаються порожніми."""
+    special = ('ai', 'cyber')
     pool = {}
     for st in stories:
         k = title_key(st['title'])
         if not k:
             continue
         cur = pool.get(k)
-        if cur is None or st['score'] > cur['score']:
+        if cur is None:
+            pool[k] = st
+            continue
+        cur_sp = cur.get('force_cat') in special
+        st_sp = st.get('force_cat') in special
+        if st_sp and not cur_sp and st['score'] >= cur['score'] - 6:
+            pool[k] = st
+        elif st['score'] > cur['score']:
             pool[k] = st
     uniq = sorted(pool.values(), key=lambda s: s['score'], reverse=True)
     kept = []
@@ -420,14 +458,32 @@ def classify(st):
         return st['force_cat']
     text = (st['title'] + ' ' + st['summary'][:400]).lower()
     text = text.replace('’', '').replace("'", '').replace('ʼ', '')
-    for cat in ('sport', 'crypto', 'health', 'tech', 'culture', 'economy',
-                'war', 'politics', 'ukraine', 'science', 'society'):
+    for cat in ('sport', 'crypto', 'cyber', 'ai', 'health', 'tech', 'culture',
+                'economy', 'war', 'politics', 'ukraine', 'science', 'society'):
         for kw in KW[cat]:
             if kw in text:
                 return cat
     if st['lang'] == 'uk':
         return 'ukraine'
     return st.get('default_cat') or 'world'
+
+
+# астрологія й гороскопи — не новини: відсіюємо ще в пулі, щоб вони не
+# потрапляли ні у смуги, ні у короткі блоки, ні у стрічку сайту.
+# Тільки надійні якорі (без «рак»/«риби»/«повний місяць» — ті медичні,
+# рибні й астрономічні легітимні новини не чіпаємо).
+HORO_RX = re.compile(
+    r'гороскоп|зодіа|ретроградн|асцендент|натальн\w* карта|карта дня|'
+    r'східний календар|вищі сили|щасливчик\w* тижн|найщасливіш\w* (тижн|день|знак)|'
+    r'місяц\w* у (тельц|близнюк|раці|леві|діві|терезі|скорпіоні|стрільц|'
+    r'козероз|водолії|рибах|овні|весах)|'
+    r'вогнян\w* (вівц|щур|бик|тигр|кролик|дракон|змії|кози|мавпи|півн|собак|свин)',
+    re.I)
+
+
+def is_horoscope(st):
+    t = st['title'] or ''
+    return bool(HORO_RX.search(t) or HORO_RX.search((st['summary'] or '')[:200]))
 
 
 def score(st):
@@ -463,8 +519,28 @@ def collect_news(max_stories=90):
         # матеріал має тіло статті? без анотації заголовок не стає «статтею»
         st['has_body'] = len(st.get('summary') or '') >= 60
         st['id'] = f"{title_key(st['title'])[:40]}-{i}"
+    # гороскопи, знаки зодіаку й астрологія — геть з випуску
+    astro = [st for st in results if is_horoscope(st)]
+    if astro:
+        print(f'  [~] гороскопи й астрологію відфільтровано: {len(astro)} шт.')
+        results = [st for st in results if st not in astro]
     uniq = dedupe_stories(results)
-    return uniq[:max_stories]
+    if len(uniq) > max_stories:
+        # вузькі рубрики не викидаємо за борт: у кожної спеціалізованої
+        # категорії своя квота — рубрика заповнена, але не витісняє
+        # загальнонасичені (спорт, крипто, оборона…)
+        quota = {'ai': 5, 'cyber': 9}
+        kept_sp, taken = [], {}
+        for s in uniq:
+            fc = s.get('force_cat')
+            if fc in quota and taken.get(fc, 0) < quota[fc]:
+                kept_sp.append(s)
+                taken[fc] = taken.get(fc, 0) + 1
+        sp_ids = {s['id'] for s in kept_sp}
+        rest = [s for s in uniq if s['id'] not in sp_ids]
+        uniq = sorted(rest[:max_stories - len(kept_sp)] + kept_sp,
+                      key=lambda s: s['score'], reverse=True)
+    return uniq
 
 
 # ---------------------------------------------------------------- зображення
@@ -570,6 +646,7 @@ def register_fonts():
         ('Serif-BoldItalic', ('liberationserif-bolditalic.ttf', 'dejavuserif-bolditalic.ttf')),
         ('Sans', ('liberationsans-regular.ttf', 'dejavusans.ttf')),
         ('Sans-Bold', ('liberationsans-bold.ttf', 'dejavusans-bold.ttf')),
+        ('Sans-Italic', ('liberationsans-italic.ttf', 'dejavusans.ttf')),
     ]
     for name, candidates in pairs:
         path = _find_font(*candidates)
@@ -578,6 +655,8 @@ def register_fonts():
         pdfmetrics.registerFont(TTFont(name, path))
     registerFontFamily('Serif', normal='Serif', bold='Serif-Bold',
                        italic='Serif-Italic', boldItalic='Serif-BoldItalic')
+    registerFontFamily('Sans', normal='Sans', bold='Sans-Bold',
+                       italic='Sans-Italic', boldItalic='Sans-Bold')
 
 
 def make_styles():
@@ -815,11 +894,38 @@ def fill_more(c, x, y, w, h, ctx, max_items=3, color=None):
     return used
 
 
+def photo_fill(c, x, y, w, h, ctx, label='ФОТО ДНЯ', color=None):
+    """Універсальний заповнювач слотів без матеріалу: спершу фото дня,
+    потім короткі новини, знову фото — жодних пустот у сітці."""
+    _dbg(c, x, y, w, h)
+    used = 0.0
+    used += color_chip(c, label, x, y, color or HexColor('#37465B'))[1] + 7
+    while h - used > 104:
+        st = ctx.photo_story()          # матеріал із невикористаним фото
+        if st is None:
+            break
+        ih = min(h - used - 14, 148, w * 0.72)
+        got = draw_img_block(c, st, x, y - used, w, ih, ctx)
+        if not got:
+            continue                    # фото не завантажилося — наступний
+        used += got + 6
+    if h - used > 50:
+        used += briefs_block(c, None, x, y - used, w, h - used, ctx)
+    if h - used > 104:                  # брифів не лишилось — ще одне фото
+        st = ctx.photo_story()
+        if st is not None:
+            ih = h - used - 14
+            got = draw_img_block(c, st, x, y - used, w, ih, ctx)
+            if got:
+                used += got
+    return used
+
+
 def story_slot(c, st, x, y, w, h, role='mid', img='auto', ctx=None, color=None):
     """Матеріал у прямокутнику: кікер, заголовок, біллайн, фото, текст, «також»."""
     _dbg(c, x, y, w, h)
     if st is None:
-        return briefs_block(c, None, x, y, w, h, ctx)
+        return photo_fill(c, x, y, w, h, ctx)
     col = color or cat_color(st['category'])
     used = 0.0
     if role in ('lead', 'big', 'mid'):
@@ -903,11 +1009,11 @@ def briefs_block(c, label, x, y, w, h, ctx, items_cap=None, color=None):
 def quote_block(c, x, y, w, h, ctx, color=None):
     _dbg(c, x, y, w, h)
     if not ctx.quote:
-        return briefs_block(c, None, x, y, w, h, ctx)
+        return photo_fill(c, x, y, w, h, ctx, label='ЦІТАТА ДНЯ', color=color)
     col = color or HexColor(CAT_COLOR['culture'])
     used_t, _ = trim(ctx.quote['text'], ST['quote'], w, h - 36)
     if not used_t:
-        return briefs_block(c, None, x, y, w, h, ctx)
+        return photo_fill(c, x, y, w, h, ctx, label='ЦІТАТА ДНЯ', color=color)
     c.setFillColor(tint(col, 0.12))
     c.rect(x - 4, y - h, w + 8, h, stroke=0, fill=1)
     c.setStrokeColor(col)
@@ -931,7 +1037,7 @@ def quote_block(c, x, y, w, h, ctx, color=None):
 def number_block(c, x, y, w, h, ctx, color=None):
     _dbg(c, x, y, w, h)
     if not ctx.number:
-        return briefs_block(c, None, x, y, w, h, ctx)
+        return photo_fill(c, x, y, w, h, ctx, label='ЦИФРА ДНЯ', color=color)
     col = color or HexColor(CAT_COLOR['economy'])
     c.setFillColor(tint(col, 0.12))
     c.rect(x - 4, y - h, w + 8, h, stroke=0, fill=1)
@@ -961,7 +1067,7 @@ def photo_card(c, st, x, y, w, h, ctx):
     """Велике фото з підписом-заголовком."""
     _dbg(c, x, y, w, h)
     if st is None:
-        return briefs_block(c, None, x, y, w, h, ctx)
+        return photo_fill(c, x, y, w, h, ctx)
     img_h = h - 30
     got = draw_img_block(c, st, x, y, w, img_h, ctx)
     if not got:
@@ -1071,109 +1177,202 @@ def imprint_box(c, x, y, w, h, date_d, number, ctx):
 
 
 # ---------------------------------------------------------- щоденні колонки
-def daily_box(c, x, y, w, h, title, color=None):
-    """Скринька постійної колонки внизу стор. 4 (космічна погода, АПЛ)."""
-    col = color or HexColor('#0F7F91')
+# «Дановий пульт» стор. 4: чорна панель із чотирма живими колонками —
+# космічна погода · АПЛ · кібератаки · ШІ. Контрастний блок у друкованій
+# сітці: заливка чорнилом, кольорові планки рубрик, компактні дані.
+PANEL_TXT = HexColor('#F4F1E7')     # текст на чорній панелі
+PANEL_MUT = HexColor('#B3AC9C')     # приглушений текст
+PANEL_LN = HexColor('#4A453A')      # лінії на панелі
+
+
+def _seg_head(c, x, y, w, title, source, color):
+    """Шапка сегмента: кольорова планка рубрики, назва колонки, джерело."""
+    c.setFillColor(color)
+    c.rect(x, y - 4, w, 4, stroke=0, fill=1)
+    c.setFillColor(PANEL_TXT)
+    _spaced(c, x, y - 18, title.upper(), 'Sans-Bold', 8.0, 1.0)
+    c.setFillColor(PANEL_MUT)
+    c.setFont('Sans', 5.6)
+    c.drawRightString(x + w, y - 16.4, source.upper())
+    c.setStrokeColor(PANEL_LN)
+    c.setLineWidth(0.5)
+    c.line(x, y - 24, x + w, y - 24)
+    return 27
+
+
+def _seg_bignum(c, x, y, w, num, cap):
+    """Велике число з підписом — візуальний якір сегмента."""
+    c.setFillColor(PANEL_TXT)
+    c.setFont('Serif-Bold', 14.5)
+    c.drawString(x, y - 14, num)
+    nw = stringWidth(num, 'Serif-Bold', 14.5)
+    c.setFillColor(PANEL_MUT)
+    c.setFont('Sans', 6.2)
+    c.drawString(x + nw + 5, y - 12.6, cap)
+    return 19
+
+
+def _seg_kv(c, x, y, w, h, kvs):
+    """Компактні рядки «показник — значення» (космічна погода)."""
+    yy = y
+    for k, v in kvs:
+        if yy - 13.5 < y - h:
+            break
+        c.setFillColor(PANEL_MUT)
+        c.setFont('Sans', 6.3)
+        c.drawString(x, yy - 9.2, k.upper())
+        c.setFillColor(PANEL_TXT)
+        c.setFont('Sans-Bold', 7.7)
+        c.drawRightString(x + w, yy - 9.8, v)
+        c.setStrokeColor(PANEL_LN)
+        c.setLineWidth(0.4)
+        c.line(x, yy - 12.6, x + w, yy - 12.6)
+        yy -= 14.5
+    return y - yy
+
+
+def _seg_items(c, x, y, w, h, items, color):
+    """Список перекладених заголовків колонки (вміщується скільки є місця)."""
+    stl = ParagraphStyle('panelitem', fontName='Sans', fontSize=6.9,
+                         leading=8.8, textColor=PANEL_TXT)
+    yy = y
+    for it in items:
+        rem = yy - (y - h)
+        if rem < 20:
+            break
+        got = fit_rich(f'<font color="{color}">•</font> ' + esc(it['t']),
+                       '', stl, w, rem)
+        if not got:
+            break
+        txt, ph = got
+        p, _ = make_par(txt, stl, w)
+        draw_par(c, p, x, yy)
+        yy -= ph + 3
+        if yy - (y - h) > 4:
+            c.setStrokeColor(PANEL_LN)
+            c.setLineWidth(0.4)
+            c.line(x, yy - 1.5, x + w, yy - 1.5)
+            yy -= 6
+    return y - yy
+
+
+def _seg_note(c, x, y, w, h, text):
+    """Курсивний рядок-примітка внизу сегмента (щоб не лишалось пустоти)."""
+    if not text or h < 22:
+        return
+    stl = ParagraphStyle('panelnote', fontName='Sans-Italic', fontSize=6.4,
+                         leading=8.2, textColor=PANEL_MUT)
+    used_t, _ = trim(text, stl, w, h)
+    if used_t:
+        p, _ = make_par(used_t, stl, w)
+        draw_par(c, p, x, y)
+
+
+def _seg_table(c, x, y, w, h, rows):
+    """Міні-таблиця АПЛ (топ-5): команда — ігри — очки."""
+    c.setFillColor(PANEL_MUT)
+    c.setFont('Sans', 5.8)
+    c.drawString(x, y - 7, 'КОМАНДА')
+    c.drawRightString(x + w - 12, y - 7, 'І')
+    c.drawRightString(x + w, y - 7, 'О')
+    yy = y - 10
+    for r in rows:
+        if yy - 13.5 < y - h:
+            break
+        c.setFillColor(PANEL_MUT)
+        c.setFont('Sans', 6.6)
+        c.drawString(x, yy - 9, str(r['rank']))
+        name = r['team']
+        while stringWidth(name, 'Serif', 8.6) > w - 46 and len(name) > 4:
+            name = name[:-2].rstrip() + '…'
+        c.setFillColor(PANEL_TXT)
+        c.setFont('Serif', 8.6)
+        c.drawString(x + 10, yy - 9.6, name)
+        c.setFont('Sans', 6.6)
+        c.setFillColor(PANEL_MUT)
+        c.drawRightString(x + w - 12, yy - 9, str(r['played']))
+        c.setFillColor(PANEL_TXT)
+        c.setFont('Sans-Bold', 7.4)
+        c.drawRightString(x + w, yy - 9, str(r['pts']))
+        c.setStrokeColor(PANEL_LN)
+        c.setLineWidth(0.4)
+        c.line(x, yy - 12.4, x + w, yy - 12.4)
+        yy -= 14
+    return y - yy
+
+
+def daily_strip(c, x, y, w, h, sw, epl_data, cyber, ai):
+    """Нижня смуга стор. 4 — «дановий пульт»: чорна панель із чотирма
+    живими колонками. Кожна з кольоровою планкою своєї рубрики."""
+    c.setFillColor(INK)
+    c.rect(x, y - h, w, h, stroke=0, fill=1)
     c.setStrokeColor(INK)
     c.setLineWidth(1.0)
     c.rect(x, y - h, w, h)
-    c.setFillColor(tint(col, 0.12))
-    c.rect(x, y - 26, w, 26, stroke=0, fill=1)
-    c.setFillColor(col)
-    c.setLineWidth(2.6)
-    c.line(x, y - 2, x + w, y - 2)
-    _spaced(c, x + 10, y - 19, title.upper(), 'Serif-Bold', 11, 1.1)
-    c.setFillColor(INK)
-    c.setLineWidth(0.5)
-    c.setStrokeColor(tint(col, 0.45))
-    c.line(x + 10, y - 25.5, x + w - 10, y - 25.5)
-    c.setStrokeColor(INK)
-    return 30
+    seg_w = w / 4.0
+    for i in range(1, 4):
+        c.setStrokeColor(PANEL_LN)
+        c.setLineWidth(0.6)
+        c.line(x + i * seg_w, y - 6, x + i * seg_w, y - h + 6)
 
+    # 1) космічна погода (живі дані NOAA SWPC)
+    sx = x + 10
+    swd = seg_w - 20
+    used = _seg_head(c, sx, y, swd, 'Космічна погода', 'NOAA SWPC',
+                     HexColor(CAT_COLOR['tech']))
+    stats = sw.get('stats') or []
+    if stats:
+        kp = next((v for k, v in stats if k == 'KP ЗАРАЗ'), '—')
+        kpmax = next((v for k, v in stats if k == 'KP MAX 24Г'), kp)
+        used += _seg_bignum(c, sx, y - used, swd, f'Kp {kp}',
+                            f'макс {kpmax} за добу')
+        rest = [kv for kv in stats if kv[0] not in ('KP ЗАРАЗ', 'KP MAX 24Г')]
+        used += _seg_kv(c, sx, y - used - 3, swd, h - used - 10, rest)
+        used += 3
+        _seg_note(c, sx, y - used, swd, h - used - 6, sw.get('conclusion'))
+    else:
+        _seg_note(c, sx, y - used, swd, h - used - 8,
+                  'Дані NOAA SWPC — тимчасово недоступні. Свіжі дані: swpc.noaa.gov.')
 
-def _sw_lines(c, x, y, w, h, sw):
-    """Рядки даних колонки «Космічна погода» (готові українські)."""
-    stl = ParagraphStyle('swline', fontName='Serif', fontSize=9.0,
-                         leading=12.4, textColor=INK)
-    note = ParagraphStyle('swnote', fontName='Serif-Italic', fontSize=8.6,
-                          leading=11.6, textColor=GRAY)
-    yy = y
-    for txt in (sw.get('lines') or []):
-        p, ph = make_par(txt, stl, w)
-        if yy - ph < y - h:
-            break
-        draw_par(c, p, x, yy)
-        yy -= ph + 3.5
-    concl = sw.get('conclusion') or ''
-    if concl and yy - (y - h) > 14:
-        used_t, _ = trim(concl, note, w, yy - (y - h))
-        if used_t:
-            p, ph = make_par(used_t, note, w)
-            draw_par(c, p, x, yy)
-
-
-def _epl_content(c, x, y, w, h, epl_data):
-    """Міні-таблиця АПЛ (топ-6) + свіжі новини українською."""
-    rows = (epl_data.get('table') or [])[:6]
-    yy = y
+    # 2) АПЛ (таблиця ESPN + свіжа новина)
+    ax = x + seg_w + 10
+    awd = seg_w - 20
+    used = _seg_head(c, ax, y, awd, 'АПЛ', 'ESPN',
+                     HexColor(CAT_COLOR['sport']))
+    rows = (epl_data.get('table') or [])[:5]
     if rows:
-        c.setFont('Sans', 6.8)
-        c.setFillColor(GRAY)
-        c.drawString(x + 12, yy - 7, 'КОМАНДА')
-        c.drawRightString(x + w - 26, yy - 7, 'І')
-        c.drawRightString(x + w, yy - 7, 'О')
-        c.setFillColor(INK)
-        yy -= 13
-        c.setLineWidth(0.5)
-        c.line(x, yy + 2, x + w, yy + 2)
-        for r in rows:
-            if yy - 13 < y - h:
-                break
-            c.setFont('Sans', 7.0)
-            c.drawString(x + 2, yy - 10, str(r['rank']))
-            name = r['team']
-            while stringWidth(name, 'Serif', 9.4) > w - 52 and len(name) > 4:
-                name = name[:-2].rstrip() + '…'
-            c.setFont('Serif', 9.4)
-            c.drawString(x + 12, yy - 11, name)
-            c.drawRightString(x + w - 26, yy - 11, str(r['played']))
-            c.setFont('Serif-Bold', 9.4)
-            c.drawRightString(x + w, yy - 11, str(r['pts']))
-            yy -= 14.5
-            c.setLineWidth(0.3)
-            c.setStrokeColor(HexColor('#b8b2a6'))
-            c.line(x, yy, x + w, yy)
-            c.setStrokeColor(INK)
-    rem = yy - (y - h)
-    news = epl_data.get('news') or []
-    if news and rem > 30:
-        yy -= 5
-        _spaced(c, x, yy - 7, 'НОВИНИ АПЛ:', 'Sans-Bold', 6.8, 1.2)
-        yy -= 15
-        for n in news:
-            if yy - (y - h) < 16:
-                break
-            got = fit_rich('• ' + esc(n['t']), '', ST['small_l'], w,
-                           yy - (y - h))
-            if not got:
-                break
-            txt, ph = got
-            p, _ = make_par(txt, ST['small_l'], w)
-            draw_par(c, p, x, yy)
-            yy -= ph + 4
+        used += _seg_table(c, ax, y - used, awd, h - used - 8, rows)
+        used += 4
+        _seg_items(c, ax, y - used, awd, h - used - 6,
+                   (epl_data.get('news') or [])[:2], CAT_COLOR['sport'])
+    else:
+        _seg_note(c, ax, y - used, awd, h - used - 8,
+                  'Таблиця ESPN — тимчасово недоступна; турнір: '
+                  + (epl_data.get('season') or '2026/27'))
 
+    # 3) кібератаки (моніторинг security-RSS)
+    kx = x + 2 * seg_w + 10
+    kwd = seg_w - 20
+    used = _seg_head(c, kx, y, kwd, 'Кібератаки', 'SECURITY RSS',
+                     HexColor(CAT_COLOR['cyber']))
+    n24 = (cyber.get('count24') or 0) if cyber.get('ok') else 0
+    used += _seg_bignum(c, kx, y - used, kwd, str(n24),
+                        'матеріалів за 24 год' if n24 else 'моніторинг активний')
+    used += _seg_items(c, kx, y - used - 2, kwd, h - used - 8,
+                       (cyber.get('items') or [])[:3], CAT_COLOR['cyber'])
+    _seg_note(c, kx, y - used - 2, kwd, h - used - 8, cyber.get('note'))
 
-def daily_strip(c, x, y, w, h, sw, epl_data):
-    """Нижня смуга стор. 4: «Космічна погода» + «АПЛ» (два кольорові бокси)."""
-    sw_w = 2 * CW + GUT
-    daily_box(c, x, y, sw_w, h, 'Космічна погода · NOAA SWPC',
-              color=HexColor(CAT_COLOR['tech']))
-    _sw_lines(c, x + 10, y - 32, sw_w - 20, h - 40, sw)
-    ex = x + sw_w + GUT
-    ew = w - sw_w - GUT
-    daily_box(c, ex, y, ew, h, f'АПЛ · {epl_data.get("season", "")} · ESPN',
-              color=HexColor(CAT_COLOR['sport']))
-    _epl_content(c, ex + 10, y - 32, ew - 20, h - 40, epl_data)
+    # 4) ШІ — штучний інтелект (моніторинг ai-RSS)
+    ix = x + 3 * seg_w + 10
+    iwd = seg_w - 20
+    used = _seg_head(c, ix, y, iwd, 'ШІ · Індустрія', 'AI RSS',
+                     HexColor(CAT_COLOR['ai']))
+    n24a = (ai.get('count24') or 0) if ai.get('ok') else 0
+    used += _seg_bignum(c, ix, y - used, iwd, str(n24a),
+                        'новин за 24 год' if n24a else 'моніторинг активний')
+    used += _seg_items(c, ix, y - used - 2, iwd, h - used - 8,
+                       (ai.get('items') or [])[:3], CAT_COLOR['ai'])
+    _seg_note(c, ix, y - used - 2, iwd, h - used - 8, ai.get('note'))
 
 
 # ---------------------------------------------------------- колонтитули, шапка
@@ -1213,7 +1412,7 @@ def draw_masthead(c):
     cs = 3.0
     w = stringWidth(txt, 'Serif-Bold', 54) + cs * (len(txt) - 1)
     _spaced(c, (PW - w) / 2, ytop - 58, txt, 'Serif-Bold', 54, cs)
-    sub = 'ЩОДЕННА ГАЗЕТА · АВТОМАТИЧНИЙ ВИПУСК · 12 РУБРИК'
+    sub = f'ЩОДЕННА ГАЗЕТА · АВТОМАТИЧНИЙ ВИПУСК · {len(CATS)} РУБРИК'
     cs2 = 3.4
     w2 = stringWidth(sub, 'Serif', 9) + cs2 * (len(sub) - 1)
     _spaced(c, (PW - w2) / 2, ytop - 76, sub, 'Serif', 9, cs2)
@@ -1327,6 +1526,192 @@ def _cover_badge(d, W, H, m, S, number, date_d):
            font=f_sm, fill=(236, 233, 225))
 
 
+# ── арт-фільтри обкладинки ─────────────────────────────────────────────
+# Кожен день детерміновано (зерно — дата випуску) отримує 1–2 ефекти поверх
+# мозаїки: глітчі, полоси, сканлайни, ризограф, зміщений друк, газетний
+# растр, піксельне дроблення, вертикальні розтяжки, сітка модернізму,
+# діагональні площини, зерно. Обкладинка щодня має власний «характер»,
+# а бейдж випуску малюється поверх фільтрів і завжди читається.
+COVER_INK = (24, 21, 17)
+COVER_PAPER = (249, 246, 238)
+
+
+def _fx_glitch(canvas, rng, colors, S):
+    """Глітч: горизонтальні зрізи-зсуви + розсинхрон RGB-каналів + блоки шуму."""
+    W, H = canvas.size
+    for _ in range(rng.randint(6, 14)):
+        band = rng.randint(int(H * 0.02), int(H * 0.09))
+        y = rng.randint(0, H - band)
+        dx = rng.randint(int(W * 0.01), int(W * 0.10)) * rng.choice((1, -1))
+        canvas.paste(canvas.crop((0, y, W, y + band)), (dx, y))
+    r, g, b = canvas.split()
+    off = rng.randint(int(W * 0.004), int(W * 0.016))
+    canvas = Image.merge('RGB', (
+        r.transform(canvas.size, Image.AFFINE, (1, 0, off, 0, 1, 0)),
+        g,
+        b.transform(canvas.size, Image.AFFINE, (1, 0, -off, 0, 1, 0))))
+    d = ImageDraw.Draw(canvas)
+    for _ in range(rng.randint(3, 7)):
+        bw = rng.randint(int(W * 0.02), int(W * 0.08))
+        bh = rng.randint(2, max(3, int(6 * S)))
+        x, y = rng.randint(0, W - bw), rng.randint(0, H - bh)
+        d.rectangle((x, y, x + bw, y + bh),
+                    fill=rng.choice((COVER_INK, COVER_PAPER,
+                                     _hx(rng.choice(colors)))))
+    return canvas
+
+
+def _fx_scanlines(canvas, rng, colors, S):
+    """CRT-сканлайни: темні горизонтальні лінії + вертикальний зсув каналу."""
+    W, H = canvas.size
+    step = rng.choice((3, 4, 5))
+    dark = Image.new('RGB', (W, H), (0, 0, 0))
+    mask = Image.new('L', (W, H), 0)
+    dm = ImageDraw.Draw(mask)
+    alpha = rng.randint(60, 110)
+    for y in range(rng.randint(0, step), H, step):
+        dm.line((0, y, W, y), fill=alpha)
+    canvas = Image.composite(dark, canvas, mask)
+    r, g, b = canvas.split()
+    off = rng.randint(1, max(2, int(3 * S)))
+    canvas = Image.merge('RGB', (
+        r, g,
+        b.transform(canvas.size, Image.AFFINE, (1, 0, 0, 0, 1, off))))
+    return canvas
+
+
+def _fx_bars(canvas, rng, colors, S):
+    """Полоси: конструктивістські вертикальні/горизонтальні смуги."""
+    W, H = canvas.size
+    d = ImageDraw.Draw(canvas)
+    accent = _hx(rng.choice(colors))
+    vertical = rng.random() < 0.6
+    for _ in range(rng.randint(3, 6)):
+        col = rng.choice((COVER_INK, accent, COVER_PAPER, _hx(rng.choice(colors))))
+        if vertical:
+            bw = rng.randint(int(W * 0.02), int(W * 0.12))
+            x = rng.randint(0, W - bw)
+            d.rectangle((x, 0, x + bw, H), fill=col)
+        else:
+            bh = rng.randint(int(H * 0.04), int(H * 0.16))
+            y = rng.randint(0, H - bh)
+            d.rectangle((0, y, W, y + bh), fill=col)
+    return canvas
+
+
+def _fx_poster(canvas, rng, colors, S):
+    """Ризограф: плакатна постеризація + кольорова підмішка рубрики."""
+    W, H = canvas.size
+    canvas = ImageOps.posterize(canvas, rng.choice((3, 4)))
+    accent = _hx(rng.choice(colors))
+    canvas = Image.blend(canvas, Image.new('RGB', (W, H), accent),
+                         rng.uniform(0.10, 0.20))
+    return ImageEnhance.Contrast(canvas).enhance(1.12)
+
+
+def _fx_offset(canvas, rng, colors, S):
+    """Зміщений друк: два монохромні шари у кольорах рубрик зі зсувом."""
+    W, H = canvas.size
+    g = ImageOps.grayscale(canvas)
+    c1, c2 = _hx(rng.choice(colors)), _hx(rng.choice(colors))
+    dx = rng.randint(int(W * 0.006), int(W * 0.02)) * rng.choice((1, -1))
+    dy = rng.randint(int(H * 0.004), int(H * 0.012)) * rng.choice((1, -1))
+    m = ImageOps.invert(g)
+    m1 = m.transform((W, H), Image.AFFINE, (1, 0, dx, 0, 1, dy))
+    m2 = m.transform((W, H), Image.AFFINE, (1, 0, -dx, 0, 1, -dy))
+    out = Image.new('RGB', (W, H), COVER_PAPER)
+    out = Image.composite(Image.new('RGB', (W, H), c1), out, m1)
+    out = Image.composite(Image.new('RGB', (W, H), c2), out, m2)
+    # змішуємо з оригіналом: ефект «зміщеної форми», але фото лишаються читабельними
+    return Image.blend(canvas, out, rng.uniform(0.55, 0.75))
+
+
+def _fx_halftone(canvas, rng, colors, S):
+    """Газетний растр: півтонові чорнильні точки у темних зонах."""
+    W, H = canvas.size
+    step = rng.choice((7, 8, 10))
+    d = ImageDraw.Draw(canvas)
+    small = ImageOps.grayscale(canvas).resize(
+        (max(1, W // step), max(1, H // step)), Image.BILINEAR)
+    spx = small.load()
+    for yy in range(small.size[1]):
+        for xx in range(small.size[0]):
+            v = spx[xx, yy]
+            if v < 110:
+                r0 = (110 - v) / 110 * (step / 2)
+                if r0 >= 0.7:
+                    cx, cy = xx * step + step // 2, yy * step + step // 2
+                    d.ellipse((cx - r0, cy - r0, cx + r0, cy + r0), fill=COVER_INK)
+    return canvas
+
+
+def _fx_pixel(canvas, rng, colors, S):
+    """Піксельне дроблення: один квадрант мозаїки «розсипається» у блохи."""
+    W, H = canvas.size
+    bs = rng.choice((10, 14, 18))
+    qx, qy = rng.randint(0, 1), rng.randint(0, 1)
+    bw, bh = W // 2, H // 2
+    box = (qx * bw, qy * bh, (qx + 1) * bw, (qy + 1) * bh)
+    reg = canvas.crop(box)
+    reg = reg.resize((max(1, bw // bs), max(1, bh // bs)), Image.NEAREST)
+    canvas.paste(reg.resize((bw, bh), Image.NEAREST), box)
+    return canvas
+
+
+def _fx_streaks(canvas, rng, colors, S):
+    """Розтяжки: вертикальні «pixel sort» стягнуті колонки."""
+    W, H = canvas.size
+    px = canvas.load()
+    for _ in range(rng.randint(8, 16)):
+        x = rng.randint(0, W - 1)
+        y0 = rng.randint(0, int(H * 0.7))
+        ln = rng.randint(int(H * 0.05), int(H * 0.25))
+        col = px[x, y0]
+        for y in range(y0, min(H, y0 + ln)):
+            px[x, y] = col
+    return canvas
+
+
+def _fx_grid(canvas, rng, colors, S):
+    """Сітка модернізму: тонкі лінії в один колір поверх фото."""
+    W, H = canvas.size
+    d = ImageDraw.Draw(canvas)
+    lw = max(2, int(1.4 * S))
+    col = rng.choice((COVER_INK, COVER_PAPER, _hx(rng.choice(colors))))
+    step = rng.choice((W // 8, W // 10, W // 12))
+    for x in range(rng.randint(0, step), W, step):
+        d.line((x, 0, x, H), fill=col, width=lw)
+    for y in range(rng.randint(0, step), H, step):
+        d.line((0, y, W, y), fill=col, width=lw)
+    return canvas
+
+
+def _fx_diagonal(canvas, rng, colors, S):
+    """Діагональні площини: напівпрозорі кольорові клини з кута в кут."""
+    W, H = canvas.size
+    dm = Image.new('L', (W, H), 0)
+    dd = ImageDraw.Draw(dm)
+    k = rng.choice((-1, 1))
+    for _ in range(rng.randint(2, 4)):
+        w0 = rng.randint(int(H * 0.10), int(H * 0.30))
+        x0 = rng.randint(-H, W)
+        dd.polygon([(x0, H), (x0 + w0, H), (x0 + w0 + k * H, 0), (x0 + k * H, 0)],
+                   fill=rng.randint(90, 160))
+    acc = _hx(rng.choice(colors))
+    return Image.composite(Image.new('RGB', (W, H), acc), canvas, dm)
+
+
+def _fx_grain(canvas, rng, colors, S):
+    """Зерно: друкарський шум по всій площі."""
+    noise = Image.effect_noise(canvas.size, rng.choice((18, 26, 34))).convert('RGB')
+    return Image.blend(canvas, noise, rng.uniform(0.06, 0.12))
+
+
+COVER_FX = [_fx_glitch, _fx_scanlines, _fx_bars, _fx_poster, _fx_offset,
+            _fx_halftone, _fx_pixel, _fx_streaks, _fx_grid, _fx_diagonal,
+            _fx_grain]
+
+
 def make_cover_mosaic(date_d, number, w_pt, h_pt, out_path, tiles):
     """Мозаїка дня: сітка 4×2 із фото сьогоднішніх матеріалів. Кожне фото —
     з легким дуетон-відтінком кольору своєї рубрики, чорнильна сітка між
@@ -1340,9 +1725,20 @@ def make_cover_mosaic(date_d, number, w_pt, h_pt, out_path, tiles):
     order = list(range(len(tiles)))
     rng.shuffle(order)
     canvas = Image.new('RGB', (W, H), ink)
-    for i, ti in enumerate(order[:cols * rows]):
+    for i in range(cols * rows):
+        ti = order[i % len(order)]     # фото менше за клітин → повтор по колу
         path, color = tiles[ti]
         im = Image.open(path).convert('RGB')
+        if i >= len(order):
+            # повторне фото: інше кадрування і дзеркало — клітина не «пуста»
+            if rng.random() < 0.6:
+                im = im.transpose(Image.FLIP_LEFT_RIGHT)
+            zw = rng.uniform(0.72, 0.9)
+            w2, h2 = im.size
+            cw, ch = max(1, int(w2 * zw)), max(1, int(h2 * zw))
+            x0 = rng.randint(0, w2 - cw)
+            y0 = rng.randint(0, h2 - ch)
+            im = im.crop((x0, y0, x0 + cw, y0 + ch))
         im = ImageOps.fit(im, (tw, th), Image.LANCZOS, centering=(0.5, 0.42))
         # дуетон: трохи кольору рубрики, щоб мозаїка не була випадковою
         im = Image.blend(im, Image.new('RGB', im.size, _hx(color)), 0.16)
@@ -1355,6 +1751,13 @@ def make_cover_mosaic(date_d, number, w_pt, h_pt, out_path, tiles):
     for rix in range(1, rows):
         d.line((0, rix * th, W, rix * th), fill=ink, width=lw)
     d.rectangle((0, 0, W - 1, H - 1), outline=ink, width=lw)
+    # арт-фільтри дня: 1–2 ефекти з пулу, зерно — дата випуску → щодня
+    # обкладинка виглядає по-новому (глітч, полоси, ризограф, зміщений друк…)
+    fx_colors = [color for _, color in tiles] or ['#B42B1E', '#1D5F8A']
+    picks = rng.sample(COVER_FX, rng.choice((1, 1, 2, 2, 2)))
+    for fx in picks:
+        canvas = fx(canvas, rng, fx_colors, S)
+        d = ImageDraw.Draw(canvas)
     _cover_badge(d, W, H, int(26 * S), S, number, date_d)
     canvas.save(out_path, 'PNG', optimize=True)
     return out_path
@@ -1471,6 +1874,8 @@ class Ctx:
         self.quote = None
         self.number = None
         self.sources_sample = sorted({s['source'] for s in pool})
+        # матеріали з фото — окрема черга для заповнення пустих слотів
+        self.photo_pool = deque([s for s in pool if s['images']])
 
     def _consume(self, st):
         self.used_ids.add(st['id'])
@@ -1503,6 +1908,16 @@ class Ctx:
             st = self.rest.popleft()
             if st['id'] not in self.used_ids:
                 self.used_ids.add(st['id'])
+                return st
+        return None
+
+    def photo_story(self):
+        """Матеріал із ще не використаним фото — для заповнення пустих
+        слотів («якщо блок пустий — краще фото»). Матеріал не споживається:
+        з нього лише забирається одне зображення."""
+        while self.photo_pool:
+            st = self.photo_pool.popleft()
+            if any(u not in self.used_urls for u in st['images']):
                 return st
         return None
 
@@ -1780,8 +2195,8 @@ def page3(c, ctx, date_d, num_label, title, layout):
     c.showPage()
 
 
-def page4(c, ctx, date_d, num_label, title, number, sw, epl_data):
-    page_furniture(c, date_d, num_label, title, 4, accent=cat_color('tech'))
+def page4(c, ctx, date_d, num_label, title, number, sw, epl_data, cyber, ai):
+    page_furniture(c, date_d, num_label, title, 4, accent=cat_color('cyber'))
     wt = PH - OT
     used_t = section_title(c, title, wt, accent=cat_color('tech'))
     wt -= used_t + 12
@@ -1795,8 +2210,8 @@ def page4(c, ctx, date_d, num_label, title, number, sw, epl_data):
     d_h = 455
     digest_block(c, M, dy, W, d_h, ctx, cols=3)
     sy = dy - d_h - 12
-    s_h = 190
-    daily_strip(c, M, sy, W, s_h, sw, epl_data)
+    s_h = 196
+    daily_strip(c, M, sy, W, s_h, sw, epl_data, cyber, ai)
     by = sy - s_h - 12
     b_h = H - key_h - 14 - d_h - 12 - s_h - 12
     quote_block(c, M, by, 3 * CW + 2 * GUT, b_h, ctx)
@@ -1928,8 +2343,8 @@ def main():
     for cat in CATS:
         n = sum(1 for s in pool if s['category'] == cat)
         print(f'    {CAT_LABEL[cat]}: {n}')
-    print('4/5 Дані колонок: космічна погода, АПЛ…')
-    sw = epl_data = None
+    print('4/5 Дані колонок: космічна погода, АПЛ, кібератаки, ШІ…')
+    sw = epl_data = cyber = ai = None
     try:
         import space_weather
         sw = space_weather.build()
@@ -1940,9 +2355,23 @@ def main():
         epl_data = epl_mod.build()
     except Exception as e:
         print(f'  [!] АПЛ: {str(e)[:140]}')
+    try:
+        import cyber as cyber_mod
+        cyber = cyber_mod.build()
+    except Exception as e:
+        print(f'  [!] кібератаки: {str(e)[:140]}')
+    try:
+        import ai as ai_mod
+        ai = ai_mod.build()
+    except Exception as e:
+        print(f'  [!] ШІ: {str(e)[:140]}')
     sw = sw or dict(ok=False, lines=['<b>Дані NOAA SWPC</b> — тимчасово недоступні'],
-                    conclusion='Свіжі дані: swpc.noaa.gov.')
+                    conclusion='Свіжі дані: swpc.noaa.gov.', stats=[])
     epl_data = epl_data or dict(ok=False, table=[], news=[], season='')
+    cyber = cyber or dict(ok=False, count24=0, items=[],
+                          note='Моніторинг security-фідів — зʼєднання відновлюється.')
+    ai = ai or dict(ok=False, count24=0, items=[],
+                    note='Моніторинг AI-фідів — зʼєднання відновлюється.')
 
     rng = random.Random(f'ibonarium-{date_str}')
     ctx = Ctx(pool, rng)
@@ -2011,7 +2440,7 @@ def main():
     ctx.take = orig_take
     page2(c, ctx, date_d, num_label, combo['p2'], lay2)
     page3(c, ctx, date_d, num_label, combo['p3'], lay3)
-    page4(c, ctx, date_d, num_label, combo['p4'], number, sw, epl_data)
+    page4(c, ctx, date_d, num_label, combo['p4'], number, sw, epl_data, cyber, ai)
     c.save()
     print(f'    PDF: {pdf_path}')
 
