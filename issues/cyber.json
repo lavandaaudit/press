@@ -1,22 +1,22 @@
 {
  "ok": true,
- "updated": "13:54, 14.12.2026",
- "count24": 5,
+ "updated": "11:18, 15.12.2026",
+ "count24": 21,
  "items": [
   {
-   "t": "Зловмисне програмне забезпечення знайдено в офіційних інсталяторах поштового клієнта Mailbird та оновленнях програми для Windows",
-   "s": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html"
+   "t": "Хакери автоматизують використання NemesIIS за допомогою зловмисного програмного забезпечення, що саморозповсюджується",
+   "s": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
   },
   {
-   "t": "Etherscan каже, що зловмисники використовували недоліки ASP.NET і IIS для зламу деяких серверів",
-   "s": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html"
+   "t": "Компанія Barnes & Noble оприлюднила інформацію про витоку даних клієнтів",
+   "s": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/"
   },
   {
-   "t": "Зловмисники використовують критичну помилку Vite для створення бекдорів. Claude Code та Codex",
-   "s": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
+   "t": "Хакери отруюють канал плагіна Popup Maker для бекдор-сайтів WordPress",
+   "s": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/"
   }
  ],
  "note": "Моніторинг BleepingComputer · The Hacker News · без ключів."
