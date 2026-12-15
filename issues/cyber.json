@@ -1,8 +1,13 @@
 {
  "ok": true,
- "updated": "11:18, 15.12.2026",
- "count24": 21,
+ "updated": "11:53, 15.12.2026",
+ "count24": 22,
  "items": [
+  {
+   "t": "Хробак, що саморозповсюджується, використовує критичну помилку ASP.NET RCE для зараження серверів Microsoft IIS",
+   "s": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
+  },
   {
    "t": "Хакери автоматизують використання NemesIIS за допомогою зловмисного програмного забезпечення, що саморозповсюджується",
    "s": "BleepingComputer",
@@ -12,11 +17,6 @@
    "t": "Компанія Barnes & Noble оприлюднила інформацію про витоку даних клієнтів",
    "s": "BleepingComputer",
    "u": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/"
-  },
-  {
-   "t": "Хакери отруюють канал плагіна Popup Maker для бекдор-сайтів WordPress",
-   "s": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/"
   }
  ],
  "note": "Моніторинг BleepingComputer · The Hacker News · без ключів."
