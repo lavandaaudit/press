@@ -2046,7 +2046,9 @@ def draw_front(c, ctx, date_d, num_label, layout, cover_path=None, cover_caption
     else:  # F3
         left_h = 420
         story_slot(c, ctx.take(), M, wt, 2 * CW + GUT, left_h, 'lead', 'bottom', ctx)
-        cx, cw3 = colrect(2, 3)
+        # середня секція — колонки 2–3; колонка 4 лишається правій рейці
+        # (КОРОТКО + ЦИФРА ДНЯ), інакше блоки налазять один на одного
+        cx, cw3 = colrect(2, 2)
         ph_st = ctx.take(require_img=True)
         if ph_st:
             got = draw_img_block(c, ph_st, cx, wt, cw3, 225, ctx)
@@ -2149,8 +2151,10 @@ def page3(c, ctx, date_d, num_label, title, layout):
     if layout == 'A':
         big_w = 3 * CW + 2 * GUT
         story_slot(c, ctx.take('economy') or ctx.take(), M, wt, big_w, 500, 'big', 'top', ctx)
-        x5, w5 = colrect(4, 1)
-        briefs_block(c, 'РИНКИ', x5, wt, w5, 500, ctx, color=cat_color('economy'))
+        # «РИНКИ» займає колонки 3–4: вузька колонка 4 лишала б пустоту
+        # на всю висоту ряду у колонці 3
+        rx, rw = colrect(3, 2)
+        briefs_block(c, 'РИНКИ', rx, wt, rw, 500, ctx, color=cat_color('economy'))
         row2_y = wt - 500 - 14
         story_slot(c, ctx.take('tech') or ctx.take('science') or ctx.take(), M, row2_y, 2 * CW + GUT, 330, 'mid', 'top', ctx)
         story_slot(c, ctx.take('crypto') or ctx.take('culture') or ctx.take(), M + (2 * CW + GUT) + GUT, row2_y, 2 * CW + GUT, 330, 'mid', 'top', ctx)

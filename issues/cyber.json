@@ -1,7 +1,7 @@
 {
  "ok": true,
- "updated": "11:59, 15.12.2026",
- "count24": 23,
+ "updated": "12:22, 15.12.2026",
+ "count24": 9,
  "items": [
   {
    "t": "Хробак, що саморозповсюджується, використовує критичну помилку ASP.NET RCE для зараження серверів Microsoft IIS",
@@ -9,14 +9,14 @@
    "u": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
   },
   {
-   "t": "Хакери автоматизують використання NemesIIS за допомогою зловмисного програмного забезпечення, що саморозповсюджується",
-   "s": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
+   "t": "Помилка Microsoft 365 дозволяє зловмисникам підробити понад 100 брендів і обійти автентифікацію електронної пошти",
+   "s": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html"
   },
   {
-   "t": "Компанія Barnes & Noble оприлюднила інформацію про витоку даних клієнтів",
-   "s": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/"
+   "t": "Поліція конфіскувала понад 300 серверів і доменів на суму 3 мільйони євро в рамках видалення програми-вимагача Akira",
+   "s": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
   }
  ],
  "note": "Моніторинг BleepingComputer · The Hacker News · без ключів."
