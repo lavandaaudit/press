@@ -1,22 +1,22 @@
 {
  "ok": true,
- "updated": "12:22, 15.12.2026",
- "count24": 9,
+ "updated": "03:49, 16.12.2026",
+ "count24": 18,
  "items": [
   {
-   "t": "Хробак, що саморозповсюджується, використовує критичну помилку ASP.NET RCE для зараження серверів Microsoft IIS",
-   "s": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
+   "t": "Хакери зламали платіжний шлюз Redsys, розкрито 500 000 кредитних карток",
+   "s": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/"
   },
   {
-   "t": "Помилка Microsoft 365 дозволяє зловмисникам підробити понад 100 брендів і обійти автентифікацію електронної пошти",
-   "s": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html"
+   "t": "Атака на основі штучного інтелекту викрала оновлення DEUTZ SerDia, щоб підштовхнути infostealer",
+   "s": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/"
   },
   {
-   "t": "Поліція конфіскувала понад 300 серверів і доменів на суму 3 мільйони євро в рамках видалення програми-вимагача Akira",
+   "t": "Атака на ланцюг поставок Bex скидає секрети виробництва в загальнодоступні журнали дій GitHub",
    "s": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
+   "u": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html"
   }
  ],
  "note": "Моніторинг BleepingComputer · The Hacker News · без ключів."
