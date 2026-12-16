@@ -1,0 +1,9 @@
+# кеші, що перестворюються щодня — не комітяться
+issues/.tmp/
+scripts/__pycache__/
+__pycache__/
+*.pyc
+
+# службове
+.DS_Store
+Thumbs.db
