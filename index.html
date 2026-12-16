@@ -1,753 +1,309 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="uk">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>IBONARIUM PRESS — щоденна автоматична газета</title>
-<meta name="description" content="IBONARIUM PRESS — щоденна газета, що створюється автоматично: новини України та світу, 14 рубрик, колонки кібератак і ШІ, два розвороти A3 у PDF, генерація щодня о 09:00 за київським часом.">
-<meta name="theme-color" content="#0a0907">
-<link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="%23181511"/><rect x="8" y="40" width="48" height="6" fill="%23B42B1E"/><rect x="8" y="46" width="16" height="6" fill="%231E7A45"/><rect x="24" y="46" width="16" height="6" fill="%231D5F8A"/><rect x="40" y="46" width="16" height="6" fill="%23C2570B"/><circle cx="32" cy="24" r="14" fill="none" stroke="%23f9f6ee" stroke-width="2"/><text x="32" y="30" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="15" fill="%23f9f6ee">IP</text></svg>'>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>IBONARIUM: KYIV — THE LAST SIGNAL | 16-BIT OPEN WORLD SURVIVAL</title>
+<meta name="description" content="Ізометричний 16-bit open world survival у покинутому Києві. Стиль Sega Mega Drive.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<style>
-:root{
-  --bg:#0a0907; --panel:#15120d; --panel2:#1d1912; --ink:#ece9df; --mut:#a59d8c; --dim:#6f6857;
-  --line:#3b3427; --line2:#2b261d;
-  --serif:'Playfair Display', Georgia, 'Times New Roman', serif;
-  --sans:'Inter', system-ui, sans-serif;
-  --mono:'JetBrains Mono', ui-monospace, monospace;
-}
-*{box-sizing:border-box; margin:0; padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg); color:var(--ink); font-family:var(--sans); font-size:16px; line-height:1.6;
-  -webkit-font-smoothing:antialiased}
-::selection{background:#B42B1E; color:#ece9df}
-#stars{position:fixed; inset:0; z-index:0; pointer-events:none}
-.nav,.ticker,.coverband,main,footer{position:relative; z-index:1}
-img{max-width:100%; height:auto; display:block}
-a{color:inherit; text-decoration:none}
-.wrap{max-width:1180px; margin-inline:auto; padding-inline:clamp(16px,4vw,32px)}
-.mono{font-family:var(--mono)}
-.muted{color:var(--mut)}
-.kick{font-family:var(--mono); font-size:.72rem; letter-spacing:.22em; text-transform:uppercase; color:var(--mut)}
-h2{font-family:var(--serif); font-weight:800; font-size:clamp(1.7rem,4vw,2.7rem); line-height:1.12; letter-spacing:-.01em}
-section{padding-block:clamp(48px,8vw,92px); border-top:1px solid var(--line2)}
-section:first-of-type{border-top:none}
-.sechead{display:flex; align-items:flex-end; justify-content:space-between; gap:16px; margin-bottom:clamp(24px,4vw,44px)}
-.sechead .kick{display:block; margin-bottom:12px}
-.btn{display:inline-flex; align-items:center; gap:10px; background:var(--ink); color:#0a0907;
-  font-family:var(--mono); font-size:.8rem; letter-spacing:.08em; text-transform:uppercase; font-weight:500;
-  padding:14px 22px; border-radius:2px; transition:transform .15s, box-shadow .15s; border:none; cursor:pointer}
-.btn:hover{transform:translateY(-1px); box-shadow:0 3px 0 var(--line)}
-.btn.ghost{background:transparent; color:var(--ink); border:1.5px solid var(--ink)}
-.btn.ghost:hover{box-shadow:0 3px 0 var(--ink)}
-.btn.small{padding:9px 14px; font-size:.72rem}
-.btn svg{width:14px; height:14px; flex:none}
-
-/* ── навігація ── */
-.nav{position:sticky; top:0; z-index:50; background:rgba(10,9,7,.88);
-  backdrop-filter:blur(10px); border-bottom:2px solid var(--ink)}
-.nav .wrap{display:flex; align-items:center; gap:16px; height:66px}
-.seal{width:40px; height:40px; color:var(--ink); flex:none}
-.brand{display:flex; flex-direction:column; line-height:1.1; margin-right:auto}
-.brand b{font-family:var(--serif); font-weight:800; font-size:1.1rem; letter-spacing:.01em}
-.brand span{font-family:var(--mono); font-size:.58rem; letter-spacing:.28em; color:var(--mut); text-transform:uppercase}
-.nav nav{display:flex; gap:clamp(14px,2.5vw,30px); font-size:.87rem; color:var(--mut); font-weight:500}
-.nav nav a:hover{color:var(--ink); box-shadow:0 2px 0 var(--ink)}
-.clock{font-family:var(--mono); font-size:.72rem; color:var(--mut); letter-spacing:.06em; white-space:nowrap}
-@media (max-width:860px){ .nav nav{display:none} }
-
-/* ── бігуча стрічка ── */
-.ticker{border-bottom:1px solid var(--line); overflow:hidden; background:#131009; color:#cfc9ba}
-.tk-inner{display:flex; width:max-content; animation:tick 90s linear infinite}
-.ticker:hover .tk-inner{animation-play-state:paused}
-@keyframes tick{to{transform:translateX(-50%)}}
-.tk{display:inline-flex; gap:9px; align-items:baseline; padding:9px 26px; font-size:.8rem; color:#cfc9ba;
-  border-right:1px solid #2b261d; white-space:nowrap}
-.tk b{font-family:var(--mono); font-weight:500; color:#ece9df; font-size:.72rem}
-.tk em{font-style:normal; color:#8f897b; font-size:.74rem}
-.tk i{font-style:normal; font-family:var(--mono); font-size:.64rem; letter-spacing:.12em; color:#fff;
-  text-transform:uppercase; padding:2px 8px; border-radius:2px}
-
-/* ── обкладинка дня під логотипом ── */
-.coverband{padding-top:clamp(14px,2.4vw,22px)}
-.coverband .frame{border:2px solid var(--ink); background:var(--panel2); overflow:hidden; box-shadow:6px 6px 0 var(--line)}
-.coverband img{width:100%; height:clamp(170px,30vw,330px); object-fit:cover; display:block}
-.coverband .ph{width:100%; height:clamp(170px,30vw,330px)}
-.cover-cap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; padding:10px 2px 0;
-  font-family:var(--mono); font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--mut)}
-
-/* ── герой: матеріал дня ── */
-.hero{border-top:none; padding-block:clamp(28px,4vw,48px) clamp(40px,6vw,72px)}
-.hero .wrap{display:grid; grid-template-columns:1.35fr .8fr; gap:clamp(24px,4.5vw,56px); align-items:start}
-@media (max-width:920px){ .hero .wrap{grid-template-columns:1fr} }
-.chip{display:inline-flex; align-items:center; gap:8px; font-family:var(--mono); font-size:.68rem;
-  letter-spacing:.16em; text-transform:uppercase; color:#fff; padding:5px 11px; border-radius:2px}
-.hero h1{font-family:var(--serif); font-weight:800; font-size:clamp(1.8rem,4.6vw,3.3rem); line-height:1.08;
-  letter-spacing:-.01em; margin:16px 0 14px}
-.hero .leadtext{color:var(--mut); font-size:clamp(1rem,1.5vw,1.12rem); max-width:36em; margin-bottom:10px}
-.hero .leadmeta{font-family:var(--mono); font-size:.74rem; color:var(--dim); letter-spacing:.08em;
-  text-transform:uppercase; margin-bottom:24px}
-.hero .leadmeta a{color:var(--ink); text-decoration:underline; text-underline-offset:3px}
-.hero .cta{display:flex; gap:12px; flex-wrap:wrap}
-.today-card{border:2px solid var(--ink); background:var(--panel); border-radius:2px; overflow:hidden; box-shadow:6px 6px 0 var(--line)}
-.tc-media{aspect-ratio:16/9.6; background:var(--panel2); overflow:hidden; border-bottom:2px solid var(--ink)}
-.tc-media img{width:100%; height:100%; object-fit:cover; object-position:top}
-.tc-body{padding:18px 20px; display:flex; flex-direction:column; gap:10px}
-.tc-row{display:flex; justify-content:space-between; align-items:center; font-family:var(--mono); font-size:.74rem}
-.status{display:inline-flex; align-items:center; gap:8px; letter-spacing:.14em; color:#3fc877; font-size:.66rem}
-.status i{width:7px; height:7px; border-radius:50%; background:#3fc877; animation:pulse 2.4s infinite}
-.status.wait{color:var(--dim)} .status.wait i{background:var(--dim); animation:none}
-@keyframes pulse{50%{opacity:.3}}
-.tc-date{font-family:var(--serif); font-size:1.35rem; font-weight:700}
-.tc-count{font-size:.72rem; color:var(--dim); letter-spacing:.08em}
-.tc-count b{color:var(--ink); font-weight:500}
-.tc-actions{display:flex; gap:10px; flex-wrap:wrap}
-.stats{border-block:2px solid var(--ink); background:var(--panel2)}
-.stats .wrap{display:grid; grid-template-columns:repeat(4,1fr)}
-@media (max-width:720px){ .stats .wrap{grid-template-columns:1fr 1fr} }
-.stat{padding:clamp(16px,3vw,28px); border-left:2px solid var(--ink)}
-.stat:first-child{border-left:none}
-@media (max-width:720px){ .stat:nth-child(3){border-left:none} .stat:nth-child(n+3){border-top:2px solid var(--ink)} }
-.stat b{display:block; font-family:var(--serif); font-size:clamp(1.5rem,3.4vw,2.3rem); font-weight:800; line-height:1.1}
-.stat span{font-family:var(--mono); font-size:.64rem; letter-spacing:.18em; text-transform:uppercase; color:var(--mut)}
-.stat .bar{height:5px; width:44px; margin-bottom:10px}
-
-/* ── механізм ── */
-.steps{display:grid; grid-template-columns:repeat(5,1fr); gap:1px; background:var(--line); border:1px solid var(--line)}
-@media (max-width:1020px){ .steps{grid-template-columns:repeat(2,1fr)} }
-@media (max-width:560px){ .steps{grid-template-columns:1fr} }
-.step{background:var(--panel); padding:clamp(18px,2.6vw,30px)}
-.step b{font-family:var(--mono); font-size:.66rem; letter-spacing:.2em; color:#fff; display:inline-block;
-  padding:3px 9px; margin-bottom:26px}
-.step h3{font-family:var(--serif); font-size:1.18rem; font-weight:700; margin-bottom:10px}
-.step p{font-size:.86rem; color:var(--mut)}
-.spec{display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--line); border:1px solid var(--line);
-  border-top:none; margin-bottom:clamp(28px,4vw,44px)}
-@media (max-width:860px){ .spec{grid-template-columns:1fr 1fr} }
-.spec div{background:var(--panel); padding:16px 20px; font-size:.86rem; color:var(--mut); display:flex; gap:12px; align-items:center}
-.spec svg{width:16px; height:16px; color:var(--ink); flex:none}
-
-/* ── випуск ── */
-.spreads{display:grid; grid-template-columns:1fr 1fr; gap:clamp(14px,2.5vw,24px)}
-@media (max-width:760px){ .spreads{grid-template-columns:1fr} }
-.spreads figure{border:1.5px solid var(--ink); background:var(--panel); padding:10px; box-shadow:5px 5px 0 var(--line2)}
-.spreads img{width:100%; background:var(--panel2)}
-.spreads figcaption{font-family:var(--mono); font-size:.66rem; letter-spacing:.16em; text-transform:uppercase;
-  color:var(--mut); padding:10px 4px 2px; display:flex; justify-content:space-between}
-.pdfpanel{margin-top:clamp(14px,2.5vw,24px); border:1.5px solid var(--ink); background:var(--panel); padding:10px}
-.pdfpanel object, .pdfpanel iframe{width:100%; height:min(78vh,900px); border:0; display:block}
-.issuemeta{display:flex; flex-wrap:wrap; gap:10px 28px; font-family:var(--mono); font-size:.72rem; color:var(--mut);
-  letter-spacing:.06em; margin-bottom:clamp(18px,3vw,28px)}
-.issuemeta b{color:var(--ink); font-weight:500}
-.heads{display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:clamp(12px,1.6vw,18px);
-  margin-top:clamp(18px,3vw,28px)}
-.hcol{background:var(--panel); border:1.5px solid var(--ink); box-shadow:5px 5px 0 var(--line2)}
-.hcol h4{font-family:var(--mono); font-size:.7rem; letter-spacing:.18em; text-transform:uppercase; color:#fff;
-  padding:9px 14px; display:flex; justify-content:space-between; align-items:center}
-.hcol ul{list-style:none; padding:6px 14px 10px}
-.hcol li{padding:9px 0; border-bottom:1px dashed var(--line); font-size:.84rem; color:var(--ink)}
-.hcol li:last-child{border-bottom:none}
-.hcol li a{font-weight:600; line-height:1.35}
-.hcol li a:hover{text-decoration:underline; text-underline-offset:3px}
-.hcol li p{color:var(--mut); font-size:.78rem; margin-top:3px; line-height:1.45}
-.hcol li em{font-style:normal; color:var(--dim); font-size:.7rem; font-family:var(--mono)}
-
-/* ── стрічка live ── */
-.feedlist{border:1.5px solid var(--ink); background:var(--panel)}
-.feedlist .fi{display:grid; grid-template-columns:64px 110px 1fr auto; gap:14px; align-items:baseline;
-  padding:11px clamp(14px,2.5vw,22px); border-bottom:1px solid var(--line2); font-size:.86rem}
-.feedlist .fi:last-child{border-bottom:none}
-.feedlist .t{font-family:var(--mono); color:var(--mut); font-size:.72rem}
-.feedlist .c{font-family:var(--mono); font-size:.62rem; letter-spacing:.14em; text-transform:uppercase; color:#fff;
-  padding:2px 8px; text-align:center; border-radius:2px}
-.feedlist a:hover{text-decoration:underline; text-underline-offset:3px}
-.feedlist .s{color:var(--dim); font-size:.76rem; white-space:nowrap}
-@media (max-width:640px){ .feedlist .fi{grid-template-columns:52px 1fr auto} .feedlist .c{display:none} }
-
-/* ── архів ── */
-.arcgrid{display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:clamp(12px,2vw,20px)}
-.arc{border:1.5px solid var(--ink); background:var(--panel); overflow:hidden; transition:transform .15s, box-shadow .15s;
-  box-shadow:4px 4px 0 var(--line2)}
-.arc:hover{transform:translateY(-2px); box-shadow:5px 7px 0 var(--line)}
-.arc .th{aspect-ratio:16/9.4; background:var(--panel2); overflow:hidden; border-bottom:1.5px solid var(--ink)}
-.arc .th img{width:100%; height:100%; object-fit:cover; object-position:top}
-.arc .bd{padding:14px 16px}
-.arc .r1{display:flex; justify-content:space-between; font-family:var(--mono); font-size:.68rem; color:var(--mut);
-  letter-spacing:.1em; margin-bottom:6px}
-.arc .lead{font-family:var(--serif); font-size:.98rem; font-weight:700; line-height:1.3;
-  display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden}
-
-/* ── категорії: кольорові блоки ── */
-.catgrid{display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:clamp(12px,1.6vw,18px)}
-@media (min-width:1060px){ .catgrid{grid-template-columns:repeat(6,1fr)} }
-.cat{background:var(--panel); border:1.5px solid var(--ink); min-height:150px; display:flex; flex-direction:column;
-  box-shadow:5px 5px 0 var(--line2); overflow:hidden}
-.cat .top{height:10px}
-.cat .bd{padding:14px 16px 16px; display:flex; flex-direction:column; gap:6px; flex:1}
-.cat b{font-family:var(--mono); font-size:.64rem; letter-spacing:.18em; text-transform:uppercase; color:var(--ink)}
-.cat .n{font-family:var(--serif); font-size:2.1rem; font-weight:800; line-height:1}
-.cat .n small{font-size:.76rem; color:var(--dim); font-family:var(--mono); font-weight:400}
-.cat p{font-size:.76rem; color:var(--mut); line-height:1.45; display:-webkit-box; -webkit-line-clamp:3;
-  -webkit-box-orient:vertical; overflow:hidden}
-.cat .top.nodata-top{background:var(--line)}
-.nodata{color:var(--mut); font-size:.9rem; border:1.5px dashed var(--line); padding:26px; text-align:center; background:var(--panel)}
-.nodata code{font-family:var(--mono); font-size:.8rem; color:var(--ink)}
-
-/* ── про видання ── */
-.about .cols{display:grid; grid-template-columns:1.1fr .9fr; gap:clamp(28px,5vw,64px)}
-@media (max-width:880px){ .about .cols{grid-template-columns:1fr} }
-.about p{color:var(--mut); margin-bottom:16px; font-size:.98rem}
-.about p b{color:var(--ink); font-weight:700}
-.srcs{display:flex; flex-wrap:wrap; gap:8px; margin-top:18px}
-.srcs span{font-family:var(--mono); font-size:.7rem; color:var(--ink); border:1px solid var(--line);
-  background:var(--panel); padding:5px 10px; border-radius:2px}
-.note{border-left:4px solid var(--ink); padding:14px 18px; background:var(--panel); color:var(--mut); font-size:.88rem}
-
-footer{border-top:2px solid var(--ink); padding:34px 0 44px}
-footer .wrap{display:flex; gap:16px; align-items:center; flex-wrap:wrap}
-footer .seal{width:32px; height:32px}
-footer .fbrand b{font-family:var(--serif); font-weight:800; display:block; line-height:1.1}
-footer .fbrand span{font-family:var(--mono); font-size:.62rem; letter-spacing:.24em; color:var(--mut); text-transform:uppercase}
-footer .flinks{margin-left:auto; display:flex; gap:22px; font-size:.82rem; color:var(--mut)}
-footer .flinks a:hover{color:var(--ink)}
-footer .rainbow{width:100%; height:6px; display:flex}
-@media (max-width:640px){ footer .flinks{margin-left:0} }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=35">
 </head>
 <body>
-
-<canvas id="stars" aria-hidden="true"></canvas>
-
-<header class="nav">
-  <div class="wrap">
-    <svg class="seal" viewBox="0 0 64 64" aria-hidden="true">
-      <circle cx="32" cy="32" r="30" fill="none" stroke="currentColor" stroke-width="1.5"/>
-      <circle cx="32" cy="32" r="20.5" fill="none" stroke="currentColor" stroke-width=".7"/>
-      <text x="32" y="38.2" text-anchor="middle" font-size="16.5" font-family="Georgia,serif" font-weight="700" fill="currentColor">IP</text>
-      <defs><path id="c1" d="M32 10.2 a21.8 21.8 0 1 1 -0.01 0"/></defs>
-      <text font-size="4.4" letter-spacing="1.05" fill="currentColor" font-family="JetBrains Mono,monospace"><textPath href="#c1">IBONARIUM PRESS · AUTOMATED DAILY · KYIV · 09:00 ·</textPath></text>
-    </svg>
-    <div class="brand"><b>ibonarium press</b><span>щоденна газета · automated</span></div>
-    <nav>
-      <a href="#issue">Випуск</a>
-      <a href="#feed">Стрічка</a>
-      <a href="#archive">Архів</a>
-      <a href="#categories">Категорії</a>
-      <a href="#about">Про видання</a>
-    </nav>
-    <span class="clock mono" id="kyivClock">KYIV --:--</span>
-    <a class="btn small" id="navPdf" href="#issue" style="display:none">PDF</a>
-  </div>
-</header>
-
-<div class="ticker" id="ticker" hidden>
-  <div class="tk-inner" id="tkTrack"></div>
-</div>
-
-<main>
-
-<!-- ОБКЛАДИНКА ДНЯ — під логотипом -->
-<div class="coverband" id="coverband">
-  <div class="wrap">
-    <div class="frame">
-      <img id="coverImg" alt="Генеративна обкладинка випуску" hidden>
-      <div class="ph" id="coverPh"></div>
+<div id="shell">
+  <header id="pagehead">
+    <div class="ph-l">
+      <span class="ph-t1">IBONARIUM<span class="ph-dot">:</span> KYIV</span>
+      <span class="ph-t2">THE LAST SIGNAL — OPEN WORLD SURVIVAL</span>
     </div>
-    <div class="cover-cap">
-      <span id="coverCapL">ОБКЛАДИНКА-МОЗАЇКА — ЗІБРАНА З ФОТОГРАФІЙ ДНЯ</span>
-      <span id="coverCapR">ПАЛІТРА — КОЛЬОРИ РУБРИК</span>
+    <div class="ph-r">
+      <span class="ph-badge">16-BIT</span>
+      <span class="ph-badge gold">MEGA DRIVE STYLE</span>
+      <span class="ph-badge">ISOMETRIC</span>
     </div>
-  </div>
-</div>
+  </header>
 
-<!-- МАТЕРІАЛ ДНЯ -->
-<section class="hero" id="home">
-  <div class="wrap">
-    <div id="leadBlock">
-      <span class="chip" id="leadChip" style="background:#B42B1E">МАТЕРІАЛ ДНЯ</span>
-      <h1 id="leadTitle">Щоденна газета, яку збирає машина</h1>
-      <p class="leadtext" id="leadText">Щодня о 09:00 за київським часом генератор збирає новини України
-        та світу з відкритих RSS-джерел, сортує за 14 рубриками, перекладає, верстає
-        два розвороти A3 і публікує PDF з обкладинкою-мозаїкою з фотографій дня.</p>
-      <p class="leadmeta" id="leadMeta">IBONARIUM PRESS · АВТОМАТИЧНА РЕДАКЦІЯ</p>
-      <div class="cta">
-        <a class="btn" href="#issue">Сьогоднішній випуск
-          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 2v9m0 0l-3.5-3.5M8 11l3.5-3.5M3 14h10"/></svg>
-        </a>
-        <a class="btn ghost" id="heroPdf" href="#" style="display:none">Завантажити PDF</a>
-        <a class="btn ghost" id="leadSrc" href="#" target="_blank" rel="noopener" style="display:none">Джерело ↗</a>
+  <div id="console">
+    <div id="console-top">
+      <div class="cbrand">
+        <span class="cb1">IBONARIUM</span>
+        <span class="cb2">16-BIT HOME CONSOLE — MODEL IK-1601</span>
+      </div>
+      <div class="cctl">
+        <button id="btn-power" class="cbtn active" title="Живлення"><i class="led"></i><span>POWER</span></button>
+        <button id="btn-reset" class="cbtn" title="Перезапуск гри"><i class="led"></i><span>RESET</span></button>
       </div>
     </div>
-    <aside class="today-card" id="todayCard">
-      <div class="tc-media"><img id="tcCover" alt="Розворот сьогоднішнього випуску"></div>
-      <div class="tc-body">
-        <div class="tc-row muted">
-          <span id="tcNo">IBONARIUM PRESS</span>
-          <span class="status wait" id="tcStatus"><i></i><span id="tcStatusText">О 09:00</span></span>
+
+    <div id="cartrow">
+      <div id="cart">
+        <div id="cart-label">
+          <span class="cl-top">IBONARIUM</span>
+          <span class="cl-mid">KYIV</span>
+          <span class="cl-low">THE LAST SIGNAL</span>
+          <span class="cl-foot">OPEN WORLD SURVIVAL • 16 MEG</span>
         </div>
-        <div class="tc-date" id="tcDate">Перший випуск готується</div>
-        <div class="tc-count mono">ДО НАСТУПНОЇ ГЕНЕРАЦІЇ <b id="countdown">--:--:--</b></div>
-        <div class="tc-actions">
-          <a class="btn small" id="tcPdf" href="#issue">Читати випуск</a>
-          <a class="btn small ghost" href="#mechanism">Як це працює</a>
+        <div id="cart-slot"></div>
+      </div>
+      <div id="cart-info">
+        <b>КАРТРИДЖ 16 MEG</b>
+        Великий відкритий світ 2500×2040 — ПЕРЕМАЛЬОВКА 16-БІТ (v4.9): карта ШИРША на +34% (захід-схід), РЕАЛЬНА РЕПРОЄКЦІЯ 60 тайлів/км — все стоїть на своїх географічних місцях. БАТЧ 34: 24 будівлі перемальовано у детальний 16-біт піксель-арт — вікна з РАМАМИ І ТІНЯМИ, вежі нижчі; СМЕРТІ ВІД ЇЖІ/ВОДИ НЕМАЄ — на нулі ходиш повільніше. КПІ — ВЕЛИКИЙ РАЙОН: кампус з корпусами, ПАРК КПІ (алейки, фонтан, квітники, гойдалки), ЗООПАРК з огорожею, база ВВ13 біля ст. Політехнічний інститут. КОНЧА-ЗАСПА — на узбережжі Дніпра (не внизу карти). Квартали БІЛЬШІ (сітка 26×25), вулиці ШИРШІ (4 тайли), артерії 4-6 тайлів, ДВОРИ з деревами й гойдалками. МЕТРО — 52 станції на реальних входах, відстані як у житті. 8500 будівель, Дніпро з островами (Муромець, Труханів, Гідропарк, Долобецький, Жуків), 13 мостів, Вишгородська гребля, аеропорт Жуляни, ВДНГ, Бровари, Бориспіль, Буча, Ірпінь, Гостомель, Трипільська ТЕЦ.
+        РЕЛІЗ v4.9 «ПЕРЕМАЛЬОВКА 16-БІТ • БЕЗ СМЕРТІ ВІД ЇЖІ • КПІ • КОНЧА-ЗАСПА»
+        <span class="cart-warn">Клавіатура: WASD — рух, E — дія (двері-БУДІВЛИ, метро, лут, ЛИСТИ), SPACE — МЕЧ, X — ВИНТОВКА, G — граната, H — аптечка, M — рюкзак, TAB — карта-план (ЗУМ колесо/+−, ТЯГ — зсув, клік = ТОЧКА МАРШРУТУ, GPS веде мінікартою; червоні будинки = заражені, зелені = звільнені), P — мінікарта «план міста», F — ліхтар, V — повний екран. СИРЕНА = шахеди: у метро та всередині будівель атаки НЕ діють. Герої кричать «HELP» — веди на базу ВВ13.</span>
+      </div>
+    </div>
+
+    <div id="tv">
+      <div id="crt">
+        <canvas id="game" width="720" height="504"></canvas>
+        <div id="scanlines"></div>
+        <div id="vign"></div>
+        <button id="btn-fs-crt" title="На все вікно (V / подвійний клік)">⛶</button>
+        <div id="dpad"><div id="dpad-stick"><div id="dpad-knob"></div></div></div>
+        <div id="tbtns">
+          <div class="tbn" data-tk="a">E</div>
+          <div class="tbn" data-tk="b">SWORD</div>
+          <div class="tbn" data-tk="k">RIFLE</div>
+          <div class="tbn" data-tk="c">MAP</div>
+          <div class="tbn" data-tk="d">BAG</div>
+          <div class="tbn" data-tk="e">LGT</div>
+          <div class="tbn" data-tk="h">RUN</div>
+          <div class="tbn tcar" data-tk="g">GAS</div>
+          <div class="tbn tcar" data-tk="br">BRK</div>
         </div>
-      </div>
-    </aside>
-  </div>
-</section>
 
-<div class="stats">
-  <div class="wrap">
-    <div class="stat"><div class="bar" style="background:#B42B1E"></div><b>14</b><span>рубрик-категорій</span></div>
-    <div class="stat"><div class="bar" style="background:#1D5F8A"></div><b>4</b><span>сторінки A3 у PDF</span></div>
-    <div class="stat"><div class="bar" style="background:#1E7A45"></div><b id="statTotal">120+</b><span>матеріалів щодня</span></div>
-    <div class="stat"><div class="bar" style="background:#C2570B"></div><b>09:00</b><span>щодня, Київ</span></div>
-  </div>
-</div>
+        <div id="hud" class="hidden">
+          <div id="hud-tl">
+            <canvas id="face" width="46" height="46"></canvas>
+            <div id="hud-bars">
+              <div class="bname">VIKTOR LEGEND KHOMENKO</div>
+              <div class="bar hp"><i id="bar-hp"></i><u>HP</u></div>
+              <div class="bar st"><i id="bar-st"></i><u>ST</u></div>
+              <div class="bar-row">
+                <div class="bar mini hu"><i id="bar-hu"></i></div>
+                <div class="bar mini wa"><i id="bar-wa"></i></div>
+                <span class="bmini">ЇЖА</span><span class="bmini">ВОДА</span>
+              </div>
+              <div id="hud-stats"><b id="st-kills">☠ 0</b><b id="st-att">✈ 0</b><b id="st-sav">♥ 0</b><b id="st-bld">⌂ 0</b></div>
+            </div>
+          </div>
 
-<!-- МЕХАНІЗМ -->
-<section id="mechanism">
-  <div class="wrap">
-    <div class="sechead">
-      <div>
-        <span class="kick">Mechanism</span>
-        <h2>Щоденний цикл генерації</h2>
-      </div>
-      <span class="mono muted" style="font-size:.72rem">WORKFLOW: DAILY.YML · CRON 09:00 KYIV</span>
-    </div>
-    <div class="spec">
-      <div><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="3" width="12" height="11" rx="1"/><path d="M2 6.5h12M5 1.5v3M11 1.5v3"/></svg>Оновлення щодня о 9:00</div>
-      <div><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 2h7l3 3v9H3z"/><path d="M10 2v3h3M5.5 8h5M5.5 11h5"/></svg>2 розвороти A3 (PDF)</div>
-      <div><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 3h12M2 6.5h12M2 10h8M2 13.5h6"/></svg>Новини України та світу</div>
-      <div><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M9 1L3 9h4l-1 6 6-8H8z"/></svg>Обкладинка малюється щодня</div>
-    </div>
-    <div class="steps">
-      <div class="step"><b style="background:#B42B1E">01</b><h3>Збір новин</h3><p>Українські та міжнародні джерела, RSS, інформаційні агентства — і дедуплікація схожих заголовків.</p></div>
-      <div class="step"><b style="background:#C2570B">02</b><h3>Сортування за категоріями</h3><p>Україна, оборона, світ, політика, суспільство, економіка, технології, наука, здоровʼя, культура, спорт, крипто, кібератаки, ШІ.</p></div>
-      <div class="step"><b style="background:#1E7A45">03</b><h3>Редакційна обробка</h3><p>Заголовки, короткі статті з текстом, посилання на джерела, підбір фотографій.</p></div>
-      <div class="step"><b style="background:#1D5F8A">04</b><h3>Верстка</h3><p>Два розвороти A3, кольорові блоки рубрик, обкладинка-мозаїка з фото дня, фото й чорна панель даних з чотирма колонками.</p></div>
-      <div class="step"><b style="background:#6B3FA0">05</b><h3>Публікація</h3><p>Генерація PDF та автоматичне оновлення GitHub Pages.</p></div>
-    </div>
-  </div>
-</section>
+          <div id="hud-tr">
+            <canvas id="compass" width="176" height="18"></canvas>
+            <div id="hud-loc">ПОДІЛ</div>
+            <div id="hud-day">ДЕНЬ 1 <span id="hud-clock">08:00</span> <span id="hud-wx" class="wxs">СОНЦЕ</span> <b id="hud-warn"></b></div>
+            <canvas id="minimap" width="120" height="120"></canvas>
+            <div id="hud-mission">
+              <span class="mflag"></span>
+              <div id="hud-mtitle">...</div>
+            </div>
+            <div id="hud-mob"></div>
+          </div>
 
-<!-- СЬОГОДНІШНІЙ ВИПУСК -->
-<section id="issue">
-  <div class="wrap">
-    <div class="sechead">
-      <div>
-        <span class="kick">Today's issue</span>
-        <h2>Сьогоднішній випуск</h2>
-      </div>
-      <a class="btn ghost small" id="issuePdfBtn" href="#" style="display:none">Завантажити PDF</a>
-    </div>
-    <div id="issueBody">
-      <div class="nodata" id="issueEmpty">Перший випуск ще не згенеровано. Увімкніть GitHub Actions
-        (вкладка <code>Actions</code> → <code>Run workflow</code>) — газета зʼявиться тут о 09:00 за київським часом,
-        а файл лежатиме в <code>issues/&lt;дата&gt;.pdf</code>.</div>
-    </div>
-  </div>
-</section>
+          <div id="hud-alert" class="hidden"></div>
 
-<!-- СТРІЧКА -->
-<section id="feed">
-  <div class="wrap">
-    <div class="sechead">
-      <div>
-        <span class="kick">Live wire · оновлення щогодини</span>
-        <h2>Стрічка новин</h2>
-      </div>
-      <span class="mono muted" style="font-size:.72rem" id="feedMeta"></span>
-    </div>
-    <div class="feedlist" id="feedList">
-      <div class="nodata" id="feedEmpty">Стрічка ще не оновлювалася — workflow <code>ticker.yml</code> запускається щогодини.</div>
-    </div>
-  </div>
-</section>
+          <div id="hotbar">
+            <div class="slot" data-i="0"><canvas width="26" height="22"></canvas><b>SPACE</b><span id="hb-a1"></span></div>
+            <div class="slot" data-i="1"><canvas width="26" height="22"></canvas><b>X</b><span id="hb-a2"></span></div>
+            <div class="slot" data-i="2"><canvas width="26" height="22"></canvas><b>G</b><span id="hb-a3"></span></div>
+            <div class="slot" data-i="3"><canvas width="26" height="22"></canvas><b>H</b><span id="hb-a4"></span></div>
+          </div>
 
-<!-- АРХІВ -->
-<section id="archive">
-  <div class="wrap">
-    <div class="sechead">
-      <div>
-        <span class="kick">Archive</span>
-        <h2>Архів випусків</h2>
-      </div>
-      <span class="mono muted" style="font-size:.72rem" id="arcCount"></span>
-    </div>
-    <div class="arcgrid" id="arcGrid">
-      <div class="nodata">Архів порожній. Кожен день тут зʼявлятиметься новий випуск із превʼю розворотів і PDF.</div>
-    </div>
-  </div>
-</section>
+          <div id="prompt" class="hidden"></div>
+          <div id="log"></div>
+          <div id="banner" class="hidden"></div>
+          <div id="hurt"></div>
+          <div id="toolbelt">
+            <span id="tb-light" class="tb hidden">ЛІХТАР</span>
+            <span id="tb-radio" class="tb hidden">РАДІО</span>
+            <span id="tb-car" class="tb hidden">АВТО</span>
+          </div>
+        </div>
 
-<!-- КАТЕГОРІЇ -->
-<section id="categories">
-  <div class="wrap">
-    <div class="sechead">
-      <div>
-        <span class="kick">Categories</span>
-        <h2>Категорії</h2>
-      </div>
-      <span class="mono muted" style="font-size:.72rem">14 РУБРИК · ЩОДЕННО</span>
-    </div>
-    <div class="catgrid" id="catGrid">
-      <div class="nodata">Дані зʼявляться після першої генерації випуску.</div>
-    </div>
-  </div>
-</section>
+        <div id="ui">
+          <div id="boot" class="screen"></div>
 
-<!-- ПРО ВИДАННЯ -->
-<section id="about">
-  <div class="wrap about">
-    <div class="sechead">
-      <div>
-        <span class="kick">About</span>
-        <h2>Про видання</h2>
-      </div>
-    </div>
-    <div class="cols">
-      <div>
-        <p><b>IBONARIUM PRESS</b> — щоденна газета, яку збирає і верстує машина. Щодня о 09:00
-          за київським часом генератор збирає новини з відкритих RSS-джерел України та світу,
-          сортує їх за чотирнадцятьма категоріями (від оборони до кібератак і ШІ), складає короткі
-          статті з посиланнями на першоджерела, підбирає фотографії та верстає два розвороти A3 —
-          світлу класичну газетну сітку з антиквою, кольоровими блоками рубрик і газетними
-          колонтитулами. Внизу стор. 4 — чорна «данова панель»: космічна погода NOAA,
-          таблиця АПЛ, моніторинг кібератак і новини ШІ.</p>
-        <p>Обкладинка випуску — мозаїка з фотографій дня: 4–8 найкращих матеріалів із фото
-          складаються в сітку з дуетон-відтінком кольору своєї рубрики й бейджем випуску.
-          Щодня поверх мозаїки детерміновано обираються 1–2 <b>арт-фільтри</b>: глітчі
-          зі зсувом RGB-каналів, конструктивістські полоси, сканлайни, ризограф,
-          зміщений друк, газетний растр, піксельне дроблення, розтяжки, сітка
-          модернізму, діагональні площини, зерно — обкладинка кожного дня має власний
-          характер. Якщо фото менше чотирьох — алгоритм малює генеративну композицію
-          в дусі конструктивізму. Пустельних клітин і блоків не буває: клітина без
-          нового фото заповнюється повтором з іншим кадруванням, а слот без матеріалу
-          в сітці газети — фотографією дня.</p>
-        <p>Схожі заголовки з різних джерел (той самий сюжет у двох агенцій) зливаються в один
-          матеріал: у газеті та на сайті кожна новина зʼявляється один раз. Верстка при цьому
-          ніколи не повторюється: шаблони смуг обираються детерміновано за датою випуску.</p>
-        <p>Стрічка новин у верхній частині сторінки оновлюється щогодини окремим workflow —
-          це максимум «реального часу», який можливий на статичному GitHub Pages без сервера.</p>
-        <div class="note">Видання не має людського редактора. Кожен матеріал — автоматичний короткий
-          переказ із посиланням на джерело; повні тексти читайте на сайтах видань. Якщо ви —
-          правовласник фотографії і хочете її вилучити, відкрийте issue у репозиторії.</div>
-      </div>
-      <div>
-        <span class="kick" style="display:block; margin-bottom:14px">Джерела останнього випуску</span>
-        <div class="srcs" id="srcList"></div>
-        <span class="kick" style="display:block; margin:26px 0 14px">Технічний стек</span>
-        <div class="srcs">
-          <span>python · reportlab</span><span>rss / feedparser</span>
-          <span>pillow · генеративна графіка</span><span>github actions</span><span>github pages</span>
+          <div id="title" class="screen hidden">
+            <canvas id="logo" width="320" height="150"></canvas>
+            <div id="menu"></div>
+            <div id="title-foot">© 199X IBONARIUM GAMES • KYIV • 16-BIT ISOMETRIC SURVIVAL</div>
+          </div>
+
+          <div id="loading" class="screen hidden">
+            <div class="ld1">СЕКТОР</div>
+            <div id="load-sector">—</div>
+            <div id="load-head"><span id="load-word">ЗАВАНТАЖЕННЯ…</span><span id="load-pct">0%</span></div>
+            <div id="load-bar"><i><b></b></i></div>
+            <div id="load-list"></div>
+            <div id="load-tip">—</div>
+          </div>
+
+          <div id="pause" class="screen hidden">
+            <div class="pt">ПАУЗА</div>
+            <div id="pause-menu" class="menu"></div>
+          </div>
+
+          <div id="inv" class="panel hidden">
+            <div class="pt small">РЮКЗАК ВІКТОРА</div>
+            <div id="inv-list"></div>
+            <div class="pt small">КРАФТ</div>
+            <div id="craft-list"></div>
+            <div class="ptiny">M / ESC — ЗАКРИТИ • ENTER/КЛІК — ВИКОРИСТИ</div>
+          </div>
+
+          <div id="bigmap" class="screen hidden">
+            <div class="pt small" id="map-title">КАРТА КИЄВА — ВСЕ ВІДКРИТО • КЛІК = ТОЧКА МАРШРУТУ • ЗУМ ДО ×6</div>
+            <div id="map-row">
+              <canvas id="mapc" width="500" height="580"></canvas>
+              <div id="map-zoom">
+                <button id="map-zin" title="Збільшити (колесо вгору)">+</button>
+                <button id="map-zout" title="Зменшити (колесо вниз)">−</button>
+                <button id="map-zfit" title="Вся карта">□</button>
+              </div>
+              <aside id="map-side"></aside>
+            </div>
+            <div class="ptiny">КЛІК ПО КАРТІ ЧИ ПО СПИСКУ СПРАВА — ТОЧКА МАРШРУТУ (GPS ВЕДЕ МІНІКАРТОЮ) • P — МІНІКАРТА «ПЛАН МІСТА» • TAB — ЗАКРИТИ</div>
+          </div>
+
+          <div id="dialog" class="hidden">
+            <div id="dlg-name">РАДІО</div>
+            <div id="dlg-text">—</div>
+            <div id="dlg-opts"></div>
+          </div>
+
+          <div id="controls" class="screen hidden">
+            <div class="pt">КЕРУВАННЯ</div>
+            <div id="ctrl-list">
+              <div><b>WASD / ←↑↓→</b> рух у 8 напрямках</div>
+              <div><b>SHIFT</b> біг (витрачає витривалість)</div>
+              <div><b>E</b> взаємодія: лут, схованки, метро, авто</div>
+              <div><b>E НА ДВЕРЯХ — СХОВАТИСЯ В БУДИНКУ:</b> зомбі втрачають слід і розходяться; всередині повільне лікування; E — вийти (обережно — шум)</div>
+              <div><b>КВЕСТ «НЕДОСТАВЛЕНІ» — ПОШТА КИЄВА:</b> по всіх районах розкидано 26 НЕДОСТАВЛЕНИХ ЛИСТИВ (жовті конверти, видно на TAB-карті і мінікарті; журнал — у панелі справа на карті). Читай — у кожному листі описано СХОВАНКУ автора з гарантованим лутом. Листи пов'язує «НІЧНА ГОЛОСНА» — голос, що щовночі читає недоставлене на 103.1. Збери всі 26 — база ВВ13 поставить їх в ефір: фінальна сцена і нагорода — МЕЧ «ЛЕГЕНДА» (SPACE рубає 62 замість 44). Дніпро і Десна — вода: листи там не лежать</div>
+              <div><b>ІНТЕР'ЄРИ БУДИНКІВ (2-4 ПОВЕРХИ):</b> E на дверях будь-якої будівлі — зайти всередину: кімнати з меблями, сходи між поверхами, заражені на кожному поверсі. Вбий усіх — будівлю ЗВІЛЬНЕНО (зелена позначка на карті, можна ховатись і відпочивати). Через 30-40 хв зомбі захоплюють її назад — так чистиш РАЙОНИ</div>
+              <div><b>МЕТРО — ДРУГА МАПА:</b> в кожному районі вхід з КРАСНОЮ БУКВОЮ М. E — спуск у підземку: платформи, тунелі-лабіринти, колії, темрява і заражені. На коліях — ВАГОНИ, у відгалудженнях — СЕРВЕРНІ (стійки з лутом) і МАЙСТЕРНІ (верстак-крафт). Зі станції Оболонь дійдеш тунелями до Печерської. У метро ПОВІТРЯНІ АТАКИ НЕ ДІЮТЬ. Сходи в залі — назад на поверхню. Таб (карта) показує СХЕМУ ТУНЕЛІВ</div>
+              <div><b>У ПІДЗЕМКЕ ТЕМНО:</b> F — ліхтар (батарейки — на полиці станцій і в тунелях); світильники дають безпечні острівці світла</div>
+              <div><b>SPACE — МЕЧ:</b> розмах по дузі — відкидає і оглушує; 2 удари вбивають; удар у МОМЕНТ замаху зараженого = ПАРУВАННЯ (без шкоди, ворог відлітає)</div>
+              <div><b>X — ВИНТОВКА:</b> стріляє патронами 5.45 на велику дистанцію; патрони крафться з запчастин на верстаку бази ВВ13</div>
+              <div><b>БОЙОВКА:</b> і-фрейми після удару, не більше 2 заражених тиснуть одночасно (решта кружляє кільцем), замах видно заздалегідь (червоний '!')</div>
+              <div><b>БАЗА ВВ13 • КПІ</b> (біля вокзалу, шукай синьо-жовтий прапор): безпечна зона — заражені не заходять; склад, верстак (патрони, гранати), відпочинок, збереження</div>
+              <div><b>АВТО (батч 11 — ОПУКЛІ):</b> 6 детальних моделей (седани, хетчбек, ліфтбек, таксі, позашляховик, пікап): купол даху з блиском, вигнуті борти з градієнтом, великі вікна, похиле лобове, пояс-молдинг, крила над арками — сідай E, їдь W/S/A/D</div>
+              <div><b>ПОВІТРЯНА АТАКА:</b> раз на 5–10 хв сирена, потім 5–6 шахедів летить на район; червоні хрести — точки падіння; шахед падає, горить 1–2 хв; <b>ІНДИКАТОР ТРИВОГИ ВГОРІ ЕКРАНА:</b> жовтий відлік до сирени → червона АТАКА (скільки шахедів у повітрі, чи ти в укритті) → зелений ВІДБІЙ. СХОВАЙСЯ: спустись у метро (атаки там не діють), зайди в будинок (E на дверях) або на базу/схованку</div>
+              <div><b>ВЦІЛІЛІ «HELP»:</b> E — забрати з собою, герой іде за Легендою; за ними теж женуться зомбі; доведи на базу ВВ13 — +нагорода і статистика «врятовано»</div>
+              <div><b>СТАТИСТИКА (зліва під шкалами):</b> ☠ заражених знищено • ✈ атак пережито • ♥ людей врятовано</div>
+              <div><b>G</b> кинути гранату • <b>H</b> аптечка</div>
+              <div><b>M / I</b> рюкзак і крафт</div>
+              <div><b>TAB — ВЕЛИКА КАРТА-ПЛАН (720×580):</b> сітка міста, всі 14 РАЙОНІВ з назвами, 8 станцій метро, 8 схованок, 14 локацій (Софія, Золоті ворота, Майдан, Лавра, Батьківщина-Мати…), 5 радіовеж, база ВВ13, ціль місії, точки падіння шахедів. <b>ЗУМ: колесо миші або кнопки + − □, ТЯГ — зсув карти.</b> Кольорові РАЙОНИ з межами, позначки БУДИНКІВ (червоні = заражені, зелені = звільнені), СЕРВЕРНІ/МАЙСТЕРНІ метро. <b>КЛІК по карті або по рядку у списку справа ставить РОЖЕВИЙ ПРАПОРЕЦЬ-МАРШРУТ:</b> пунктирна лінія і відстань, повторний клік поруч — зняти. GPS працює і на мінікарті, і на компасі</div>
+              <div><b>P — МІНІКАРТА «ПЛАН МІСТА»:</b> вся карта 560×660 у мінікарті з усіма позначками, рамкою твого локального виду і рожевою GPS-лінією до точки маршруту; P повертає локальний режим. У локальному режимі GPS — стрілка на краю мінімапи + відстань у метрах</div>
+              <div><b>F</b> ліхтар (ночі без нього — сліпота)</div>
+              <div><b>ПОГОДА:</b> сонце / дощ / вітер змінюються самі — дощ ховає тебе, вітер розносить шум</div>
+              <div><b>ESC</b> пауза</div>
+              <div><b>АВТО:</b> W/S — газ/гальмо, A/D — повороти, E — вийти</div>
+            </div>
+            <button class="tbtn" onclick="IB.MAIN.backToTitle()">← НАЗАД (ESC)</button>
+          </div>
+
+          <div id="about" class="screen hidden">
+            <div class="pt">ПРО ГРУ ТА АСЕТИ</div>
+            <div id="about-list">
+              <div><b>IBONARIUM: KYIV — THE LAST SIGNAL</b> — ізометричний open world survival у стилі 16-bit Sega Mega Drive. Велика карта 560×660 (Київська область): Оболонь, Поділ, Старе місто, Хрещатик, Майдан, Печерськ, Лавра, Батьківщина-Мати, Лівий берег, ТРОЄЩИНА (колоритні панельки), Дарниця, Гідропарк, метро і Дніпро з мостами — а ЗА МІСТОМ крізь хвойний ліс — дачний масив і СЕЛИЩЕ ІРПІНЬ з каплицею, криницею і радіовежею. АЗС з заправкою, супермаркети FN<, стадіони, вивіски і графіті (LOL, LEGEND) на стінах.
+              КВЕСТ «НЕДОСТАВЛЕНІ»: 26 листів по районах, схованки авторів, ефір 103.1 «Нічної Голосної» — пошта Києва працює навіть тепер.</div>
+              <div><b>ГРАФІКА: ВЛАСНИЙ 16-BIT ПІКСЕЛЬ-АРТ СТУДІЇ IBONARIUM.</b></div>
+              <div>Міські будівлі, дороги і пропси відрендерені в ізометрію 2:1 спеціально під тайл-сітку гри (32×16) і оброблені постапокаліптичним фільтром: пил, сажа, вибиті вікна, іржа, бруд на дахах. Персонажі, предмети, транспорт і локації-домінанти намальовані кодом у фірмовій палітрі гри. Вся графіка гри — оригінальна робота студії IBONARIUM GAMEWORKS.</div>
+              <div><b>ЗБРОЯ/БОЙОВКА:</b> меч (SPACE, дуга + відкидання + оглушення + парирування) і винтовка СКС (X). Патрони — ресурс: збирай <b>запчастини</b> (ящики, авто, бочки, трупи) і крафти патрони/гранати на верстаку бази ВВ13. Герой — <b>VIKTOR LEGEND KHOMENKO</b>: оригінальний спрайт (оливкова куртка, рюкзак, людські пропорції, 4-кадровий ходовий цикл, 4 напрямки). Заражені — пошарпані, з рваним одягом. <b>База ВВ13 • КПІ</b> — безпечна зона зі складом, верстаком і прапором: крафть, складай лут, відпочивай, сюди ж водиш врятованих.</div>
+              <div><b>ПОВІТРЯНІ АТАКИ + РЯТУВАННЯ:</b> кожні 5–10 хв — сирена і група шахедів (5–6 шт) на район: червоні хрести показують точки падіння, сховайся на ВВ13/схованці або відійди; точка падіння палить 1–2 хв. Вцілілі кричать «HELP» — E забрати, веди на базу, поки зомбі не з'їли. Статистика в HUD: ☠ зомбі вбито / ✈ атак пережито / ♥ людей врятовано.</div>
+              <div><b>МАСШТАБ МІСТА </b> всі будівлі ВИЩІ за героя (хатки 1.4x, крамниці 1.3-1.5x, хрущовки ~1.9x, панельки-дев'ятки ~4.8x, дачі Ірпеня 1.5-1.9x), авто значно більші за героя, дороги-магістралі 4 смуги, комплекси з 3-4 будинків навколо дворів, дачі Ірпеня 2×2 з парканами і садами.</div>
+              <div> <span class="paid"></span></div>
+              <div><i>Гра працює офлайн, ліцензійно чисто.</i></div>
+              <div><b>МЕТРО — ПІДЗЕМНА КАРТА МІСТА:</b> кожен район має станцію з знаком М. Спуск (E) → платформи, тунелі-лабіринти з коліями, фонарики, заражені в темряві, поличі з батарейками. Мапа метро синхронна з містом: спустився на Оболоні (35,37) — дійшов до Печерської (139,171). Дві карти міста: поверхня і тунелі (TAB перемикає вигляд). Шахеди в тунелях не вибухають — це найбільше укриття міста</div>
+              <div><b>ЕМУЛЯТОР:</b> слот Sega Mega Drive/Genesis ROM працює на EmulatorJS (Genesis Plus GX) — підвантажується з CDN, потрібна ваша власна ROM-копія. На мобільних EmulatorJS показує свій віртуальний геймпад автоматично.</div>
+            </div>
+            <button class="tbtn" onclick="IB.MAIN.backToTitle()">← НАЗАД (ESC)</button>
+          </div>
+
+          <div id="dead" class="screen hidden">
+            <div class="pt red">ВАШ ЧАС В ІБОНАРІУМІ ЦЬОГО РАЗУ:</div>
+            <div id="dead-stats"></div>
+            <div id="dead-txt">Ти загинув на вулицях Києва…</div>
+            <div class="ptiny">ENTER — ВІДНОВИТИСЬ В ОСТАННІЙ СХОВАНЦІ</div>
+          </div>
+
+          <div id="end" class="screen hidden">
+            <div class="pt">ОСТАННІЙ СИГНАЛ ПЕРЕДАНО</div>
+            <div id="end-stats"></div>
+            <div class="ptiny">ENTER — ПРОДОВЖИТИ ВИЖИВАННЯ У ВІДКРИТОМУ СВІТІ</div>
+          </div>
         </div>
       </div>
+
+      <div id="tv-power"></div>
+    </div>
+
+    <div id="console-bottom">
+      <div class="cb-note">CRT 720×504 • КАМЕРА ВИСОКА (x1.5) • ГРАФІКА: ВЛАСНИЙ 16-BIT ПІКСЕЛЬ-АРТ • ІЗОМЕТРІЯ 2:1 • РЕЛІЗ v4.9 «ПЕРЕМАЛЬОВКА 16-БІТ • БЕЗ СМЕРТІ ВІД ЇЖІ • КПІ • КОНЧА-ЗАСПА» — 16.12.2026</div>
+      <div class="cb-ctl">
+        <label class="slider"><span>ГУЧНІСТЬ</span><input id="vol" type="range" min="0" max="100" value="55"></label>
+        <button id="btn-scan" class="tbtn active">CRT</button>
+        <button id="btn-fs" class="tbtn">⛶ FULLSCREEN</button>
+      </div>
     </div>
   </div>
-</section>
 
-</main>
-
-<footer>
-  <div class="rainbow" id="footRainbow"></div>
-  <div class="wrap" style="padding-top:22px">
-    <svg class="seal" viewBox="0 0 64 64" aria-hidden="true">
-      <circle cx="32" cy="32" r="30" fill="none" stroke="currentColor" stroke-width="1.5"/>
-      <circle cx="32" cy="32" r="20.5" fill="none" stroke="currentColor" stroke-width=".7"/>
-      <text x="32" y="38.2" text-anchor="middle" font-size="16.5" font-family="Georgia,serif" font-weight="700" fill="currentColor">IP</text>
-      <defs><path id="c2" d="M32 10.2 a21.8 21.8 0 1 1 -0.01 0"/></defs>
-      <text font-size="4.4" letter-spacing="1.05" fill="currentColor" font-family="JetBrains Mono,monospace"><textPath href="#c2">IBONARIUM PRESS · AUTOMATED DAILY · KYIV · 09:00 ·</textPath></text>
-    </svg>
-    <div class="fbrand"><b>ibonarium press</b><span>automated edition</span></div>
-    <div class="flinks">
-      <a href="#issue">Випуск</a><a href="#archive">Архів</a>
-      <a href="#categories">Категорії</a><a href="#about">Про видання</a>
+  <section id="release">
+    <div class="rel-title">▓ OFFICIAL RELEASE — IBONARIUM GAMEWORKS PRESENTS </div>
+    <div class="rel-grid">
+      <div class="rel-brand">
+        <img src="logo.jpg" alt="IBONARIUM GAMEWORKS — PLAY • EXPLORE • SURVIVE" class="rel-logo">
+        <div class="rel-tag">PLAY • EXPLORE • SURVIVE</div>
+        <div class="rel-studio">IBONARIUM GAMEWORKS — INDEPENDENT PIXEL GAMES STUDIO, KYIV</div>
+      </div>
+      <div class="rel-poster"><img src="1.jpg" alt="Плакат KYIV — THE LAST SIGNAL"></div>
+      <div class="rel-info">
+        <div class="rel-name">KYIV — THE LAST SIGNAL</div>
+        <div class="rel-ver">РЕЛІЗ v3.8 «ПІДПИСАНА КАРТА» • 16 ЛИСТОПАДА 2026 • 1 PLAYER</div>
+        <p><b>Про гру.</b> Ізометричний 16-bit open world survival у покинутому Києві й Київській області (карта 560×660): 28 районів від Оболоні до Троєщини, Дніпро з мостами, метро, села, ліси, гори і Трипільська гора. Віктор Легенд Хоменко проти орд заражених, повітряних атак і голоду: меч і винтовка, зачистка будинків 2-4 поверхи, рятування вцілілих, база ВВ13 • КПІ, схема тунелів метро, авто, АЗС, погода і дні, що змінюються.</p>
+        <p><b>Нове у релізі v3.1 — квест «НЕДОСТАВЛЕНІ»:</b> 26 листів, по одному в кожному районі. Кожен лист — голос того, хто вже не дозвонився; у кожному — схованка автора з лутом. Усі нитки ведуть до «Нічної Голосної» — радіо 103.1, що щовночі читає недоставлене. Збери всі листи і постав їх в ефір з бази ВВ13: нагорода — МЕЧ «ЛЕГЕНДА».</p>
+        <div class="rel-credit">
+          <span><b>ГРАФІКА:</b> власний 16-bit піксель-арт студії • ізометрія 2:1 • постапокаліптичний фільтр</span>
+          <span><b>ГЕЙМПЛЕЙ, КОД, СВІТ ТА ЗВУК:</b> розроблено з нуля студією IBONARIUM GAMEWORKS</span>
+          <span><b>АВТОР ГРИ: © IBONARIUM GAMEWORKS • Київ • 15.11.2026 • v1.3 LAVANDA AUDIT IBONARIUM COSMO DYNAMICS LAB LIVE </b></span>
+          <span><b>ДАТА РЕЛІЗУ:</b> 15.11.2026 • ВЕРСІЯ v3.8 • МОДЕРАЦІЯ: M — MATURE 17+</span>
+        </div>
+      </div>
     </div>
-    <span class="mono muted" style="font-size:.68rem" id="genStamp"></span>
-  </div>
-</footer>
+  </section>
 
-<script src="issues/data.js"></script>
-<script src="issues/ticker.js"></script>
-<script>
-/* IBONARIUM PRESS — клієнтська логіка сайту */
-'use strict';
-const DATA = window.IBONARIUM_DATA || null;
-const TICKER = window.IBONARIUM_TICKER || null;
-const CATS_UK = {ukraine:'Україна', war:'Оборона', world:'Світ', politics:'Політика',
-  society:'Суспільство', economy:'Економіка', tech:'Технології', science:'Наука',
-  health:"Здоровʼя", culture:'Культура', sport:'Спорт', crypto:'Крипто',
-  cyber:'Кібератаки', ai:'ШІ'};
-const CAT_COLOR = {ukraine:'#B42B1E', war:'#37465B', world:'#1D5F8A', politics:'#6B3FA0',
-  society:'#8D5B2C', economy:'#1E7A45', tech:'#0F7F91', science:'#66801C',
-  health:'#B03A67', culture:'#9A4E9E', sport:'#C2570B', crypto:'#B7791F',
-  cyber:'#3C3C8F', ai:'#C01F5C'};
-const $ = (id) => document.getElementById(id);
-const esc = (s) => String(s || '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const smallPreview = (p) => p.replace(/(spread-\d)\.jpg$/, '$1-small.jpg');
-const catColor = (c) => CAT_COLOR[c] || '#37465B';
+  <section id="romsec">
+    <div class="rom-t">▓ СЛОТ SEGA MEGA DRIVE / GENESIS — EMULATORJS (GENESIS PLUS GX)</div>
+    <div class="rom-d">Хочеш запустити справжню 16-битну ROM-ку? Вибери файл (.md / .bin / .gen / .smd / .zip) — ядро емулятора підвантажиться з CDN EmulatorJS. Наш картридж KYIV грається прямо на сторінці вище — без файлів.</div>
+    <div class="rom-row">
+      <input id="romfile" type="file" accept=".md,.bin,.gen,.smd,.zip,.68k,.sgd">
+      <button id="rom-start" class="tbtn active">▶ ЗАПУСТИТИ ROM</button>
+    </div>
+    <div id="ejs-wrap" class="hidden"><div id="ejs-game" style="width:100%;aspect-ratio:10/7;background:#000"></div></div>
+  </section>
 
-/* кольорова стрічка рубрик у футері + плейсхолдер обкладинки */
-(function paintRainbow(){
-  const cols = Object.keys(CATS_UK).map(catColor);
-  const strip = (el) => { if (el) el.innerHTML = cols.map(c =>
-    '<span style="flex:1;background:' + c + '"></span>').join(''); };
-  strip($('footRainbow'));
-  const ph = $('coverPh');
-  if (ph) ph.style.background = 'linear-gradient(100deg,' + cols.join(',') + ')';
-})();
+  <footer id="pagefoot">
+    <span>IBONARIUM: KYIV — THE LAST SIGNAL • open world survival у стилістиці Sega Mega Drive • вся графіка — оригінальний 16-bit піксель-арт студії IBONARIUM GAMEWORKS • РЕЛІЗ 15.11.2026</span>
+    <span class="foot-keys">WASD РУХ • SHIFT БІГ • E ДІЯ (ДВЕРІ • ЛУТ • ЛИСТИ) • SPACE МЕЧ (ПАРУВАННЯ) • X ВИНТОВКА • G ГРАНАТА • H АПТЕЧКА • M РЮКЗАК/КРАФТ • TAB КАРТА-ПЛАН (КЛІК = ТОЧКА GPS) • P ПЛАН МІСТА • F ЛІХТАР • V ПОВНИЙ ЕКРАН • ESC ПАУЗА</span>
+  </footer>
+</div>
 
-/* ── київський час ── */
-function kyivParts() {
-  const f = new Intl.DateTimeFormat('uk-UA', {timeZone:'Europe/Kyiv', year:'numeric', month:'2-digit',
-    day:'2-digit', hour:'2-digit', minute:'2-digit', second:'2-digit', hour12:false});
-  const p = {};
-  for (const {type, value} of f.formatToParts(new Date())) p[type] = value;
-  return p;
-}
-function tickClock() {
-  const p = kyivParts();
-  $('kyivClock').textContent = 'KYIV ' + p.hour + ':' + p.minute;
-  const sec = (+p.hour) * 3600 + (+p.minute) * 60 + (+p.second);
-  let d = 9 * 3600 - sec;
-  if (d <= 0) d += 86400;
-  const hh = String(Math.floor(d / 3600)).padStart(2, '0');
-  const mm = String(Math.floor(d % 3600 / 60)).padStart(2, '0');
-  const ss = String(d % 60).padStart(2, '0');
-  const el = $('countdown');
-  if (el) el.textContent = hh + ':' + mm + ':' + ss;
-}
-tickClock();
-setInterval(tickClock, 1000);
-
-/* ── стрічка (бігучий рядок) ── */
-(function renderTicker() {
-  if (!TICKER || !TICKER.items || !TICKER.items.length) return;
-  const mk = (it) => '<span class="tk"><b>' + esc(it.ts) + '</b><i style="background:' +
-    catColor(it.c) + '">' + esc(CATS_UK[it.c] || it.c) +
-    '</i><a href="' + esc(it.u) + '" target="_blank" rel="noopener">' + esc(it.t) +
-    '</a><em>— ' + esc(it.s) + '</em></span>';
-  const half = TICKER.items.map(mk).join('');
-  $('tkTrack').innerHTML = half + half;
-  $('ticker').hidden = false;
-})();
-
-/* ── матеріал дня + обкладинка ── */
-function renderLead(latest) {
-  const lead = latest.lead || {};
-  if (!lead.title) return;
-  const col = lead.color || catColor(Object.keys(CATS_UK).find(k => CATS_UK[k] === lead.category));
-  $('leadChip').textContent = lead.category || 'МАТЕРІАЛ ДНЯ';
-  $('leadChip').style.background = col;
-  $('leadTitle').textContent = lead.title;
-  if (lead.text) $('leadText').textContent = lead.text;
-  $('leadMeta').innerHTML = 'ДЖЕРЕЛО: ' + esc(lead.source || '') +
-    (lead.url ? ' · <a href="' + esc(lead.url) + '" target="_blank" rel="noopener">читати першоджерело ↗</a>' : '');
-  if (lead.url) { $('leadSrc').href = lead.url; $('leadSrc').style.display = ''; }
-}
-
-function renderCover(latest) {
-  const img = $('coverImg'), ph = $('coverPh');
-  if (latest.cover) {
-    img.src = latest.cover;
-    img.hidden = false;
-    ph.style.display = 'none';
-    img.onerror = function () { img.hidden = true; ph.style.display = ''; };
-  }
-  $('coverCapL').textContent = (latest.coverCaption ||
-    'ОБКЛАДИНКА ВИПУСКУ — КОМПОЗИЦІЮ ГЕНЕРОВАНО АЛГОРИТМОМ ЗА ДАТОЮ').toUpperCase();
-  $('coverCapR').textContent = (latest.dateHuman || latest.date || '').toUpperCase();
-}
-
-/* ── сьогоднішній випуск ── */
-function renderIssue(latest) {
-  const body = $('issueBody');
-  const fig = (src, a, b) =>
-    '<figure><img loading="lazy" src="' + esc(src) + '" alt="Сторінки ' + a + '—' + b + ' випуску">' +
-    '<figcaption><span>Розворот ' + a + '–' + b + '</span><span>A3 · PDF</span></figcaption></figure>';
-  let html = '<div class="issuemeta">' +
-    '<span>№ <b>' + String(latest.number).padStart(3, '0') + '</b></span>' +
-    '<span><b>' + esc(latest.dateHuman || latest.date) + '</b></span>' +
-    '<span>матеріалів: <b>' + (latest.total || '—') + '</b></span>' +
-    '<span>шаблон верстки: <b>' + esc((latest.layout || {}).front || '—') + '</b></span>' +
-    '<span>згенеровано: <b>' + esc((latest.generatedAt || '').replace('T', ' · ')) + '</b></span></div>';
-  html += '<div class="spreads">' +
-    (latest.spreads && latest.spreads[0] ? fig(latest.spreads[0], 4, 1) : '') +
-    (latest.spreads && latest.spreads[1] ? fig(latest.spreads[1], 2, 3) : '') + '</div>';
-  html += '<div class="pdfpanel"><object data="' + esc(latest.pdf) + '" type="application/pdf">' +
-    '<p style="padding:30px;color:#a59d8c">Перегляд PDF недоступний у цьому браузері — ' +
-    '<a class="btn small" href="' + esc(latest.pdf) + '">завантажити випуск</a></p></object></div>';
-  /* рубрики: заголовок дня не дублюється в колонках; у кожної новини — короткий текст */
-  const leadTitle = (latest.lead || {}).title || '';
-  const heads = [];
-  for (const cat of Object.keys(CATS_UK)) {
-    let items = (latest.headlines || {})[cat] || [];
-    items = items.filter(it => it.t !== leadTitle);
-    if (!items.length) continue;
-    heads.push('<div class="hcol"><h4 style="background:' + catColor(cat) + '"><span>' +
-      CATS_UK[cat] + '</span><span>' + ((latest.counts || {})[cat] || '') + '</span></h4><ul>' +
-      items.map(it =>
-        '<li><a href="' + esc(it.u) + '" target="_blank" rel="noopener">' + esc(it.t) + '</a>' +
-        (it.x ? '<p>' + esc(it.x) + '</p>' : '') +
-        ' <em>· ' + esc(it.s) + '</em></li>').join('') + '</ul></div>');
-  }
-  if (heads.length) html += '<div class="heads">' + heads.join('') + '</div>';
-  body.innerHTML = html;
-  $('issuePdfBtn').href = latest.pdf;
-  $('issuePdfBtn').style.display = '';
-  $('heroPdf').href = latest.pdf;
-  $('heroPdf').style.display = '';
-  $('navPdf').href = latest.pdf;
-  $('navPdf').style.display = '';
-}
-
-/* ── картка «сьогодні» ── */
-function renderTodayCard(latest) {
-  if (!latest) return;
-  const p = kyivParts();
-  const today = p.year + '-' + p.month + '-' + p.day;
-  const ready = latest.date === today;
-  $('tcDate').textContent = latest.dateHuman || latest.date;
-  $('tcNo').textContent = '№ ' + String(latest.number).padStart(3, '0');
-  const st = $('tcStatus'), stt = $('tcStatusText');
-  if (ready) { st.classList.remove('wait'); stt.textContent = 'ВИПУСК ГОТОВИЙ'; }
-  else { st.classList.add('wait'); stt.textContent = 'ГЕНЕРАЦІЯ О 09:00'; }
-  if (latest.spreads && latest.spreads[0]) {
-    const img = $('tcCover');
-    img.src = smallPreview(latest.spreads[0]);
-    img.onerror = function () { this.closest('.tc-media').style.display = 'none'; };
-  }
-  $('tcPdf').href = '#issue';
-}
-
-/* ── стрічка-список ── */
-function renderFeed() {
-  if (!TICKER || !TICKER.items || !TICKER.items.length) return;
-  const empty = $('feedEmpty');
-  if (empty) empty.remove();
-  const items = TICKER.items.slice(0, 9);
-  $('feedList').innerHTML = items.map(it =>
-    '<div class="fi"><span class="t">' + esc(it.ts) + '</span>' +
-    '<span class="c" style="background:' + catColor(it.c) + '">' + esc(CATS_UK[it.c] || it.c) + '</span>' +
-    '<a href="' + esc(it.u) + '" target="_blank" rel="noopener">' + esc(it.t) + '</a>' +
-    '<span class="s">' + esc(it.s) + '</span></div>').join('');
-  $('feedMeta').textContent = 'ОНОВЛЕНО: ' + esc((TICKER.updatedAt || '').replace('T', ' · ')) +
-    ' · ФІДІВ ОНЛАЙН ' + TICKER.feedsOk + '/' + TICKER.feedsTotal;
-}
-
-/* ── архів ── */
-function renderArchive(issues) {
-  if (!issues || !issues.length) return;
-  const grid = $('arcGrid');
-  grid.innerHTML = issues.slice(0, 30).map(iss => {
-    const th = iss.spreads && iss.spreads[0] ? smallPreview(iss.spreads[0]) : '';
-    const col = (iss.lead || {}).color || '#37465B';
-    return '<a class="arc" href="' + esc(iss.pdf) + '">' +
-      '<div class="th">' + (th ? '<img loading="lazy" src="' + esc(th) + '" alt="Випуск ' + esc(iss.date) + '">' : '') + '</div>' +
-      '<div class="bd"><div class="r1"><span>№ ' + String(iss.number).padStart(3, '0') + '</span>' +
-      '<span style="color:' + col + '">' + esc(iss.date) + '</span></div>' +
-      '<div class="lead">' + esc((iss.lead || {}).title || 'Випуск дня') + '</div></div></a>';
-  }).join('');
-  $('arcCount').textContent = issues.length + ' ВИПУСК(ІВ)';
-}
-
-/* ── категорії: кольорові блоки ── */
-function renderCats(latest) {
-  const grid = $('catGrid');
-  let html = '';
-  for (const cat of Object.keys(CATS_UK)) {
-    const n = latest ? ((latest.counts || {})[cat] || 0) : 0;
-    const top = latest && (latest.headlines || {})[cat] && latest.headlines[cat][0];
-    const col = catColor(cat);
-    html += '<div class="cat"><div class="top" style="background:' + col + '"></div>' +
-      '<div class="bd"><b>' + CATS_UK[cat] + '</b>' +
-      '<div class="n">' + n + ' <small>мат.</small></div>' +
-      '<p>' + (top ? esc(top.t) : (latest ? '—' : 'Дані зʼявляться після першої генерації')) + '</p></div></div>';
-  }
-  grid.innerHTML = html;
-}
-
-/* ── джерела ── */
-function renderSources(latest) {
-  const el = $('srcList');
-  const srcs = (latest && latest.sources || []).slice(0, 18);
-  el.innerHTML = srcs.length ? srcs.map(s => '<span>' + esc(s) + '</span>').join('')
-    : '<span>—</span>';
-}
-
-/* ── повільні зірки на фоні ── */
-(function starfield() {
-  const cv = document.getElementById('stars');
-  if (!cv || !cv.getContext) return;
-  const ctx = cv.getContext('2d');
-  const dpr = Math.min(2, devicePixelRatio || 1);
-  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const COLORS = ['#e8e3d5', '#e8e3d5', '#cfc9ba', '#8f897b', '#B42B1E', '#1D5F8A', '#C2570B', '#6B3FA0'];
-  let W, H, stars = [], raf = null;
-  function resize() {
-    W = cv.width = Math.round(innerWidth * dpr);
-    H = cv.height = Math.round(innerHeight * dpr);
-    const n = Math.min(230, Math.round(innerWidth * innerHeight / 8500));
-    stars = Array.from({length: n}, () => ({
-      x: Math.random() * W, y: Math.random() * H,
-      r: (0.4 + Math.random() * 1.3) * dpr,
-      v: (2.5 + Math.random() * 7) * dpr / 60,          // px/кадр — рух повільний
-      tw: Math.random() * Math.PI * 2,                  // фаза мерехтіння
-      ts: 0.004 + Math.random() * 0.014,
-      c: COLORS[Math.random() * COLORS.length | 0]
-    }));
-  }
-  function frame() {
-    ctx.clearRect(0, 0, W, H);
-    for (const s of stars) {
-      s.tw += s.ts;
-      s.y += s.v; s.x += s.v * 0.18;                    // повільний дрейф угору-вбік
-      if (s.y - s.r > H) { s.y = -2 * s.r; s.x = Math.random() * W; }
-      if (s.x - s.r > W) s.x = -2 * s.r;
-      ctx.globalAlpha = 0.22 + 0.6 * (0.5 + 0.5 * Math.sin(s.tw));
-      ctx.fillStyle = s.c;
-      ctx.beginPath();
-      ctx.arc(s.x, s.y, s.r, 0, 6.2832);
-      ctx.fill();
-    }
-    ctx.globalAlpha = 1;
-    raf = requestAnimationFrame(frame);
-  }
-  resize();
-  addEventListener('resize', resize);
-  if (reduced) {                                        // статичне поле — без анімації
-    ctx.globalAlpha = 0.5;
-    for (const s of stars) {
-      ctx.fillStyle = s.c;
-      ctx.beginPath(); ctx.arc(s.x, s.y, s.r, 0, 6.2832); ctx.fill();
-    }
-  } else {
-    document.addEventListener('visibilitychange', () => {
-      if (document.hidden) { if (raf) cancelAnimationFrame(raf); raf = null; }
-      else if (!raf) frame();
-    });
-    frame();
-  }
-})();
-
-if (DATA && DATA.latest) {
-  renderLead(DATA.latest);
-  renderCover(DATA.latest);
-  renderIssue(DATA.latest);
-  renderTodayCard(DATA.latest);
-  renderCats(DATA.latest);
-  renderSources(DATA.latest);
-  renderFeed();
-  if (DATA.issues) renderArchive(DATA.issues);
-  if (DATA.latest.total) $('statTotal').textContent = DATA.latest.total + '+';
-  $('genStamp').textContent = 'ДАНІ ОНОВЛЕНО: ' + (DATA.generatedAt || '').replace('T', ' · ');
-} else {
-  renderCats(null);
-  $('tcDate').textContent = 'Перший випуск готується';
-}
-</script>
+<script src="js/palette.js?v=35"></script>
+<script src="js/audio.js?v=35"></script>
+<script src="js/sprites.js?v=35"></script>
+<script src="js/assets.js?v=35"></script>
+<script src="js/kenney.js?v=35"></script>
+<script src="js/landmarks.js?v=35"></script>
+<script src="js/landmarks_png.js?v=35"></script>
+<script src="js/letters.js?v=35"></script>
+<script src="js/quest19.js?v=35"></script>
+<script src="js/quest28.js?v=35"></script>
+<script src="js/world.js?v=35"></script>
+<script src="js/scale2.js?v=35"></script>
+<script src="js/ents.js?v=35"></script>
+<script src="js/sys.js?v=35"></script>
+<script src="js/gfx.js?v=35"></script>
+<script src="js/main.js?v=35"></script>
 </body>
 </html>
