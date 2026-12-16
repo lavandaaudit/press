@@ -1,10 +1,14 @@
-name: Щоденний випуск — 09:00 за київським часом
+name: Щоденний випуск — 09:03 за київським часом
 
 on:
   schedule:
-    # GitHub Actions запускає cron лише в UTC, тому берём обидва варіанти:
-    - cron: '0 6 * * *'   # 09:00 Київ, літній час (EEST, UTC+3)
-    - cron: '0 7 * * *'   # 09:00 Київ, зимовий час (EET, UTC+2)
+    # GitHub Actions приймає cron лише в UTC, тому розклад прописано двома
+    # рядками (літній EEST, UTC+3 та зимовий EET, UTC+2). Обидва рядки спра-
+    # цюють щодня, але перший крок перевіряє київський час і пропускає запуск,
+    # який не потрапив у ранкове вікно 09:03 — випуск генерується РІВНО ОДИН
+    # раз на день.
+    - cron: '3 6 * * *'   # 09:03 Київ, літній час (EEST, UTC+3)
+    - cron: '3 7 * * *'   # 09:03 Київ, зимовий час (EET, UTC+2)
   workflow_dispatch: {}    # кнопка "Run workflow" для ручного запуску
 
 permissions:
@@ -17,25 +21,48 @@ concurrency:
 jobs:
   edition:
     runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.guard.outputs.run }}
     steps:
+      - name: Тільки один запуск на день — о 09:03 за Києвом
+        id: guard
+        run: |
+          KYIV=$(TZ=Europe/Kyiv date +%H%M)
+          KYIV_N=$((10#$KYIV))
+          echo "Київський час: $KYIV"
+          # GitHub може запускати cron із затримкою на кілька хвилин —
+          # допускаємо ранкове вікно 09:03–09:25 за Києвом
+          if [ "$KYIV_N" -ge 903 ] && [ "$KYIV_N" -le 925 ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Позачерговий (сезонний дубль) запуск — випуск уже вийшов або ще не час. Пропускаю."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: actions/checkout@v4
+        if: steps.guard.outputs.run == 'true'
 
       - uses: actions/setup-python@v5
+        if: steps.guard.outputs.run == 'true'
         with:
           python-version: '3.12'
 
       - name: Системні залежності (шрифти Liberation, poppler для прев'ю)
+        if: steps.guard.outputs.run == 'true'
         run: |
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends fonts-liberation poppler-utils
 
       - name: Python-залежності
+        if: steps.guard.outputs.run == 'true'
         run: pip install -r requirements.txt
 
       - name: Генерація випуску (RSS → верстка → PDF → дані сайту)
+        if: steps.guard.outputs.run == 'true'
         run: python scripts/generate_newspaper.py
 
       - name: Публікація (коміт у репозиторій → Pages оновиться сам)
+        if: steps.guard.outputs.run == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
