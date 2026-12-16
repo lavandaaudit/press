@@ -1,22 +1,22 @@
 {
  "ok": true,
- "updated": "18:34, 16.12.2026",
- "count24": 16,
+ "updated": "19:42, 16.12.2026",
+ "count24": 20,
  "items": [
   {
-   "t": "CISA попереджає про критичну помилку VMware vCenter Server, яка використовується в атаках",
-   "s": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/"
-  },
-  {
-   "t": "Вебінар: як атаки на основі браузера обходять традиційний захист безпеки",
-   "s": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/"
-  },
-  {
-   "t": "Облікові записи GitHub двох інженерів Redis зламали під час атаки, націленої на ключ підпису пакетів Linux",
+   "t": "Німеччина надсилає сповіщення безпеки на заражені Keenadu пристрої Android за допомогою самого бекдору",
    "s": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
+   "u": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
+  },
+  {
+   "t": "Хакери зламали системи CI мови програмування Julia, викрали ключі AWS і токени PyPI",
+   "s": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html"
+  },
+  {
+   "t": "Очищувач даних RandReaper UEFI виглядає як Windows CHKDSK під час стирання дисків",
+   "s": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/"
   }
  ],
  "note": "Моніторинг BleepingComputer · The Hacker News · без ключів."
