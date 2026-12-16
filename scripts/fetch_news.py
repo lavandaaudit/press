@@ -20,7 +20,7 @@ from datetime import datetime, timedelta, timezone
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from generate_newspaper import (CATS, FEEDS, ISSUES, KYIV, classify,
                                 dedupe_stories, fetch_feed, is_horoscope,
-                                parse_entries)
+                                parse_entries, title_key)
 
 TICKER_MAX = 30        # скільки заголовків у стрічці
 HOURS_BACK = 30        # свіжість матеріалів
@@ -44,7 +44,9 @@ def main():
     cutoff = datetime.now(timezone.utc) - timedelta(hours=HOURS_BACK)
     fresh = [s for s in items if (not s['published'] or s['published'] >= cutoff)]
 
-    for s in fresh:
+    for i, s in enumerate(fresh):
+        # стабільний id — фільтр гороскопів і дедуплікація порівнюють за ним
+        s['id'] = f"{title_key(s['title'])[:40]}-{i}"
         s['category'] = classify(s)
         s['score'] = 1.0 if s['published'] else 0.0
     # гороскопи й астрологія в стрічці не з'являються
@@ -62,8 +64,8 @@ def main():
     try:
         import translate as _tr
         for s in top:
-            if s.get('lang') == 'en':
-                uk = _tr.translate(s['title'])
+            if s.get('lang') in _tr.LANGS:
+                uk = _tr.translate(s['title'], sl=s['lang'])
                 if uk:
                     s['title_uk'] = uk
     except Exception as e:

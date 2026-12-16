@@ -3,7 +3,7 @@
 """
 IBONARIUM PRESS — автоматизована щоденна газета.
 
-Щодня о 09:00 (Київ) скрипт:
+Щодня о 09:03 (Київ) скрипт:
   1. збирає новини з RSS-джерел України та світу;
   2. сортує за категоріями: Україна, світ, політика, економіка,
      технології, культура, спорт;
@@ -54,17 +54,19 @@ UA = ('Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) '
       'Chrome/124.0 Safari/537.36 IBONARIUM/1.1')
 
 # ---------------------------------------------------------------- категорії
-# 14 рубрик: базові сім + оборона, суспільство, наука, здоровʼя, крипто,
-# кібератаки, ШІ.
+# 16 рубрик: базові сім + оборона, суспільство, наука, здоровʼя, крипто,
+# кібератаки, ШІ + європейська політика (№ 15) і європейський книжковий
+# ринок (№ 16).
 CATS = ['ukraine', 'war', 'world', 'politics', 'society', 'economy',
         'tech', 'science', 'health', 'culture', 'sport', 'crypto',
-        'cyber', 'ai']
+        'cyber', 'ai', 'eupo', 'books']
 CAT_LABEL = {
     'ukraine': 'УКРАЇНА', 'war': 'ОБОРОНА', 'world': 'СВІТ',
     'politics': 'ПОЛІТИКА', 'society': 'СУСПІЛЬСТВО', 'economy': 'ЕКОНОМІКА',
     'tech': 'ТЕХНОЛОГІЇ', 'science': 'НАУКА', 'health': "ЗДОРОВ'Я",
     'culture': 'КУЛЬТУРА', 'sport': 'СПОРТ', 'crypto': 'КРИПТО',
     'cyber': 'КІБЕРАТАКИ', 'ai': 'ШІ',
+    'eupo': 'ЄВРОПЕЙСЬКА ПОЛІТИКА', 'books': 'КНИЖКОВИЙ РИНОК',
 }
 # колір рубрики (кікери, рубрики, смуги, чіпи сайту) — друкований набір
 CAT_COLOR = {
@@ -73,6 +75,8 @@ CAT_COLOR = {
     'tech': '#0F7F91', 'science': '#66801C', 'health': '#B03A67',
     'culture': '#9A4E9E', 'sport': '#C2570B', 'crypto': '#B7791F',
     'cyber': '#3C3C8F', 'ai': '#C01F5C',
+    'eupo': '#003399',   # синій прапора ЄС
+    'books': '#6B2737',  # винний/шкіряний — колір книжкової обкладинки
 }
 
 # RSS-джерела. cat — категорія за замовчуванням; force=True — фід тематичний,
@@ -129,12 +133,21 @@ FEEDS = [
     dict(url='https://www.bleepingcomputer.com/feed/', name='BleepingComputer', lang='en', cat='cyber', force=True, w=2),
     dict(url='https://feeds.feedburner.com/TheHackersNews', name='The Hacker News', lang='en', cat='cyber', force=True, w=2),
     dict(url='https://www.securityweek.com/feed/', name='SecurityWeek', lang='en', cat='cyber', force=True, w=2),
+    # --- Європейська політика (ЄС, Німеччина, Франція) ---
+    dict(url='https://www.politico.eu/feed/', name='Politico Europe', lang='en', cat='eupo', force=True, w=3),
+    dict(url='https://rss.dw.com/xml/rss-en-eu', name='DW Євросоюз', lang='en', cat='eupo', force=True, w=2),
+    dict(url='https://rss.dw.com/xml/rss-en-ger', name='DW Німеччина', lang='en', cat='eupo', force=True, w=2),
+    # --- Європейський книжковий ринок (новини книжкової індустрії) ---
+    dict(url='https://www.boersenblatt.net/rss/', name='Börsenblatt', lang='de', cat='books', force=True, w=3),
+    dict(url='https://lithub.com/feed/', name='Literary Hub', lang='en', cat='books', force=True, w=2),
+    dict(url='https://rss.nytimes.com/services/xml/rss/nyt/Books.xml', name='NYT Books', lang='en', cat='books', force=True, w=2),
 ]
 
 # ключові слова категоризації для загальних фідів (у нижньому регістрі,
 # апострофи з тексту вилучаються перед пошуком). Порядок перевірки — від
-# вузьких рубрик до широких: спорт → крипто → здоровʼя → тех → культура →
-# економіка → оборона → політика → Україна → наука → суспільство.
+# вузьких рубрик до широких: спорт → крипто → здоровʼя → тех → книжковий
+# ринок → економіка → оборона → європолітика → культура → політика →
+# Україна → наука → суспільство.
 KW = {
     'sport': [
         'футбол', 'матч', 'турнір', 'чемпіон', 'олімп', 'бокс', 'тенніс', 'теніс',
@@ -189,6 +202,24 @@ KW = {
         'тариф', 'ціна', 'дефолт', 'econom', 'inflation', 'market', 'stock',
         'gdp', 'tariff', 'trade', 'oil', 'energy', 'currency', 'central bank',
         'interest rate', 'ipo', 'bank', 'prices', 'eurozone', 'recession',
+    ],
+    'eupo': [
+        'єврокоміс', 'європарламент', 'європейський союз', 'євросоюз',
+        'європейських', 'брюссель', 'німеччин', 'берлін', 'бундестаг',
+        'канцлер', 'мерц', 'шольц', 'макрон', 'франці', 'французьк', 'париж',
+        'елісейськ', 'deutschland',
+        'european union', 'european commission', 'european parliament',
+        'eu summit', 'eurogroup', 'brussels', 'berlin', 'germany', 'german',
+        'france', 'french', 'macron', 'merz', 'scholz', 'bundestag',
+        'bundeskanzler', 'von der leyen', 'elysee',
+    ],
+    'books': [
+        'книжков', 'книга', 'книг', 'видавництв', 'видавниц', 'бестселер',
+        'букер', 'літературн', 'премію з літератур', 'нобелівська премія з',
+        'бібліотек', 'ярмарок у', 'publishing', 'publisher', 'book fair',
+        'book market', 'bookstore', 'bookshop', 'bestseller', 'booker prize',
+        'book prize', 'literary', 'hardcover', 'paperback',
+        'frankfurter buchmesse', 'book industry', 'buchmesse', 'buchmarkt',
     ],
     'war': [
         'війна', 'воєнн', 'оборон', 'зсу', 'збройн', 'генштаб', 'фронт',
@@ -319,7 +350,7 @@ def dedupe_stories(stories):
     Виняток: той самий сюжет у спеціалізованому фіді (ШІ, кібератаки) виграє
     у версії з загального фіду, навіть якщо та набрала трохи більше балів —
     інакше вузькі рубрики залишаються порожніми."""
-    special = ('ai', 'cyber')
+    special = ('ai', 'cyber', 'eupo', 'books')
     pool = {}
     for st in stories:
         k = title_key(st['title'])
@@ -458,8 +489,9 @@ def classify(st):
         return st['force_cat']
     text = (st['title'] + ' ' + st['summary'][:400]).lower()
     text = text.replace('’', '').replace("'", '').replace('ʼ', '')
-    for cat in ('sport', 'crypto', 'cyber', 'ai', 'health', 'tech', 'culture',
-                'economy', 'war', 'politics', 'ukraine', 'science', 'society'):
+    for cat in ('sport', 'crypto', 'cyber', 'ai', 'health', 'tech', 'books',
+                'economy', 'war', 'eupo', 'culture', 'politics', 'ukraine',
+                'science', 'society'):
         for kw in KW[cat]:
             if kw in text:
                 return cat
@@ -529,7 +561,7 @@ def collect_news(max_stories=90):
         # вузькі рубрики не викидаємо за борт: у кожної спеціалізованої
         # категорії своя квота — рубрика заповнена, але не витісняє
         # загальнонасичені (спорт, крипто, оборона…)
-        quota = {'ai': 5, 'cyber': 9}
+        quota = {'ai': 5, 'cyber': 9, 'eupo': 12, 'books': 8}
         kept_sp, taken = [], {}
         for s in uniq:
             fc = s.get('force_cat')
@@ -1099,10 +1131,8 @@ def digest_block(c, x, y, w, h, ctx, cols=3):
 
     def entry_html(s, cat):
         hhmm = s['published'].astimezone(KYIV).strftime('%H:%M') if s['published'] else '--:--'
-        pg = (f' <font color="#6f6a60">· Стор. {CURRENT_MAP.get(cat, "?")}</font>'
-              if s['id'] in ctx.used_ids and cat in CURRENT_MAP else '')
         return (f'<font color="#6f6a60">{hhmm}</font>  <b>{esc(s["title"])}</b>'
-                f' <font color="#6f6a60">· {esc(s["source"])}{pg}</font>')
+                f' <font color="#6f6a60">· {esc(s["source"])}</font>')
 
     # попередній обмір: збалансувати колонки
     heights = []
@@ -1165,7 +1195,7 @@ def imprint_box(c, x, y, w, h, date_d, number, ctx):
     c.setFont('Serif-Bold', 10.5)
     c.drawString(x + 10, y - 18, 'ПРО ЦЕЙ ВИПУСК')
     srcs = ', '.join(ctx.sources_sample[:7])
-    txt = (f'Випуск № {number:03d} згенеровано автоматично о 09:00 за київським часом '
+    txt = (f'Випуск № {number:03d} згенеровано автоматично о 09:03 за київським часом '
            f'{fmt_date_uk(date_d)}. Матеріали зібрано з відкритих RSS-джерел: {srcs} '
            'та інших. Повні тексти — за посиланнями на першоджерела на сайті видання. '
            'IBONARIUM PRESS — щоденна газета, яку збирає і верстає машина.')
@@ -1445,38 +1475,6 @@ def section_title(c, text, ytop, accent=None):
     return 56
 
 
-def draw_index_strip(c, entries):
-    top = 52 + 92 + 12
-    c.setLineWidth(1.8)
-    c.line(M, top, PW - M, top)
-    c.setLineWidth(0.5)
-    c.line(M, 52, PW - M, 52)
-    n = len(entries)
-    if not n:
-        return
-    cw = (PW - 2 * M - (n - 1) * GUT) / n
-    stl = ParagraphStyle('idx', fontName='Serif', fontSize=8.4, leading=10.8, textColor=INK)
-    for i, (label, blurb, page_no, color) in enumerate(entries):
-        ex = M + i * (cw + GUT)
-        if i:
-            c.setLineWidth(0.5)
-            c.line(ex - GUT / 2, 56, ex - GUT / 2, top - 8)
-        icol = HexColor(color)
-        c.setFillColor(icol)
-        c.rect(ex, top - 15.5, 10, 10, stroke=0, fill=1)
-        c.setFont('Serif-Bold', 11.5)
-        c.setFillColor(INK)
-        c.drawString(ex + 15, top - 15.5, label.upper())
-        used_t, _ = trim(blurb, stl, cw, 34)
-        if used_t:
-            p, _ = make_par(used_t, stl, cw)
-            draw_par(c, p, ex, top - 20 - 13)
-        c.setFont('Serif-Italic', 8.2)
-        c.setFillColor(icol)
-        c.drawString(ex, 58, f'→ Стор. {page_no}')
-        c.setFillColor(INK)
-
-
 # ---------------------------------------------------------- обкладинка дня
 COVER_H = 236.0          # висота обкладинки на смузі 1 (pt)
 COVER_SCALE = 2.0        # рендер у 2× для чіткості
@@ -1522,7 +1520,7 @@ def _cover_badge(d, W, H, m, S, number, date_d):
     d.text((bx1 + int(14 * S), by1 + int(7 * S)),
            f'ВИПУСК № {number:03d}', font=f_big, fill=(249, 246, 238))
     d.text((bx1 + int(14 * S), by1 + int(44 * S)),
-           date_d.strftime('%d.%m.%Y').upper() + ' · КИЇВ · 09:00',
+           date_d.strftime('%d.%m.%Y').upper() + ' · КИЇВ · 09:03',
            font=f_sm, fill=(236, 233, 225))
 
 
@@ -1939,22 +1937,8 @@ def prepare_extras(ctx):
             break
 
 
-def build_index_entries(ctx, mapping):
-    entries = []
-    ranked = sorted(CATS, key=lambda c: len([s for s in ctx.queues[c] if s['id'] not in ctx.used_ids]), reverse=True)
-    for cat in ranked:
-        nxt = next((s for s in ctx.queues[cat] if s['id'] not in ctx.used_ids), None)
-        if nxt is None:
-            continue
-        entries.append((CAT_LABEL[cat].capitalize(), nxt['title'],
-                        mapping.get(cat, 2), CAT_COLOR.get(cat, '#37465B')))
-        if len(entries) >= 4:
-            break
-    return entries
-
-
 # ---------------------------------------------------------- сторінки
-WB_FRONT = 52 + 92 + 12   # низ робочої зони передньої смуги (абс. y)
+WB_FRONT = 64             # низ робочої зони передньої смуги (над колонтитулом y=40)
 
 
 def draw_cover_band(c, date_d, num_label, cover_path, caption=None):
@@ -2086,7 +2070,6 @@ def draw_front(c, ctx, date_d, num_label, layout, cover_path=None, cover_caption
             else:
                 briefs_block(c, CAT_LABEL[cat], bx, band_y, bw, band_h, ctx,
                              color=cat_color(cat))
-    draw_index_strip(c, build_index_entries(ctx, CURRENT_MAP))
     c.showPage()
 
 
@@ -2293,26 +2276,19 @@ def write_site_data(current_meta):
 COMBOS = [
     dict(p2='УКРАЇНА ТА ОБОРОНА', p3='СВІТ ТА ПОЛІТИКА',
          p4='ЕКОНОМІКА · ТЕХНОЛОГІЇ · КУЛЬТУРА',
-         band=('economy', 'tech', 'sport'),
-         map=dict(ukraine=2, war=2, world=3, politics=3, society=3, economy=4,
-                  tech=4, science=4, health=4, culture=4, sport=4, crypto=4)),
+         band=('economy', 'tech', 'sport')),
     dict(p2='УКРАЇНА', p3='СВІТ ТА ЕКОНОМІКА',
          p4='НАУКА · КУЛЬТУРА · СПОРТ',
-         band=('science', 'crypto', 'culture'),
-         map=dict(ukraine=2, war=2, world=3, politics=3, society=2, economy=3,
-                  tech=4, science=4, health=4, culture=4, sport=4, crypto=3)),
+         band=('science', 'crypto', 'culture')),
     dict(p2='ОБОРОНА ТА СУСПІЛЬСТВО', p3='УКРАЇНА ТА ЕКОНОМІКА',
          p4='ТЕХНОЛОГІЇ · ЗДОРОВʼЯ · СПОРТ',
-         band=('health', 'society', 'crypto'),
-         map=dict(ukraine=3, war=2, world=3, politics=3, society=2, economy=3,
-                  tech=4, science=4, health=4, culture=4, sport=4, crypto=4)),
+         band=('health', 'society', 'crypto')),
 ]
-CURRENT_MAP = COMBOS[0]['map']
 FRONT_BAND = COMBOS[0]['band']
 
 
 def main():
-    global CURRENT_MAP, FRONT_BAND, DEBUG_ON
+    global FRONT_BAND, DEBUG_ON
     ap = argparse.ArgumentParser(description='IBONARIUM PRESS — генерація щоденного випуску')
     ap.add_argument('--date', default=None, help='дата випуску YYYY-MM-DD')
     ap.add_argument('--no-images', action='store_true', help='не завантажувати фотографії')
@@ -2384,7 +2360,6 @@ def main():
     number = issue_number(date_str)
     num_label = f'№ {number:03d}'
     combo = rng.choice(COMBOS)
-    CURRENT_MAP = combo['map']
     FRONT_BAND = combo['band']
     lay_front = rng.choice(['F1', 'F2', 'F3'])
     lay2 = rng.choice(['A', 'B', 'C'])

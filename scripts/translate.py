@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-IBONARIUM PRESS — переклад англомовних матеріалів українською.
+IBONARIUM PRESS — переклад іноземних матеріалів українською.
 
 Використовує публічний ендпоінт Google Translate (clients5.google.com,
 клієнт dict-chrome-ex) — той самий рушій Google-перекладача, але доступний
 і з датацентрованих IP, і з GitHub Actions, без ключів і реєстрації.
+Підтримувані мови джерел: англійська, німецька, французька (LANGS).
 
 Переклади кешуються в issues/.translate_cache.json: щоденний запуск
-перекладає лише нові заголовки та анотації, вже перекладені беруться
+перекладається лише нові заголовки та анотації, вже перекладені беруться
 з кешу миттєво.
 
 Запуск:  python3 scripts/translate.py "текст для перекладу"
@@ -130,20 +131,25 @@ def translate(text, sl='en', tl='uk', retries=3):
 
 
 # ------------------------------------------------------------------ матеріали
+# мови джерел, які перекладаються українською (мова фіду → sl перекладача)
+LANGS = ('en', 'de', 'fr')
+
+
 def localize_story(st):
-    """Заміняє title/summary англомовного матеріалу на українські.
+    """Заміняє title/summary іноземного матеріалу на українські.
     Оригінали зберігаються у title_en/summary_en."""
-    if st.get('lang') != 'en':
+    sl = st.get('lang')
+    if sl not in LANGS:
         return False
     changed = False
-    t = translate(st.get('title', ''))
+    t = translate(st.get('title', ''), sl=sl)
     if t:
         st['title_en'] = st['title']
         st['title'] = t
         changed = True
     s = (st.get('summary') or '').strip()
     if s:
-        ts = translate(s[:900])
+        ts = translate(s[:900], sl=sl)
         if ts:
             st['summary_en'] = s
             st['summary'] = ts
@@ -155,19 +161,19 @@ def localize_story(st):
 
 def localize_pool(pool):
     """Переклад усього пула новин (паралельно, з кешем)."""
-    en = [s for s in pool if s.get('lang') == 'en']
-    if not en:
-        print('  [i] англомовних матеріалів немає — переклад не потрібен')
+    foreign = [s for s in pool if s.get('lang') in LANGS]
+    if not foreign:
+        print('  [i] іноземних матеріалів немає — переклад не потрібен')
         return 0
-    print(f'  [i] переклад українською: {len(en)} матеріалів…')
+    print(f'  [i] переклад українською: {len(foreign)} матеріалів…')
     _load_cache()
     n = 0
     with ThreadPoolExecutor(max_workers=MAX_CONC) as ex:
-        for changed in ex.map(localize_story, en):
+        for changed in ex.map(localize_story, foreign):
             n += 1 if changed else 0
     with _lock:
         _save_cache()
-    print(f'  [+] перекладено українською: {n}/{len(en)} '
+    print(f'  [+] перекладено українською: {n}/{len(foreign)} '
           f'(кеш: {len(_cache)} записів)')
     return n
 
