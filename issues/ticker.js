@@ -1,247 +1,247 @@
 window.IBONARIUM_TICKER = {
- "updatedAt": "2026-12-17T19:11:09+02:00",
- "feedsOk": 40,
+ "updatedAt": "2026-12-17T23:57:57+02:00",
+ "feedsOk": 39,
  "feedsTotal": 50,
  "items": [
   {
-   "t": "«На максимумі показувати себе»: біатлоніст Насико відреагував на топфініш у сезоні в першій гонці на рівні Кубка IBU",
+   "t": "Не зіпсуйте борошно, яйця та вершкове масло: 10-хвилинний тест на робочі дріжджі",
    "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1466891-na-maksimumi-pokazuvati-sebe-biatlonist-nasiko-vidreaguvav-na-topfinis-u-sezoni-v-persij-gonci-na-rivni-kubka-ibu/",
-   "ts": "19:09",
-   "age": 1
-  },
-  {
-   "t": "З початку грудня з ТОТ повернули 28 українців, серед них тяжкохворі й маломобільні люди",
-   "c": "health",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1466912-z-pocatku-grudna-z-tot-povernuli-28-ukrainciv-sered-nih-tazkohvori-j-malomobilni-ludi-lubinec/",
-   "ts": "19:09",
-   "age": 1
-  },
-  {
-   "t": "Лутнік захищає темпи Commerce щодо обмеження продажів мікросхем Megaspeed: Оновлення в реальному часі",
-   "c": "economy",
-   "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
-   "ts": "19:08",
-   "age": 2
-  },
-  {
-   "t": "«Не мріяв дожити до 100 років»: волинян відзначив ювілей",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/lutsk/1466302-ne-mriav-doziti-do-100-rokiv-volinan-vidznaciv-uvilej/",
-   "ts": "19:08",
-   "age": 2
-  },
-  {
-   "t": "Акції Stellantis відновлюються, оскільки автовиробник «рішуче заперечує» плани збільшення капіталу",
-   "c": "economy",
-   "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
-   "ts": "19:08",
-   "age": 3
-  },
-  {
-   "t": "Акції, які найбільше подорожчали в четвер: Nvidia, Moderna, Broadcom, Lennar, MillerKnoll тощо",
-   "c": "economy",
-   "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/17/stocks-moving-the-most-today-live-updates.html",
-   "ts": "19:08",
-   "age": 3
-  },
-  {
-   "t": "Дефіс більше не потрібен: 8 слів, які за новим правописом треба писати разом",
-   "c": "economy",
    "s": "24 канал",
-   "u": "https://24tv.ua/slova-yaki-teper-ukrayinskoyu-pishimo-bez-defisu_n3228233",
-   "ts": "19:06",
-   "age": 5
+   "u": "https://24tv.ua/yak-pereviriti-robochi-drizhdzhi-prostiy-test-za-10-hvilin_n3228510",
+   "ts": "23:55",
+   "age": 2
   },
   {
-   "t": "ІТ-система для лікарів загальної практики знову не працює з помилками – Коул-Гамільтон",
-   "c": "health",
-   "s": "BBC Health",
-   "u": "https://www.bbc.co.uk/news/articles/cxg5rrer50vno?at_medium=RSS&at_campaign=rss",
-   "ts": "19:02",
-   "age": 8
-  },
-  {
-   "t": "Свідок обміну полоненими між Росією та Україною",
-   "c": "war",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
-   "ts": "19:02",
-   "age": 8
-  },
-  {
-   "t": "Система фінансового спостереження має зяючу діру у формі золотого злитка",
+   "t": "Новий законопроект Епштейна став законом після того, як Конгрес США подолав вето Трампа",
    "c": "politics",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/2026/12/17/world/middleeast/gold-us-sanctions-how-finance-terror.html",
-   "ts": "19:01",
-   "age": 9
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+   "ts": "23:51",
+   "age": 6
   },
   {
-   "t": "Молдова вперше отримає системи ППО малої дальності",
+   "t": "Ось останнє.",
+   "c": "tech",
+   "s": "NYT Technology",
+   "u": "https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/heres-the-latest",
+   "ts": "23:51",
+   "age": 6
+  },
+  {
+   "t": "Стародавні перуанці, можливо, побудували кам’яну стіну для захисту від Ель-Ніньо",
+   "c": "science",
+   "s": "Phys.org",
+   "u": "https://phys.org/news/2026-12-ancient-peruvians-built-stone-wall.html",
+   "ts": "23:50",
+   "age": 7
+  },
+  {
+   "t": "Крихітний хробак видаляє більшу частину власної ДНК, і ми досі не знаємо, чому",
+   "c": "science",
+   "s": "Phys.org",
+   "u": "https://phys.org/news/2026-12-tiny-worm-deletes-dna-dont.html",
+   "ts": "23:50",
+   "age": 7
+  },
+  {
+   "t": "Base утворює квантову групу безпеки з Coinbase, Ledger і Uniswap",
+   "c": "crypto",
+   "s": "Cointelegraph",
+   "u": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": "23:44",
+   "age": 13
+  },
+  {
+   "t": "Різдвяне шоу в небі. До Землі наближається найяскравіший супермісяць 2026 року",
    "c": "ukraine",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/17/8068248/",
-   "ts": "19:01",
-   "age": 10
+   "s": "NV",
+   "u": "https://techno.nv.ua/ukr/popscience/rizdvyaniy-supermisyac-24-grudnya-2026-koli-ta-yak-v-ukrajini-pobachiti-nayblizhchu-usi-detali-50668786.html",
+   "ts": "23:43",
+   "age": 14
   },
   {
-   "t": "Від YouTube до великого екрана: Узол і Манько презентували свій перший фільм \"Дика Маланка\"",
-   "c": "culture",
+   "t": "Спалах лихоманки Ебола в Конго загрожує великому місту, оскільки нависає кошмарний сценарій",
+   "c": "health",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html",
+   "ts": "23:42",
+   "age": 15
+  },
+  {
+   "t": "Чому графіки відключень світла змінюють по кілька разів на день: у ДТЕК пояснили",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/ukrayina/chomu-hrafiky-vidkliuchen-svitla-zminiuiut-po-kilka-raziv-na-den-u-dtek-poiasnyly-3246923.html",
+   "ts": "23:40",
+   "age": 17
+  },
+  {
+   "t": "Кібербезпека ланцюга постачання та ризик даних на найвищому рівні за останні три роки",
+   "c": "science",
+   "s": "Phys.org",
+   "u": "https://phys.org/news/2026-12-chain-cybersecurity-highest-years.html",
+   "ts": "23:40",
+   "age": 17
+  },
+  {
+   "t": "План ефективних органічних матеріалів, що світяться в темряві",
+   "c": "science",
+   "s": "Phys.org",
+   "u": "https://phys.org/news/2026-12-blueprint-efficient-dark-materials.html",
+   "ts": "23:40",
+   "age": 17
+  },
+  {
+   "t": "Дрони атакували Липецьк у Росії: вибухи чули неподалік авіабази",
+   "c": "war",
    "s": "24 канал",
-   "u": "https://24tv.ua/uzol-manko-prezentuvali-sviy-pershiy-film-dika-malanka_n3228156",
-   "ts": "19:01",
-   "age": 10
+   "u": "https://24tv.ua/vibuhi-bilya-aviabazi-lipetsk-2-rosiyi-17-grudnya-shho-vidomo_n3228503",
+   "ts": "23:38",
+   "age": 19
   },
   {
-   "t": "Нове дослідження показує, що матері несуть більше психічного навантаження під час Різдва",
-   "c": "science",
-   "s": "Phys.org",
-   "u": "https://phys.org/news/2026-12-mothers-christmas-mental.html",
-   "ts": "19:00",
-   "age": 10
-  },
-  {
-   "t": "Чи можете ви довіряти цьому яскравому огляду продукту? Ось як приймати розумніші рішення щодо покупок",
-   "c": "science",
-   "s": "Phys.org",
-   "u": "https://phys.org/news/2026-12-product-smarter-decisions.html",
-   "ts": "19:00",
-   "age": 10
-  },
-  {
-   "t": "Що спонукає до прокрастинації? Нове дослідження підраховує",
-   "c": "science",
-   "s": "Phys.org",
-   "u": "https://phys.org/news/2026-12-procrastination-math.html",
-   "ts": "19:00",
-   "age": 11
-  },
-  {
-   "t": "Nike збирається звітувати про прибутки після дзвінка. Ось чого очікувати",
+   "t": "Nike недооцінює прибутки та доходи через падіння продажів на всіх ключових ринках",
    "c": "economy",
    "s": "CNBC",
    "u": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
-   "ts": "19:00",
-   "age": 11
+   "ts": "23:36",
+   "age": 21
   },
   {
-   "t": "Оренда квартир: наскільки дорожче коштує житло в енергонезалежних будинках",
-   "c": "economy",
-   "s": "24 канал",
-   "u": "https://24tv.ua/orenda-kvartir-kiyevi-naskilki-dorozhche-zhitlo-generatorom_n3226704",
-   "ts": "19:00",
-   "age": 11
-  },
-  {
-   "t": "BBC Inside Science",
-   "c": "science",
-   "s": "BBC Science",
-   "u": "https://www.bbc.co.uk/sounds/play/w3ct978r?at_medium=RSS&at_campaign=rss",
-   "ts": "19:00",
-   "age": 11
-  },
-  {
-   "t": "Pocket каже, що продала 600 тисяч пристроїв, готуючись до запуску агента для автоматизації роботи",
-   "c": "ai",
-   "s": "TechCrunch AI",
-   "u": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-   "ts": "19:00",
-   "age": 11
-  },
-  {
-   "t": "Pool представляє «Вхід за допомогою фотографій», щоб надати додаткам розумніший доступ до вашої камери",
-   "c": "tech",
-   "s": "TechCrunch",
-   "u": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
-   "ts": "19:00",
-   "age": 11
-  },
-  {
-   "t": "Resy каже, що вдалося усунути збій, який залишив ресторани та закусочні в підвішеному стані",
-   "c": "economy",
-   "s": "NYT Business",
-   "u": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html",
-   "ts": "18:59",
-   "age": 11
-  },
-  {
-   "t": "Київрада ухвалила бюджет на 2027 рік",
-   "c": "economy",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kyiv/1466918-kiivrada-uhvalila-budzet-na-2027-rik/",
-   "ts": "18:58",
-   "age": 12
-  },
-  {
-   "t": "Понад 40 тисяч військових у Калінінграді: у Литві оцінили загрозу з боку Росії",
-   "c": "war",
-   "s": "ТСН",
-   "u": "https://tsn.ua/svit/ponad-40-tysiach-viyskovykh-u-kalininhradi-u-lytvi-otsinyly-zahrozu-z-boku-rosiyi-3246763.html",
-   "ts": "18:58",
-   "age": 12
-  },
-  {
-   "t": "В Олександрії на Кіровоградщині попрощалися із захисником Володимиром Бердаром",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kropyvnytskiy/1466731-v-oleksandrii-na-kirovogradsini-poprosalisa-iz-zahisnikom-volodimirom-berdarom/",
-   "ts": "18:58",
-   "age": 12
-  },
-  {
-   "t": "Бантінг виграв уривчасту справу, щоб дійти до другого раунду",
-   "c": "sport",
-   "s": "BBC Sport",
-   "u": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o?at_medium=RSS&at_campaign=rss",
-   "ts": "18:58",
-   "age": 12
-  },
-  {
-   "t": "Триразового чемпіона світу з велоспорту затримали за підозрою в нападі на колишню дружину",
-   "c": "sport",
-   "s": "NV",
-   "u": "https://sport.nv.ua/ukr/other-sport/oskar-freyre-trirazovogo-chempiona-svitu-zatrimali-za-napad-na-eksdruzhinu-50669043.html",
-   "ts": "18:58",
-   "age": 13
-  },
-  {
-   "t": "\"Шість регіонів не варті цієї війни\": у Конгресі США звернулися до Путіна з пропозицією",
+   "t": "Земля під багатоповерхівками: чи зможуть власники квартир отримати її безоплатно",
    "c": "ukraine",
    "s": "24 канал",
-   "u": "https://24tv.ua/shist-regioniv-rosiyi-pid-kontrolem-mirotvortsiv-kongresi-ssha_n3228371",
-   "ts": "18:57",
-   "age": 13
+   "u": "https://24tv.ua/zemlya-pid-bagatopoverhivkami-zmozhut-vlasniki-kvartir-otrimati_n3228506",
+   "ts": "23:36",
+   "age": 21
   },
   {
-   "t": "«Прикольно і швидко»: ветеран АТО розповів, як покинув окуповані Олешки на Херсонщині, тримаючись за дрон",
+   "t": "Виробництво 250 ракет зупинилося: Нарожний розповів, як ЗСУ системно вибивають балістику Росії",
    "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kherson/1466649-prikolno-i-svidko-veteran-ato-rozpoviv-ak-pokinuv-okupovani-oleski-na-hersonsini-trimaucis-za-dron/",
-   "ts": "18:57",
-   "age": 14
+   "s": "24 канал",
+   "u": "https://24tv.ua/yak-zsu-sistemno-vibivayut-balistiku-rosiyi-narozhniy-pro-zupinku_n3228502",
+   "ts": "23:35",
+   "age": 22
   },
   {
-   "t": "Readwise Books запускає свою універсальну альтернативу Kindle і Goodreads",
-   "c": "tech",
-   "s": "TechCrunch",
-   "u": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
-   "ts": "18:57",
-   "age": 14
+   "t": "Це не 200 мільйонів: Туркі Аль-Шейх виступив із заявою щодо гонорарів Джошуа та Ф'юрі",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/fyuri-dzhoshua-gonorar-skilki-zarobili-britanski-bokseri-za-biy_n3228139",
+   "ts": "23:34",
+   "age": 23
   },
   {
-   "t": "Індекс S&P 500 підскочив на 2%, Nasdaq підскочив на 3% через повернення акцій технологічних компаній: актуальні оновлення",
+   "t": "Рада Нью-Йорка ухвалила законопроект про доставку, спрямований на мережу пакетів Amazon",
    "c": "economy",
    "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
-   "ts": "18:56",
-   "age": 14
+   "u": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+   "ts": "23:33",
+   "age": 24
+  },
+  {
+   "t": "Колись поруч з кожним будинком ріс волоський горіх: це було невипадково - у чому секрет",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/tsikavinki/kolys-poruch-z-koznym-budynkom-ris-voloskyy-horikh-tse-bulo-nevypadkovo-u-chomu-sekret-3246927.html",
+   "ts": "23:30",
+   "age": 27
+  },
+  {
+   "t": "Соціальні павуки кидають виклик очікуванням, мутуючи вдвічі швидше, ніж їхні одинокі родичі",
+   "c": "science",
+   "s": "Phys.org",
+   "u": "https://phys.org/news/2026-12-social-spiders-defy-mutating-fast.html",
+   "ts": "23:30",
+   "age": 27
+  },
+  {
+   "t": "Micron перевершує прибутки, оскільки дохід зростає більш ніж у чотири рази",
+   "c": "economy",
+   "s": "CNBC",
+   "u": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+   "ts": "23:29",
+   "age": 28
+  },
+  {
+   "t": "Взуття вже не буде ковзати на льоду: елементарний лайфхак на 2 хвилини",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/shho-robiti-shhob-vzuttya-ne-kovzalo-shho-prilipiti-pidoshvu_n3228264",
+   "ts": "23:28",
+   "age": 29
+  },
+  {
+   "t": "Джошуа піднявся, Ф’юрі впав, Усик зберіг статус чемпіона — як змінився рейтинг The Ring",
+   "c": "sport",
+   "s": "NV",
+   "u": "https://sport.nv.ua/ukr/boxing/reyting-bokseriv-nadvazhkoji-vagi-usik-zberig-chempionskiy-status-u-the-ring-50669101.html",
+   "ts": "23:28",
+   "age": 29
+  },
+  {
+   "t": "\"Не було обману\": командир \"Скелі\" розповів, чому вдалося зачистити Добропілля",
+   "c": "ukraine",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/17/8068282/",
+   "ts": "23:27",
+   "age": 30
+  },
+  {
+   "t": "Сусіди в черзі за рецептом: як приготувати рум'яні деруни з секретною начинкою",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/deruni-kuryachoyu-pechinkoyu-tsibuleyu-perevireniy-retsept_n3228505",
+   "ts": "23:27",
+   "age": 30
+  },
+  {
+   "t": "Мічиган ухвалив законопроект, який зобов’язує політиків розкривати інформацію про платежі впливовим особам",
+   "c": "economy",
+   "s": "NYT Business",
+   "u": "https://www.nytimes.com/2026/12/17/business/media/michigan-paid-influence-politics.html",
+   "ts": "23:25",
+   "age": 32
+  },
+  {
+   "t": "Цільовий захисник МЮ Сімакан - п'ятничні плітки",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/football/articles/cm9d77xzz644o?at_medium=RSS&at_campaign=rss",
+   "ts": "23:24",
+   "age": 33
+  },
+  {
+   "t": "Хто в США прийматиме рішення щодо України, коли Конгрес контролюватимуть демократи — пояснює Тейлор",
+   "c": "politics",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/world/geopolitics/pidtrimka-ukrajini-pislya-viboriv-u-ssha-teylor-vvazhaye-shcho-kongres-mozhe-dolati-veto-trampa-50669099.html",
+   "ts": "23:24",
+   "age": 33
+  },
+  {
+   "t": "РФ атакує Україну шахедами, у низці областей оголошено повітряну тривогу",
+   "c": "ukraine",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/ukraine/events/ataka-na-ukrajinu-17-grudnya-povitryani-sili-povidomili-pro-zagrozu-bpla-mapa-povitryanih-trivog-50669105.html",
+   "ts": "23:24",
+   "age": 33
+  },
+  {
+   "t": "Молоді платитимуть 6000 євро на рік за одну умову: що вигадали на італійському острові",
+   "c": "society",
+   "s": "ТСН",
+   "u": "https://tsn.ua/svit/molodi-platytymut-6000-yevro-na-rik-za-odnu-umovu-shcho-vyhadaly-na-italiyskomu-ostrovi-3246919.html",
+   "ts": "23:21",
+   "age": 36
+  },
+  {
+   "t": "Лутнік стикається із закликами піти, оскільки він відкидає провину за контрабанду чіпів Nvidia у вогняному слуханні",
+   "c": "tech",
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+   "ts": "23:20",
+   "age": 37
   }
  ]
 };
