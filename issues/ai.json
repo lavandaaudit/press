@@ -1,22 +1,22 @@
 {
  "ok": true,
- "updated": "19:42, 16.12.2026",
- "count24": 11,
+ "updated": "09:33, 17.12.2026",
+ "count24": 13,
  "items": [
+  {
+   "t": "Колишні дослідники штучного інтелекту стверджують, що стандарти безпеки OpenAI і Anthropic підтримують конкурентоспроможність",
+   "s": "TechCrunch AI",
+   "u": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+  },
   {
    "t": "Goodfire, один з аудиторів безпеки OpenAI, збирає 200 мільйонів доларів США за оцінкою 2,1 мільярда доларів США",
    "s": "TechCrunch AI",
    "u": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
   },
   {
-   "t": "Claude тепер дозволяє створювати віджети на iOS та Android",
+   "t": "Як Хіггсфілд побудував швидкозростаючий бізнес на основі штучного інтелекту",
    "s": "TechCrunch AI",
-   "u": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
-  },
-  {
-   "t": "Skydive від OpenAI пропонує високошвидкісне голосове керування комп’ютером",
-   "s": "TechCrunch AI",
-   "u": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+   "u": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
   }
  ],
  "note": "Моніторинг TechCrunch AI · VentureBeat AI · без ключів."
