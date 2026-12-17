@@ -1,247 +1,247 @@
 window.IBONARIUM_TICKER = {
- "updatedAt": "2026-12-17T05:10:03+02:00",
+ "updatedAt": "2026-12-17T12:53:23+02:00",
  "feedsOk": 40,
  "feedsTotal": 50,
  "items": [
   {
-   "t": "NHS попереджає, що «критично низькі» запаси крові можуть призвести до скасування операції",
-   "c": "health",
-   "s": "BBC Health",
-   "u": "https://www.bbc.co.uk/news/articles/ck8688q10nv7o?at_medium=RSS&at_campaign=rss",
-   "ts": "05:09",
+   "t": "Відголоски G20: як мережа відреагувала мемами та фотожабами на саміт у Маямі",
+   "c": "politics",
+   "s": "Gazeta.ua",
+   "u": "https://gazeta.ua/articles/politics/_vidgoloski-g20-yak-merezha-vidreaguvala-memami-ta-fotozhabami-na-samit-u-mayami/1264420",
+   "ts": "12:52",
    "age": 0
   },
   {
-   "t": "Вчені розкривають супрамолекулярну основу того, як світлова енергія може перетікати між фотосистемами",
-   "c": "science",
-   "s": "Phys.org",
-   "u": "https://phys.org/news/2026-12-scientists-reveal-supramolecular-basis-energy.html",
-   "ts": "05:00",
-   "age": 10
+   "t": "Allianz Stadium буде проводити більше подій, щоб збільшити дохід",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/rugby-union/articles/cvwy00663nwro?at_medium=RSS&at_campaign=rss",
+   "ts": "12:52",
+   "age": 1
   },
   {
-   "t": "Більшість готують рибу неправильно: коли насправді потрібно її солити — секрети кухарів",
+   "t": "ЄС ухвалив 22-й пакет санкцій: що перебачають нові обмеження",
+   "c": "politics",
+   "s": "24 канал",
+   "u": "https://24tv.ua/yes-uhvaliv-22-paket-sanktsiy-shho-perebachayut-novi-obmezhennya_n3228048",
+   "ts": "12:52",
+   "age": 1
+  },
+  {
+   "t": "Рада BBC обговорює план ліцензійних зборів у розмірі 150 фунтів стерлінгів, оскільки генеральний директор вітає «ясність»",
+   "c": "culture",
+   "s": "BBC Culture",
+   "u": "https://www.bbc.co.uk/news/articles/cqpv99ky8l7vo?at_medium=RSS&at_campaign=rss",
+   "ts": "12:52",
+   "age": 1
+  },
+  {
+   "t": "Лукашенко допустив початок третьої світової війни та згадав про війну в Україні",
+   "c": "war",
+   "s": "24 канал",
+   "u": "https://24tv.ua/lukashenko-zayaviv-shho-bilorus-vtomilasya-vid-viyni-ukrayini_n3228042",
+   "ts": "12:52",
+   "age": 1
+  },
+  {
+   "t": "На Сумщині поліцейські затримали чоловіка, якого підозрюють у вимаганні грошей у ветерана",
+   "c": "economy",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sumy/1466685-na-sumsini-policejski-zatrimali-colovika-akogo-pidozruut-u-vimaganni-grosej-u-veterana/",
+   "ts": "12:50",
+   "age": 2
+  },
+  {
+   "t": "На українських трасах повідомляють про затори через посилені перевірки на блокпостах",
    "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/other/bilshist-hotuiut-rybu-nepravylno-koly-naspravdi-potribno-yiyi-solyty-sekrety-kukhariv-3245831.html",
-   "ts": "05:00",
-   "age": 10
+   "s": "24 канал",
+   "u": "https://24tv.ua/auto/na_ukrainskykh_trasakh_povidomliaiut_pro_zatory_cherez_posyleni_perevirky_na_blokpostakh_n78801",
+   "ts": "12:50",
+   "age": 3
   },
   {
-   "t": "Війна Польщі за право вето: Туск робить ризикований гамбіт, щоб обійти президента",
-   "c": "eupo",
-   "s": "Politico Europe",
-   "u": "https://www.politico.eu/article/poland-veto-war-tusk-makes-high-risk-gambit-to-bypass-president/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "ts": "05:00",
-   "age": 10
+   "t": "Коротко: що в 10-річному плані Енді Бернхема?",
+   "c": "politics",
+   "s": "BBC Politics",
+   "u": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
+   "ts": "12:48",
+   "age": 4
   },
   {
-   "t": "Microsoft і Amazon приєдналися до угоди Трампа щодо штучного інтелекту, оскільки технічний бос попереджає про зростання кібератак",
+   "t": "Рятувальники показали, як вивільнили з-під завалів двох поранених людей після авіаудару на Донеччині",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1466667-ratuvalniki-pokazali-ak-vivilnili-z-pid-zavaliv-dvoh-poranenih-ludej-pisla-aviaudaru-na-doneccini/",
+   "ts": "12:48",
+   "age": 4
+  },
+  {
+   "t": "У Кремлі кажуть, що різдвяне і новорічне перемир’я не поширюється на Чорне море",
+   "c": "politics",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/17/8068179/",
+   "ts": "12:48",
+   "age": 5
+  },
+  {
+   "t": "Poundland врятовано в останню хвилину, яка збереже понад 10 000 робочих місць",
    "c": "economy",
    "s": "BBC Business",
-   "u": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
-   "ts": "04:58",
+   "u": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+   "ts": "12:47",
+   "age": 5
+  },
+  {
+   "t": "Усі переговорні кластери до кінця року: Володимир Зеленський повідомив про рішення ЄС щодо вступу України",
+   "c": "war",
+   "s": "АрміяInform",
+   "u": "https://armyinform.com.ua/2026/12/17/usi-peregovorni-klastery-do-kinczya-roku-volodymyr-zelenskyj-povidomyv-pro-rishennya-yes-shhodo-vstupu-ukrayiny/",
+   "ts": "12:47",
+   "age": 5
+  },
+  {
+   "t": "Закопав тіло в пустелі. Американський спортсмен закатував найкращу подругу своєї колишньої дівчини",
+   "c": "ukraine",
+   "s": "NV",
+   "u": "https://sport.nv.ua/ukr/other-sport/mark-rogovski-zasudzheniy-do-dovichnogo-skeytbordist-zi-ssha-vbiv-podrugu-kolishnoji-divchini-50668815.html",
+   "ts": "12:47",
+   "age": 6
+  },
+  {
+   "t": "На ринку «Барабашово» у Харкові знищені 20 торговельних павільйонів",
+   "c": "ukraine",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kharkiv/1466678-na-rinku-barabasovo-u-harkovi-zniseni-20-torgovelnih-paviljoniv/",
+   "ts": "12:45",
+   "age": 7
+  },
+  {
+   "t": "Помер ще у 1960 році: зірку \"Віднесені вітром\" \"воскресили\" для нового серіалу",
+   "c": "culture",
+   "s": "24 канал",
+   "u": "https://24tv.ua/klark-geybl-zyavivsya-novomu-filmi-hoch-pomer-66-rokiv-tomu_n3227859",
+   "ts": "12:45",
+   "age": 8
+  },
+  {
+   "t": "Засуджений в Україні російський олігарх Гаджієв намагається легалізуватися на Заході",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/zasudzheniy-ukrayini-rosiyskiy-oligarh-gadzhiyev-finansuye-viynu_n3227663",
+   "ts": "12:45",
+   "age": 8
+  },
+  {
+   "t": "Макілрой наближається до лунки з патером",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o?at_medium=RSS&at_campaign=rss",
+   "ts": "12:44",
+   "age": 9
+  },
+  {
+   "t": "Дозвіл на проживання в ЄС без роботи й доходів: що пропонують змінити для українців",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/yes-proponuyut-prodovzhiti-legalniy-status-ukrayintsiv-shho-kazhut_n3228030",
+   "ts": "12:44",
+   "age": 9
+  },
+  {
+   "t": "«Не уявляю, щоб син пережив те саме»: Мессі відверто розповів про складний переїзд до Барселони в 13 років",
+   "c": "sport",
+   "s": "NV",
+   "u": "https://sport.nv.ua/ukr/football/lionel-messi-prigadav-perejizd-barseloni-zgadav-pochatok-kar-yeri-50668879.html",
+   "ts": "12:43",
+   "age": 10
+  },
+  {
+   "t": "Єврокомісія попередила Раду. Дві правки до закону про приєднання до SEPA заблокують фінансову допомогу Україні — депутат",
+   "c": "tech",
+   "s": "NV",
+   "u": "https://biz.nv.ua/ukr/finance/priyednannya-ukrajini-do-sepa-yevrokomisiya-poperedila-radu-pro-nepripustimi-pravki-do-zakonu-50668880.html",
+   "ts": "12:43",
+   "age": 10
+  },
+  {
+   "t": "Добровольці з Бразилії, Парагваю та Колумбії готуються до боїв у \"Скелі\": вони зробили відверту заяву",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/exclusive/dobrovoltsi-z-brazyliyi-parahvaiu-ta-kolumbiyi-hotuiutsia-do-boyiv-u-skeli-vony-zrobyly-vidvertu-zaiavu-3246331.html",
+   "ts": "12:42",
    "age": 11
   },
   {
-   "t": "Відмова від Nvidia, китайського штучного інтелекту Компанії бояться стати «гарматним м’ясом»",
-   "c": "economy",
-   "s": "NYT Business",
-   "u": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
-   "ts": "04:54",
-   "age": 15
-  },
-  {
-   "t": "Норвегія усунула голову Нобелівського комітету миру",
-   "c": "politics",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1466503-norvegia-usunula-golovu-nobelivskogo-komitetu-miru/",
-   "ts": "04:52",
-   "age": 17
-  },
-  {
-   "t": "Росія та Україна обмінялися рекордною кількістю військовополонених",
-   "c": "ukraine",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
-   "ts": "04:52",
-   "age": 17
-  },
-  {
-   "t": "Венесуельця, якого застрелили ICE, засудили до терміну, йому загрожує депортація",
-   "c": "world",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/17/venezuelan-shot-by-ice-sentenced-to-time-served-faces-deportation?traffic_source=rss",
-   "ts": "04:50",
-   "age": 19
-  },
-  {
-   "t": "Охопили одразу 18 скупчень галактик. Астрономи провели рекордний пошук позаземних цивілізацій",
-   "c": "science",
-   "s": "NV",
-   "u": "https://techno.nv.ua/ukr/popscience/zhodnogo-signalu-vid-inoplanetyan-chim-zakinchilosya-naymasshtabnishe-skanuvannya-skupchen-galaktik-50668534.html",
-   "ts": "04:44",
-   "age": 26
-  },
-  {
-   "t": "Путін готує ґрунт для ядерного удару по Україні: у Росії запустили незвичне опитування",
+   "t": "У Кремлі нова істерія через Калінінград: РФ готує «захист регіону» і погрожує \"заходами\"",
    "c": "ukraine",
    "s": "ТСН",
-   "u": "https://tsn.ua/ato/putin-hotuye-grunt-dlia-iadernoho-udaru-po-ukrayini-u-rosiyi-zapustyly-nezvychne-opytuvannia-3246003.html",
-   "ts": "04:40",
-   "age": 29
+   "u": "https://tsn.ua/politika/u-kremli-nova-isteriia-cherez-kalininhrad-rf-hotuye-zakhyst-rehionu-i-pohrozuye-zakhodamy-3246327.html",
+   "ts": "12:41",
+   "age": 12
   },
   {
-   "t": "Щоб отримати вказівки щодо квашення овочів, прийміть пораду YouTube з недовірою",
-   "c": "science",
-   "s": "Phys.org",
-   "u": "https://phys.org/news/2026-12-guidance-fermenting-vegetables-youtube-advice.html",
-   "ts": "04:40",
-   "age": 30
+   "t": "До 150 штатних працівників чи все ж таки 40% команди? Що про скорочення в Nova Digital кажуть Поперешнюк і джерела DOU?",
+   "c": "tech",
+   "s": "Dev.ua",
+   "u": "https://dev.ua/news/nova-digital-reorhanizatsiia-1797502491",
+   "ts": "12:41",
+   "age": 12
   },
   {
-   "t": "Гендиректор Nvidia зізнався у більшій кількості стосунків з іноземками",
+   "t": "Трагедія на будмайданчику: у Львові водій самоскида впав у 20-метровий котлован та загинув",
    "c": "ukraine",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/17/8068128/",
-   "ts": "04:40",
-   "age": 30
+   "s": "ТСН",
+   "u": "https://tsn.ua/ukrayina/trahediia-na-budmaydanchyku-u-lvovi-vodiy-samoskyda-vpav-u-20-metrovyy-kotlovan-ta-zahynuv-3246323.html",
+   "ts": "12:40",
+   "age": 12
   },
   {
-   "t": "Війська РФ вдарили по Запоріжжю: зафіксовано влучання у трьох районах, пошкоджено п’ятиповерхівку, 23 поранених, серед них двоє дітей",
-   "c": "ukraine",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/ukraine/events/udar-po-zaporizhzhyu-poshkodzheno-zhitloviy-budinok-sered-poranenih-ditina-50668740.html",
-   "ts": "04:39",
-   "age": 31
-  },
-  {
-   "t": "Перевірте перед випіканням. Скільки зберігається борошно і як зрозуміти, що воно зіпсувалося",
-   "c": "ukraine",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/food/eat/boroshno-yak-zrozumiti-shcho-produkt-zipsuvavsya-ta-chi-mozhna-z-nim-gotuvati-50668503.html",
-   "ts": "04:36",
-   "age": 34
-  },
-  {
-   "t": "Нічна атака по Україні: у низці областей оголошена повітряна тривога через загрозу БПЛА та балістики, є влучання у Запоріжжі",
-   "c": "war",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/ukraine/events/ataka-shahediv-17-grudnya-u-nizci-oblastey-fiksuyut-rosiyski-udarni-bpla-mapa-povitryanih-trivog-50668736.html",
-   "ts": "04:36",
-   "age": 34
-  },
-  {
-   "t": "Верховний суд Франції відхилив скаргу Марін Ле Пен у справі про хабарництво",
-   "c": "eupo",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss",
-   "ts": "04:30",
-   "age": 39
-  },
-  {
-   "t": "Ресторани та закусочні в Limbo, оскільки система онлайн-бронювання припиняє роботу",
-   "c": "economy",
-   "s": "NYT Business",
-   "u": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html",
-   "ts": "04:29",
-   "age": 40
-  },
-  {
-   "t": "Сі Цзіньпін може кинути Путіна в найважливіший момент: який план готує Європа",
-   "c": "economy",
-   "s": "24 канал",
-   "u": "https://24tv.ua/kitay-rosiya-yak-yevropa-hoche-zmusiti-si-tszinpina-zupiniti_n3227174",
-   "ts": "04:29",
-   "age": 41
-  },
-  {
-   "t": "Ключові питання, з якими може зіткнутися міністр торгівлі США Латнік через скандал із Nvidia",
-   "c": "economy",
-   "s": "BBC Business",
-   "u": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-   "ts": "04:23",
-   "age": 46
-  },
-  {
-   "t": "Ультраправий Томмі Робінсон уникає в'язниці за переслідування журналістів",
-   "c": "world",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/far-right-tommy-robinson-avoids-jail-for-harassing-journalists?traffic_source=rss",
-   "ts": "04:20",
-   "age": 49
-  },
-  {
-   "t": "Дослідження показують, що невдачі в сфері зелених інновацій можуть призвести до успіху в експорті",
-   "c": "science",
-   "s": "Phys.org",
-   "u": "https://phys.org/news/2026-12-green-setbacks-export-success.html",
-   "ts": "04:20",
-   "age": 50
-  },
-  {
-   "t": "17 грудня 1989 – прем'єра \"Сімпсонів\": як сатира на суспільство стала лячною реальністю",
+   "t": "«Гаррі Поттер і філософський камінь» у 2001 та 2026 роках: фото з прем'єр фільму й серіалу",
    "c": "culture",
-   "s": "24 канал",
-   "u": "https://24tv.ua/sekret-prorotstv-simpsoniv-yak-multserial-pokazuye-maybutnye_n3227809",
-   "ts": "04:19",
-   "age": 51
+   "s": "Суспільне",
+   "u": "https://suspilne.media/culture/1466567-garri-potter-i-filosofskij-kamin-u-2001-ta-2026-rokah-foto-z-premer-filmu-j-serialu/",
+   "ts": "12:39",
+   "age": 14
   },
   {
-   "t": "Поза межами ажіотажу: змагання за впровадження роботів у повсякденне життя в Азії",
-   "c": "economy",
-   "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
-   "ts": "04:09",
-   "age": 60
-  },
-  {
-   "t": "Зірка \"Острова кохання\" Арабелла Чі засвітила фігуру в купальнику",
-   "c": "ukraine",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/celebrities/_zirka-ostrova-kohannya-arabella-ci-zasvitila-figuru-v-kupalniku/1264386",
-   "ts": "04:06",
-   "age": 63
-  },
-  {
-   "t": "У Києві та низці областей оголошували тривогу через загрозу російської балістики",
+   "t": "У Мукачеві прощаються з Героєм України Сергієм Сірченком, який загинув внаслідок теракту в Києві",
    "c": "war",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/17/8068127/",
-   "ts": "04:06",
-   "age": 64
+   "s": "Суспільне",
+   "u": "https://suspilne.media/uzhhorod/1466623-u-mukacevi-prosautsa-z-geroem-ukraini-sergiem-sircenkom-akij-zaginuv-vnaslidok-teraktu-v-kievi/",
+   "ts": "12:39",
+   "age": 14
   },
   {
-   "t": "Учителів звільняють, гроші забирають на борги: у Росії почалася фінансова катастрофа",
-   "c": "economy",
-   "s": "ТСН",
-   "u": "https://tsn.ua/svit/uchyteliv-zvilniaiut-hroshi-zabyraiut-na-borhy-u-rosiyi-pochalasia-finansova-katastrofa-3245999.html",
-   "ts": "04:00",
-   "age": 69
+   "t": "Не на честь Яна: чому Янівський цвинтар у Львові отримав саме таку назву",
+   "c": "war",
+   "s": "24 канал",
+   "u": "https://24tv.ua/yanivskiy-tsvintar-lvovi-chomu-kladovishhe-otrimalo-taku-nazvu_n3227667",
+   "ts": "12:37",
+   "age": 16
   },
   {
-   "t": "Опитування аспірантів показує, як ШІ стає частиною навчання епідеміології",
-   "c": "science",
-   "s": "Phys.org",
-   "u": "https://phys.org/news/2026-12-student-survey-ai-epidemiology.html",
-   "ts": "04:00",
-   "age": 70
-  },
-  {
-   "t": "Зеленський у Брюсселі обговорив із лідерами ЄС посилення тиску на Росію та підтримку України",
-   "c": "politics",
+   "t": "Київстар та БФ «Спільнота Стерненка» передали військовим обладнання на 100 млн грн для захисту українського неба",
+   "c": "war",
    "s": "NV",
-   "u": "https://nv.ua/ukr/world/geopolitics/zelenskiy-obgovoriv-iz-liderami-yes-posilennya-pidtrimki-ukrajini-ta-tisk-na-rosiyu-50668747.html",
-   "ts": "03:55",
-   "age": 75
+   "u": "https://nv.ua/ukr/ukraine/events/viyna-v-ukrajini-kijivstar-i-spilnota-sternenka-zibrali-100-mln-grn-na-droni-50668833.html",
+   "ts": "12:37",
+   "age": 16
   },
   {
-   "t": "Дві захоплюючі пісні, одна знайома мелодія та суперечка на 10 мільйонів доларів",
-   "c": "world",
-   "s": "BBC World",
-   "u": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
-   "ts": "03:51",
-   "age": 78
+   "t": "Фінляндія будує систему протидії дронам на східному кордоні та узбережжі: на перший етап виділили €76 млн",
+   "c": "tech",
+   "s": "AIN.UA",
+   "u": "https://ain.ua/2026/12/17/finliandiia-buduje-sistemu-protidiyi-dronam-na-sxidnomu-kordoni-ta-uzberezzi-na-persii-etap-vidilili-eur76-mln/",
+   "ts": "12:35",
+   "age": 17
+  },
+  {
+   "t": "ЄС офіційно затвердив 22-й пакет санкцій проти Росії",
+   "c": "eupo",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1466680-es-oficijno-zatverdiv-22-j-paket-sankcij-proti-rosii/",
+   "ts": "12:35",
+   "age": 18
   }
  ]
 };
