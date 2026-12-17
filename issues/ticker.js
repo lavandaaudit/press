@@ -1,247 +1,247 @@
 window.IBONARIUM_TICKER = {
- "updatedAt": "2026-12-17T12:53:23+02:00",
+ "updatedAt": "2026-12-17T19:11:09+02:00",
  "feedsOk": 40,
  "feedsTotal": 50,
  "items": [
   {
-   "t": "Відголоски G20: як мережа відреагувала мемами та фотожабами на саміт у Маямі",
-   "c": "politics",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/politics/_vidgoloski-g20-yak-merezha-vidreaguvala-memami-ta-fotozhabami-na-samit-u-mayami/1264420",
-   "ts": "12:52",
-   "age": 0
-  },
-  {
-   "t": "Allianz Stadium буде проводити більше подій, щоб збільшити дохід",
-   "c": "sport",
-   "s": "BBC Sport",
-   "u": "https://www.bbc.co.uk/sport/rugby-union/articles/cvwy00663nwro?at_medium=RSS&at_campaign=rss",
-   "ts": "12:52",
-   "age": 1
-  },
-  {
-   "t": "ЄС ухвалив 22-й пакет санкцій: що перебачають нові обмеження",
-   "c": "politics",
-   "s": "24 канал",
-   "u": "https://24tv.ua/yes-uhvaliv-22-paket-sanktsiy-shho-perebachayut-novi-obmezhennya_n3228048",
-   "ts": "12:52",
-   "age": 1
-  },
-  {
-   "t": "Рада BBC обговорює план ліцензійних зборів у розмірі 150 фунтів стерлінгів, оскільки генеральний директор вітає «ясність»",
-   "c": "culture",
-   "s": "BBC Culture",
-   "u": "https://www.bbc.co.uk/news/articles/cqpv99ky8l7vo?at_medium=RSS&at_campaign=rss",
-   "ts": "12:52",
-   "age": 1
-  },
-  {
-   "t": "Лукашенко допустив початок третьої світової війни та згадав про війну в Україні",
-   "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/lukashenko-zayaviv-shho-bilorus-vtomilasya-vid-viyni-ukrayini_n3228042",
-   "ts": "12:52",
-   "age": 1
-  },
-  {
-   "t": "На Сумщині поліцейські затримали чоловіка, якого підозрюють у вимаганні грошей у ветерана",
-   "c": "economy",
+   "t": "«На максимумі показувати себе»: біатлоніст Насико відреагував на топфініш у сезоні в першій гонці на рівні Кубка IBU",
+   "c": "ukraine",
    "s": "Суспільне",
-   "u": "https://suspilne.media/sumy/1466685-na-sumsini-policejski-zatrimali-colovika-akogo-pidozruut-u-vimaganni-grosej-u-veterana/",
-   "ts": "12:50",
+   "u": "https://suspilne.media/sport/1466891-na-maksimumi-pokazuvati-sebe-biatlonist-nasiko-vidreaguvav-na-topfinis-u-sezoni-v-persij-gonci-na-rivni-kubka-ibu/",
+   "ts": "19:09",
+   "age": 1
+  },
+  {
+   "t": "З початку грудня з ТОТ повернули 28 українців, серед них тяжкохворі й маломобільні люди",
+   "c": "health",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1466912-z-pocatku-grudna-z-tot-povernuli-28-ukrainciv-sered-nih-tazkohvori-j-malomobilni-ludi-lubinec/",
+   "ts": "19:09",
+   "age": 1
+  },
+  {
+   "t": "Лутнік захищає темпи Commerce щодо обмеження продажів мікросхем Megaspeed: Оновлення в реальному часі",
+   "c": "economy",
+   "s": "CNBC",
+   "u": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
+   "ts": "19:08",
    "age": 2
   },
   {
-   "t": "На українських трасах повідомляють про затори через посилені перевірки на блокпостах",
+   "t": "«Не мріяв дожити до 100 років»: волинян відзначив ювілей",
    "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/auto/na_ukrainskykh_trasakh_povidomliaiut_pro_zatory_cherez_posyleni_perevirky_na_blokpostakh_n78801",
-   "ts": "12:50",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/lutsk/1466302-ne-mriav-doziti-do-100-rokiv-volinan-vidznaciv-uvilej/",
+   "ts": "19:08",
+   "age": 2
+  },
+  {
+   "t": "Акції Stellantis відновлюються, оскільки автовиробник «рішуче заперечує» плани збільшення капіталу",
+   "c": "economy",
+   "s": "CNBC",
+   "u": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
+   "ts": "19:08",
    "age": 3
   },
   {
-   "t": "Коротко: що в 10-річному плані Енді Бернхема?",
-   "c": "politics",
-   "s": "BBC Politics",
-   "u": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
-   "ts": "12:48",
-   "age": 4
-  },
-  {
-   "t": "Рятувальники показали, як вивільнили з-під завалів двох поранених людей після авіаудару на Донеччині",
-   "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/donbas/1466667-ratuvalniki-pokazali-ak-vivilnili-z-pid-zavaliv-dvoh-poranenih-ludej-pisla-aviaudaru-na-doneccini/",
-   "ts": "12:48",
-   "age": 4
-  },
-  {
-   "t": "У Кремлі кажуть, що різдвяне і новорічне перемир’я не поширюється на Чорне море",
-   "c": "politics",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/17/8068179/",
-   "ts": "12:48",
-   "age": 5
-  },
-  {
-   "t": "Poundland врятовано в останню хвилину, яка збереже понад 10 000 робочих місць",
+   "t": "Акції, які найбільше подорожчали в четвер: Nvidia, Moderna, Broadcom, Lennar, MillerKnoll тощо",
    "c": "economy",
-   "s": "BBC Business",
-   "u": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-   "ts": "12:47",
+   "s": "CNBC",
+   "u": "https://www.cnbc.com/2026/12/17/stocks-moving-the-most-today-live-updates.html",
+   "ts": "19:08",
+   "age": 3
+  },
+  {
+   "t": "Дефіс більше не потрібен: 8 слів, які за новим правописом треба писати разом",
+   "c": "economy",
+   "s": "24 канал",
+   "u": "https://24tv.ua/slova-yaki-teper-ukrayinskoyu-pishimo-bez-defisu_n3228233",
+   "ts": "19:06",
    "age": 5
   },
   {
-   "t": "Усі переговорні кластери до кінця року: Володимир Зеленський повідомив про рішення ЄС щодо вступу України",
+   "t": "ІТ-система для лікарів загальної практики знову не працює з помилками – Коул-Гамільтон",
+   "c": "health",
+   "s": "BBC Health",
+   "u": "https://www.bbc.co.uk/news/articles/cxg5rrer50vno?at_medium=RSS&at_campaign=rss",
+   "ts": "19:02",
+   "age": 8
+  },
+  {
+   "t": "Свідок обміну полоненими між Росією та Україною",
    "c": "war",
-   "s": "АрміяInform",
-   "u": "https://armyinform.com.ua/2026/12/17/usi-peregovorni-klastery-do-kinczya-roku-volodymyr-zelenskyj-povidomyv-pro-rishennya-yes-shhodo-vstupu-ukrayiny/",
-   "ts": "12:47",
-   "age": 5
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
+   "ts": "19:02",
+   "age": 8
   },
   {
-   "t": "Закопав тіло в пустелі. Американський спортсмен закатував найкращу подругу своєї колишньої дівчини",
+   "t": "Система фінансового спостереження має зяючу діру у формі золотого злитка",
+   "c": "politics",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/2026/12/17/world/middleeast/gold-us-sanctions-how-finance-terror.html",
+   "ts": "19:01",
+   "age": 9
+  },
+  {
+   "t": "Молдова вперше отримає системи ППО малої дальності",
    "c": "ukraine",
-   "s": "NV",
-   "u": "https://sport.nv.ua/ukr/other-sport/mark-rogovski-zasudzheniy-do-dovichnogo-skeytbordist-zi-ssha-vbiv-podrugu-kolishnoji-divchini-50668815.html",
-   "ts": "12:47",
-   "age": 6
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/17/8068248/",
+   "ts": "19:01",
+   "age": 10
   },
   {
-   "t": "На ринку «Барабашово» у Харкові знищені 20 торговельних павільйонів",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kharkiv/1466678-na-rinku-barabasovo-u-harkovi-zniseni-20-torgovelnih-paviljoniv/",
-   "ts": "12:45",
-   "age": 7
-  },
-  {
-   "t": "Помер ще у 1960 році: зірку \"Віднесені вітром\" \"воскресили\" для нового серіалу",
+   "t": "Від YouTube до великого екрана: Узол і Манько презентували свій перший фільм \"Дика Маланка\"",
    "c": "culture",
    "s": "24 канал",
-   "u": "https://24tv.ua/klark-geybl-zyavivsya-novomu-filmi-hoch-pomer-66-rokiv-tomu_n3227859",
-   "ts": "12:45",
-   "age": 8
-  },
-  {
-   "t": "Засуджений в Україні російський олігарх Гаджієв намагається легалізуватися на Заході",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/zasudzheniy-ukrayini-rosiyskiy-oligarh-gadzhiyev-finansuye-viynu_n3227663",
-   "ts": "12:45",
-   "age": 8
-  },
-  {
-   "t": "Макілрой наближається до лунки з патером",
-   "c": "sport",
-   "s": "BBC Sport",
-   "u": "https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o?at_medium=RSS&at_campaign=rss",
-   "ts": "12:44",
-   "age": 9
-  },
-  {
-   "t": "Дозвіл на проживання в ЄС без роботи й доходів: що пропонують змінити для українців",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/yes-proponuyut-prodovzhiti-legalniy-status-ukrayintsiv-shho-kazhut_n3228030",
-   "ts": "12:44",
-   "age": 9
-  },
-  {
-   "t": "«Не уявляю, щоб син пережив те саме»: Мессі відверто розповів про складний переїзд до Барселони в 13 років",
-   "c": "sport",
-   "s": "NV",
-   "u": "https://sport.nv.ua/ukr/football/lionel-messi-prigadav-perejizd-barseloni-zgadav-pochatok-kar-yeri-50668879.html",
-   "ts": "12:43",
+   "u": "https://24tv.ua/uzol-manko-prezentuvali-sviy-pershiy-film-dika-malanka_n3228156",
+   "ts": "19:01",
    "age": 10
   },
   {
-   "t": "Єврокомісія попередила Раду. Дві правки до закону про приєднання до SEPA заблокують фінансову допомогу Україні — депутат",
-   "c": "tech",
-   "s": "NV",
-   "u": "https://biz.nv.ua/ukr/finance/priyednannya-ukrajini-do-sepa-yevrokomisiya-poperedila-radu-pro-nepripustimi-pravki-do-zakonu-50668880.html",
-   "ts": "12:43",
+   "t": "Нове дослідження показує, що матері несуть більше психічного навантаження під час Різдва",
+   "c": "science",
+   "s": "Phys.org",
+   "u": "https://phys.org/news/2026-12-mothers-christmas-mental.html",
+   "ts": "19:00",
    "age": 10
   },
   {
-   "t": "Добровольці з Бразилії, Парагваю та Колумбії готуються до боїв у \"Скелі\": вони зробили відверту заяву",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/exclusive/dobrovoltsi-z-brazyliyi-parahvaiu-ta-kolumbiyi-hotuiutsia-do-boyiv-u-skeli-vony-zrobyly-vidvertu-zaiavu-3246331.html",
-   "ts": "12:42",
+   "t": "Чи можете ви довіряти цьому яскравому огляду продукту? Ось як приймати розумніші рішення щодо покупок",
+   "c": "science",
+   "s": "Phys.org",
+   "u": "https://phys.org/news/2026-12-product-smarter-decisions.html",
+   "ts": "19:00",
+   "age": 10
+  },
+  {
+   "t": "Що спонукає до прокрастинації? Нове дослідження підраховує",
+   "c": "science",
+   "s": "Phys.org",
+   "u": "https://phys.org/news/2026-12-procrastination-math.html",
+   "ts": "19:00",
    "age": 11
   },
   {
-   "t": "У Кремлі нова істерія через Калінінград: РФ готує «захист регіону» і погрожує \"заходами\"",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/politika/u-kremli-nova-isteriia-cherez-kalininhrad-rf-hotuye-zakhyst-rehionu-i-pohrozuye-zakhodamy-3246327.html",
-   "ts": "12:41",
-   "age": 12
+   "t": "Nike збирається звітувати про прибутки після дзвінка. Ось чого очікувати",
+   "c": "economy",
+   "s": "CNBC",
+   "u": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+   "ts": "19:00",
+   "age": 11
   },
   {
-   "t": "До 150 штатних працівників чи все ж таки 40% команди? Що про скорочення в Nova Digital кажуть Поперешнюк і джерела DOU?",
-   "c": "tech",
-   "s": "Dev.ua",
-   "u": "https://dev.ua/news/nova-digital-reorhanizatsiia-1797502491",
-   "ts": "12:41",
-   "age": 12
-  },
-  {
-   "t": "Трагедія на будмайданчику: у Львові водій самоскида впав у 20-метровий котлован та загинув",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/ukrayina/trahediia-na-budmaydanchyku-u-lvovi-vodiy-samoskyda-vpav-u-20-metrovyy-kotlovan-ta-zahynuv-3246323.html",
-   "ts": "12:40",
-   "age": 12
-  },
-  {
-   "t": "«Гаррі Поттер і філософський камінь» у 2001 та 2026 роках: фото з прем'єр фільму й серіалу",
-   "c": "culture",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/culture/1466567-garri-potter-i-filosofskij-kamin-u-2001-ta-2026-rokah-foto-z-premer-filmu-j-serialu/",
-   "ts": "12:39",
-   "age": 14
-  },
-  {
-   "t": "У Мукачеві прощаються з Героєм України Сергієм Сірченком, який загинув внаслідок теракту в Києві",
-   "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/uzhhorod/1466623-u-mukacevi-prosautsa-z-geroem-ukraini-sergiem-sircenkom-akij-zaginuv-vnaslidok-teraktu-v-kievi/",
-   "ts": "12:39",
-   "age": 14
-  },
-  {
-   "t": "Не на честь Яна: чому Янівський цвинтар у Львові отримав саме таку назву",
-   "c": "war",
+   "t": "Оренда квартир: наскільки дорожче коштує житло в енергонезалежних будинках",
+   "c": "economy",
    "s": "24 канал",
-   "u": "https://24tv.ua/yanivskiy-tsvintar-lvovi-chomu-kladovishhe-otrimalo-taku-nazvu_n3227667",
-   "ts": "12:37",
-   "age": 16
+   "u": "https://24tv.ua/orenda-kvartir-kiyevi-naskilki-dorozhche-zhitlo-generatorom_n3226704",
+   "ts": "19:00",
+   "age": 11
   },
   {
-   "t": "Київстар та БФ «Спільнота Стерненка» передали військовим обладнання на 100 млн грн для захисту українського неба",
-   "c": "war",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/ukraine/events/viyna-v-ukrajini-kijivstar-i-spilnota-sternenka-zibrali-100-mln-grn-na-droni-50668833.html",
-   "ts": "12:37",
-   "age": 16
+   "t": "BBC Inside Science",
+   "c": "science",
+   "s": "BBC Science",
+   "u": "https://www.bbc.co.uk/sounds/play/w3ct978r?at_medium=RSS&at_campaign=rss",
+   "ts": "19:00",
+   "age": 11
   },
   {
-   "t": "Фінляндія будує систему протидії дронам на східному кордоні та узбережжі: на перший етап виділили €76 млн",
+   "t": "Pocket каже, що продала 600 тисяч пристроїв, готуючись до запуску агента для автоматизації роботи",
+   "c": "ai",
+   "s": "TechCrunch AI",
+   "u": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+   "ts": "19:00",
+   "age": 11
+  },
+  {
+   "t": "Pool представляє «Вхід за допомогою фотографій», щоб надати додаткам розумніший доступ до вашої камери",
    "c": "tech",
-   "s": "AIN.UA",
-   "u": "https://ain.ua/2026/12/17/finliandiia-buduje-sistemu-protidiyi-dronam-na-sxidnomu-kordoni-ta-uzberezzi-na-persii-etap-vidilili-eur76-mln/",
-   "ts": "12:35",
-   "age": 17
+   "s": "TechCrunch",
+   "u": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+   "ts": "19:00",
+   "age": 11
   },
   {
-   "t": "ЄС офіційно затвердив 22-й пакет санкцій проти Росії",
-   "c": "eupo",
+   "t": "Resy каже, що вдалося усунути збій, який залишив ресторани та закусочні в підвішеному стані",
+   "c": "economy",
+   "s": "NYT Business",
+   "u": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html",
+   "ts": "18:59",
+   "age": 11
+  },
+  {
+   "t": "Київрада ухвалила бюджет на 2027 рік",
+   "c": "economy",
    "s": "Суспільне",
-   "u": "https://suspilne.media/1466680-es-oficijno-zatverdiv-22-j-paket-sankcij-proti-rosii/",
-   "ts": "12:35",
-   "age": 18
+   "u": "https://suspilne.media/kyiv/1466918-kiivrada-uhvalila-budzet-na-2027-rik/",
+   "ts": "18:58",
+   "age": 12
+  },
+  {
+   "t": "Понад 40 тисяч військових у Калінінграді: у Литві оцінили загрозу з боку Росії",
+   "c": "war",
+   "s": "ТСН",
+   "u": "https://tsn.ua/svit/ponad-40-tysiach-viyskovykh-u-kalininhradi-u-lytvi-otsinyly-zahrozu-z-boku-rosiyi-3246763.html",
+   "ts": "18:58",
+   "age": 12
+  },
+  {
+   "t": "В Олександрії на Кіровоградщині попрощалися із захисником Володимиром Бердаром",
+   "c": "ukraine",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kropyvnytskiy/1466731-v-oleksandrii-na-kirovogradsini-poprosalisa-iz-zahisnikom-volodimirom-berdarom/",
+   "ts": "18:58",
+   "age": 12
+  },
+  {
+   "t": "Бантінг виграв уривчасту справу, щоб дійти до другого раунду",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o?at_medium=RSS&at_campaign=rss",
+   "ts": "18:58",
+   "age": 12
+  },
+  {
+   "t": "Триразового чемпіона світу з велоспорту затримали за підозрою в нападі на колишню дружину",
+   "c": "sport",
+   "s": "NV",
+   "u": "https://sport.nv.ua/ukr/other-sport/oskar-freyre-trirazovogo-chempiona-svitu-zatrimali-za-napad-na-eksdruzhinu-50669043.html",
+   "ts": "18:58",
+   "age": 13
+  },
+  {
+   "t": "\"Шість регіонів не варті цієї війни\": у Конгресі США звернулися до Путіна з пропозицією",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/shist-regioniv-rosiyi-pid-kontrolem-mirotvortsiv-kongresi-ssha_n3228371",
+   "ts": "18:57",
+   "age": 13
+  },
+  {
+   "t": "«Прикольно і швидко»: ветеран АТО розповів, як покинув окуповані Олешки на Херсонщині, тримаючись за дрон",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kherson/1466649-prikolno-i-svidko-veteran-ato-rozpoviv-ak-pokinuv-okupovani-oleski-na-hersonsini-trimaucis-za-dron/",
+   "ts": "18:57",
+   "age": 14
+  },
+  {
+   "t": "Readwise Books запускає свою універсальну альтернативу Kindle і Goodreads",
+   "c": "tech",
+   "s": "TechCrunch",
+   "u": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
+   "ts": "18:57",
+   "age": 14
+  },
+  {
+   "t": "Індекс S&P 500 підскочив на 2%, Nasdaq підскочив на 3% через повернення акцій технологічних компаній: актуальні оновлення",
+   "c": "economy",
+   "s": "CNBC",
+   "u": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
+   "ts": "18:56",
+   "age": 14
   }
  ]
 };
