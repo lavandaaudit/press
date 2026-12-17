@@ -2,17 +2,20 @@ name: Щоденний випуск — 09:03 за київським часом
 
 on:
   schedule:
-    # GitHub Actions приймає cron лише в UTC, тому розклад прописано двома
-    # рядками (літній EEST, UTC+3 та зимовий EET, UTC+2). Обидва рядки спра-
-    # цюють щодня, але перший крок перевіряє київський час і пропускає запуск,
-    # який не потрапив у ранкове вікно 09:03 — випуск генерується РІВНО ОДИН
-    # раз на день.
-    - cron: '3 6 * * *'   # 09:03 Київ, літній час (EEST, UTC+3)
-    - cron: '3 7 * * *'   # 09:03 Київ, зимовий час (EET, UTC+2)
-  workflow_dispatch: {}    # кнопка "Run workflow" для ручного запуску
+    # GitHub Actions приймає cron лише в UTC. Два ранкові рядки покривають
+    # літній (EEST, UTC+3) і зимовий (EET, UTC+2) час: рівно один із них
+    # щодня дорівнює ~09:03 за Києвом, другий guard пропускає.
+    # Третій рядок — денна страховка: якщо ранковий запуск упав, був
+    # пропущений чи завис, випуск усе одно вийде того ж дня.
+    # Дедуплікація нижче гарантує, що випуск генерується РІВНО ОДИН раз.
+    - cron: '3 6 * * *'    # ~09:03 Київ улітку / 08:03 узимку (guard пропустить)
+    - cron: '3 7 * * *'    # ~09:03 Київ узимку / 10:03 улітку (guard пропустить)
+    - cron: '0 12 * * *'   # страховка: ~14:00 Київ — запуск, лише якщо випуску ще немає
+  workflow_dispatch: {}    # кнопка "Run workflow" — працює будь-коли, без вікон
 
 permissions:
   contents: write
+  actions: write          # дозвіл скасувати завислі запуски цього workflow
 
 concurrency:
   group: edition
@@ -21,26 +24,43 @@ concurrency:
 jobs:
   edition:
     runs-on: ubuntu-latest
-    outputs:
-      run: ${{ steps.guard.outputs.run }}
+    timeout-minutes: 30   # завислий запуск помирає сам за 30 хв і звільняє чергу
+
     steps:
-      - name: Тільки один запуск на день — о 09:03 за Києвом
-        id: guard
+      - name: Самолікування — скасувати завислі попередні запуски
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          KYIV=$(TZ=Europe/Kyiv date +%H%M)
-          KYIV_N=$((10#$KYIV))
-          echo "Київський час: $KYIV"
-          # GitHub може запускати cron із затримкою на кілька хвилин —
-          # допускаємо ранкове вікно 09:03–09:25 за Києвом
-          if [ "$KYIV_N" -ge 903 ] && [ "$KYIV_N" -le 925 ]; then
-            echo "run=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "Позачерговий (сезонний дубль) запуск — випуск уже вийшов або ще не час. Пропускаю."
-            echo "run=false" >> "$GITHUB_OUTPUT"
-          fi
+          ME=${{ github.run_id }}
+          for st in in_progress queued; do
+            for id in $(gh run list --workflow=daily.yml --status "$st" \
+                        --json databaseId --jq '.[].databaseId'); do
+              if [ "$id" != "$ME" ]; then
+                echo "Скасую завислий запуск $id ($st)…"
+                gh run cancel "$id" || true
+              fi
+            done
+          done
 
       - uses: actions/checkout@v4
-        if: steps.guard.outputs.run == 'true'
+
+      - name: Чи потрібен випуск? (дедуплікація за датою, а не за годинником)
+        id: guard
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          TODAY=$(TZ=Europe/Kyiv date +%F)
+          HM=$(TZ=Europe/Kyiv date +%H%M)
+          if [ -f "issues/${TODAY}.pdf" ]; then
+            echo "Випуск за $TODAY уже вийшов — пропускаю."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          elif [ "$EVENT" = "schedule" ] && [ "$((10#$HM))" -lt 900 ]; then
+            echo "Сезонний ранковий дубль ($HM за Києвом, ще до 09:00) — пропускаю."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "Випуску за $TODAY ще немає (Київ: $HM) — генеруємо."
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
 
       - uses: actions/setup-python@v5
         if: steps.guard.outputs.run == 'true'
@@ -66,10 +86,19 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          rm -rf issues/.tmp
+          git pull --rebase --autostash origin main || true
           git add issues
           if git diff --cached --quiet; then
             echo "Немає змін — коміт не потрібен"
           else
-            git commit -m "Випуск $(date -u +%F) [skip ci]"
-            git push
+            git commit -m "Випуск $(TZ=Europe/Kyiv date +%F) [skip ci]"
+            for i in 1 2 3; do
+              if git push; then exit 0; fi
+              echo "push не пройшов (спроба $i) — підтягую нові коміти і пробую ще"
+              git pull --rebase --autostash origin main || true
+              sleep 5
+            done
+            echo "Не вдалося запушити після 3 спроб"
+            exit 1
           fi
