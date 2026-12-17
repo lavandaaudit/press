@@ -1,247 +1,247 @@
 window.IBONARIUM_TICKER = {
- "updatedAt": "2026-12-17T01:00:18+02:00",
- "feedsOk": 41,
+ "updatedAt": "2026-12-17T05:10:03+02:00",
+ "feedsOk": 40,
  "feedsTotal": 50,
  "items": [
   {
-   "t": "Нові чужорідні види тварин з’являються в Новій Каледонії зі швидкістю понад один на місяць",
-   "c": "science",
-   "s": "Phys.org",
-   "u": "https://phys.org/news/2026-12-alien-animal-species-caledonia-month.html",
-   "ts": "00:50",
-   "age": 10
-  },
-  {
-   "t": "«Ми, по суті, ще діти»: молоді шотландці стикаються з бездомністю",
+   "t": "NHS попереджає, що «критично низькі» запаси крові можуть призвести до скасування операції",
    "c": "health",
    "s": "BBC Health",
-   "u": "https://www.bbc.co.uk/news/articles/cmzx9npn0l52o?at_medium=RSS&at_campaign=rss",
-   "ts": "00:49",
+   "u": "https://www.bbc.co.uk/news/articles/ck8688q10nv7o?at_medium=RSS&at_campaign=rss",
+   "ts": "05:09",
+   "age": 0
+  },
+  {
+   "t": "Вчені розкривають супрамолекулярну основу того, як світлова енергія може перетікати між фотосистемами",
+   "c": "science",
+   "s": "Phys.org",
+   "u": "https://phys.org/news/2026-12-scientists-reveal-supramolecular-basis-energy.html",
+   "ts": "05:00",
    "age": 10
   },
   {
-   "t": "Пабло Ернандес де Кос призначений президентом Європейського центробанку",
-   "c": "economy",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1466496-pablo-ernandes-de-kos-priznacenij-prezidentom-evropejskogo-centrobanku/",
-   "ts": "00:48",
-   "age": 12
-  },
-  {
-   "t": "У низці областей України оголошена повітряна тривога через атаку безпілотників армії РФ",
+   "t": "Більшість готують рибу неправильно: коли насправді потрібно її солити — секрети кухарів",
    "c": "ukraine",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/ukraine/events/ataka-shahediv-17-grudnya-u-nizci-oblastey-fiksuyut-rosiyski-udarni-bpla-mapa-povitryanih-trivog-50668736.html",
-   "ts": "00:46",
-   "age": 14
+   "s": "ТСН",
+   "u": "https://tsn.ua/other/bilshist-hotuiut-rybu-nepravylno-koly-naspravdi-potribno-yiyi-solyty-sekrety-kukhariv-3245831.html",
+   "ts": "05:00",
+   "age": 10
   },
   {
-   "t": "Uber перервав рекордну смугу програшів через тиск роботитаксі на акції",
+   "t": "Війна Польщі за право вето: Туск робить ризикований гамбіт, щоб обійти президента",
+   "c": "eupo",
+   "s": "Politico Europe",
+   "u": "https://www.politico.eu/article/poland-veto-war-tusk-makes-high-risk-gambit-to-bypass-president/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "ts": "05:00",
+   "age": 10
+  },
+  {
+   "t": "Microsoft і Amazon приєдналися до угоди Трампа щодо штучного інтелекту, оскільки технічний бос попереджає про зростання кібератак",
    "c": "economy",
-   "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
-   "ts": "00:45",
-   "age": 14
+   "s": "BBC Business",
+   "u": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+   "ts": "04:58",
+   "age": 11
   },
   {
-   "t": "Служба Resy понівечена, оскільки компанія бореться з «підозрілою діяльністю»",
+   "t": "Відмова від Nvidia, китайського штучного інтелекту Компанії бояться стати «гарматним м’ясом»",
    "c": "economy",
    "s": "NYT Business",
-   "u": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html",
-   "ts": "00:44",
-   "age": 16
+   "u": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
+   "ts": "04:54",
+   "age": 15
   },
   {
-   "t": "Рекордна смуга втрат банків занурює сектор у ведмежий ринок. Дві головні проблеми хвилюють галузь",
-   "c": "economy",
-   "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-   "ts": "00:44",
-   "age": 16
-  },
-  {
-   "t": "Три фури чистої енергії. Що дії 100 тис. поляків говорять про справжнє ставлення до українців у Польщі, і до чого тут гроші та генератори",
-   "c": "economy",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/ukraine/events/dopomoga-ukrajini-vid-polshchi-skilki-groshey-i-sil-vkladayut-polyaki-ta-chi-bagato-heytu-50668583.html",
-   "ts": "00:43",
+   "t": "Норвегія усунула голову Нобелівського комітету миру",
+   "c": "politics",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1466503-norvegia-usunula-golovu-nobelivskogo-komitetu-miru/",
+   "ts": "04:52",
    "age": 17
   },
   {
-   "t": "ABC подовжує «Jimmy Kimmel Live!» ще на рік",
-   "c": "economy",
-   "s": "NYT Business",
-   "u": "https://www.nytimes.com/2026/12/16/business/media/jimmy-kimmel-live-abc-disney.html",
-   "ts": "00:42",
-   "age": 18
-  },
-  {
-   "t": "Угорщина і Словаччина зняли застереження на відкриття кластерів для України",
-   "c": "politics",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/17/8068121/",
-   "ts": "00:42",
-   "age": 18
-  },
-  {
-   "t": "Верховний суд Франції відхилив апеляцію Марін Ле Пен у справі про розтрату",
-   "c": "eupo",
-   "s": "DW",
-   "u": "https://www.dw.com/en/france-s-top-court-rejects-marine-le-pen-appeal-in-embezzlement-case/a-80246171?maca=en-rss-en-all-1573-xml-mrss",
-   "ts": "00:42",
-   "age": 18
-  },
-  {
-   "t": "Вони більше не схиляються перед Трампом ні вдома, ні за кордоном",
-   "c": "politics",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html",
-   "ts": "00:41",
-   "age": 18
-  },
-  {
-   "t": "Скільки гігантських піщаних черв'яків існує в Дюні? У сейсмології є відповідь",
-   "c": "science",
-   "s": "Phys.org",
-   "u": "https://phys.org/news/2026-12-gigantic-sandworms-dune-seismology.html",
-   "ts": "00:40",
-   "age": 20
-  },
-  {
-   "t": "Fintech VC Ribbit Capital розглядає 1,5 мільярда доларів у трьох нових фондах",
-   "c": "tech",
-   "s": "TechCrunch",
-   "u": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
-   "ts": "00:40",
-   "age": 20
-  },
-  {
-   "t": "Народжуваність у Росії падає через війну проти України: у ГУР назвали причини",
+   "t": "Росія та Україна обмінялися рекордною кількістю військовополонених",
    "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/narodzhuvanist-rosiyi-vpala-do-133-ditini-zhinku-yak-viyna-vplivaye_n3227315",
-   "ts": "00:40",
-   "age": 20
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
+   "ts": "04:52",
+   "age": 17
   },
   {
-   "t": "США скасують тимчасовий правовий статус Судану, незважаючи на гуманітарну катастрофу",
+   "t": "Венесуельця, якого застрелили ICE, засудили до терміну, йому загрожує депортація",
    "c": "world",
    "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster?traffic_source=rss",
-   "ts": "00:38",
-   "age": 21
+   "u": "https://www.aljazeera.com/news/2026/12/17/venezuelan-shot-by-ice-sentenced-to-time-served-faces-deportation?traffic_source=rss",
+   "ts": "04:50",
+   "age": 19
   },
   {
-   "t": "Техас напружує свої комп’ютерні чіпи за допомогою TSMC і Samsung Expansion",
-   "c": "tech",
-   "s": "NYT Technology",
-   "u": "https://www.nytimes.com/2026/12/16/technology/texas-chip-factory-tsmc-samsung.html",
-   "ts": "00:37",
-   "age": 23
+   "t": "Охопили одразу 18 скупчень галактик. Астрономи провели рекордний пошук позаземних цивілізацій",
+   "c": "science",
+   "s": "NV",
+   "u": "https://techno.nv.ua/ukr/popscience/zhodnogo-signalu-vid-inoplanetyan-chim-zakinchilosya-naymasshtabnishe-skanuvannya-skupchen-galaktik-50668534.html",
+   "ts": "04:44",
+   "age": 26
   },
   {
-   "t": "Керівник Nvidia Хуан зізнався, що у нього було більше сексуальних контактів з іноземцями під час закритих слухань",
-   "c": "economy",
-   "s": "BBC Business",
-   "u": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-   "ts": "00:33",
-   "age": 27
-  },
-  {
-   "t": "Розкішний виробник годинників OMEGA розкриває витік даних, що впливає на клієнтів",
-   "c": "cyber",
-   "s": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-   "ts": "00:32",
-   "age": 27
-  },
-  {
-   "t": "Сміття заповнює вулиці Бейрута на тлі блокади протестувальників Хезболли",
-   "c": "society",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
-   "ts": "00:32",
-   "age": 28
-  },
-  {
-   "t": "Бернем оприлюднить 10-річний план «повернути владу в руки людей»",
-   "c": "politics",
-   "s": "BBC Politics",
-   "u": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
-   "ts": "00:31",
+   "t": "Путін готує ґрунт для ядерного удару по Україні: у Росії запустили незвичне опитування",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/ato/putin-hotuye-grunt-dlia-iadernoho-udaru-po-ukrayini-u-rosiyi-zapustyly-nezvychne-opytuvannia-3246003.html",
+   "ts": "04:40",
    "age": 29
   },
   {
-   "t": "Tesla розпочинає регуляторний поштовх, щоб запровадити послугу роботаксі в Каліфорнії",
-   "c": "tech",
-   "s": "TechCrunch",
-   "u": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
-   "ts": "00:30",
-   "age": 29
-  },
-  {
-   "t": "Ранні фінансові проблеми Шекспіра виявлені в нещодавно виявлених судових протоколах",
+   "t": "Щоб отримати вказівки щодо квашення овочів, прийміть пораду YouTube з недовірою",
    "c": "science",
    "s": "Phys.org",
-   "u": "https://phys.org/news/2026-12-shakespeare-early-financial-revealed-newly.html",
-   "ts": "00:30",
+   "u": "https://phys.org/news/2026-12-guidance-fermenting-vegetables-youtube-advice.html",
+   "ts": "04:40",
    "age": 30
   },
   {
-   "t": "Майже місяць боролися за її життя: у лікарні Києва померла жертва російської атаки на Сумщину",
-   "c": "health",
-   "s": "ТСН",
-   "u": "https://tsn.ua/ukrayina/mayze-misiats-borolysia-za-yiyi-zyttia-u-likarni-kyyeva-pomerla-zertva-rosiyskoyi-ataky-na-sumshchynu-3245967.html",
-   "ts": "00:29",
-   "age": 30
-  },
-  {
-   "t": "Обмоталася гірляндою у відвертому корсеті: Янет Гарсія показала спокусливі фото",
+   "t": "Гендиректор Nvidia зізнався у більшій кількості стосунків з іноземками",
    "c": "ukraine",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/celebrities/_obmotalasya-girlyandoyu-u-vidvertomu-korseti-anet-garsiya-pokazala-spokuslivi-foto/1264385",
-   "ts": "00:29",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/17/8068128/",
+   "ts": "04:40",
    "age": 30
   },
   {
-   "t": "У лікарні померла жінка, поранена через російську атаку на Глухів",
-   "c": "health",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/17/8068120/",
-   "ts": "00:28",
-   "age": 32
-  },
-  {
-   "t": "Семиволос назвав ознаки потепління у стосунках Ізраїлю з Україною",
+   "t": "Війська РФ вдарили по Запоріжжю: зафіксовано влучання у трьох районах, пошкоджено п’ятиповерхівку, 23 поранених, серед них двоє дітей",
    "c": "ukraine",
    "s": "NV",
-   "u": "https://nv.ua/ukr/world/geopolitics/vidnosini-izrajilyu-ta-ukrajini-ekspert-nazvav-oznaki-poteplinnya-pislya-zmini-uryadu-50668611.html",
-   "ts": "00:26",
+   "u": "https://nv.ua/ukr/ukraine/events/udar-po-zaporizhzhyu-poshkodzheno-zhitloviy-budinok-sered-poranenih-ditina-50668740.html",
+   "ts": "04:39",
+   "age": 31
+  },
+  {
+   "t": "Перевірте перед випіканням. Скільки зберігається борошно і як зрозуміти, що воно зіпсувалося",
+   "c": "ukraine",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/food/eat/boroshno-yak-zrozumiti-shcho-produkt-zipsuvavsya-ta-chi-mozhna-z-nim-gotuvati-50668503.html",
+   "ts": "04:36",
    "age": 34
   },
   {
-   "t": "Глава розвідки Канади бачить у стрілянині в Торонто ознаки присутності Ірану",
+   "t": "Нічна атака по Україні: у низці областей оголошена повітряна тривога через загрозу БПЛА та балістики, є влучання у Запоріжжі",
+   "c": "war",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/ukraine/events/ataka-shahediv-17-grudnya-u-nizci-oblastey-fiksuyut-rosiyski-udarni-bpla-mapa-povitryanih-trivog-50668736.html",
+   "ts": "04:36",
+   "age": 34
+  },
+  {
+   "t": "Верховний суд Франції відхилив скаргу Марін Ле Пен у справі про хабарництво",
+   "c": "eupo",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss",
+   "ts": "04:30",
+   "age": 39
+  },
+  {
+   "t": "Ресторани та закусочні в Limbo, оскільки система онлайн-бронювання припиняє роботу",
+   "c": "economy",
+   "s": "NYT Business",
+   "u": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html",
+   "ts": "04:29",
+   "age": 40
+  },
+  {
+   "t": "Сі Цзіньпін може кинути Путіна в найважливіший момент: який план готує Європа",
+   "c": "economy",
+   "s": "24 канал",
+   "u": "https://24tv.ua/kitay-rosiya-yak-yevropa-hoche-zmusiti-si-tszinpina-zupiniti_n3227174",
+   "ts": "04:29",
+   "age": 41
+  },
+  {
+   "t": "Ключові питання, з якими може зіткнутися міністр торгівлі США Латнік через скандал із Nvidia",
+   "c": "economy",
+   "s": "BBC Business",
+   "u": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+   "ts": "04:23",
+   "age": 46
+  },
+  {
+   "t": "Ультраправий Томмі Робінсон уникає в'язниці за переслідування журналістів",
    "c": "world",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html",
-   "ts": "00:23",
-   "age": 36
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/far-right-tommy-robinson-avoids-jail-for-harassing-journalists?traffic_source=rss",
+   "ts": "04:20",
+   "age": 49
   },
   {
-   "t": "Засушливі ліси можуть продовжувати рости, навіть якщо спека та посуха завдають збитків",
+   "t": "Дослідження показують, що невдачі в сфері зелених інновацій можуть призвести до успіху в експорті",
    "c": "science",
    "s": "Phys.org",
-   "u": "https://phys.org/news/2026-12-dryland-forests-drought-toll.html",
-   "ts": "00:20",
-   "age": 40
+   "u": "https://phys.org/news/2026-12-green-setbacks-export-success.html",
+   "ts": "04:20",
+   "age": 50
   },
   {
-   "t": "ШІ може збільшити глобальні викиди на 11% до 2040 року, показує дослідження",
+   "t": "17 грудня 1989 – прем'єра \"Сімпсонів\": як сатира на суспільство стала лячною реальністю",
+   "c": "culture",
+   "s": "24 канал",
+   "u": "https://24tv.ua/sekret-prorotstv-simpsoniv-yak-multserial-pokazuye-maybutnye_n3227809",
+   "ts": "04:19",
+   "age": 51
+  },
+  {
+   "t": "Поза межами ажіотажу: змагання за впровадження роботів у повсякденне життя в Азії",
+   "c": "economy",
+   "s": "CNBC",
+   "u": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
+   "ts": "04:09",
+   "age": 60
+  },
+  {
+   "t": "Зірка \"Острова кохання\" Арабелла Чі засвітила фігуру в купальнику",
+   "c": "ukraine",
+   "s": "Gazeta.ua",
+   "u": "https://gazeta.ua/articles/celebrities/_zirka-ostrova-kohannya-arabella-ci-zasvitila-figuru-v-kupalniku/1264386",
+   "ts": "04:06",
+   "age": 63
+  },
+  {
+   "t": "У Києві та низці областей оголошували тривогу через загрозу російської балістики",
+   "c": "war",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/17/8068127/",
+   "ts": "04:06",
+   "age": 64
+  },
+  {
+   "t": "Учителів звільняють, гроші забирають на борги: у Росії почалася фінансова катастрофа",
+   "c": "economy",
+   "s": "ТСН",
+   "u": "https://tsn.ua/svit/uchyteliv-zvilniaiut-hroshi-zabyraiut-na-borhy-u-rosiyi-pochalasia-finansova-katastrofa-3245999.html",
+   "ts": "04:00",
+   "age": 69
+  },
+  {
+   "t": "Опитування аспірантів показує, як ШІ стає частиною навчання епідеміології",
    "c": "science",
    "s": "Phys.org",
-   "u": "https://phys.org/news/2026-12-ai-global-emissions.html",
-   "ts": "00:20",
-   "age": 40
+   "u": "https://phys.org/news/2026-12-student-survey-ai-epidemiology.html",
+   "ts": "04:00",
+   "age": 70
+  },
+  {
+   "t": "Зеленський у Брюсселі обговорив із лідерами ЄС посилення тиску на Росію та підтримку України",
+   "c": "politics",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/world/geopolitics/zelenskiy-obgovoriv-iz-liderami-yes-posilennya-pidtrimki-ukrajini-ta-tisk-na-rosiyu-50668747.html",
+   "ts": "03:55",
+   "age": 75
+  },
+  {
+   "t": "Дві захоплюючі пісні, одна знайома мелодія та суперечка на 10 мільйонів доларів",
+   "c": "world",
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
+   "ts": "03:51",
+   "age": 78
   }
  ]
 };
