@@ -1,247 +1,247 @@
 window.IBONARIUM_TICKER = {
- "updatedAt": "2026-12-18T16:53:44+02:00",
- "feedsOk": 41,
+ "updatedAt": "2026-12-18T21:40:07+02:00",
+ "feedsOk": 42,
  "feedsTotal": 55,
  "items": [
   {
-   "t": "Зеленський відповів, чи мають сенс переговори з Росією",
+   "t": "ФСБ боїться сперечатися з Герасимовим і не говорить Путіну правду про фронт,",
    "c": "war",
    "s": "24 канал",
-   "u": "https://24tv.ua/mirni-peregovori-zelenskiy-skazav-ye-sens-peremovin-rosiyeyu_n3228997",
-   "ts": "16:51",
+   "u": "https://24tv.ua/fsb-boyitsya-perechiti-gerasimovu-shho-arahamiyi-rozpovili-rosiyani_n3229162",
+   "ts": "21:38",
    "age": 1
   },
   {
-   "t": "34-річний брат співака МУАЯДА раптово помер під час молитви: у нього залишилося троє дітей",
-   "c": "ukraine",
+   "t": "Загинули 72 людини: в AP розкрили деталі прицільного удару Росії по Комишувасі",
+   "c": "war",
    "s": "24 канал",
-   "u": "https://24tv.ua/muayad-povidomiv-pro-smert-34-richnogo-brata-podrobitsi-tragediyi_n3228992",
-   "ts": "16:50",
+   "u": "https://24tv.ua/udar-po-komishuvasi-2-listopada-2026-detali-udaru-rosiyi-po-pidzemnomu_n3229163",
+   "ts": "21:36",
    "age": 3
   },
   {
-   "t": "Президент ФРС Нью-Йорка Вільямс каже, що інфляція, спричинена штучним інтелектом, ймовірно, вимагатиме вищих процентних ставок",
-   "c": "economy",
-   "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-   "ts": "16:48",
-   "age": 5
+   "t": "Що потрібно знати про «Дюнесдей», паралельні релізи «Дюни» та «Месників»",
+   "c": "culture",
+   "s": "NYT Arts",
+   "u": "https://www.nytimes.com/2026/12/18/movies/avengers-doomsday-dune-part-three-dunesday-release.html",
+   "ts": "21:36",
+   "age": 3
   },
   {
-   "t": "Зеленський обговорив з Трампом припинення вогню після різдвяно-новорічного перемир'я",
-   "c": "politics",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/18/8068385/",
-   "ts": "16:48",
-   "age": 5
-  },
-  {
-   "t": "Усик дізнався своє місце у новому рейтингу найкращих боксерів світу",
-   "c": "sport",
-   "s": "24 канал",
-   "u": "https://24tv.ua/usik-zberig-chempionskiy-status-prestizhnomu-reytingu-svitovogo_n3228714",
-   "ts": "16:48",
-   "age": 5
-  },
-  {
-   "t": "Британія не може бути «державою-музеєм», говорить Бернем про плани лордів",
-   "c": "politics",
-   "s": "BBC Politics",
-   "u": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
-   "ts": "16:47",
-   "age": 6
-  },
-  {
-   "t": "Сили оборони уразили аеродром «Сеща», що слугує хабом важкої транспортної авіації РФ",
-   "c": "war",
-   "s": "Мілітарний",
-   "u": "https://militarnyi.com/uk/news/syly-oborony-urazyly-aerodrom-seshcha-shcho-sluhuye-khabom-vazkoyi-transportnoyi-aviatsiyi-rf/",
-   "ts": "16:47",
-   "age": 6
-  },
-  {
-   "t": "Рубіо не висуватиметься в президенти США у 2028 році, якщо це зробить Венс",
-   "c": "politics",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/world/countries/derzhsekretar-ssha-marko-rubio-mozhe-vidmovitisya-vid-uchasti-u-nastupnih-viborah-prezidenta-u-2028-roci-50669353.html",
-   "ts": "16:47",
-   "age": 6
-  },
-  {
-   "t": "Україна отримала новий пакет із перехоплювачами для боротьби з \"Шахедами\",",
-   "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/ukrayina-otrimala-perehoplyuvachi-zelenskiy-povidomiv-detali_n3228994",
-   "ts": "16:46",
-   "age": 6
-  },
-  {
-   "t": "У Павлограді поліцейські перевіряють факт інциденту між неповнолітніми дівчатами",
-   "c": "society",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/dnipro/1467303-u-pavlogradi-policejski-pereviraut-fakt-incidentu-miz-nepovnolitnimi-divcatami/",
-   "ts": "16:46",
-   "age": 7
-  },
-  {
-   "t": "Безкоштовний проїзд в Україні: де запускають транспортні пільги та що буде в Києві",
+   "t": "Фінал \"Холостяка-15\" наближається: чим Любов Конате здивувала батьків Кравцова",
    "c": "ukraine",
    "s": "24 канал",
-   "u": "https://24tv.ua/bezkoshtovniy-proyizd-ukrayini-de-diye-programa-koli-zapustyat_n3228973",
-   "ts": "16:46",
-   "age": 7
+   "u": "https://24tv.ua/lyubov-konate-poznayomilasya-batkami-vyacheslava-kravtsova-holostyaku_n3229154",
+   "ts": "21:35",
+   "age": 4
   },
   {
-   "t": "Інвестиція в майбутнє: як нова стратегія змінить дошкільну освіту в Україні",
+   "t": "Ще одне гаряче IPO швидко відстежується в Nasdaq 100 — плюс, Micron просувається вгору в харчовому ланцюжку ШІ",
    "c": "economy",
-   "s": "24 канал",
-   "u": "https://24tv.ua/reforma-doshkillya-ukrayini-shho-zminitsya-do-2033-roku-yakim_n3228942",
-   "ts": "16:45",
+   "s": "CNBC",
+   "u": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
+   "ts": "21:31",
    "age": 8
   },
   {
-   "t": "Україна завдала удару по Російському мосту до Криму, – офіційний представник Москви",
-   "c": "ukraine",
-   "s": "BBC World",
-   "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "ts": "16:44",
-   "age": 9
-  },
-  {
-   "t": "Російський дрон влучив у храм на Хортиці: від пожежі обвалився купол церкви Покрови Пресвятої Богородиці",
-   "c": "war",
-   "s": "АрміяInform",
-   "u": "https://armyinform.com.ua/2026/12/18/rosijskyj-dron-vluchyv-u-hram-na-hortyczi-vid-pozhezhi-obvalyvsya-kupol-czerkvy-pokrovy-presvyatoyi-bogorodyczi/",
-   "ts": "16:44",
-   "age": 9
-  },
-  {
-   "t": "Ось що сталося сьогодні з криптовалютою",
-   "c": "crypto",
-   "s": "Cointelegraph",
-   "u": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": "16:43",
-   "age": 9
-  },
-  {
-   "t": "Micron пропонує гарантії на кінець року щодо створення ШІ. Але скептицизм залишається",
+   "t": "Понівечені історичні будівлі, сказ у лисиці, пошук останків загиблих воїнів. Головні новини Дніпра та області 18 грудня",
    "c": "economy",
-   "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-   "ts": "16:43",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/dnipro/1467001-golovni-novini-dnipra-ta-oblasti-18-grudna/",
+   "ts": "21:31",
+   "age": 8
+  },
+  {
+   "t": "“Я її кумир”: Льюїс Гемілтон вперше розповів про початок стосунків з Кім Кардашян",
+   "c": "sport",
+   "s": "24 канал",
+   "u": "https://24tv.ua/lyuyis-gemilton-kim-kardashyan-odruzhuyutsya-pilot-ferrari-rozpoviv_n3229153",
+   "ts": "21:31",
+   "age": 9
+  },
+  {
+   "t": "В іранських проксі в Іраку конфіскували дрони Hadid-110, Shahed-1010, Meraj-532 та ракети Saeqeh R3",
+   "c": "war",
+   "s": "Мілітарний",
+   "u": "https://militarnyi.com/uk/news/v-iranskykh-proksi-v-iraku-konfiskuvaly-drony-hadid-110-shahed-1010-meraj-532-ta-rakety-saeqeh-r3/",
+   "ts": "21:30",
+   "age": 9
+  },
+  {
+   "t": "У календарі подій TechCrunch на 2027 рік представлені Остін, Маямі, Нью-Йорк та інші на шляху до Disrupt",
+   "c": "tech",
+   "s": "TechCrunch",
+   "u": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+   "ts": "21:29",
    "age": 10
   },
   {
-   "t": "«Розумів, що це не Трамп». Зірка Месників Сіму Лю розсмішив історією про несподівану зустріч із Зеленським у спортзалі",
+   "t": "Частина міста на заході України залишилася без світла після атаки РФ: що відомо",
    "c": "ukraine",
-   "s": "NV",
-   "u": "https://life.nv.ua/ukr/znamenitosti/aktor-simu-lyu-shan-chi-z-mesnikiv-rozpoviv-yak-zustriv-volodimira-zelenskogo-u-sportzali-v-londoni-50669348.html",
-   "ts": "16:42",
+   "s": "ТСН",
+   "u": "https://tsn.ua/ukrayina/chastyna-mista-na-zakhodi-ukrayiny-zalyshylasia-bez-svitla-pislia-ataky-rf-shcho-vidomo-3247755.html",
+   "ts": "21:28",
    "age": 11
   },
   {
-   "t": "\"Зустріч буде, якщо США захочуть\": Зеленський назвав термін нових переговорів з Росією",
-   "c": "politics",
-   "s": "24 канал",
-   "u": "https://24tv.ua/miirni-peregovori-ukrayina-proponuye-prodovzhiti-peremovini-abu_n3228987",
-   "ts": "16:40",
-   "age": 13
-  },
-  {
-   "t": "«Його застало, а краще б мене вбило»: що розповіла мати 4-річного Марка, який був в епіцентрі удару РФ по Чернігову",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/chernihiv/1467334-jogo-zastalo-a-krase-b-mene-vbilo-so-rozpovila-mati-4-ricnogo-marka-akij-buv-v-epicentri-udaru-rf-po-cernigovu/",
-   "ts": "16:40",
-   "age": 13
-  },
-  {
-   "t": "«Горів яскраво»: дронарі «Рейду» уразили російський «Ураган»",
-   "c": "war",
-   "s": "АрміяInform",
-   "u": "https://armyinform.com.ua/2026/12/18/goriv-yaskravo-dronari-rejdu-urazyly-rosijskyj-uragan/",
-   "ts": "16:40",
-   "age": 13
-  },
-  {
-   "t": "Хороші школи можуть допомогти хлопцям, яким найбільше важко",
-   "c": "science",
-   "s": "Phys.org",
-   "u": "https://phys.org/news/2026-12-good-schools-boys-struggle.html",
-   "ts": "16:40",
-   "age": 13
-  },
-  {
-   "t": "Фізики відкривають новий спосіб контролювати ядерні спіни в кремнії",
-   "c": "science",
-   "s": "Phys.org",
-   "u": "https://phys.org/news/2026-12-physicists-nuclear-silicon.html",
-   "ts": "16:40",
-   "age": 13
-  },
-  {
-   "t": "Неофіційний ПК-порт GTA VI запустили на 10-річній GeForce GTX 1060: із FSR 3 гра видає до 50 FPS",
-   "c": "tech",
-   "s": "Dev.ua",
-   "u": "https://dev.ua/news/neofitsiinyi-pk-port-gta-vi-zapustyly-na-10-richnii-geforce-gtx-1060-1797602979",
-   "ts": "16:40",
-   "age": 13
-  },
-  {
-   "t": "Зеленський озвучив Трампу нову пропозицію щодо святкового перемир’я: що відомо",
-   "c": "ukraine",
+   "t": "\"Ця весна буде вирішальною\": ЄС відкрив два останні переговорні кластери з Україною — що далі і коли членство",
+   "c": "eupo",
    "s": "ТСН",
-   "u": "https://tsn.ua/politika/zelenskyy-ozvuchyv-trampu-novu-propozytsiiu-shchodo-sviatkovoho-peremyria-shcho-vidomo-3247531.html",
-   "ts": "16:39",
-   "age": 14
+   "u": "https://tsn.ua/exclusive/tsia-vesna-bude-vyrishalnoiu-yes-vidkryv-dva-ostanni-perehovorni-klastery-z-ukrayinoiu-shcho-dali-i-koly-chlenstvo-3247731.html",
+   "ts": "21:27",
+   "age": 12
   },
   {
-   "t": "Росія готує атаку на банки: \"Флеш\" відреагував на тривожні повідомлення",
-   "c": "economy",
-   "s": "ТСН",
-   "u": "https://tsn.ua/ukrayina/rosiia-hotuye-ataku-na-banky-flesh-vidreahuvav-na-tryvozni-povidomlennia-3247543.html",
-   "ts": "16:39",
-   "age": 14
-  },
-  {
-   "t": "У Житомирі 18 та 19 грудня проходить культурно-просвітницький захід та ярмарок «Відсіч. Крим: шлях додому на Різдво»",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/zhytomyr/1467269-u-zitomiri-18-ta-19-grudna-prohodit-kulturno-prosvitnickij-zahid-ta-armarok-vidsic-krim-slah-dodomu-na-rizdvo/",
-   "ts": "16:38",
-   "age": 14
-  },
-  {
-   "t": "CNBC Sport: всередині інтенсивних тренувань гравців НФЛ — для другої кар’єри в мовленні",
+   "t": "Amazon підписує угоду з конкурентом Zipline, щоб збільшити кількість поставок дронами",
    "c": "economy",
    "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/18/inside-the-training-nfl-players-endure-for-careers-in-broadcasting.html",
-   "ts": "16:38",
+   "u": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+   "ts": "21:25",
    "age": 14
   },
   {
-   "t": "В Україні провели дослідження та назвали кількість людей за межею бідності",
+   "t": "Наступна велика ставка Варбі Паркера: розумні окуляри",
    "c": "economy",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/economics/_v-ukrayini-proveli-doslidzhennya-ta-nazvali-kilkist-lyudej-za-mezheyu-bidnosti/1264542",
-   "ts": "16:38",
-   "age": 15
+   "s": "NYT Business",
+   "u": "https://www.nytimes.com/2026/12/18/business/dealbook/warby-parker-smart-glasses.html",
+   "ts": "21:25",
+   "age": 14
   },
   {
-   "t": "Вже «Спиридон», а не «Термінатор»: Росія отримала останню партію БМПТ у 2026 році",
+   "t": "Війна та мир в Україні 2027 року: Фесенко назвав можливі ключові дати умовного фіналу",
+   "c": "war",
+   "s": "ТСН",
+   "u": "https://tsn.ua/exclusive/viyna-ta-myr-v-ukrayini-u-2027-rotsi-fesenko-nazvav-mozlyvi-kliuchovi-daty-umovnoho-finalu-3246831.html",
+   "ts": "21:25",
+   "age": 14
+  },
+  {
+   "t": "Пожежники в Чилі розпалили смертельну пожежу. Поліція все ще запитує, чому.",
+   "c": "society",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html",
+   "ts": "21:23",
+   "age": 16
+  },
+  {
+   "t": "Молдова у 2028 році може підписати договір про вступ до ЄС — єврокомісарка Кос",
+   "c": "eupo",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/world/countries/vstup-moldovi-do-yes-25-peregovornih-rozdiliv-planuyut-zakriti-do-2027-roku-50669405.html",
+   "ts": "21:23",
+   "age": 17
+  },
+  {
+   "t": "Екосистема протидії БПЛА, а не окремі засоби РЕБ: чому одного придушення вже недостатньо",
    "c": "war",
    "s": "Мілітарний",
-   "u": "https://militarnyi.com/uk/news/vze-spyrydon-a-ne-terminator-rosiia-otrymala-ostanniu-partiiu-bmpt-u-2026-rotsi/",
-   "ts": "16:37",
-   "age": 16
+   "u": "https://militarnyi.com/uk/blogs/ekosystema-protydiyi-bpla-unwave/",
+   "ts": "21:22",
+   "age": 17
   },
   {
-   "t": "У Черкасах більше людей стало їздити тролейбусами",
+   "t": "Мексиканська журналістка добилася правосуддя проти чоловіка, засудженого за замовлення її тортур",
+   "c": "world",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/2026/12/18/world/americas/mexico-lydia-cacho-governor-sentence.html",
+   "ts": "21:21",
+   "age": 18
+  },
+  {
+   "t": "Google запускає модель Gemini Helium AI, яка може скоротити витрати на кодування",
+   "c": "economy",
+   "s": "CNBC",
+   "u": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+   "ts": "21:20",
+   "age": 19
+  },
+  {
+   "t": "Просто погугліть: дослідження показує, що пошукові системи підтримують самостійне навчання краще, ніж чат-боти",
+   "c": "science",
+   "s": "Phys.org",
+   "u": "https://phys.org/news/2026-12-google-independent-chatbots.html",
+   "ts": "21:20",
+   "age": 19
+  },
+  {
+   "t": "У звіті оцінюється збиток, завданий вітром урагану Ян у Флориді",
+   "c": "science",
+   "s": "Phys.org",
+   "u": "https://phys.org/news/2026-12-hurricane-ian-landfall-florida.html",
+   "ts": "21:20",
+   "age": 20
+  },
+  {
+   "t": "Від початку року на Київщині зайшли роботу понад 300 ветеранів і учасників бойових дій",
    "c": "ukraine",
    "s": "Суспільне",
-   "u": "https://suspilne.media/cherkasy/1467264-u-cerkasah-bilse-ludej-stalo-izditi-trolejbusami/",
-   "ts": "16:37",
-   "age": 16
+   "u": "https://suspilne.media/kyiv/1467432-vid-pocatku-roku-na-kiivsini-zajsli-robotu-ponad-300-veteraniv-i-ucasnikiv-bojovih-dij-kova/",
+   "ts": "21:18",
+   "age": 21
+  },
+  {
+   "t": "Результати жеребкування плейоф жіночої Ліги чемпіонів 2026/27 з футболу: які пари сформовані і сітка турніру",
+   "c": "sport",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1467426-rezultati-zerebkuvanna-plejof-zinocoi-ligi-cempioniv-202627-z-futbolu-aki-pari-sformovani-i-sitka-turniru/",
+   "ts": "21:18",
+   "age": 21
+  },
+  {
+   "t": "До Житомира на щиті повернувся військовий Володимир Мігей",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/zhytomyr/1467444-do-zitomira-na-siti-povernuvsa-vijskovij-volodimir-migej/",
+   "ts": "21:17",
+   "age": 22
+  },
+  {
+   "t": "Що станеться з файлами Епштейна після того, як Конгрес подолає вето Трампа?",
+   "c": "politics",
+   "s": "DW",
+   "u": "https://www.dw.com/en/what-ll-happen-with-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-all-1573-xml-mrss",
+   "ts": "21:17",
+   "age": 23
+  },
+  {
+   "t": "Від початку і до кінця: 141-ша бригада показала роботу САУ «Богдана»",
+   "c": "war",
+   "s": "АрміяInform",
+   "u": "https://armyinform.com.ua/2026/12/18/vid-pochatku-i-do-kinczya-141-sha-brygada-pokazala-robotu-sau-bogdana/",
+   "ts": "21:16",
+   "age": 23
+  },
+  {
+   "t": "Португалія прискорює процедуру в’їзду кваліфікованих мігрантів на тлі дефіциту робочої сили",
+   "c": "eupo",
+   "s": "Європейська правда",
+   "u": "https://www.eurointegration.com.ua/news/2026/12/18/7252493/",
+   "ts": "21:16",
+   "age": 24
+  },
+  {
+   "t": "Єгипет підготує нову поліцію Гази для роззброєння угруповань",
+   "c": "war",
+   "s": "Мілітарний",
+   "u": "https://militarnyi.com/uk/news/yehypet-pidhotuye-novu-politsiiu-hazy-dlia-rozzbroyennia-uhrupovan/",
+   "ts": "21:15",
+   "age": 24
+  },
+  {
+   "t": "Танкер, що прямував до Ізмаїла, атакували у водах Румунії: на борту спалахнула пожежа",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/tanker-shlyahu-do-izmayila-atakuvali-rumuniyi-18-grudnya-shho_n3229156",
+   "ts": "21:15",
+   "age": 24
+  },
+  {
+   "t": "Президент Чехії зустрівся з ветераном із Миколаєва, який втратив обидві руки на фронті",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/mykolaiv/1467442-prezident-cehii-zustrivsa-z-veteranom-iz-mikolaeva-akij-vtrativ-obidvi-ruki-na-fronti/",
+   "ts": "21:15",
+   "age": 24
   }
  ]
 };
