@@ -1,22 +1,22 @@
 {
  "ok": true,
- "updated": "09:33, 17.12.2026",
- "count24": 11,
+ "updated": "09:32, 18.12.2026",
+ "count24": 29,
  "items": [
   {
-   "t": "Drupal попереджає про активно використовувану критичну помилку JSON:API, яка може розкрити дані з обмеженим доступом",
+   "t": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
    "s": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
+   "u": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
   },
   {
-   "t": "Хакери використовують критичну помилку FortiWeb, щоб встановити бекдори адміністратора, які витримують виправлення",
+   "t": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
    "s": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
+   "u": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
   },
   {
-   "t": "Новий експлойт «Dirty Wrap» Linux дозволяє непривілейованим користувачам отримати доступ до основних дистрибутивів",
+   "t": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
    "s": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
+   "u": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
   }
  ],
  "note": "Моніторинг BleepingComputer · The Hacker News · без ключів."

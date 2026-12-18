@@ -1,522 +1,455 @@
 window.IBONARIUM_DATA = {
- "generatedAt": "2026-12-17T09:33:28+02:00",
+ "generatedAt": "2026-12-18T09:32:56+02:00",
  "latest": {
-  "date": "2026-12-17",
-  "number": 4,
-  "dateHuman": "Четвер, 17 грудня 2026 року",
-  "pdf": "issues/2026-12-17.pdf",
-  "cover": "issues/cover-2026-12-17.png",
+  "date": "2026-12-18",
+  "number": 5,
+  "dateHuman": "Пʼятниця, 18 грудня 2026 року",
+  "pdf": "issues/2026-12-18.pdf",
+  "cover": "issues/cover-2026-12-18.png",
   "coverCaption": "ОБКЛАДИНКА-МОЗАЇКА · ФОТО ДНЯ З РУБРИК ВИПУСКУ",
   "spreads": [
-   "issues/previews/2026-12-17/spread-1.jpg",
-   "issues/previews/2026-12-17/spread-2.jpg"
+   "issues/previews/2026-12-18/spread-1.jpg",
+   "issues/previews/2026-12-18/spread-2.jpg"
   ],
   "lead": {
-   "title": "Росія та Україна обмінялися рекордною кількістю військовополонених",
+   "title": "«Кожна епоха диктує свій стиль»: як з роками змінювалися ялинкові іграшки на Волині",
    "category": "УКРАЇНА",
    "color": "#B42B1E",
-   "source": "NYT World",
-   "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
-   "text": "Обмін, під час якого, як очікується, повернуться додому понад 3000 в’язнів, відбувся за посередництва Сполучених Штатів."
+   "source": "Суспільне",
+   "url": "https://suspilne.media/lutsk/1466756-kozna-epoha-diktue-svij-stil-ak-z-rokami-zminuvalisa-alinkovi-igraski-na-volini/",
+   "text": "Колекція ялинкових прикрас Волинського краєзнавчого музею почала формуватися у 1958 році. Першими стали іграшки 50-их років, виготовлені на Луцькому заводі культурно-побутових виробів"
   },
   "headlines": {
    "ukraine": [
     {
-     "t": "Росія та Україна обмінялися рекордною кількістю військовополонених",
-     "s": "NYT World",
-     "u": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
+     "t": "«Кожна епоха диктує свій стиль»: як з роками змінювалися ялинкові іграшки на Волині",
+     "s": "Суспільне",
+     "u": "https://suspilne.media/lutsk/1466756-kozna-epoha-diktue-svij-stil-ak-z-rokami-zminuvalisa-alinkovi-igraski-na-volini/",
      "c": "#B42B1E",
-     "x": "Обмін, під час якого, як очікується, повернуться додому понад 3000 в’язнів, відбувся за посередництва Сполучених Штатів."
+     "x": "Колекція ялинкових прикрас Волинського краєзнавчого музею почала формуватися у 1958 році."
     },
     {
-     "t": "Пальне знову подешевшало: скільки коштують бензин, дизель і автогаз 17 грудня",
-     "s": "Gazeta.ua",
-     "u": "https://gazeta.ua/articles/avto/_palne-znovu-podeshevshalo-skilki-koshtuyut-benzin-dizel-i-avtogaz-17-grudnya/1264394",
+     "t": "Гоптівку на Харківщині зачистили від росіян — командувач Нацгвардії Півненко",
+     "s": "Суспільне",
+     "u": "https://suspilne.media/kharkiv/1467008-goptivku-na-harkivsini-zacistili-vid-rosian-komanduvac-nacgvardii-pivnenko/",
      "c": "#B42B1E",
-     "x": "Вранці 17 грудня кілька великих мереж АЗС знову знизили ціни на пальне."
+     "x": "Підрозділ «Хартія» зачистил від росіян Гоптівку, яка розташована за 3 км від державного кордону з Росією, та продовжує виконувати завдання на…"
     },
     {
-     "t": "Назвали найпопулярніші легковики авторинку",
-     "s": "Gazeta.ua",
-     "u": "https://gazeta.ua/articles/avto/_nazvali-najpopulyarnishi-legkoviki-avtorinku/1264391",
+     "t": "Армія РФ вдарила по середмістю Дніпра: що відбувається на місці станом на ранок 18 грудня",
+     "s": "Суспільне",
+     "u": "https://suspilne.media/dnipro/1467002-armia-rf-vdarila-po-seredmistu-dnipra-so-vidbuvaetsa-na-misci-stanom-na-ranok-18-grudna/",
      "c": "#B42B1E",
-     "x": "Назвали найпопулярніші легковики в приватному та корпоративному секторах авторинку України."
+     "x": "Ввечері 18 грудня армія РФ атакувала середмістя Дніпра."
     },
     {
-     "t": "Стала головним постачальником. Україна втричі збільшила експорт до ЄС одного з товарів",
-     "s": "NV",
-     "u": "https://biz.nv.ua/ukr/markets/ukrajina-stala-golovnim-postachalnikom-odnogo-z-tovariv-do-yes-viperedivshi-moldovu-i-britaniyu-50668760.html",
+     "t": "Півненко сподівається, що \"Хартія\" ще створить своє угруповання військ",
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/news/2026/12/18/8068301/",
      "c": "#B42B1E",
-     "x": "За перші 24 тижні поточного сезону (1 липня – 13 грудня) Україна поставила до Європейського Союзу 76,06 тис. тонн ячменю, що у 3,2 раза більше, ніж в…"
+     "x": "Олександр Півненко заявив, що \"Хартія\" ще може отримати своє угруповання військ за прикладом УВ \"Центр\" на основі Третього корпусу та \"Азов\" на…"
     }
    ],
    "war": [
     {
-     "t": "Четверо миротворців ООН загинули від ізраїльської артилерії на півдні Сирії, повідомляє агентство",
-     "s": "BBC World",
-     "u": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+     "t": "У Чернівцях прощаються з військовим Скандуляком",
+     "s": "Суспільне",
+     "u": "https://suspilne.media/chernivtsi/1467024-u-cernivcah-prosautsa-z-vijskovim-skandulakom/",
      "c": "#37465B",
-     "x": "Ізраїльські військові кажуть, що непальські миротворці були вбиті, коли артилерійський вогонь «ненавмисно» влучив у позиції ООН на Голанських висотах."
+     "x": "18 грудня, у Чернівцях прощаються з військовим, який загинув на війні з РФ, — Русланом Скандуляком."
     },
     {
-     "t": "У Сенаті США хочуть перевірити, чи не загрожують зв'язки Кушнера і Віткоффа безпеці країни",
-     "s": "Gazeta.ua",
-     "u": "https://gazeta.ua/articles/np/_u-senati-ssa-hochut-pereviriti-chi-ne-zagrozhuyut-zvyazki-kushnera-i-vitkoffa-bezpeci-krayini/1264400",
+     "t": "Наступ та звільнення біля Великої Новосілки, зачистка Добропілля. Фронт на Донеччині та Луганщині 18 грудня 2026 року",
+     "s": "Суспільне",
+     "u": "https://suspilne.media/donbas/1459605-nastup-ta-zvilnenna-bila-velikoi-novosilki-zacistka-dobropilla-front-na-doneccini-ta-lugansini-18-grudna-2026-roku/",
      "c": "#37465B",
-     "x": "Сенатор-демократ Марк Ворнер, який наступного року має очолити комітет Сенату з розвідки, планує перевірити зовнішні зв'язки посланців президента США…"
+     "x": "Хроніка боїв на фронті в Донецькій та Луганській областях, дані Генштабу у грудні 2026, мапа і ситуація на фронті, чи захопили Костянтинівку, що на…"
     },
     {
-     "t": "«Хтось випав через вікно»: у пансіонаті у Милій внаслідок детонації боєприпасів у серпні загинули 33 постояльці з 46",
-     "s": "NV",
-     "u": "https://nv.ua/ukr/ukraine/events/detonaciya-u-seli-mila-shcho-vidomo-pro-zagibel-postoyalciv-pansionatu-dobriy-dim-50668771.html",
+     "t": "«Чути свою дитину з пекла через стільки років»: з полону звільнили морпіха Дениса Шквирю з Олександрії",
+     "s": "Суспільне",
+     "u": "https://suspilne.media/kropyvnytskiy/1466947-cuti-svou-ditinu-z-pekla-cerez-stilki-rokiv-z-polonu-zvilnili-morpiha-denisa-skviru-z-oleksandrii/",
      "c": "#37465B",
-     "x": "У приватному пансіонаті у селі Мила Київської області внаслідок масштабної детонації боєприпасів після російського обстрілу 28 серпня загинули 33…"
+     "x": "16 грудня в Україну повернули 35-річного Дениса Шквирю з Олександрії."
     },
     {
-     "t": "Назвали найнебезпечніші напрямки фронту - ранкове зведення ГШ",
-     "s": "Gazeta.ua",
-     "u": "https://gazeta.ua/articles/donbas/_nazvali-najnebezpechnishi-napryamki-frontu-rankove-zvedennya-gs/1264396",
+     "t": "У Житомирі попрощались з полеглим військовим Віталієм Слобоженюком",
+     "s": "Суспільне",
+     "u": "https://suspilne.media/zhytomyr/1466662-u-zitomiri-poprosalis-z-poleglim-vijskovim-vitaliem-slobozenukom/",
      "c": "#37465B",
-     "x": "Розпочалася 1758-ма доба широкомасштабної збройної агресії РФ проти України."
+     "x": "У Житомирі 17 грудня провели в останню путь полеглого військовослужбовця Віталія Слобоженюка, який загинув у липні 2026 року."
     }
    ],
    "world": [
     {
-     "t": "Трамп наклав вето на те, щоб Епштейн подав законопроект за кілька хвилин до кінцевого терміну",
-     "s": "BBC World",
-     "u": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-     "c": "#1D5F8A",
-     "x": "Законопроект став би законом, що зобов’язує його адміністрацію оприлюднити більше файлів, пов’язаних із покійним сексуальним злочинцем."
-    },
-    {
-     "t": "Глава розвідки Канади бачить у стрілянині в Торонто ознаки присутності Ірану",
+     "t": "What to Know About the Air India Flight 171 Crash Investigation",
      "s": "NYT World",
-     "u": "https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html",
+     "u": "https://www.nytimes.com/2026/12/18/world/asia/air-india-plane-crash-investigation.html",
      "c": "#1D5F8A",
-     "x": "Ден Роджерс, директор Канадської служби безпеки та розвідки, вказав на Тегеран за напади на синагоги, єврейські підприємства та консульство США,…"
+     "x": "More than a year since the deadly disaster, the authorities have offered little explanation."
     },
     {
-     "t": "Колишня зірка Холостяка Австралії визнає себе винною у задушенні дружини",
-     "s": "BBC World",
-     "u": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
+     "t": "Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms",
+     "s": "NYT World",
+     "u": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
      "c": "#1D5F8A",
-     "x": "Сему Вуду, який став відомим у 2015 році завдяки реаліті-шоу, у жовтні було пред’явлено звинувачення у двох злочинах у домашньому насильстві."
+     "x": "The exhaustive final report from a royal commission probe on the worst terrorist attack in Australia detailed the prevalence of antisemitism but said…"
     },
     {
-     "t": "Дві захоплюючі пісні, одна знайома мелодія та суперечка на 10 мільйонів доларів",
-     "s": "BBC World",
-     "u": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
+     "t": "Nigeria Faces Second Widespread Blackout in 24 Hours",
+     "s": "NYT World",
+     "u": "https://www.nytimes.com/2026/12/17/world/africa/nigeria-energy-blackouts.html",
      "c": "#1D5F8A",
-     "x": "Кореспондент ВВС Шаймаа Халіл розповідає про останні судові процеси між Ґоті та Доечі щодо використання його пісні Somebody That I Used to Know."
+     "x": "Aging infrastructure and low electricity output have hit lower-income areas the hardest, but outages are a daily reality for many in the country."
+    },
+    {
+     "t": "Luigi Mangione faces up to life in prison at Friday sentencing",
+     "s": "BBC World",
+     "u": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+     "c": "#1D5F8A",
+     "x": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years."
     }
    ],
    "politics": [
     {
-     "t": "Віце-президент Філіппін Сара Дутерте очікує вердикту про імпічмент",
-     "s": "NYT World",
-     "u": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+     "t": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+     "s": "BBC World",
+     "u": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
      "c": "#6B3FA0",
-     "x": "Сару Дутерте, фаворита на президентських виборах у 2028 році, можуть усунути, якщо Сенат визнає її винною в накопиченні незрозумілих багатств."
+     "x": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"."
     },
     {
-     "t": "Айзенкот засуджує напади на арабів під час антиурядових протестів в Ізраїлі",
+     "t": "Britain Urges Israel to Reinstate Consulate as Part of Diplomatic Reset",
      "s": "NYT World",
-     "u": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
+     "u": "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html",
      "c": "#6B3FA0",
-     "x": "Прем'єр-міністр Гаді Айзенкот звинуватив насильство у вівторок в Єрусалимі в \"отруйному підбурюванні\"."
+     "x": "Britain is pushing Prime Minister Gadi Eisenkot to restore its consulate in East Jerusalem."
     },
     {
-     "t": "Карні, повернувшись із саміту G20, каже, що «ніхто не може сказати нам, що робити»",
-     "s": "NYT World",
-     "u": "https://www.nytimes.com/2026/12/16/world/canada/carney-trump-china-trade.html",
+     "t": "Унаслідок атак РФ у Миколаєві пошкоджено будинки, частина споживачів без теплопостачання",
+     "s": "Суспільне",
+     "u": "https://suspilne.media/mykolaiv/1467009-unaslidok-atak-rf-u-mikolaevi-poskodzeno-budinki-castina-spozivaciv-bez-teplopostacanna/",
      "c": "#6B3FA0",
-     "x": "Підводячи підсумок минулого року, прем’єр-міністр Канади Марк Карні сказав, що він працює над тим, щоб жодна нація, зокрема США, не мала «важелів…"
+     "x": "Унаслідок російських атак у місті пошкоджено вікна та двері п'яти багатоквартирних будинків, адміністративну будівлю та три вантажівки."
     },
     {
-     "t": "Польща обмежить кількість дозволів для України на міжнародні автомобільні перевезення",
-     "s": "NV",
-     "u": "https://biz.nv.ua/ukr/sviy-biznes/polshcha-obmezhit-kilkist-dozvoliv-dlya-ukrajini-na-mizhnarodni-avtomobilni-perevezennya-z-2027-roku-50668770.html",
+     "t": "Sara Duterte says she accepts verdict ousting her as Philippines Vice President",
+     "s": "BBC World",
+     "u": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
      "c": "#6B3FA0",
-     "x": "Польща обмежить з 1 січня 2027 року для перевізників з третіх країн, включаючи Україну, кількість дозволів ЄКМТ (Європейської конференції міністрів…"
+     "x": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner."
     }
    ],
    "society": [
     {
-     "t": "Фальшиві хокеїсти на траві мали одну мету: потрапити в Арізону",
-     "s": "NYT World",
-     "u": "https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html",
+     "t": "Травмованого чоловіка госпіталізували: у Чернігові сталася пожежа квартири у багатоквартирному будинку",
+     "s": "Суспільне",
+     "u": "https://suspilne.media/chernihiv/1467014-travmovanogo-colovika-gospitalizuvali-u-cernigovi-stalasa-pozeza-kvartiri-u-bagatokvartirnomu-budinku/",
      "c": "#8D5B2C",
-     "x": "Після того, як чоловіки, які видавали себе за тренера, суддю, тренера та гравця, не відповіли на запитання американського чиновника про правила гри,…"
+     "x": "Під час ліквідації пожежі рятувальники евакуювали з будинку десять мешканців, серед яких двоє дітей."
     },
     {
-     "t": "Ковід перервав навчання Радхіки в школі в 10 років. Через п’ять років вона наздогнала?",
+     "t": "Якою може бути погода 18 грудня у Рівному та області",
+     "s": "Суспільне",
+     "u": "https://suspilne.media/rivne/1466793-akou-moze-buti-pogoda-18-grudna-u-rivnomu-ta-oblasti/",
+     "c": "#8D5B2C",
+     "x": "Хмарну погоду з проясненнями прогнозують синоптики 18 грудня на Рівненщині."
+    },
+    {
+     "t": "Яка погода буде на Закарпаття 18 грудня",
+     "s": "Суспільне",
+     "u": "https://suspilne.media/uzhhorod/1466952-aka-pogoda-bude-na-zakarpatta-18-grudna/",
+     "c": "#8D5B2C",
+     "x": "Хмарну з проясненнями погоду, без істотних опадів прогнозують синоптики на Закарпатті 18 грудня."
+    },
+    {
+     "t": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
      "s": "BBC World",
-     "u": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss",
+     "u": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
      "c": "#8D5B2C",
-     "x": "Радхіці було 10 років, коли BBC вперше зустрівся з нею в індійському штаті Джаркханд у 2021 році."
-    },
-    {
-     "t": "16 років потому в трагедії на вугільній шахті Нової Зеландії висунули звинувачення в ненавмисному вбивстві",
-     "s": "NYT World",
-     "u": "https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html",
-     "c": "#8D5B2C",
-     "x": "Очікується, що особу, заарештовану за кордоном, екстрадують для пред’явлення звинувачень у загибелі 29 шахтарів під час катастрофи, однієї з…"
-    },
-    {
-     "t": "Ліміти для школярів. Meta планує обмежити перебування підлітків у своїх соцмережах",
-     "s": "NV",
-     "u": "https://techno.nv.ua/ukr/it-industry/instagram-ta-facebook-dvo-godinni-obmezhennya-dlya-pidlitkiv-ta-vechirnya-zaborona-50668763.html",
-     "c": "#8D5B2C",
-     "x": "Підлітки незабаром зіткнуться з двогодинними обмеженнями часу та щовечірнім аналогом комендантської години в Instagram та Facebook."
+     "x": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train."
     }
    ],
    "economy": [
     {
-     "t": "Війна в Ірані підштовхнула світове використання вугілля до рекордного рівня",
-     "s": "NYT World",
-     "u": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
+     "t": "По 20 тисяч гривень на зарядні станції та додаткову реабілітацію дітей з інвалідністю: яку допомогу передбачили в Києві",
+     "s": "Суспільне",
+     "u": "https://suspilne.media/kyiv/1467018-po-20-tisac-griven-na-zaradni-stancii-ta-dodatkovu-reabilitaciu-ditej-z-invalidnistu-aku-dopomogu-peredbacili-v-kievi/",
      "c": "#1E7A45",
-     "x": "Міжнародне енергетичне агентство виявило, що перебої з видобутком нафти та газу в Ормузькій протоці скасували прогнозоване падіння світового попиту…"
+     "x": "У Києві передбачили по 20 тисяч гривень на зарядні станції для родин із дітьми з інвалідністю підгрупи А та малозабезпечених мешканців."
     },
     {
-     "t": "Від масажу до покриття воєнних ризиків: як змінюється корпоративне медстрахування в Україні",
-     "s": "NV",
-     "u": "https://biz.nv.ua/ukr/markets/viyna-v-ukrajini-ta-medichne-strahuvannya-yaki-programi-obiraye-biznes-dlya-pracivnikiv-50668538.html",
+     "t": "На Полтавщині 18 грудня для всіх черг збільшили відключення світла: оновлені графіки",
+     "s": "Суспільне",
+     "u": "https://suspilne.media/poltava/1467006-na-poltavsini-18-grudna-dla-vsih-cerg-zbilsili-vidklucenna-svitla-onovleni-grafiki/",
      "c": "#1E7A45",
-     "x": "Український ринок праці переживає кризу: поки одні компанії скорочують штат, інші місяцями не можуть закрити вакансії."
+     "x": "На Полтавщині 18 грудня збільшили тривалість відключень світла для всіх черг."
     },
     {
-     "t": "Танкери палають, нафта дорожчає. Атаки на Близькому Сході підняли ціни на Brent",
-     "s": "NV",
-     "u": "https://biz.nv.ua/ukr/markets/cini-na-naftu-zrosli-na-2-novi-ataki-na-tankeri-prizveli-do-perebojiv-u-postachanni-50668777.html",
+     "t": "Як вимикають світло на Сумщині у грудні",
+     "s": "Суспільне",
+     "u": "https://suspilne.media/sumy/1459649-ak-vimikaut-svitlo-na-sumsini-u-grudni-3/",
      "c": "#1E7A45",
-     "x": "Ціни на нафту зросли на 2% на початку торгів 17 грудня на тлі нових атак на танкери на Близькому Сході та поновлення занепокоєнь щодо перебоїв у…"
+     "x": "Суспільне збирає в одному матеріалі актуальні дані про відключення електроенергії для Сум та області й оперативно оновлює інформацію про ситуацію в…"
     },
     {
-     "t": "Дмитро Олійник може замінити Ніколайчука і стати в.о. голови НБУ — джерела NV",
-     "s": "NV",
-     "u": "https://biz.nv.ua/ukr/finance/hto-ocholit-nbu-dmitro-oliynik-mozhe-stati-v-o-golovi-nacbanku-pislya-vidstavki-pishnogo-nv-50668757.html",
+     "t": "Погодинні вимкнення світла на Житомирщині 18 грудня: графік відключень",
+     "s": "Суспільне",
+     "u": "https://suspilne.media/zhytomyr/1466974-pogodinni-vimknenna-svitla-na-zitomirsini-18-grudna-grafik-vidklucen/",
      "c": "#1E7A45",
-     "x": "Заступник голови Нацбанку Дмитро Олійник, який нині курує банківський нагляд, може стати першим заступником очільника регулятора замість Сергія…"
+     "x": "18 грудня на Житомирщині діятимуть графіки погодинних відключень світла."
     }
    ],
-   "tech": [
-    {
-     "t": "Європейські проєкти ППО для України дадуть результати не раніше другої половини 2027 року",
-     "s": "NV",
-     "u": "https://nv.ua/ukr/world/geopolitics/yevropeyski-proyekti-ppo-dlya-ukrajini-nazvano-termini-koli-same-u-2027-roci-ochikuyutsya-rezultati-50668774.html",
-     "c": "#0F7F91",
-     "x": "Європа в терміновому порядку працює над власними альтернативами американським системам Patriot, зокрема над програмою протиракетної оборони Freyja —…"
-    },
-    {
-     "t": "9-й армійський корпус отримав 10 автомобілів завдяки кампанії \"Будь поруч\"",
-     "s": "Gazeta.ua",
-     "u": "https://gazeta.ua/articles/promotion/_9-armijskij-korpus-otrimav-10-avtomobiliv-zavdyaki-kampaniyi-bud-poruch/1264344",
-     "c": "#0F7F91",
-     "x": "9 грудня в Умані відбулася передача транспорту для 9-го армійського корпусу Сухопутних військ ЗСУ, яка стала фінальним етапом збору \"Будь поруч\",…"
-    },
-    {
-     "t": "16-річний підліток зі США не спав усю ніч, щоб створити ШІ-сервіс — і заробив майже $23 000 за один день",
-     "s": "Dev.ua",
-     "u": "https://dev.ua/news/16-richnyi-pidlitok-zi-ssha-ne-spav-usiu-nich-shchob-stvoryty-shi-servis-1797487130",
-     "c": "#0F7F91",
-     "x": "16-річний старшокласник зі штату Айдахо (США) Еван Коксон разом із 17-річним другом і бізнес-партнером Джеком Хойзером заробили понад $22 700 за один…"
-    },
-    {
-     "t": "Прощавай, «чорний квадрат». У 2027 році нова технологія заміняє звичні індукційні поверхні",
-     "s": "NV",
-     "u": "https://nv.ua/ukr/food/eat/indukciyni-varilni-poverhni-yak-pracyuye-integraciya-u-stilnicyu-dumki-ekspertiv-50668577.html",
-     "c": "#0F7F91",
-     "x": "Індукційні варильні поверхні поступово набувають нового вигляду — тепер їх можна інтегрувати безпосередньо в стільницю, роблячи майже непомітними."
-    }
-   ],
-   "science": [
-    {
-     "t": "З дитячими похованнями. Іспанські археологи розкопали житло віком близько 4000 років",
-     "s": "NV",
-     "u": "https://techno.nv.ua/ukr/popscience/arheologi-ispaniji-znayshli-budinok-bronzovoji-dobi-ostanki-ditey-u-glechikah-50668725.html",
-     "c": "#66801C",
-     "x": "Археологи на півдні Іспанії виявили 4000-річний будинок бронзової доби, побудований біля монументальної стіни мідної доби, якій 4500 років."
-    },
-    {
-     "t": "2026 рік стане найспекотнішим роком у Великобританії за всю історію спостережень",
-     "s": "BBC Science",
-     "u": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
-     "c": "#66801C",
-     "x": "Метеорологічна служба заявила, що найближчими роками слід очікувати більш спекотне літо, частіші хвилі спеки та рекордні температури."
-    }
-   ],
+   "tech": [],
+   "science": [],
    "health": [
     {
-     "t": "«Ми, по суті, ще діти»: молоді шотландці стикаються з бездомністю",
-     "s": "BBC Health",
-     "u": "https://www.bbc.co.uk/news/articles/cmzx9npn0l52o?at_medium=RSS&at_campaign=rss",
+     "t": "Київ збільшив доплати медикам і оплачуватиме послуги зі збереження репродуктивного здоров'я",
+     "s": "Суспільне",
+     "u": "https://suspilne.media/kyiv/1467016-kiiv-zbilsiv-doplati-medikam-i-oplacuvatime-poslugi-zi-zberezenna-reproduktivnogo-zdorova/",
      "c": "#B03A67",
-     "x": "Бездомність серед молоді в Шотландії продовжує зростати."
-    },
-    {
-     "t": "«Я помру?» хлопчик, 9 років, запитує маму після діагностики лейкемії",
-     "s": "BBC Health",
-     "u": "https://www.bbc.co.uk/news/articles/c69w9zgpkq18o?at_medium=RSS&at_campaign=rss",
-     "c": "#B03A67",
-     "x": "Іфан Вільямс повернувся зі школи в синцях ще до того, як йому поставили діагноз лейкемія."
+     "x": "Київрада збільшила доплати медикам на 2 тисячі гривень щомісяця."
     }
    ],
    "culture": [
     {
-     "t": "Джастін Трюдо вперше розповів, як почав зустрічатися з Кеті Перрі",
-     "s": "Gazeta.ua",
-     "u": "https://gazeta.ua/articles/celebrities/_dzhastin-tryudo-vpershe-rozpoviv-yak-pochav-zustrichatisya-z-keti-perri/1264383",
+     "t": "\"Потому шо нас душили, Господи, помилуй!\". Як на Кубані козаки стали перевертнями, а тепер воюють проти України",
+     "s": "Українська правда",
+     "u": "https://www.pravda.com.ua/articles/2026/12/18/8068227/",
      "c": "#9A4E9E",
-     "x": "Колишній прем'єр-міністр Канади Джастін Трюдо вперше розповів, як між ним та американською співачкою Кеті Перрі закрутився роман."
+     "x": "\"Ми тоже були українцями\", – казав 1992 року мешканець Краснодарського краю, потрапивши в документальний фільм про кубанських козаків, який широка…"
     },
     {
-     "t": "В Голлівуді знімуть фільм про Зеленського, його зіграє зірка Месників, який раніше грав Трампа",
-     "s": "NV",
-     "u": "https://nv.ua/ukr/kultura/volodimir-zelenskiy-sebastyan-sten-zigraye-rol-prezidenta-ukrajini-u-novomu-filmi-marvel-50668732.html",
+     "t": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+     "s": "BBC World",
+     "u": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
      "c": "#9A4E9E",
-     "x": "Голлівудський актор Себастьян Стен, відомий за роллю Бакі Барнса в кіновсесвіті Marvel, зіграє роль президента України Володимира Зеленського."
-    },
-    {
-     "t": "«Дискусія була не на користь РФ». Путін пошкодував, що взяв участь у саміті G20 — премʼєр Словенії",
-     "s": "NV",
-     "u": "https://nv.ua/ukr/world/geopolitics/g20-i-promova-putina-yevropeyski-lideri-zasudili-rosiysku-agresiyu-50668758.html",
-     "c": "#9A4E9E",
-     "x": "Російський диктатор Володимир Путін пошкодував про свою участь у саміті G20, адже європейські лідери порушили питання російської агресії проти…"
-    },
-    {
-     "t": "«Мені набридло на пальцях доводити, що балет не виключно російське явище»: Інтерв'ю з Іреною Карпою",
-     "s": "NV",
-     "u": "https://nv.ua/ukr/kultura/balet-shchedrik-interv-yu-z-irenoyu-karpoyu-pro-mikolu-leontovicha-ta-pokaz-ukrajini-u-sviti-50668718.html",
-     "c": "#9A4E9E",
-     "x": "24−25 грудня у Національній опері України відбудеться прем'єра нового українського балету Щедрик."
+     "x": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December."
     }
    ],
    "sport": [
     {
-     "t": "Джошуа відвідав могили своїх тренерів, які загинули в жахливій ДТП — відео",
-     "s": "NV",
-     "u": "https://sport.nv.ua/ukr/boxing/entoni-dzhoshua-vidvidav-mogili-treneriv-povernennya-na-ring-pislya-tragediji-50668762.html",
+     "t": "«Хочеться боротися за трійочку»: санкар Мандзій — про нові правила та амбіції на постолімпійський сезон",
+     "s": "Суспільне",
+     "u": "https://suspilne.media/sport/1466941-hocetsa-borotisa-za-trijocku-sankar-mandzij-pro-novi-pravila-ta-ambicii-na-postolimpijskij-sezon/",
      "c": "#C2570B",
-     "x": "Чемпіон WBA у надважкій вазі Ентоні Джошуа (31-4, 27 КО) відвідав могили свого тренера з фізичної підготовки Сіни Гамі та особистого тренера Латіфа…"
+     "x": "Санний спорт: лідер збірної України Андрій Мандзій розповів про підготовку до сезону 2026/27, нові правила, зміну саней та завдання на сезону,…"
     },
     {
-     "t": "«Чекаю на твою гру в збірній»: Ярмоленко і Мудрик зустрілися в Лондоні на базі Тоттенгема — фото",
-     "s": "NV",
-     "u": "https://sport.nv.ua/ukr/football/yarmolenko-i-kendzorek-vidvidali-bazu-tottengema-zustrilis-z-mudrikom-i-de-dzerbi-50668776.html",
+     "t": "Олександр Усик розглядає бій проти Бенавідеса за звання абсолютного чемпіона у першій важкій вазі",
+     "s": "Суспільне",
+     "u": "https://suspilne.media/sport/1467003-oleksandr-usik-rozgladae-bij-proti-benavidesa-za-zvanna-absolutnogo-cempiona-u-persij-vazkij-vazi/",
      "c": "#C2570B",
-     "x": "Футболіст київського Динамо Андрій Ярмоленко відвідав базу лондонського Тоттенгема."
+     "x": "Олександр Усик розглядає бій проти Девіда Бенавідеса у 2027 році за умови об'єднання титулів у першій важкій вазі: потенційним місцем проведення є…"
     },
     {
-     "t": "Чи зможе Палмер врятувати свій сезон з Челсі?",
-     "s": "BBC Sport",
-     "u": "https://www.bbc.co.uk/sport/football/articles/cm702pze6r5no?at_medium=RSS&at_campaign=rss",
+     "t": "Лунін повернувся у ворота \"Реала\" і пропустив курйозний гол у Кубку Іспанії",
+     "s": "Gazeta.ua",
+     "u": "https://gazeta.ua/articles/sport/_lunin-povernuvsya-u-vorota-reala-i-propustiv-kurjoznij-gol-u-kubku-ispaniyi/1264488",
      "c": "#C2570B",
-     "x": "Чи зможе Коул Палмер з \"Челсі\" врятувати свій невтішний сезон після того, як він продемонструє ознаки повернення до форми, запитує головний…"
+     "x": "Український голкіпер Андрій Лунін уперше за два місяці вийшов у стартовому складі мадридського \"Реала\"."
     },
     {
-     "t": "Сміт вийшов з першого випробування через хворобу, дебютує в Tribe",
-     "s": "BBC Sport",
-     "u": "https://www.bbc.co.uk/sport/cricket/articles/c83vggwg2x9ro?at_medium=RSS&at_campaign=rss",
+     "t": "Усик залишився чемпіоном The Ring, а Ф'юрі після поразки від Джошуа опустився в рейтингу",
+     "s": "Gazeta.ua",
+     "u": "https://gazeta.ua/articles/sport/_usik-zalishivsya-chempionom-the-ring-a-fyuri-pislya-porazki-vid-dzhoshua-opustivsya-v-rejtingu/1264481",
      "c": "#C2570B",
-     "x": "Джеймі Сміт різко виключений вранці першого тесту Англії проти Південної Африки, передавши дебют племені Аса з Гламоргана."
+     "x": "Олександр Усик і далі вважається найкращим боксером надважкої ваги за версією журналу The Ring."
     }
    ],
    "crypto": [
+    {
+     "t": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+     "s": "Cointelegraph",
+     "u": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "c": "#B7791F",
+     "x": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded."
+    },
     {
      "t": "Ось що сталося сьогодні з криптовалютою",
      "s": "Cointelegraph",
      "u": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "c": "#B7791F",
      "x": "Хочете знати, що сьогодні сталося з криптовалютою?"
-    },
-    {
-     "t": "Джастін Дрейк закликає користувачів Tornado Cash вийти «найближчими днями»",
-     "s": "Cointelegraph",
-     "u": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "c": "#B7791F",
-     "x": "Дрейк також повідомив, що команда з семи експертів Ethereum Foundation виявила «набагато більш руйнівну атаку» на криптографію еліптичної кривої, про…"
     }
    ],
    "cyber": [
     {
-     "t": "Трой Хант, творець пісні «Have I Been Pwned», був пограбований 35 разів",
-     "s": "NYT World",
-     "u": "https://www.nytimes.com/2026/12/17/world/australia/ai-troy-hunt-cyberattack-pwned.html",
+     "t": "Російські спецслужби атакували користувачів Signal у Фінляндії під виглядом техпідтримки",
+     "s": "Gazeta.ua",
+     "u": "https://gazeta.ua/articles/world-life/_rosijski-specsluzhbi-atakuvali-koristuvachiv-signal-u-finlyandiyi-pid-viglyadom-tehpidtrimki/1264482",
      "c": "#3C3C8F",
-     "x": "Трой Хант каже, що в епоху штучного інтелекту та масової цифровізації зломи майже неминучі, оскільки кібератаки руйнують життя в Австралії."
+     "x": "Російські спецслужби намагалися викрасти акаунти фінських користувачів месенджера Signal за допомогою фішингу під виглядом повідомлень від служби…"
     },
     {
-     "t": "Drupal попереджає про активно використовувану критичну помилку JSON:API, яка може розкрити дані з обмеженим доступом",
+     "t": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
      "s": "The Hacker News",
-     "u": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+     "u": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
      "c": "#3C3C8F",
-     "x": "Команда безпеки Drupal повідомила вчора, що зловмисники використовують критичну вразливість в основному модулі JSON:API Drupal, яка може викрити…"
+     "x": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records…"
     },
     {
-     "t": "Хакери використовують критичну помилку FortiWeb, щоб встановити бекдори адміністратора, які витримують виправлення",
+     "t": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
      "s": "The Hacker News",
-     "u": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+     "u": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
      "c": "#3C3C8F",
-     "x": "Нещодавно виправлена критична помилка безпеки, яка впливає на Fortinet FortiWeb, потрапила під активну експлуатацію в дикій природі."
+     "x": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data…"
     },
     {
-     "t": "Новий експлойт «Dirty Wrap» Linux дозволяє непривілейованим користувачам отримати доступ до основних дистрибутивів",
+     "t": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
      "s": "The Hacker News",
-     "u": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+     "u": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
      "c": "#3C3C8F",
-     "x": "Нещодавно виявлена помилка в ядрі Linux під назвою Dirty Wrap дозволяє непривілейованому локальному користувачеві отримати root права на уражених…"
+     "x": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow…"
     }
    ],
    "ai": [
     {
-     "t": "Пальне скінчилося, а полювання триває. Штучний інтелект шукає тепло на Марсі в даних Mars Odyssey",
-     "s": "NV",
-     "u": "https://techno.nv.ua/ukr/popscience/poshuk-garyachih-tochok-na-marsi-yak-shtuchniy-intelekt-dopomozhe-znayti-slidi-zhittya-u-znimkah-zonda-nasa-50668562.html",
+     "t": "Anthropic unveils hundreds of potential biological AI discoveries",
+     "s": "BBC World",
+     "u": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
      "c": "#C01F5C",
-     "x": "Космічний апарат NASA Mars Odyssey завершив свою рекордну 25-річну службу біля Червоної планети й був вимкнений цього місяця через вичерпання…"
+     "x": "The tech giant is offering scientists up to $100m in grants to investigate its findings."
     },
     {
-     "t": "Як Хіггсфілд побудував швидкозростаючий бізнес на основі штучного інтелекту",
+     "t": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
      "s": "TechCrunch AI",
-     "u": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+     "u": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
      "c": "#C01F5C",
-     "x": "Співзасновник Хіггсфілда пояснює, що сприяє швидкому зростанню відеостартапу зі штучним інтелектом і як він прагне випереджати конкурентів."
+     "x": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion…"
     },
     {
-     "t": "Колишні дослідники штучного інтелекту стверджують, що стандарти безпеки OpenAI і Anthropic підтримують конкурентоспроможність",
+     "t": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
      "s": "TechCrunch AI",
-     "u": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+     "u": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
      "c": "#C01F5C",
-     "x": "Заяви під присягою колишніх дослідників OpenAI та Anthropic викликають питання про те, чи не підривають комерційний тиск, фінансові стимули…"
+     "x": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming."
     },
     {
-     "t": "Google запускає Titanium, свою першу спеціалізовану передову кібермодель",
+     "t": "India’s deep tech ambitions collide with its VCs’ risk appetite",
      "s": "TechCrunch AI",
-     "u": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+     "u": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
      "c": "#C01F5C",
-     "x": "Перша спеціальна прикордонна кібермодель Google має значні повноваження та була використана, щоб допомогти дослідникам виявити вразливості нульового…"
+     "x": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026."
     }
    ],
    "eupo": [
     {
-     "t": "Боротьба однієї пари за визнання одностатевих шлюбів у Японії",
+     "t": "Germany Is Set to Give Vast New Powers to Intelligence Agencies",
      "s": "NYT World",
-     "u": "https://www.nytimes.com/2026/12/16/world/asia/japan-france-same-sex-marriage.html",
+     "u": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
      "c": "#003399",
-     "x": "Суд у Японії, де одностатеві шлюби заборонені, зобов’язав місто зареєструвати шлюб у Франції."
+     "x": "A new law seeks to bolster spy services that allies have called ineffective amid growing tensions with Russia."
     },
     {
-     "t": "Зеленський назвав нонсенсом слова Трампа про те, що Україна не хоче закінчення війни",
-     "s": "Gazeta.ua",
-     "u": "https://gazeta.ua/articles/np/_zelenskij-nazvav-nonsensom-slova-trampa-pro-te-scho-ukrayina-ne-hoche-zakinchennya-vijni/1264392",
+     "t": "«В Україні вирішується безпека Європи»: експрем'єр Франції Атталь прямує до Києва",
+     "s": "Суспільне",
+     "u": "https://suspilne.media/1467011-v-ukraini-virisuetsa-bezpeka-evropi-ekspremer-francii-attal-pramue-do-kieva/",
      "c": "#003399",
-     "x": "Президент Володимир Зеленський категорично не погоджується з тим, що Україна нібито не хоче миру."
+     "x": "Колишній прем'єр Франції Габріель Атталь заявив, що приїжджає до Києва вп'яте за два роки, щоб підтвердити підтримку України та запевнити, що Франція…"
     },
     {
-     "t": "Зеленський зустрівся з лідерами ЄС у Брюсселі: про що домовилися",
-     "s": "Gazeta.ua",
-     "u": "https://gazeta.ua/articles/np/_zelenskij-zustrivsya-z-liderami-es-u-bryusseli-pro-scho-domovilisya/1264390",
+     "t": "Рекордний штраф в історії ЄС. TikTok оштрафували на 1,91 млрд євро за дизайн, що викликає залежність",
+     "s": "NV",
+     "u": "https://biz.nv.ua/ukr/tech/bytedance-oshtrafuvali-na-1-91-mlrd-yevro-tiktok-porushiv-zakon-yes-shchodo-ditey-50669145.html",
      "c": "#003399",
-     "x": "Президент Володимир Зеленський зустрівся із лідерами країн Євросоюзу на засіданні Європейської ради в Брюсселіт, сторони узгодили подальші спільні…"
+     "x": "Європейський Союз оштрафував компанію ByteDance на 1,91 млрд євро ($2 млрд) за функції TikTok, що викликають залежність і утримують користувачів у…"
     },
     {
-     "t": "Зеленський назвав потенційні країни для зустрічі з Путіним",
+     "t": "Брюссель VS Маямі. Чим відповіла Європа на ігнор Штатами України",
      "s": "Gazeta.ua",
-     "u": "https://gazeta.ua/articles/politics/_zelenskij-nazvav-potencijni-krayini-dlya-zustrichi-z-putinim/1264388",
+     "u": "https://gazeta.ua/articles/politics/_bryussel-vs-mayami-cim-vidpovila-evropa-na-ignor-statami-ukrayini/1264454",
      "c": "#003399",
-     "x": "Президент Володимир Зеленський назвав низку країн, у яких він готовий зустрітися з російським диктатором Володимиром Путіним."
+     "x": "Засідання Євроради у Брюсселі відразу після саміту G20 стало політичною відповіддю на виклики Маямі."
     }
    ],
    "books": [
     {
-     "t": "Починаючи з 159 місця бестселера, значення змінюються",
+     "t": "Neue Eigentümer: Generationenwechsel bei der Wagner’schen",
      "s": "Börsenblatt",
-     "u": "https://www.boersenblatt.net/home/ab-bestsellerrang-159-kippen-die-werte-453551",
+     "u": "https://www.boersenblatt.net/news/buchhandel-news/neue-eigentuemer-generationenwechsel-bei-der-wagnerschen-453733",
      "c": "#6B2737",
-     "x": "До гарного настрою ще довго: книжкова торгівля ще чекає на кінець року сплеск і кращі продажі."
+     "x": "Mit Helena Töchterle und Dominik Berloffa übernimmt eine neue Generation die Wagner’sche Universitätsbuchhandlung in Innsbruck und ihre…"
     },
     {
-     "t": "Екарт фон Гіршхаузен тепер сяє в чартах",
+     "t": "Das ist die Shortlist zum Literaturpreis Fulda 2027",
      "s": "Börsenblatt",
-     "u": "https://www.boersenblatt.net/news/bestseller/podiumsplatz-eckart-von-hirschhausen-glaenzt-neu-den-charts-453529",
+     "u": "https://www.boersenblatt.net/news/preise-und-auszeichnungen/das-ist-die-shortlist-zum-literaturpreis-fulda-2027-453743",
      "c": "#6B2737",
-     "x": "Фон Гіршгаузен хоче запропонувати «грілку для психічного здоров’я» зі своїм новим бестселером."
+     "x": "Die Jury hat diese zehn Autorinnen und Autoren mit ihren deutschsprachigen Romandebüts für den Literaturpreis Fulda 2027 nominiert."
     },
     {
-     "t": "Бйорн Епперт бере на себе управління продажами та маркетингом",
+     "t": "Bund investiert vier Millionen Euro in KI für die Deutsche Digitale Bibliothek",
      "s": "Börsenblatt",
-     "u": "https://www.boersenblatt.net/news/personalia/bjoern-oeppert-uebernimmt-vertriebs-und-marketingleitung-453569",
+     "u": "https://www.boersenblatt.net/home/bund-investiert-vier-millionen-euro-ki-fuer-die-deutsche-digitale-bibliothek-453595",
      "c": "#6B2737",
-     "x": "1 січня 2027 року DK Verlag у Мюнхені матиме нове управління продажами та маркетингом: Бйорн Епперт змінить Барбару Тіме, яка йде на пенсію після…"
+     "x": "Bundesdigitalminister Dr."
     },
     {
-     "t": "Ерік Левенталь стає генеральним видавничим директором спеціалізованого медіа-права та бізнесу",
+     "t": "Gender Pay Gap 2026 leicht gesunken",
      "s": "Börsenblatt",
-     "u": "https://www.boersenblatt.net/news/personalia/eric-loewenthal-wird-gesamtverlagsleiter-der-fachmedien-recht-und-wirtschaft-453525",
+     "u": "https://www.boersenblatt.net/home/gender-pay-gap-2026-leicht-gesunken-453553",
      "c": "#6B2737",
-     "x": "З 1 січня 2027 року Ерік Льовенталь очолить загальне управління видавничою діяльністю юридичних і бізнес-спеціалістів медіа-групи dfv."
+     "x": "Frauen haben im Jahr 2026 in Deutschland pro Stunde durchschnittlich 15 % weniger verdient als Männer."
     }
    ]
   },
   "counts": {
    "ukraine": 13,
-   "war": 13,
-   "world": 8,
-   "politics": 10,
-   "society": 4,
-   "economy": 11,
-   "tech": 5,
-   "science": 2,
-   "health": 2,
-   "culture": 4,
-   "sport": 5,
+   "war": 30,
+   "world": 4,
+   "politics": 11,
+   "society": 5,
+   "economy": 8,
+   "tech": 0,
+   "science": 0,
+   "health": 1,
+   "culture": 2,
+   "sport": 4,
    "crypto": 2,
    "cyber": 10,
    "ai": 6,
-   "eupo": 17,
+   "eupo": 16,
    "books": 8
   },
   "total": 120,
   "sources": [
-   "BBC Business",
-   "BBC Health",
-   "BBC Science",
-   "BBC Sport",
+   "BBC Politics",
    "BBC World",
    "Börsenblatt",
    "Cointelegraph",
-   "DW Євросоюз",
    "DW Німеччина",
-   "Dev.ua",
    "Gazeta.ua",
    "NV",
+   "NYT Books",
    "NYT World",
    "Politico Europe",
    "TechCrunch AI",
-   "The Hacker News"
+   "The Hacker News",
+   "Суспільне",
+   "Українська правда"
   ],
   "layout": {
-   "front": "F1",
-   "p2": "B",
-   "p3": "B"
+   "front": "F3",
+   "p2": "C",
+   "p3": "A"
   },
   "space": {
-   "updated": "09:33, 17.12.2026",
+   "updated": "09:32, 18.12.2026",
    "source": "NOAA SWPC",
    "lines": [
-    "<b>Kp зараз</b> — 1,3 · дуже спокійно",
+    "<b>Kp зараз</b> — 1,0 · дуже спокійно",
     "<b>Kp максимум за добу</b> — 2,3 · спокійно",
-    "<b>Сонячний вітер</b> — 363 км/с · помірний",
-    "<b>Спалахи (GOES, 6 год)</b> — слабкий спалах класу B3,9",
-    "<b>Потік F10.7</b> — 89 sfu · помірна сонячна активність",
-    "<b>Попередження NOAA</b> — геомагнітний індекс K4",
-    "<b>Попередження NOAA</b> — геомагнітний індекс K4"
+    "<b>Сонячний вітер</b> — 331 км/с · повільний",
+    "<b>Спалахи (GOES, 6 год)</b> — слабкий спалах класу B2,4",
+    "<b>Потік F10.7</b> — 86 sfu · помірна сонячна активність",
+    "<b>Спостереження NOAA</b> — geomagnetic storm category g1 predicted",
+    "<b>Спостереження NOAA</b> — geomagnetic storm category g1 predicted"
    ],
    "conclusion": "Геомагнітне поле спокійне: збурень зв’язку та GPS не очікується, сяйва — лише у полярних широтах."
   },
   "epl": {
-   "updated": "09:33, 17.12.2026",
+   "updated": "09:32, 18.12.2026",
    "season": "2026/27",
    "table": [
     {
@@ -558,25 +491,534 @@ window.IBONARIUM_DATA = {
    ],
    "news": [
     {
-     "t": "Райт готовий довести, що ті, хто сумнівається, неправі проти Коутса на чемпіонаті світу",
+     "t": "England look to build on strong opening to Test series vs South Africa LIVE!",
      "s": "Sky Sports",
-     "u": "https://www.skysports.com/darts/news/12040/13622251/peter-wright-ready-to-prove-doubters-wrong-vs-henry-coates-at-world-darts-championship-i-will-win-a-third-world-title"
+     "u": "https://www.skysports.com/cricket/live-blog/12040/13625198/south-africa-vs-england-first-test-live-cricket-score-commentary-video-and-analysis-from-day-two-at-wanderers-in-johannesburg"
     },
     {
-     "t": "Сміт захворів, коли «Трайб» дебютує за Англію в першому випробуванні проти Південної Африки НАЖИВО!",
+     "t": "49ers @ Chargers - NFL highlights",
      "s": "Sky Sports",
-     "u": "https://www.skysports.com/cricket/live-blog/12040/13624486/south-africa-vs-england-first-test-live-cricket-score-commentary-video-and-analysis-as-joe-roots-side-play-at-wanderers-in-johannesburg"
+     "u": "https://www.skysports.com/watch/video/13625180/san-francisco-49ers-los-angeles-chargers-week-15-nfl-highlights"
     },
     {
-     "t": "Документи: «Манчестер Юнайтед» зробив захисника Дортмунда головною ціллю січня",
+     "t": "Fitzpatrick over Scheffler?! Have your say on golf's 2026 highlights",
      "s": "Sky Sports",
-     "u": "https://www.skysports.com/football/news/12040/13624651/xxxx-paper-talk"
+     "u": "https://www.skysports.com/golf/news/12040/13625002/golfs-2026-awards-have-you-say-as-ryan-fox-joins-sky-sports-golf-podcast-team-to-debate-biggest-moments-of-the-year"
     }
    ]
   },
-  "generatedAt": "2026-12-17T09:33:28+02:00"
+  "generatedAt": "2026-12-18T09:32:56+02:00"
  },
  "issues": [
+  {
+   "date": "2026-12-18",
+   "number": 5,
+   "dateHuman": "Пʼятниця, 18 грудня 2026 року",
+   "pdf": "issues/2026-12-18.pdf",
+   "cover": "issues/cover-2026-12-18.png",
+   "coverCaption": "ОБКЛАДИНКА-МОЗАЇКА · ФОТО ДНЯ З РУБРИК ВИПУСКУ",
+   "spreads": [
+    "issues/previews/2026-12-18/spread-1.jpg",
+    "issues/previews/2026-12-18/spread-2.jpg"
+   ],
+   "lead": {
+    "title": "«Кожна епоха диктує свій стиль»: як з роками змінювалися ялинкові іграшки на Волині",
+    "category": "УКРАЇНА",
+    "color": "#B42B1E",
+    "source": "Суспільне",
+    "url": "https://suspilne.media/lutsk/1466756-kozna-epoha-diktue-svij-stil-ak-z-rokami-zminuvalisa-alinkovi-igraski-na-volini/",
+    "text": "Колекція ялинкових прикрас Волинського краєзнавчого музею почала формуватися у 1958 році. Першими стали іграшки 50-их років, виготовлені на Луцькому заводі культурно-побутових виробів"
+   },
+   "headlines": {
+    "ukraine": [
+     {
+      "t": "«Кожна епоха диктує свій стиль»: як з роками змінювалися ялинкові іграшки на Волині",
+      "s": "Суспільне",
+      "u": "https://suspilne.media/lutsk/1466756-kozna-epoha-diktue-svij-stil-ak-z-rokami-zminuvalisa-alinkovi-igraski-na-volini/",
+      "c": "#B42B1E",
+      "x": "Колекція ялинкових прикрас Волинського краєзнавчого музею почала формуватися у 1958 році."
+     },
+     {
+      "t": "Гоптівку на Харківщині зачистили від росіян — командувач Нацгвардії Півненко",
+      "s": "Суспільне",
+      "u": "https://suspilne.media/kharkiv/1467008-goptivku-na-harkivsini-zacistili-vid-rosian-komanduvac-nacgvardii-pivnenko/",
+      "c": "#B42B1E",
+      "x": "Підрозділ «Хартія» зачистил від росіян Гоптівку, яка розташована за 3 км від державного кордону з Росією, та продовжує виконувати завдання на…"
+     },
+     {
+      "t": "Армія РФ вдарила по середмістю Дніпра: що відбувається на місці станом на ранок 18 грудня",
+      "s": "Суспільне",
+      "u": "https://suspilne.media/dnipro/1467002-armia-rf-vdarila-po-seredmistu-dnipra-so-vidbuvaetsa-na-misci-stanom-na-ranok-18-grudna/",
+      "c": "#B42B1E",
+      "x": "Ввечері 18 грудня армія РФ атакувала середмістя Дніпра."
+     },
+     {
+      "t": "Півненко сподівається, що \"Хартія\" ще створить своє угруповання військ",
+      "s": "Українська правда",
+      "u": "https://www.pravda.com.ua/news/2026/12/18/8068301/",
+      "c": "#B42B1E",
+      "x": "Олександр Півненко заявив, що \"Хартія\" ще може отримати своє угруповання військ за прикладом УВ \"Центр\" на основі Третього корпусу та \"Азов\" на…"
+     }
+    ],
+    "war": [
+     {
+      "t": "У Чернівцях прощаються з військовим Скандуляком",
+      "s": "Суспільне",
+      "u": "https://suspilne.media/chernivtsi/1467024-u-cernivcah-prosautsa-z-vijskovim-skandulakom/",
+      "c": "#37465B",
+      "x": "18 грудня, у Чернівцях прощаються з військовим, який загинув на війні з РФ, — Русланом Скандуляком."
+     },
+     {
+      "t": "Наступ та звільнення біля Великої Новосілки, зачистка Добропілля. Фронт на Донеччині та Луганщині 18 грудня 2026 року",
+      "s": "Суспільне",
+      "u": "https://suspilne.media/donbas/1459605-nastup-ta-zvilnenna-bila-velikoi-novosilki-zacistka-dobropilla-front-na-doneccini-ta-lugansini-18-grudna-2026-roku/",
+      "c": "#37465B",
+      "x": "Хроніка боїв на фронті в Донецькій та Луганській областях, дані Генштабу у грудні 2026, мапа і ситуація на фронті, чи захопили Костянтинівку, що на…"
+     },
+     {
+      "t": "«Чути свою дитину з пекла через стільки років»: з полону звільнили морпіха Дениса Шквирю з Олександрії",
+      "s": "Суспільне",
+      "u": "https://suspilne.media/kropyvnytskiy/1466947-cuti-svou-ditinu-z-pekla-cerez-stilki-rokiv-z-polonu-zvilnili-morpiha-denisa-skviru-z-oleksandrii/",
+      "c": "#37465B",
+      "x": "16 грудня в Україну повернули 35-річного Дениса Шквирю з Олександрії."
+     },
+     {
+      "t": "У Житомирі попрощались з полеглим військовим Віталієм Слобоженюком",
+      "s": "Суспільне",
+      "u": "https://suspilne.media/zhytomyr/1466662-u-zitomiri-poprosalis-z-poleglim-vijskovim-vitaliem-slobozenukom/",
+      "c": "#37465B",
+      "x": "У Житомирі 17 грудня провели в останню путь полеглого військовослужбовця Віталія Слобоженюка, який загинув у липні 2026 року."
+     }
+    ],
+    "world": [
+     {
+      "t": "What to Know About the Air India Flight 171 Crash Investigation",
+      "s": "NYT World",
+      "u": "https://www.nytimes.com/2026/12/18/world/asia/air-india-plane-crash-investigation.html",
+      "c": "#1D5F8A",
+      "x": "More than a year since the deadly disaster, the authorities have offered little explanation."
+     },
+     {
+      "t": "Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms",
+      "s": "NYT World",
+      "u": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
+      "c": "#1D5F8A",
+      "x": "The exhaustive final report from a royal commission probe on the worst terrorist attack in Australia detailed the prevalence of antisemitism but said…"
+     },
+     {
+      "t": "Nigeria Faces Second Widespread Blackout in 24 Hours",
+      "s": "NYT World",
+      "u": "https://www.nytimes.com/2026/12/17/world/africa/nigeria-energy-blackouts.html",
+      "c": "#1D5F8A",
+      "x": "Aging infrastructure and low electricity output have hit lower-income areas the hardest, but outages are a daily reality for many in the country."
+     },
+     {
+      "t": "Luigi Mangione faces up to life in prison at Friday sentencing",
+      "s": "BBC World",
+      "u": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+      "c": "#1D5F8A",
+      "x": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years."
+     }
+    ],
+    "politics": [
+     {
+      "t": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+      "s": "BBC World",
+      "u": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "c": "#6B3FA0",
+      "x": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"."
+     },
+     {
+      "t": "Britain Urges Israel to Reinstate Consulate as Part of Diplomatic Reset",
+      "s": "NYT World",
+      "u": "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html",
+      "c": "#6B3FA0",
+      "x": "Britain is pushing Prime Minister Gadi Eisenkot to restore its consulate in East Jerusalem."
+     },
+     {
+      "t": "Унаслідок атак РФ у Миколаєві пошкоджено будинки, частина споживачів без теплопостачання",
+      "s": "Суспільне",
+      "u": "https://suspilne.media/mykolaiv/1467009-unaslidok-atak-rf-u-mikolaevi-poskodzeno-budinki-castina-spozivaciv-bez-teplopostacanna/",
+      "c": "#6B3FA0",
+      "x": "Унаслідок російських атак у місті пошкоджено вікна та двері п'яти багатоквартирних будинків, адміністративну будівлю та три вантажівки."
+     },
+     {
+      "t": "Sara Duterte says she accepts verdict ousting her as Philippines Vice President",
+      "s": "BBC World",
+      "u": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+      "c": "#6B3FA0",
+      "x": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner."
+     }
+    ],
+    "society": [
+     {
+      "t": "Травмованого чоловіка госпіталізували: у Чернігові сталася пожежа квартири у багатоквартирному будинку",
+      "s": "Суспільне",
+      "u": "https://suspilne.media/chernihiv/1467014-travmovanogo-colovika-gospitalizuvali-u-cernigovi-stalasa-pozeza-kvartiri-u-bagatokvartirnomu-budinku/",
+      "c": "#8D5B2C",
+      "x": "Під час ліквідації пожежі рятувальники евакуювали з будинку десять мешканців, серед яких двоє дітей."
+     },
+     {
+      "t": "Якою може бути погода 18 грудня у Рівному та області",
+      "s": "Суспільне",
+      "u": "https://suspilne.media/rivne/1466793-akou-moze-buti-pogoda-18-grudna-u-rivnomu-ta-oblasti/",
+      "c": "#8D5B2C",
+      "x": "Хмарну погоду з проясненнями прогнозують синоптики 18 грудня на Рівненщині."
+     },
+     {
+      "t": "Яка погода буде на Закарпаття 18 грудня",
+      "s": "Суспільне",
+      "u": "https://suspilne.media/uzhhorod/1466952-aka-pogoda-bude-na-zakarpatta-18-grudna/",
+      "c": "#8D5B2C",
+      "x": "Хмарну з проясненнями погоду, без істотних опадів прогнозують синоптики на Закарпатті 18 грудня."
+     },
+     {
+      "t": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+      "s": "BBC World",
+      "u": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
+      "c": "#8D5B2C",
+      "x": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train."
+     }
+    ],
+    "economy": [
+     {
+      "t": "По 20 тисяч гривень на зарядні станції та додаткову реабілітацію дітей з інвалідністю: яку допомогу передбачили в Києві",
+      "s": "Суспільне",
+      "u": "https://suspilne.media/kyiv/1467018-po-20-tisac-griven-na-zaradni-stancii-ta-dodatkovu-reabilitaciu-ditej-z-invalidnistu-aku-dopomogu-peredbacili-v-kievi/",
+      "c": "#1E7A45",
+      "x": "У Києві передбачили по 20 тисяч гривень на зарядні станції для родин із дітьми з інвалідністю підгрупи А та малозабезпечених мешканців."
+     },
+     {
+      "t": "На Полтавщині 18 грудня для всіх черг збільшили відключення світла: оновлені графіки",
+      "s": "Суспільне",
+      "u": "https://suspilne.media/poltava/1467006-na-poltavsini-18-grudna-dla-vsih-cerg-zbilsili-vidklucenna-svitla-onovleni-grafiki/",
+      "c": "#1E7A45",
+      "x": "На Полтавщині 18 грудня збільшили тривалість відключень світла для всіх черг."
+     },
+     {
+      "t": "Як вимикають світло на Сумщині у грудні",
+      "s": "Суспільне",
+      "u": "https://suspilne.media/sumy/1459649-ak-vimikaut-svitlo-na-sumsini-u-grudni-3/",
+      "c": "#1E7A45",
+      "x": "Суспільне збирає в одному матеріалі актуальні дані про відключення електроенергії для Сум та області й оперативно оновлює інформацію про ситуацію в…"
+     },
+     {
+      "t": "Погодинні вимкнення світла на Житомирщині 18 грудня: графік відключень",
+      "s": "Суспільне",
+      "u": "https://suspilne.media/zhytomyr/1466974-pogodinni-vimknenna-svitla-na-zitomirsini-18-grudna-grafik-vidklucen/",
+      "c": "#1E7A45",
+      "x": "18 грудня на Житомирщині діятимуть графіки погодинних відключень світла."
+     }
+    ],
+    "tech": [],
+    "science": [],
+    "health": [
+     {
+      "t": "Київ збільшив доплати медикам і оплачуватиме послуги зі збереження репродуктивного здоров'я",
+      "s": "Суспільне",
+      "u": "https://suspilne.media/kyiv/1467016-kiiv-zbilsiv-doplati-medikam-i-oplacuvatime-poslugi-zi-zberezenna-reproduktivnogo-zdorova/",
+      "c": "#B03A67",
+      "x": "Київрада збільшила доплати медикам на 2 тисячі гривень щомісяця."
+     }
+    ],
+    "culture": [
+     {
+      "t": "\"Потому шо нас душили, Господи, помилуй!\". Як на Кубані козаки стали перевертнями, а тепер воюють проти України",
+      "s": "Українська правда",
+      "u": "https://www.pravda.com.ua/articles/2026/12/18/8068227/",
+      "c": "#9A4E9E",
+      "x": "\"Ми тоже були українцями\", – казав 1992 року мешканець Краснодарського краю, потрапивши в документальний фільм про кубанських козаків, який широка…"
+     },
+     {
+      "t": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+      "s": "BBC World",
+      "u": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+      "c": "#9A4E9E",
+      "x": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December."
+     }
+    ],
+    "sport": [
+     {
+      "t": "«Хочеться боротися за трійочку»: санкар Мандзій — про нові правила та амбіції на постолімпійський сезон",
+      "s": "Суспільне",
+      "u": "https://suspilne.media/sport/1466941-hocetsa-borotisa-za-trijocku-sankar-mandzij-pro-novi-pravila-ta-ambicii-na-postolimpijskij-sezon/",
+      "c": "#C2570B",
+      "x": "Санний спорт: лідер збірної України Андрій Мандзій розповів про підготовку до сезону 2026/27, нові правила, зміну саней та завдання на сезону,…"
+     },
+     {
+      "t": "Олександр Усик розглядає бій проти Бенавідеса за звання абсолютного чемпіона у першій важкій вазі",
+      "s": "Суспільне",
+      "u": "https://suspilne.media/sport/1467003-oleksandr-usik-rozgladae-bij-proti-benavidesa-za-zvanna-absolutnogo-cempiona-u-persij-vazkij-vazi/",
+      "c": "#C2570B",
+      "x": "Олександр Усик розглядає бій проти Девіда Бенавідеса у 2027 році за умови об'єднання титулів у першій важкій вазі: потенційним місцем проведення є…"
+     },
+     {
+      "t": "Лунін повернувся у ворота \"Реала\" і пропустив курйозний гол у Кубку Іспанії",
+      "s": "Gazeta.ua",
+      "u": "https://gazeta.ua/articles/sport/_lunin-povernuvsya-u-vorota-reala-i-propustiv-kurjoznij-gol-u-kubku-ispaniyi/1264488",
+      "c": "#C2570B",
+      "x": "Український голкіпер Андрій Лунін уперше за два місяці вийшов у стартовому складі мадридського \"Реала\"."
+     },
+     {
+      "t": "Усик залишився чемпіоном The Ring, а Ф'юрі після поразки від Джошуа опустився в рейтингу",
+      "s": "Gazeta.ua",
+      "u": "https://gazeta.ua/articles/sport/_usik-zalishivsya-chempionom-the-ring-a-fyuri-pislya-porazki-vid-dzhoshua-opustivsya-v-rejtingu/1264481",
+      "c": "#C2570B",
+      "x": "Олександр Усик і далі вважається найкращим боксером надважкої ваги за версією журналу The Ring."
+     }
+    ],
+    "crypto": [
+     {
+      "t": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+      "s": "Cointelegraph",
+      "u": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "c": "#B7791F",
+      "x": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded."
+     },
+     {
+      "t": "Ось що сталося сьогодні з криптовалютою",
+      "s": "Cointelegraph",
+      "u": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "c": "#B7791F",
+      "x": "Хочете знати, що сьогодні сталося з криптовалютою?"
+     }
+    ],
+    "cyber": [
+     {
+      "t": "Російські спецслужби атакували користувачів Signal у Фінляндії під виглядом техпідтримки",
+      "s": "Gazeta.ua",
+      "u": "https://gazeta.ua/articles/world-life/_rosijski-specsluzhbi-atakuvali-koristuvachiv-signal-u-finlyandiyi-pid-viglyadom-tehpidtrimki/1264482",
+      "c": "#3C3C8F",
+      "x": "Російські спецслужби намагалися викрасти акаунти фінських користувачів месенджера Signal за допомогою фішингу під виглядом повідомлень від служби…"
+     },
+     {
+      "t": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+      "s": "The Hacker News",
+      "u": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+      "c": "#3C3C8F",
+      "x": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records…"
+     },
+     {
+      "t": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+      "s": "The Hacker News",
+      "u": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+      "c": "#3C3C8F",
+      "x": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data…"
+     },
+     {
+      "t": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "s": "The Hacker News",
+      "u": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "c": "#3C3C8F",
+      "x": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow…"
+     }
+    ],
+    "ai": [
+     {
+      "t": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "s": "BBC World",
+      "u": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "c": "#C01F5C",
+      "x": "The tech giant is offering scientists up to $100m in grants to investigate its findings."
+     },
+     {
+      "t": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "s": "TechCrunch AI",
+      "u": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "c": "#C01F5C",
+      "x": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion…"
+     },
+     {
+      "t": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "s": "TechCrunch AI",
+      "u": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "c": "#C01F5C",
+      "x": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming."
+     },
+     {
+      "t": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "s": "TechCrunch AI",
+      "u": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "c": "#C01F5C",
+      "x": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026."
+     }
+    ],
+    "eupo": [
+     {
+      "t": "Germany Is Set to Give Vast New Powers to Intelligence Agencies",
+      "s": "NYT World",
+      "u": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
+      "c": "#003399",
+      "x": "A new law seeks to bolster spy services that allies have called ineffective amid growing tensions with Russia."
+     },
+     {
+      "t": "«В Україні вирішується безпека Європи»: експрем'єр Франції Атталь прямує до Києва",
+      "s": "Суспільне",
+      "u": "https://suspilne.media/1467011-v-ukraini-virisuetsa-bezpeka-evropi-ekspremer-francii-attal-pramue-do-kieva/",
+      "c": "#003399",
+      "x": "Колишній прем'єр Франції Габріель Атталь заявив, що приїжджає до Києва вп'яте за два роки, щоб підтвердити підтримку України та запевнити, що Франція…"
+     },
+     {
+      "t": "Рекордний штраф в історії ЄС. TikTok оштрафували на 1,91 млрд євро за дизайн, що викликає залежність",
+      "s": "NV",
+      "u": "https://biz.nv.ua/ukr/tech/bytedance-oshtrafuvali-na-1-91-mlrd-yevro-tiktok-porushiv-zakon-yes-shchodo-ditey-50669145.html",
+      "c": "#003399",
+      "x": "Європейський Союз оштрафував компанію ByteDance на 1,91 млрд євро ($2 млрд) за функції TikTok, що викликають залежність і утримують користувачів у…"
+     },
+     {
+      "t": "Брюссель VS Маямі. Чим відповіла Європа на ігнор Штатами України",
+      "s": "Gazeta.ua",
+      "u": "https://gazeta.ua/articles/politics/_bryussel-vs-mayami-cim-vidpovila-evropa-na-ignor-statami-ukrayini/1264454",
+      "c": "#003399",
+      "x": "Засідання Євроради у Брюсселі відразу після саміту G20 стало політичною відповіддю на виклики Маямі."
+     }
+    ],
+    "books": [
+     {
+      "t": "Neue Eigentümer: Generationenwechsel bei der Wagner’schen",
+      "s": "Börsenblatt",
+      "u": "https://www.boersenblatt.net/news/buchhandel-news/neue-eigentuemer-generationenwechsel-bei-der-wagnerschen-453733",
+      "c": "#6B2737",
+      "x": "Mit Helena Töchterle und Dominik Berloffa übernimmt eine neue Generation die Wagner’sche Universitätsbuchhandlung in Innsbruck und ihre…"
+     },
+     {
+      "t": "Das ist die Shortlist zum Literaturpreis Fulda 2027",
+      "s": "Börsenblatt",
+      "u": "https://www.boersenblatt.net/news/preise-und-auszeichnungen/das-ist-die-shortlist-zum-literaturpreis-fulda-2027-453743",
+      "c": "#6B2737",
+      "x": "Die Jury hat diese zehn Autorinnen und Autoren mit ihren deutschsprachigen Romandebüts für den Literaturpreis Fulda 2027 nominiert."
+     },
+     {
+      "t": "Bund investiert vier Millionen Euro in KI für die Deutsche Digitale Bibliothek",
+      "s": "Börsenblatt",
+      "u": "https://www.boersenblatt.net/home/bund-investiert-vier-millionen-euro-ki-fuer-die-deutsche-digitale-bibliothek-453595",
+      "c": "#6B2737",
+      "x": "Bundesdigitalminister Dr."
+     },
+     {
+      "t": "Gender Pay Gap 2026 leicht gesunken",
+      "s": "Börsenblatt",
+      "u": "https://www.boersenblatt.net/home/gender-pay-gap-2026-leicht-gesunken-453553",
+      "c": "#6B2737",
+      "x": "Frauen haben im Jahr 2026 in Deutschland pro Stunde durchschnittlich 15 % weniger verdient als Männer."
+     }
+    ]
+   },
+   "counts": {
+    "ukraine": 13,
+    "war": 30,
+    "world": 4,
+    "politics": 11,
+    "society": 5,
+    "economy": 8,
+    "tech": 0,
+    "science": 0,
+    "health": 1,
+    "culture": 2,
+    "sport": 4,
+    "crypto": 2,
+    "cyber": 10,
+    "ai": 6,
+    "eupo": 16,
+    "books": 8
+   },
+   "total": 120,
+   "sources": [
+    "BBC Politics",
+    "BBC World",
+    "Börsenblatt",
+    "Cointelegraph",
+    "DW Німеччина",
+    "Gazeta.ua",
+    "NV",
+    "NYT Books",
+    "NYT World",
+    "Politico Europe",
+    "TechCrunch AI",
+    "The Hacker News",
+    "Суспільне",
+    "Українська правда"
+   ],
+   "layout": {
+    "front": "F3",
+    "p2": "C",
+    "p3": "A"
+   },
+   "space": {
+    "updated": "09:32, 18.12.2026",
+    "source": "NOAA SWPC",
+    "lines": [
+     "<b>Kp зараз</b> — 1,0 · дуже спокійно",
+     "<b>Kp максимум за добу</b> — 2,3 · спокійно",
+     "<b>Сонячний вітер</b> — 331 км/с · повільний",
+     "<b>Спалахи (GOES, 6 год)</b> — слабкий спалах класу B2,4",
+     "<b>Потік F10.7</b> — 86 sfu · помірна сонячна активність",
+     "<b>Спостереження NOAA</b> — geomagnetic storm category g1 predicted",
+     "<b>Спостереження NOAA</b> — geomagnetic storm category g1 predicted"
+    ],
+    "conclusion": "Геомагнітне поле спокійне: збурень зв’язку та GPS не очікується, сяйва — лише у полярних широтах."
+   },
+   "epl": {
+    "updated": "09:32, 18.12.2026",
+    "season": "2026/27",
+    "table": [
+     {
+      "rank": 1,
+      "team": "Арсенал",
+      "played": 15,
+      "pts": 34
+     },
+     {
+      "rank": 2,
+      "team": "Манчестер Сіті",
+      "played": 15,
+      "pts": 28
+     },
+     {
+      "rank": 3,
+      "team": "Брайтон",
+      "played": 15,
+      "pts": 27
+     },
+     {
+      "rank": 4,
+      "team": "Ліверпуль",
+      "played": 15,
+      "pts": 26
+     },
+     {
+      "rank": 5,
+      "team": "Брентфорд",
+      "played": 15,
+      "pts": 25
+     },
+     {
+      "rank": 6,
+      "team": "Гулл Сіті",
+      "played": 15,
+      "pts": 24
+     }
+    ],
+    "news": [
+     {
+      "t": "England look to build on strong opening to Test series vs South Africa LIVE!",
+      "s": "Sky Sports",
+      "u": "https://www.skysports.com/cricket/live-blog/12040/13625198/south-africa-vs-england-first-test-live-cricket-score-commentary-video-and-analysis-from-day-two-at-wanderers-in-johannesburg"
+     },
+     {
+      "t": "49ers @ Chargers - NFL highlights",
+      "s": "Sky Sports",
+      "u": "https://www.skysports.com/watch/video/13625180/san-francisco-49ers-los-angeles-chargers-week-15-nfl-highlights"
+     },
+     {
+      "t": "Fitzpatrick over Scheffler?! Have your say on golf's 2026 highlights",
+      "s": "Sky Sports",
+      "u": "https://www.skysports.com/golf/news/12040/13625002/golfs-2026-awards-have-you-say-as-ryan-fox-joins-sky-sports-golf-podcast-team-to-debate-biggest-moments-of-the-year"
+     }
+    ]
+   },
+   "generatedAt": "2026-12-18T09:32:56+02:00"
+  },
   {
    "date": "2026-12-17",
    "number": 4,
