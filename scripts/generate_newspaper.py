@@ -116,6 +116,11 @@ FEEDS = [
     dict(url='https://www.theguardian.com/uk/culture/rss', name='Guardian Culture', lang='en', cat='culture', force=True, w=2),
     dict(url='https://www.theguardian.com/politics/rss', name='Guardian Politics', lang='en', cat='politics', force=True, w=2),
     dict(url='https://www.theguardian.com/uk/sport/rss', name='Guardian Sport', lang='en', cat='sport', force=True, w=2),
+    # Guardian: наука й технології мають ще один стабільний канал, крім BBC —
+    # інакше рубрики, чий фід на день збоїв, виходять порожніми (tech/science: 0)
+    dict(url='https://www.theguardian.com/science/rss', name='Guardian Science', lang='en', cat='science', force=True, w=2),
+    dict(url='https://www.theguardian.com/uk/technology/rss', name='Guardian Technology', lang='en', cat='tech', force=True, w=2),
+    dict(url='https://www.theguardian.com/books/rss', name='Guardian Books', lang='en', cat='books', force=True, w=2),
     dict(url='https://www.aljazeera.com/xml/rss/all.xml', name='Al Jazeera', lang='en', cat='world', w=3),
     dict(url='https://rss.nytimes.com/services/xml/rss/nyt/World.xml', name='NYT World', lang='en', cat='world', w=3),
     dict(url='https://rss.nytimes.com/services/xml/rss/nyt/Business.xml', name='NYT Business', lang='en', cat='economy', force=True, w=2),
@@ -135,9 +140,13 @@ FEEDS = [
     dict(url='https://www.securityweek.com/feed/', name='SecurityWeek', lang='en', cat='cyber', force=True, w=2),
     # --- Європейська політика (ЄС, Німеччина, Франція) ---
     dict(url='https://www.politico.eu/feed/', name='Politico Europe', lang='en', cat='eupo', force=True, w=3),
+    dict(url='https://www.eurointegration.com.ua/rss/', name='Європейська правда', lang='uk', cat='eupo', force=True, w=3),
     dict(url='https://rss.dw.com/xml/rss-en-eu', name='DW Євросоюз', lang='en', cat='eupo', force=True, w=2),
     dict(url='https://rss.dw.com/xml/rss-en-ger', name='DW Німеччина', lang='en', cat='eupo', force=True, w=2),
     # --- Європейський книжковий ринок (новини книжкової індустрії) ---
+    # Читомо — українською без перекладу: рубрика «КНИЖКИ» не залежить від
+    # доступності Google-перекладача і завжди має укр-мовний матеріал.
+    dict(url='https://chytomo.org/feed/', name='Читомо', lang='uk', cat='books', force=True, w=3),
     dict(url='https://www.boersenblatt.net/rss/', name='Börsenblatt', lang='de', cat='books', force=True, w=3),
     dict(url='https://lithub.com/feed/', name='Literary Hub', lang='en', cat='books', force=True, w=2),
     dict(url='https://rss.nytimes.com/services/xml/rss/nyt/Books.xml', name='NYT Books', lang='en', cat='books', force=True, w=2),
@@ -901,8 +910,11 @@ def draw_stamp(c, x, y, w, h):
     return hh
 
 
-def fill_more(c, x, y, w, h, ctx, max_items=3, color=None):
-    """Хвіст слота: рубрика «також» з коротких новин."""
+def fill_more(c, x, y, w, h, ctx, max_items=None, color=None):
+    """Хвіст слота: рубрика «також» з коротких новин. Ліміт залежить від
+    висоти, що лишилась, — високі слоти не лишають порожнечі внизу."""
+    if max_items is None:
+        max_items = max(3, int(h / 26))
     used = 0.0
     c.setStrokeColor(color or INK)
     c.setLineWidth(0.5)
@@ -1018,8 +1030,8 @@ def briefs_block(c, label, x, y, w, h, ctx, items_cap=None, color=None):
             break
         bst = ST.get(f'brief_{b.get("lang", "en")}', ST['brief'])
         body = first_sentence(b['summary'], 170)
-        if not body:
-            body = first_sentence(clean_title(b['title']), 170)
+        # без анотації — лишається лише заголовок (раніше він дублювався
+        # і жирним рядком, і «тілом» короткої новини)
         got = fit_rich(esc(clean_title(b['title'])), body, bst, w, rem - 6)
         if not got:
             break
@@ -1041,11 +1053,11 @@ def briefs_block(c, label, x, y, w, h, ctx, items_cap=None, color=None):
 def quote_block(c, x, y, w, h, ctx, color=None):
     _dbg(c, x, y, w, h)
     if not ctx.quote:
-        return photo_fill(c, x, y, w, h, ctx, label='ЦІТАТА ДНЯ', color=color)
+        return photo_fill(c, x, y, w, h, ctx, label='ФОТО ДНЯ', color=color)
     col = color or HexColor(CAT_COLOR['culture'])
     used_t, _ = trim(ctx.quote['text'], ST['quote'], w, h - 36)
     if not used_t:
-        return photo_fill(c, x, y, w, h, ctx, label='ЦІТАТА ДНЯ', color=color)
+        return photo_fill(c, x, y, w, h, ctx, label='ФОТО ДНЯ', color=color)
     c.setFillColor(tint(col, 0.12))
     c.rect(x - 4, y - h, w + 8, h, stroke=0, fill=1)
     c.setStrokeColor(col)
@@ -1069,7 +1081,7 @@ def quote_block(c, x, y, w, h, ctx, color=None):
 def number_block(c, x, y, w, h, ctx, color=None):
     _dbg(c, x, y, w, h)
     if not ctx.number:
-        return photo_fill(c, x, y, w, h, ctx, label='ЦИФРА ДНЯ', color=color)
+        return photo_fill(c, x, y, w, h, ctx, label='ФОТО ДНЯ', color=color)
     col = color or HexColor(CAT_COLOR['economy'])
     c.setFillColor(tint(col, 0.12))
     c.rect(x - 4, y - h, w + 8, h, stroke=0, fill=1)
@@ -1478,6 +1490,11 @@ def section_title(c, text, ytop, accent=None):
 # ---------------------------------------------------------- обкладинка дня
 COVER_H = 236.0          # висота обкладинки на смузі 1 (pt)
 COVER_SCALE = 2.0        # рендер у 2× для чіткості
+
+# Джерела, чиї фото марковані логотипом видавця: на обкладинку-мозаїку не
+# беремо (фото цих джерел у матеріалах номери друкуються як раніше, з
+# підписом «Фото: …»).
+COVER_EXCLUDE_SOURCES = {'Суспільне'}
 
 
 def _cover_palettes(rng):
@@ -1960,6 +1977,28 @@ def draw_cover_band(c, date_d, num_label, cover_path, caption=None):
     return ct
 
 
+def band_story(c, st, x, y, w, h, ctx):
+    """Компактний матеріал нижньої смуги стор. 1 (без фото): кікер,
+    заголовок, біллайн і текст у межах h. Повертає зайняту висоту
+    (0 — матеріалу немає)."""
+    if st is None or h < 56:
+        return 0.0
+    used = draw_kicker(c, CAT_LABEL[st['category']], x, y,
+                       cat_color(st['category']))
+    hp, hph = fit_headline(st['title'], w, 40, 'small')
+    draw_par(c, hp, x, y - used)
+    used += hph + 4
+    used += draw_byline(c, st, x, y - used)
+    rem = h - used - 2
+    if rem > 14:
+        used_t, _ = trim(st['summary'] or st['title'], ST['small'], w, rem)
+        if used_t:
+            p, ph = make_par(used_t, ST['small'], w)
+            draw_par(c, p, x, y - used)
+            used += ph + 2
+    return used
+
+
 def draw_front(c, ctx, date_d, num_label, layout, cover_path=None, cover_caption=None):
     page_furniture(c, date_d, num_label, 'ГОЛОВНЕ', 1, accent=cat_color('ukraine'))
     wt = draw_cover_band(c, date_d, num_label, cover_path, cover_caption)
@@ -2055,21 +2094,27 @@ def draw_front(c, ctx, date_d, num_label, layout, cover_path=None, cover_caption
         bw = (W - 2 * GUT) / 3
         for i, cat in enumerate(FRONT_BAND):
             bx = M + i * (bw + GUT)
-            st = ctx.take(cat)
-            if st:
-                used = draw_kicker(c, CAT_LABEL[st['category']], bx, band_y,
-                                   cat_color(st['category']))
-                hp, hph = fit_headline(st['title'], bw, 40, 'small')
-                draw_par(c, hp, bx, band_y - used)
-                used += hph + 4
-                used += draw_byline(c, st, bx, band_y - used)
-                used_t, _ = trim(st['summary'], ST['small'], bw, band_h - used)
-                if used_t:
-                    p, _ = make_par(used_t, ST['small'], bw)
-                    draw_par(c, p, bx, band_y - used)
-            else:
+            st = ctx.take(cat) or ctx.take()
+            used = band_story(c, st, bx, band_y, bw, band_h * 0.56, ctx)
+            if st is None:
+                # рубрика дня порожня — вся висота колонки під короткі новини
                 briefs_block(c, CAT_LABEL[cat], bx, band_y, bw, band_h, ctx,
                              color=cat_color(cat))
+                continue
+            # низ смуги не лишаємо пустим: під першим матеріалом — другий,
+            # хвіст добирають короткі новини (раніше тут стояв пробіл)
+            y2 = band_y - used - 13
+            h2 = y2 - WB_FRONT
+            if h2 < 44:
+                continue
+            c.setStrokeColor(tint(CAT_COLOR[FRONT_BAND[i]], 0.45))
+            c.setLineWidth(0.4)
+            c.line(bx, y2 + 6, bx + bw, y2 + 6)
+            st2 = ctx.take() if h2 > 96 else None
+            u2 = band_story(c, st2, bx, y2, bw, h2, ctx) if st2 else 0.0
+            tail = h2 - u2
+            if tail > 40:
+                briefs_block(c, None, bx, y2 - u2, bw, tail, ctx)
     c.showPage()
 
 
@@ -2185,14 +2230,17 @@ def page3(c, ctx, date_d, num_label, title, layout):
 def page4(c, ctx, date_d, num_label, title, number, sw, epl_data, cyber, ai):
     page_furniture(c, date_d, num_label, title, 4, accent=cat_color('cyber'))
     wt = PH - OT
-    used_t = section_title(c, title, wt, accent=cat_color('tech'))
+    used_t = section_title(c, title, wt, accent=cat_color('eupo'))
     wt -= used_t + 12
     H = wt - OB
     W = PW - 2 * M
     key_h = 230
-    sw_ = (W - 2 * GUT) / 3
-    for i in range(3):
-        story_slot(c, ctx.take(), M + i * (sw_ + GUT), wt, sw_, key_h, 'mid', 'top', ctx)
+    sw_ = (W - 3 * GUT) / 4
+    for i, cat in enumerate(SPECIAL_CATS):
+        # вузькі рубрики отримують власні смуги щодня: без явного слота
+        # вони вибиралися лише «за залишком» і часто не потрапляли в номер
+        st = ctx.take(cat) or ctx.take()
+        story_slot(c, st, M + i * (sw_ + GUT), wt, sw_, key_h, 'mid', 'top', ctx)
     dy = wt - key_h - 14
     d_h = 455
     digest_block(c, M, dy, W, d_h, ctx, cols=3)
@@ -2273,15 +2321,17 @@ def write_site_data(current_meta):
 
 
 # ---------------------------------------------------------- головне
+# вузькі спеціалізовані рубрики — щодня мають власні смуги на стор. 4
+SPECIAL_CATS = ('eupo', 'cyber', 'ai', 'books')
 COMBOS = [
     dict(p2='УКРАЇНА ТА ОБОРОНА', p3='СВІТ ТА ПОЛІТИКА',
-         p4='ЕКОНОМІКА · ТЕХНОЛОГІЇ · КУЛЬТУРА',
+         p4='ЄВРОПОЛІТИКА · КІБЕРАТАКИ · ШІ · КНИЖКИ',
          band=('economy', 'tech', 'sport')),
     dict(p2='УКРАЇНА', p3='СВІТ ТА ЕКОНОМІКА',
-         p4='НАУКА · КУЛЬТУРА · СПОРТ',
+         p4='ЄВРОСОЮЗ · КІБЕРБЕЗПЕКА · ШІ · КНИЖКОВИЙ РИНОК',
          band=('science', 'crypto', 'culture')),
     dict(p2='ОБОРОНА ТА СУСПІЛЬСТВО', p3='УКРАЇНА ТА ЕКОНОМІКА',
-         p4='ТЕХНОЛОГІЇ · ЗДОРОВʼЯ · СПОРТ',
+         p4='ЄВРОПЕЙСЬКА ПОЛІТИКА · КІБЕРБЕЗПЕКА · ШІ · КНИЖКИ',
          band=('health', 'society', 'crypto')),
 ]
 FRONT_BAND = COMBOS[0]['band']
@@ -2319,6 +2369,28 @@ def main():
         translate.localize_pool(pool)
     except Exception as e:
         print(f'  [!] переклад пропущено: {str(e)[:140]}')
+    # Правило редакції: номер виходить українською. Матеріал, який не
+    # вдалося перекласти (заголовок лишився іноземним), у випуск не
+    # потрапляє — краще менше сторінок матеріалу, ніж чужа мова в газеті.
+    # Виняток: матеріал з іноземного фіду, що прийшов уже кирилицею.
+    try:
+        from translate import LANGS as _FOREIGN, is_cyrillic as _cyr
+    except Exception:
+        _FOREIGN, _cyr = (), (lambda s: False)
+    before = len(pool)
+    pool = [s for s in pool
+            if s.get('lang') not in _FOREIGN
+            or s.get('title_en') or _cyr(s.get('title', ''))]
+    if len(pool) < before:
+        print(f'  [~] неперекладені іноземні матеріали вилучено: '
+              f'{before - len(pool)} шт.')
+    # Анотація, що не переклалася (заголовок перекладено, тіло — ні),
+    # публікуватися не буде: матеріал лишається як заголовок у коротких.
+    for s in pool:
+        sm = (s.get('summary') or '').strip()
+        if sm and not s.get('summary_en') and not _cyr(sm):
+            s['summary'] = ''
+            s['has_body'] = False
     print(f'3/5 Зібрано {len(pool)} унікальних матеріалів. Категоризація:')
     for cat in CATS:
         n = sum(1 for s in pool if s['category'] == cat)
@@ -2374,9 +2446,11 @@ def main():
     if not args.no_cover:
         try:
             # спершу пробуємо мозаїку з фото дня: топ-матеріали з зображеннями
+            # (фото з водяним лого джерела — на обкладинку не беремо)
             tiles = []
             cands = [st for st in sorted(pool, key=lambda s: s['score'], reverse=True)
-                     if st['images']][:8]
+                     if st['images']
+                     and st['source'] not in COVER_EXCLUDE_SOURCES][:12]
             if cands:
                 with ThreadPoolExecutor(max_workers=8) as ex:
                     futs = {ex.submit(prep_image, st['images'][0], 1.60, 900): st

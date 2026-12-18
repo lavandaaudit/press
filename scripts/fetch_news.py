@@ -58,18 +58,28 @@ def main():
     uniq.sort(key=lambda x: x['published'] or datetime.now(timezone.utc),
               reverse=True)
 
-    top = uniq[:TICKER_MAX]
+    # кандидати з запасом: частина відпадe на мовному фільтрі нижче
+    top = uniq[:TICKER_MAX * 2]
 
     # переклад заголовків українською (Google, з постійним кешем)
     try:
         import translate as _tr
+        from translate import is_cyrillic as _cyr
         for s in top:
             if s.get('lang') in _tr.LANGS:
                 uk = _tr.translate(s['title'], sl=s['lang'])
                 if uk:
                     s['title_uk'] = uk
+        # правило редакції: у стрічці — лише українські заголовки.
+        # Неперекладений іноземний матеріал не публікуємо (не показуємо
+        # англійською/німецькою «як є»).
+        top = [s for s in top if s.get('title_uk')
+               or s.get('lang') not in _tr.LANGS
+               or _cyr(s.get('title', ''))]
     except Exception as e:
         print(f'  [!] переклад стрічки пропущено: {str(e)[:140]}')
+
+    top = top[:TICKER_MAX]
 
     now = datetime.now(timezone.utc)
     data = dict(
