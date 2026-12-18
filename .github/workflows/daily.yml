@@ -11,7 +11,12 @@ on:
     - cron: '3 6 * * *'    # ~09:03 Київ улітку / 08:03 узимку (guard пропустить)
     - cron: '3 7 * * *'    # ~09:03 Київ узимку / 10:03 улітку (guard пропустить)
     - cron: '0 12 * * *'   # страховка: ~14:00 Київ — запуск, лише якщо випуску ще немає
-  workflow_dispatch: {}    # кнопка "Run workflow" — працює будь-коли, без вікон
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Перегенерувати випуск, навіть якщо він уже вийшов'
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -19,7 +24,10 @@ permissions:
 
 concurrency:
   group: edition
-  cancel-in-progress: false
+  # Новий запуск (насамперед ручний) НЕ чекатиме в черзі за повільним або
+  # завислим: він скасує його й піде сам. Раніше ручний запуск о 09:00
+  # «не запускався» — стояв у черзі за ранковим cron-запуском.
+  cancel-in-progress: true
 
 jobs:
   edition:
@@ -48,10 +56,14 @@ jobs:
         id: guard
         env:
           EVENT: ${{ github.event_name }}
+          FORCE: ${{ inputs.force == true || inputs.force == 'true' }}
         run: |
           TODAY=$(TZ=Europe/Kyiv date +%F)
           HM=$(TZ=Europe/Kyiv date +%H%M)
-          if [ -f "issues/${TODAY}.pdf" ]; then
+          if [ "$FORCE" = "true" ]; then
+            echo "Ручний перезапуск із force — перегенеровую випуск за $TODAY."
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          elif [ -f "issues/${TODAY}.pdf" ]; then
             echo "Випуск за $TODAY уже вийшов — пропускаю."
             echo "run=false" >> "$GITHUB_OUTPUT"
           elif [ "$EVENT" = "schedule" ] && [ "$((10#$HM))" -lt 900 ]; then
