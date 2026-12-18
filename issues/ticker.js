@@ -1,247 +1,247 @@
 window.IBONARIUM_TICKER = {
- "updatedAt": "2026-12-18T21:40:07+02:00",
- "feedsOk": 42,
+ "updatedAt": "2026-12-19T01:33:06+02:00",
+ "feedsOk": 41,
  "feedsTotal": 55,
  "items": [
   {
-   "t": "ФСБ боїться сперечатися з Герасимовим і не говорить Путіну правду про фронт,",
+   "t": "Археологи знайшли унікальну золоту похоронну маску VI століття до нашої ери у Північній Македонії",
    "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/fsb-boyitsya-perechiti-gerasimovu-shho-arahamiyi-rozpovili-rosiyani_n3229162",
-   "ts": "21:38",
-   "age": 1
-  },
-  {
-   "t": "Загинули 72 людини: в AP розкрили деталі прицільного удару Росії по Комишувасі",
-   "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/udar-po-komishuvasi-2-listopada-2026-detali-udaru-rosiyi-po-pidzemnomu_n3229163",
-   "ts": "21:36",
+   "s": "Gazeta.ua",
+   "u": "https://gazeta.ua/articles/history/_arheologi-znajshli-unikalnu-zolotu-pohoronnu-masku-vi-stolittya-do-nashoyi-eri-u-pivnichnij-makedoniyi/1264535",
+   "ts": "01:30",
    "age": 3
   },
   {
-   "t": "Що потрібно знати про «Дюнесдей», паралельні релізи «Дюни» та «Месників»",
-   "c": "culture",
-   "s": "NYT Arts",
-   "u": "https://www.nytimes.com/2026/12/18/movies/avengers-doomsday-dune-part-three-dunesday-release.html",
-   "ts": "21:36",
-   "age": 3
-  },
-  {
-   "t": "Фінал \"Холостяка-15\" наближається: чим Любов Конате здивувала батьків Кравцова",
+   "t": "Харків атакували «Шахеди» вночі 19 грудня: що відомо",
    "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/lyubov-konate-poznayomilasya-batkami-vyacheslava-kravtsova-holostyaku_n3229154",
-   "ts": "21:35",
-   "age": 4
-  },
-  {
-   "t": "Ще одне гаряче IPO швидко відстежується в Nasdaq 100 — плюс, Micron просувається вгору в харчовому ланцюжку ШІ",
-   "c": "economy",
-   "s": "CNBC",
-   "u": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
-   "ts": "21:31",
-   "age": 8
-  },
-  {
-   "t": "Понівечені історичні будівлі, сказ у лисиці, пошук останків загиблих воїнів. Головні новини Дніпра та області 18 грудня",
-   "c": "economy",
    "s": "Суспільне",
-   "u": "https://suspilne.media/dnipro/1467001-golovni-novini-dnipra-ta-oblasti-18-grudna/",
-   "ts": "21:31",
-   "age": 8
+   "u": "https://suspilne.media/kharkiv/1467472-harkiv-atakuvali-sahedi-vnoci-19-grudna-so-vidomo/",
+   "ts": "01:26",
+   "age": 6
   },
   {
-   "t": "“Я її кумир”: Льюїс Гемілтон вперше розповів про початок стосунків з Кім Кардашян",
-   "c": "sport",
-   "s": "24 канал",
-   "u": "https://24tv.ua/lyuyis-gemilton-kim-kardashyan-odruzhuyutsya-pilot-ferrari-rozpoviv_n3229153",
-   "ts": "21:31",
-   "age": 9
+   "t": "Крила кажана виконують подвійну функцію під час польоту, створюючи підйомну силу та регулюючи втрату тепла",
+   "c": "science",
+   "s": "Phys.org",
+   "u": "https://phys.org/news/2026-12-wings-duty-flight-generating-loss.html",
+   "ts": "01:20",
+   "age": 13
   },
   {
-   "t": "В іранських проксі в Іраку конфіскували дрони Hadid-110, Shahed-1010, Meraj-532 та ракети Saeqeh R3",
-   "c": "war",
-   "s": "Мілітарний",
-   "u": "https://militarnyi.com/uk/news/v-iranskykh-proksi-v-iraku-konfiskuvaly-drony-hadid-110-shahed-1010-meraj-532-ta-rakety-saeqeh-r3/",
-   "ts": "21:30",
-   "age": 9
-  },
-  {
-   "t": "У календарі подій TechCrunch на 2027 рік представлені Остін, Маямі, Нью-Йорк та інші на шляху до Disrupt",
-   "c": "tech",
-   "s": "TechCrunch",
-   "u": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
-   "ts": "21:29",
-   "age": 10
-  },
-  {
-   "t": "Частина міста на заході України залишилася без світла після атаки РФ: що відомо",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/ukrayina/chastyna-mista-na-zakhodi-ukrayiny-zalyshylasia-bez-svitla-pislia-ataky-rf-shcho-vidomo-3247755.html",
-   "ts": "21:28",
-   "age": 11
-  },
-  {
-   "t": "\"Ця весна буде вирішальною\": ЄС відкрив два останні переговорні кластери з Україною — що далі і коли членство",
-   "c": "eupo",
-   "s": "ТСН",
-   "u": "https://tsn.ua/exclusive/tsia-vesna-bude-vyrishalnoiu-yes-vidkryv-dva-ostanni-perehovorni-klastery-z-ukrayinoiu-shcho-dali-i-koly-chlenstvo-3247731.html",
-   "ts": "21:27",
-   "age": 12
-  },
-  {
-   "t": "Amazon підписує угоду з конкурентом Zipline, щоб збільшити кількість поставок дронами",
-   "c": "economy",
-   "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
-   "ts": "21:25",
-   "age": 14
-  },
-  {
-   "t": "Наступна велика ставка Варбі Паркера: розумні окуляри",
-   "c": "economy",
-   "s": "NYT Business",
-   "u": "https://www.nytimes.com/2026/12/18/business/dealbook/warby-parker-smart-glasses.html",
-   "ts": "21:25",
-   "age": 14
-  },
-  {
-   "t": "Війна та мир в Україні 2027 року: Фесенко назвав можливі ключові дати умовного фіналу",
-   "c": "war",
-   "s": "ТСН",
-   "u": "https://tsn.ua/exclusive/viyna-ta-myr-v-ukrayini-u-2027-rotsi-fesenko-nazvav-mozlyvi-kliuchovi-daty-umovnoho-finalu-3246831.html",
-   "ts": "21:25",
-   "age": 14
-  },
-  {
-   "t": "Пожежники в Чилі розпалили смертельну пожежу. Поліція все ще запитує, чому.",
-   "c": "society",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html",
-   "ts": "21:23",
-   "age": 16
-  },
-  {
-   "t": "Молдова у 2028 році може підписати договір про вступ до ЄС — єврокомісарка Кос",
-   "c": "eupo",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/world/countries/vstup-moldovi-do-yes-25-peregovornih-rozdiliv-planuyut-zakriti-do-2027-roku-50669405.html",
-   "ts": "21:23",
-   "age": 17
-  },
-  {
-   "t": "Екосистема протидії БПЛА, а не окремі засоби РЕБ: чому одного придушення вже недостатньо",
-   "c": "war",
-   "s": "Мілітарний",
-   "u": "https://militarnyi.com/uk/blogs/ekosystema-protydiyi-bpla-unwave/",
-   "ts": "21:22",
-   "age": 17
-  },
-  {
-   "t": "Мексиканська журналістка добилася правосуддя проти чоловіка, засудженого за замовлення її тортур",
+   "t": "Американського солдата визнали винним у шахрайстві в 400 тисяч доларів на усунення Мадуро",
    "c": "world",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/2026/12/18/world/americas/mexico-lydia-cacho-governor-sentence.html",
-   "ts": "21:21",
-   "age": 18
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+   "ts": "01:17",
+   "age": 15
   },
   {
-   "t": "Google запускає модель Gemini Helium AI, яка може скоротити витрати на кодування",
+   "t": "Посібник Джима Крамера з інвестування: два уроки, які повинен засвоїти кожен інвестор",
    "c": "economy",
    "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
-   "ts": "21:20",
+   "u": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
+   "ts": "01:14",
    "age": 19
   },
   {
-   "t": "Просто погугліть: дослідження показує, що пошукові системи підтримують самостійне навчання краще, ніж чат-боти",
-   "c": "science",
-   "s": "Phys.org",
-   "u": "https://phys.org/news/2026-12-google-independent-chatbots.html",
-   "ts": "21:20",
-   "age": 19
-  },
-  {
-   "t": "У звіті оцінюється збиток, завданий вітром урагану Ян у Флориді",
-   "c": "science",
-   "s": "Phys.org",
-   "u": "https://phys.org/news/2026-12-hurricane-ian-landfall-florida.html",
-   "ts": "21:20",
+   "t": "«Конфлікт двох президентів». Зеленський обрав стратегію — йти в максимальну атаку на Трампа: чим це загрожує — оглядачка Radio NV",
+   "c": "politics",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/world/geopolitics/ataka-zelenskogo-na-trampa-svyatkove-peremir-ya-y-peregovori-analiz-zabyelinoji-novini-ukrajini-50669335.html",
+   "ts": "01:13",
    "age": 20
   },
   {
-   "t": "Від початку року на Київщині зайшли роботу понад 300 ветеранів і учасників бойових дій",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kyiv/1467432-vid-pocatku-roku-na-kiivsini-zajsli-robotu-ponad-300-veteraniv-i-ucasnikiv-bojovih-dij-kova/",
-   "ts": "21:18",
-   "age": 21
-  },
-  {
-   "t": "Результати жеребкування плейоф жіночої Ліги чемпіонів 2026/27 з футболу: які пари сформовані і сітка турніру",
-   "c": "sport",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1467426-rezultati-zerebkuvanna-plejof-zinocoi-ligi-cempioniv-202627-z-futbolu-aki-pari-sformovani-i-sitka-turniru/",
-   "ts": "21:18",
-   "age": 21
-  },
-  {
-   "t": "До Житомира на щиті повернувся військовий Володимир Мігей",
+   "t": "У Дніпрі пошкоджений навчальний заклад внаслідок атаки РФ",
    "c": "war",
    "s": "Суспільне",
-   "u": "https://suspilne.media/zhytomyr/1467444-do-zitomira-na-siti-povernuvsa-vijskovij-volodimir-migej/",
-   "ts": "21:17",
+   "u": "https://suspilne.media/dnipro/1467469-u-dnipri-poskodzenij-navcalnij-zaklad-vnaslidok-ataki-rf/",
+   "ts": "01:10",
    "age": 22
   },
   {
-   "t": "Що станеться з файлами Епштейна після того, як Конгрес подолає вето Трампа?",
-   "c": "politics",
-   "s": "DW",
-   "u": "https://www.dw.com/en/what-ll-happen-with-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-all-1573-xml-mrss",
-   "ts": "21:17",
-   "age": 23
+   "t": "Рассел приводить Бат до рекордної виїзної перемоги над Ньюкаслом",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o?at_medium=RSS&at_campaign=rss",
+   "ts": "01:07",
+   "age": 25
   },
   {
-   "t": "Від початку і до кінця: 141-ша бригада показала роботу САУ «Богдана»",
+   "t": "Суд Великобританії призупинив дію довіреності дружини британського дослідника Ренальфа Файнса",
+   "c": "society",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html",
+   "ts": "01:02",
+   "age": 30
+  },
+  {
+   "t": "Нічний удар по Україні: у низці областей оголосили повітряну тривогу через загрозу БПЛА, є влучання у Запоріжжі, у Каневі лунали вибухи",
    "c": "war",
-   "s": "АрміяInform",
-   "u": "https://armyinform.com.ua/2026/12/18/vid-pochatku-i-do-kinczya-141-sha-brygada-pokazala-robotu-sau-bogdana/",
-   "ts": "21:16",
-   "age": 23
+   "s": "NV",
+   "u": "https://nv.ua/ukr/ukraine/events/u-kiyevi-ta-nizci-oblastey-ogolosili-povitryanu-trivogu-cherez-zagrozu-balistiki-50669437.html",
+   "ts": "01:02",
+   "age": 31
   },
   {
-   "t": "Португалія прискорює процедуру в’їзду кваліфікованих мігрантів на тлі дефіциту робочої сили",
-   "c": "eupo",
-   "s": "Європейська правда",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/18/7252493/",
-   "ts": "21:16",
-   "age": 24
+   "t": "Наш друг-активіст отримав ще 10 років тюрми і тепер боїться, що ми його забудемо",
+   "c": "world",
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+   "ts": "01:01",
+   "age": 31
   },
   {
-   "t": "Єгипет підготує нову поліцію Гази для роззброєння угруповань",
+   "t": "Асоціація роздрібної торгівлі каже, що різке зростання пізніх різдвяних покупок є «важливим».",
+   "c": "economy",
+   "s": "BBC Business",
+   "u": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
+   "ts": "01:01",
+   "age": 31
+  },
+  {
+   "t": "Повінь Ель-Ніньо затопила парагвайське село, витіснивши тисячі людей по всій країні",
+   "c": "science",
+   "s": "Phys.org",
+   "u": "https://phys.org/news/2026-12-el-nio-submerges-paraguayan-village.html",
+   "ts": "01:00",
+   "age": 33
+  },
+  {
+   "t": "Що таке флуктуаційна інженерія? Як світло в темряві може змінити форму матеріалів",
+   "c": "science",
+   "s": "Phys.org",
+   "u": "https://phys.org/news/2026-12-fluctuation-dark-reshape-materials.html",
+   "ts": "01:00",
+   "age": 33
+  },
+  {
+   "t": "Траурні вшанували жертву нападу на станцію метро Брукліна \"Джекі\"",
+   "c": "world",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss",
+   "ts": "00:59",
+   "age": 33
+  },
+  {
+   "t": "СБУ викрила 68 російських агентів від початку року: що вони готували в Україні",
    "c": "war",
-   "s": "Мілітарний",
-   "u": "https://militarnyi.com/uk/news/yehypet-pidhotuye-novu-politsiiu-hazy-dlia-rozzbroyennia-uhrupovan/",
-   "ts": "21:15",
-   "age": 24
-  },
-  {
-   "t": "Танкер, що прямував до Ізмаїла, атакували у водах Румунії: на борту спалахнула пожежа",
-   "c": "ukraine",
    "s": "24 канал",
-   "u": "https://24tv.ua/tanker-shlyahu-do-izmayila-atakuvali-rumuniyi-18-grudnya-shho_n3229156",
-   "ts": "21:15",
-   "age": 24
+   "u": "https://24tv.ua/sbu-vikrila-68-rosiyskih-agentiv-2026-rotsi-shho-voni-gotuvali_n3228856",
+   "ts": "00:49",
+   "age": 44
   },
   {
-   "t": "Президент Чехії зустрівся з ветераном із Миколаєва, який втратив обидві руки на фронті",
-   "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/mykolaiv/1467442-prezident-cehii-zustrivsa-z-veteranom-iz-mikolaeva-akij-vtrativ-obidvi-ruki-na-fronti/",
-   "ts": "21:15",
-   "age": 24
+   "t": "Росіяни атакували Запоріжжя: пошкоджено багатоповерхівку та будинки, спалахнула пожежа, четверо постраждалих",
+   "c": "ukraine",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/ukraine/events/ataka-na-zaporizhzhya-gorit-bagatopoverhivka-poshkodzheno-budinki-sered-poranenih-ye-ditina-50669450.html",
+   "ts": "00:47",
+   "age": 46
+  },
+  {
+   "t": "Бродвейські шоу, що закриваються в січні: «І Джульєтта», «Кілька хороших чоловіків» тощо",
+   "c": "culture",
+   "s": "NYT Arts",
+   "u": "https://www.nytimes.com/2026/12/18/theater/broadway-shows-closing-january.html",
+   "ts": "00:44",
+   "age": 48
+  },
+  {
+   "t": "ВВП Куби падає, США вводять нові санкції: що ми знаємо",
+   "c": "economy",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+   "ts": "00:43",
+   "age": 49
+  },
+  {
+   "t": "Прогнозовані ринкові шанси на те, що Лутнік залишить комерцію, впали після слухань у Сенаті",
+   "c": "economy",
+   "s": "CNBC",
+   "u": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+   "ts": "00:43",
+   "age": 50
+  },
+  {
+   "t": "Луїджі Мангіоне засуджений до більш ніж 35 років ув'язнення за вбивство генерального директора охорони здоров'я",
+   "c": "health",
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+   "ts": "00:41",
+   "age": 51
+  },
+  {
+   "t": "Зловмисник Quest Diagnostics відкриває дані про здоров’я 2,45 мільйонів пацієнтів",
+   "c": "cyber",
+   "s": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+   "ts": "00:41",
+   "age": 51
+  },
+  {
+   "t": "За оцінками, ефект Керра у міжфазній воді в кілька разів сильніший, ніж у масовій воді",
+   "c": "science",
+   "s": "Phys.org",
+   "u": "https://phys.org/news/2026-12-kerr-effect-interfacial-strong-bulk.html",
+   "ts": "00:40",
+   "age": 53
+  },
+  {
+   "t": "Від полярних сяйв до льоду: можливий шлях до хімічного початку життя",
+   "c": "science",
+   "s": "Phys.org",
+   "u": "https://phys.org/news/2026-12-auroras-ice-pathway-life-chemical.html",
+   "ts": "00:40",
+   "age": 53
+  },
+  {
+   "t": "Помер майстер гравюри на дереві, який проілюстрував Біблію та «Пригоди Аліси в країні чудес»",
+   "c": "books",
+   "s": "NYT Books",
+   "u": "https://www.nytimes.com/2026/12/18/books/barry-moser-dead.html",
+   "ts": "00:38",
+   "age": 54
+  },
+  {
+   "t": "Частина Луцька опинилась без світла через російську атаку",
+   "c": "ukraine",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/19/8068457/",
+   "ts": "00:36",
+   "age": 57
+  },
+  {
+   "t": "Алекса Коллінз влаштувала відверту фотосесію в напівпрозорій білизні",
+   "c": "ukraine",
+   "s": "Gazeta.ua",
+   "u": "https://gazeta.ua/articles/celebrities/_aleksa-kollinz-vlashtuvala-vidvertu-fotosesiyu-v-napivprozorij-bilizni/1264548",
+   "ts": "00:33",
+   "age": 59
+  },
+  {
+   "t": "3 отримали травми під час атракціону на карнавалі Ірн-Бру в Шотландії",
+   "c": "society",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html",
+   "ts": "00:33",
+   "age": 59
+  },
+  {
+   "t": "У Європі конфіскували тисячі творів мистецтва, підозрюваних у підробці",
+   "c": "culture",
+   "s": "NYT Arts",
+   "u": "https://www.nytimes.com/2026/12/18/arts/design/thousands-artworks-seized-suspected-forgeries.html",
+   "ts": "00:31",
+   "age": 61
+  },
+  {
+   "t": "Портфоліо UC показує, що прибуток Sequoia тримається, а більшість аналогів – ні.",
+   "c": "tech",
+   "s": "TechCrunch",
+   "u": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+   "ts": "00:30",
+   "age": 62
   }
  ]
 };
