@@ -1,247 +1,247 @@
 window.IBONARIUM_TICKER = {
- "updatedAt": "2026-12-19T21:43:51+02:00",
- "feedsOk": 40,
+ "updatedAt": "2026-12-20T00:56:15+02:00",
+ "feedsOk": 41,
  "feedsTotal": 55,
  "items": [
   {
-   "t": "Герасимов викреслив Херсонщину зі списку головних цілей армії Росії,",
-   "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/viyna-ukrayini-gerasimov-ne-nazvav-zahoplennya-hersonshhini-tsillyu_n3229504",
-   "ts": "21:33",
-   "age": 10
-  },
-  {
-   "t": "Чому Нігерія розкололася перед січневими виборами",
-   "c": "politics",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss",
-   "ts": "21:33",
-   "age": 10
-  },
-  {
-   "t": "«Месники: Судний день» досяг рекорду касових зборів, незважаючи на погані відгуки",
-   "c": "economy",
-   "s": "NYT Business",
-   "u": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
-   "ts": "21:29",
-   "age": 14
-  },
-  {
-   "t": "Хижняк переможно завершив рік: олімпійський чемпіон нокаутував суперника зі Швейцарії",
+   "t": "Матч дня",
    "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/iplayer/episode/m0035znn?at_medium=RSS&at_campaign=rss",
+   "ts": "01:37",
+   "age": -42
+  },
+  {
+   "t": "Воткінс привертає увагу Прем'єр-ліги - недільні плітки",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o?at_medium=RSS&at_campaign=rss",
+   "ts": "00:50",
+   "age": 6
+  },
+  {
+   "t": "Нічна атака шахедами: у низці областей оголосили повітряну тривогу через загрозу БПЛА",
+   "c": "war",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/ukraine/events/rosiyski-ataki-na-ukrajinu-v-nich-z-19-na-20-grudnya-2026-roku-vsi-podrobici-onlayn-50669558.html",
+   "ts": "00:48",
+   "age": 8
+  },
+  {
+   "t": "Прикривають русифікацію: росіяни проводять маніпулятивне опитування на Запоріжжі",
+   "c": "ukraine",
    "s": "24 канал",
-   "u": "https://24tv.ua/oleksandr-hizhnyak-boks-rezultat-boyu-nokaut_n3229499",
-   "ts": "21:29",
+   "u": "https://24tv.ua/okupanti-provodyat-opituvannya-zaporizhzhi-pro-shho-vono_n3229299",
+   "ts": "00:42",
    "age": 14
   },
   {
-   "t": "Латинський патріарх Єрусалиму відвідує місто Газа",
-   "c": "society",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss",
-   "ts": "21:28",
-   "age": 14
-  },
-  {
-   "t": "Кажуть, що США звинувачують російських шпигунів у смертоносних вибухах на сербських фабриках",
-   "c": "world",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
-   "ts": "21:27",
+   "t": "Шпори волають про автора - і пенальті",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/football/articles/c98r7r2m84n4o?at_medium=RSS&at_campaign=rss",
+   "ts": "00:40",
    "age": 16
   },
   {
-   "t": "Вбиті люди, \"приліт\" по багатоповерхівці та руїни: РФ масовано атакувала великий обласний центр — деталі",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/ukrayina/rf-vdaryla-prosto-po-bahatopoverkhivtsi-u-velykomu-oblasnomu-tsentri-horiat-kilka-poverkhiv-pershi-detali-foto-3248259.html",
-   "ts": "21:27",
-   "age": 16
-  },
-  {
-   "t": "Гакпо грає головну роль, а Соланке програє – рейтинги гравців для Ліверпуля проти Шпор",
-   "c": "sport",
-   "s": "BBC Sport",
-   "u": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo?at_medium=RSS&at_campaign=rss",
-   "ts": "21:24",
-   "age": 18
-  },
-  {
-   "t": "Клемент святкує перемогу «Норвіча» з командою",
-   "c": "sport",
-   "s": "BBC Sport",
-   "u": "https://www.bbc.co.uk/sport/football/articles/cm9d7d30304no?at_medium=RSS&at_campaign=rss",
-   "ts": "21:24",
-   "age": 19
-  },
-  {
-   "t": "Росіяни заявили про існування гіперзвукового ОТРК Камертон — Defense Express повідомило перші деталі",
+   "t": "Українська автоматизована турель виявляє російські безпілотники на відстані 5-6 кілометрів і сама розраховує випередження. Коли він відкриває вогонь, 70% цілей падають, каже командир",
    "c": "war",
+   "s": "Euromaidan Press",
+   "u": "https://euromaidanpress.com/2026/12/20/ukrainian-automated-turret-spots-russian-drones-5-6-kilometers-away-and-calculates-lead-by-itself-once-it-opens-fire-70-of-targets-go-down-commander-says/",
+   "ts": "00:38",
+   "age": 17
+  },
+  {
+   "t": "«Було приємно поспілкуватися». Ірина Федишин зустрілася у Львові з Олександром Усиком",
+   "c": "sport",
    "s": "NV",
-   "u": "https://nv.ua/ukr/world/countries/giperzvukoviy-kompleks-kamerton-shcho-vidomo-pro-seriyne-virobnictvo-ta-tehnichni-detali-50669554.html",
-   "ts": "21:23",
-   "age": 20
+   "u": "https://life.nv.ua/ukr/znamenitosti/irina-fedishin-rozpovila-pro-zustrich-z-usikom-u-lvovi-ta-pokazala-foto-z-bokserskogo-shou-50669572.html",
+   "ts": "00:32",
+   "age": 24
   },
   {
-   "t": "Арахамія заявив, що імовірність завершення війни наступного року 25%, і пояснив чому",
-   "c": "economy",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/world/geopolitics/viyna-rosiji-proti-ukrajini-david-arahamiya-ociniv-shansi-shcho-viyna-zakinchitsya-u-2027-50669057.html",
-   "ts": "21:23",
-   "age": 20
-  },
-  {
-   "t": "Франція, яка обложена протестами та фінансовою кризою, отримує бюджет на рік виборів",
-   "c": "eupo",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
-   "ts": "21:21",
-   "age": 22
-  },
-  {
-   "t": "Відключення світла 20 грудня: українці знову будуть без електрики цілу добу",
-   "c": "economy",
-   "s": "ТСН",
-   "u": "https://tsn.ua/ukrayina/vidkliuchennia-svitla-20-hrudnia-ukrayintsi-znovu-budut-bez-svitla-tsilu-dobu-3248295.html",
-   "ts": "21:20",
-   "age": 22
-  },
-  {
-   "t": "В одній з країн ЄС хочуть заборонити українцям купувати квартири: причина шокує",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/svit/v-odniy-z-krayin-yes-khochut-zaboronyty-ukrayintsiam-kupuvaty-kvartyry-prychyna-shokuye-3248343.html",
-   "ts": "21:20",
-   "age": 23
-  },
-  {
-   "t": "Святкові каталоги не мають цін. чому",
-   "c": "economy",
-   "s": "NYT Business",
-   "u": "https://www.nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html",
-   "ts": "21:20",
-   "age": 23
-  },
-  {
-   "t": "Попит знизився, а ціни зросли: скільки коштує оренда житла в Україні",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/tsini-orendu-zhitla-ukrayini-2026-rotsi-skilki-koshtuyut-kvartiri_n3229502",
-   "ts": "21:18",
+   "t": "Колись Почеттіно був його «захистом», тепер Артета є еталоном",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&at_campaign=rss",
+   "ts": "00:30",
    "age": 25
   },
   {
-   "t": "Найтриваліша посуха в Уельсі за останні 20 років завершилася",
-   "c": "science",
-   "s": "BBC Science",
-   "u": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
-   "ts": "21:17",
+   "t": "У Британії забили на сполох через прогноз Черчилля щодо Росії: що він казав",
+   "c": "war",
+   "s": "ТСН",
+   "u": "https://tsn.ua/svit/u-brytaniyi-zabyly-na-spolokh-cherez-prohnoz-cherchyllia-shchodo-rosiyi-shcho-vin-kazav-3248395.html",
+   "ts": "00:29",
    "age": 26
   },
   {
-   "t": "До +13°С прогріється повітря завтра в Україні: якою буде погода 20 грудня",
+   "t": "Алікс Ерл влаштувала спокусливу фотосесію на пляжі: фото",
    "c": "ukraine",
    "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/life/_do-13-s-progriyetsya-povitrya-zavtra-v-ukrayini-yakoyu-bude-pogoda-20-grudnya/1264594",
-   "ts": "21:15",
-   "age": 28
+   "u": "https://gazeta.ua/articles/celebrities/_aliks-erl-vlashtuvala-spokuslivu-fotosesiyu-na-plyazhi-foto/1264554",
+   "ts": "00:22",
+   "age": 34
   },
   {
-   "t": "Понад 400 російських військових загинули або зникли безвісти після повернення з полону",
+   "t": "«Я не впевнений, чи багато європейців розуміють, наскільки небезпечний момент ми зараз»: інсайдер Кремля пояснив, чому Путін бачить Європу стороною війни",
    "c": "war",
-   "s": "Мілітарний",
-   "u": "https://militarnyi.com/uk/news/ponad-400-rosiyskykh-viyskovykh-zahynuly-abo-znykly-bezvisty-pislia-povernennia-z-polonu/",
-   "ts": "21:13",
-   "age": 30
+   "s": "Euromaidan Press",
+   "u": "https://euromaidanpress.com/2026/12/20/im-not-sure-if-many-europeans-understand-just-how-dangerous-moment-we-are-in-now-is-kremlin-insider-explains-why-putin-sees-europe-as-party-to-war-the-guardian/",
+   "ts": "00:22",
+   "age": 34
   },
   {
-   "t": "Колись його спалювали, а тепер їдять: несподівана історія вишуканого різдвяного десерта",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/tsikavinki/kolys-yoho-spaliuvaly-a-teper-yidiat-nespodivana-istoriia-vyshukanoho-rizdvianoho-deserta-3248339.html",
-   "ts": "21:12",
-   "age": 30
-  },
-  {
-   "t": "Головний демократ «обурений» планом США відправити Ізраїлю зброю на 6 мільярдів доларів",
-   "c": "world",
-   "s": "BBC World",
-   "u": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-   "ts": "21:12",
-   "age": 31
-  },
-  {
-   "t": "Залужний цікавився посадою посла у США, але Зеленський йому відмовив",
-   "c": "politics",
-   "s": "ТСН",
-   "u": "https://tsn.ua/politika/zaluznyy-tsikavyvsia-posadoiu-posla-u-ssha-ale-zelenskyy-yomu-vidmovyv-bloomberg-3248335.html",
-   "ts": "21:11",
-   "age": 32
-  },
-  {
-   "t": "Мідна шахта Anglo American у Чилі призупинила роботу після розливу",
-   "c": "world",
-   "s": "BBC World",
-   "u": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-   "ts": "21:07",
-   "age": 36
-  },
-  {
-   "t": "Хизувалися ударами по Україні: журналісти ідентифікували двох російських пілотів Су-34",
-   "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/udari-kab-po-ukrayini-rozsliduvachi-rozkrili-imena-dvoh-rosiyskih_n3229492",
-   "ts": "21:07",
-   "age": 36
-  },
-  {
-   "t": "\"Найкращі арбітри в галактиці\", - обурюється Арбелоа після поразки",
+   "t": "Індієць Кумар продовжує рекордне повернення в азіатський дартс",
    "c": "sport",
    "s": "BBC Sport",
-   "u": "https://www.bbc.co.uk/sport/football/articles/cvde1epdw0jzo?at_medium=RSS&at_campaign=rss",
-   "ts": "21:06",
-   "age": 36
+   "u": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss",
+   "ts": "00:21",
+   "age": 35
   },
   {
-   "t": "Нова оптика покращує огляд наземного телескопа, протидіючи розмиттю атмосфери",
-   "c": "science",
-   "s": "Phys.org",
-   "u": "https://phys.org/news/2026-12-optics-sharpen-ground-based-telescope.html",
-   "ts": "21:00",
-   "age": 43
-  },
-  {
-   "t": "Поле в два тесла зміщує енергію екситонів на рекордну величину в шаруватому напівпровіднику",
-   "c": "science",
-   "s": "Phys.org",
-   "u": "https://phys.org/news/2026-12-tesla-field-shifts-exciton-energies.html",
-   "ts": "21:00",
-   "age": 43
-  },
-  {
-   "t": "Шість open-source застосунків, які замінять стандартні програми Samsung і Google",
-   "c": "tech",
+   "t": "Відправляють у піхоту навіть саперів: окупанти на Херсонщині латають дірки тиловиками",
+   "c": "war",
    "s": "24 канал",
-   "u": "https://24tv.ua/6-open-source-zastosunkiv-dlya-zamini-program-samsung-google_n3229333",
-   "ts": "21:00",
-   "age": 43
+   "u": "https://24tv.ua/nestacha-okupatsiynih-viyskah-shturmi-vidpravlyayut-ridkisnih_n3229253",
+   "ts": "00:21",
+   "age": 35
   },
   {
-   "t": "Симптоми «чоловічої менопаузи» ігноруються та відкидаються, кажуть, що постраждали чоловіки",
+   "t": "Арсенал – Манчестер Юнайтед: Прем’єр-ліга – команди, прогноз, склади",
+   "c": "world",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+   "ts": "00:11",
+   "age": 44
+  },
+  {
+   "t": "Тривога на Тернопільщині, Прикарпатті та Буковині: де зараз загроза \"Шахедів\"",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/ataka-droniv-ukrayinu-20-grudnya-de-letyat-shahedi-reaktivni_n3229488",
+   "ts": "00:11",
+   "age": 45
+  },
+  {
+   "t": "Едвардс підкоряє Буафію та викликає Ван Стініса",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c6y4j49mwzdeo?at_medium=RSS&at_campaign=rss",
+   "ts": "00:10",
+   "age": 45
+  },
+  {
+   "t": "Наступ та звільнення біля Великої Новосілки, зачистка Добропілля. Фронт на Донеччині та Луганщині 20 грудня 2026 року",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1459605-nastup-ta-zvilnenna-bila-velikoi-novosilki-zacistka-dobropilla-front-na-doneccini-ta-lugansini-20-grudna-2026-roku/",
+   "ts": "00:06",
+   "age": 49
+  },
+  {
+   "t": "Яке церковне свято в Україні 20 грудня",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/other/iake-tserkovne-sviato-v-ukrayini-20-hrudnia-3235535.html",
+   "ts": "00:05",
+   "age": 51
+  },
+  {
+   "t": "У Криму — нові вибухи: у Мережі повідомляють про \"прильоти\" по Керченському мосту",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/ukrayina/u-krymu-novi-vybukhy-u-merezi-povidomliaiut-pro-prylyoty-po-kerchenskomu-mostu-video-3248391.html",
+   "ts": "00:02",
+   "age": 54
+  },
+  {
+   "t": "Війська РФ просунулись поблизу Добропілля у Запорізькій області",
+   "c": "war",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/ukraine/events/rosiyski-viyska-prosunulis-poblizu-sela-dobropillya-situaciya-u-zaporizkiy-oblasti-50669569.html",
+   "ts": "00:02",
+   "age": 54
+  },
+  {
+   "t": "Лікарі могли врятувати життя моєму чоловікові, але дозволили йому померти",
    "c": "health",
    "s": "BBC Health",
-   "u": "https://www.bbc.co.uk/news/articles/cq1j633rpwn0o?at_medium=RSS&at_campaign=rss",
-   "ts": "20:59",
-   "age": 44
+   "u": "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo?at_medium=RSS&at_campaign=rss",
+   "ts": "00:01",
+   "age": 55
   },
   {
-   "t": "Навіть Tomahawk не влучив би: як Україна \"Нептунами\" розбомбила Кримський міст — експерт",
-   "c": "war",
+   "t": "Іменини 20 грудня: хто святкує День ангела та найкращі привітання",
+   "c": "ukraine",
    "s": "ТСН",
-   "u": "https://tsn.ua/ukrayina/navit-tomahawk-ne-vluchyv-by-iak-ukrayina-neptunamy-rozbombyla-krymskyy-mist-ekspert-3248331.html",
-   "ts": "20:59",
-   "age": 44
+   "u": "https://tsn.ua/other/imenyny-20-hrudnia-khto-sviatkuye-den-anhela-ta-naykrashchi-pryvitannia-3235599.html",
+   "ts": "00:01",
+   "age": 55
+  },
+  {
+   "t": "Бангладешські сили вбили п'ятьох і поранили 61 під час протестів на підтримку шейха Хасіни",
+   "c": "society",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
+   "ts": "00:00",
+   "age": 55
+  },
+  {
+   "t": "Самозбірка білків дає підказки до того, як нейрони будують свої синапси",
+   "c": "science",
+   "s": "Phys.org",
+   "u": "https://phys.org/news/2026-12-protein-clues-neurons-synapses.html",
+   "ts": "00:00",
+   "age": 56
+  },
+  {
+   "t": "Відкриття гравітаційних хвиль розкривають таємниці чорних дір",
+   "c": "science",
+   "s": "Phys.org",
+   "u": "https://phys.org/news/2026-12-gravitational-discoveries-reveal-black-hole.html",
+   "ts": "00:00",
+   "age": 56
+  },
+  {
+   "t": "З Новим 2027 роком: найкрасивіші привітання у прозі та віршах, які захочеться надіслати всім",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/other/z-novym-2027-rokom-naykrasyvishi-pryvitannia-u-prozi-ta-virshakh-iaki-zakhochetsia-nadislaty-vsim-3235663.html",
+   "ts": "00:00",
+   "age": 56
+  },
+  {
+   "t": "День вшанування пенсіонерів та ветеранів МВС: щирі привітання, слова вдячності та поваги",
+   "c": "politics",
+   "s": "ТСН",
+   "u": "https://tsn.ua/other/den-vshanuvannia-pensioneriv-ta-veteraniv-mvs-shchyri-pryvitannia-slova-vdiachnosti-ta-povahy-3235579.html",
+   "ts": "00:00",
+   "age": 56
+  },
+  {
+   "t": "Найшкідливіша поза для сну: багато людей навіть не підозрюють про небезпеку",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/other/nayshkidlyvisha-poza-dlia-snu-bahato-liudey-navit-ne-pidozriuiut-pro-nebezpeku-3248387.html",
+   "ts": "23:59",
+   "age": 57
+  },
+  {
+   "t": "Гакпо з двома голами вчасно нагадує Ліверпулю про якість",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss",
+   "ts": "23:58",
+   "age": 58
+  },
+  {
+   "t": "Оформив дубль за перші п’ять хвилин: Рафінья повторив рекорд Барселони, який тримався 38 років — відео",
+   "c": "sport",
+   "s": "NV",
+   "u": "https://sport.nv.ua/ukr/football/rafinya-oformiv-dubl-za-5-hvilin-povtoriv-istorichne-dosyagnennya-barseloni-50669567.html",
+   "ts": "23:57",
+   "age": 59
   }
  ]
 };
