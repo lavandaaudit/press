@@ -1,247 +1,247 @@
 window.IBONARIUM_TICKER = {
- "updatedAt": "2026-12-19T12:38:05+02:00",
- "feedsOk": 40,
+ "updatedAt": "2026-12-19T17:48:45+02:00",
+ "feedsOk": 42,
  "feedsTotal": 55,
  "items": [
   {
-   "t": "Коштує до 8 000 гривень: яку рідкісну українську копійку полюють колекціонери",
+   "t": "Пояс міст-фортець на Донеччині можливо втримати",
+   "c": "war",
+   "s": "Мілітарний",
+   "u": "https://militarnyi.com/uk/news/poias-mist-fortets-na-donechchyni-mozlyvo-vtrymaty-biletskyy/",
+   "ts": "17:47",
+   "age": 1
+  },
+  {
+   "t": "Емоціонал Рут веде Англію перед Акерманом",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o?at_medium=RSS&at_campaign=rss",
+   "ts": "17:44",
+   "age": 3
+  },
+  {
+   "t": "Білецький чітко відповів, чи зможе Україна втримати Донбас у 2027 році",
    "c": "ukraine",
    "s": "24 канал",
-   "u": "https://24tv.ua/1-kopiyka-1994-roku-za-8000-griven-yaki-moneti-ukrayini-shukayut_n3227477",
-   "ts": "12:37",
-   "age": 1
-  },
-  {
-   "t": "Блекаут у тилу й «шмат смерті» біля Бердянська: Андрющенко розповів, як ЗСУ ламають логістику РФ",
-   "c": "economy",
-   "s": "24 канал",
-   "u": "https://24tv.ua/yak-zsu-lamayut-logistiku-rf-andryushhenko-pro-blekaut-tilu-smerti_n3229298",
-   "ts": "12:36",
-   "age": 1
-  },
-  {
-   "t": "«Не починай… ся». Гурт Nazva представив пісню на вірш Миколи Вінграновського",
-   "c": "culture",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/kultura/pisnya-ne-pochinaysya-gurtu-nazva-noviy-reliz-na-virsh-vingranovskogo-50669499.html",
-   "ts": "12:31",
+   "u": "https://24tv.ua/situatsiya-donechchini-biletskiy-zayaviv-shho-ukrayina-vtrimaye_n3229443",
+   "ts": "17:41",
    "age": 7
   },
   {
-   "t": "Наче в домашніх капцях: нове трендове взуття, яке замінить балетки й кросівки",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/myaki-loferi-golovniy-trend-vzuttya-sezonu-zimi-2027-yak-yih_n3229091",
-   "ts": "12:30",
-   "age": 8
-  },
-  {
-   "t": "Смачні ліки від гіпертонії. Фейхоа може допомагати знижувати артеріальний тиск — дослідження",
-   "c": "science",
-   "s": "NV",
-   "u": "https://techno.nv.ua/ukr/medicine/feyhoa-i-arterialniy-tisk-nove-doslidzhennya-viyavilo-znizhennya-sistolichnogo-tisku-50669227.html",
-   "ts": "12:30",
-   "age": 8
-  },
-  {
-   "t": "Як Венера перетворилася з придатної для життя планети на пекло",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/nauka_it/iak-venera-peretvorylasia-z-prydatnoyi-dlia-zyttia-planety-na-peklo-3248071.html",
-   "ts": "12:28",
+   "t": "В окупованому Криму 71-річного українського науковця Леоніда Пшеничнова засудили до 14 років ув'язнення",
+   "c": "politics",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/crimea/1467636-v-okupovanomu-krimu-71-ricnogo-ukrainskogo-naukovca-leonida-psenicnova-zasudili-do-14-rokiv-uvaznenna/",
+   "ts": "17:39",
    "age": 9
   },
   {
-   "t": "«Атакуємо хвилею, використовуємо обманки» — як Сили оборони пробивають російську ППО на трасі до Криму",
-   "c": "war",
-   "s": "АрміяInform",
-   "u": "https://armyinform.com.ua/2026/12/19/atakuyemo-hvyleyu-vykorystovuyemo-obmanky-yak-syly-oborony-probyvayut-rosijsku-ppo-na-trasi-do-krymu/",
-   "ts": "12:28",
+   "t": "Олександр Зінченко став футболістом бельгійського «Антверпена»: умови угоди",
+   "c": "sport",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1467656-zahisnik-zbirnoi-ukraini-z-futbolu-zincenko-stav-futbolistom-belgijskogo-antverpena/",
+   "ts": "17:38",
    "age": 10
   },
   {
-   "t": "Не з порожніми руками. Ідеї страв, які можна приготувати до спільного столу, коли йдете в гості на свято",
+   "t": "Україна та Польща домовилися продовжити пошукові й ексгумаційні роботи у 2027–2028 роках",
    "c": "ukraine",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/food/eat/shcho-prinesti-na-rizdvo-ta-noviy-rik-ideji-strav-i-poradi-dlya-svyatkovogo-stolu-50669246.html",
-   "ts": "12:25",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1467657-ukraina-ta-polsa-domovilisa-prodovziti-posukovi-j-eksgumacijni-roboti-u-2027-2028-rokah/",
+   "ts": "17:38",
+   "age": 10
+  },
+  {
+   "t": "Корінне плем'я Нага вперше повернуло останки предків до Індії",
+   "c": "world",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
+   "ts": "17:37",
+   "age": 11
+  },
+  {
+   "t": "Литва: припаркований літак Ryanair врізався в повітряну кулю з контрабандою сигарет",
+   "c": "world",
+   "s": "DW",
+   "u": "https://www.dw.com/en/lithuania-parked-ryanair-jet-hit-by-cigarette-smuggling-balloon/a-80266622?maca=en-rss-en-all-1573-xml-mrss",
+   "ts": "17:37",
+   "age": 11
+  },
+  {
+   "t": "Шалені втрати зірвали плани Кремля: генерал Романенко розкрив нові цілі ворога",
+   "c": "war",
+   "s": "24 канал",
+   "u": "https://24tv.ua/zagrozi-fronti-udari-po-tilah-rf-pro-novi-tsili-voroga-rozpoviv_n3229435",
+   "ts": "17:36",
+   "age": 12
+  },
+  {
+   "t": "FDA скасовує аналіз крові на рак, але чи рятує він життя?",
+   "c": "health",
+   "s": "DW",
+   "u": "https://www.dw.com/en/fda-clears-cancer-blood-test-but-does-it-save-lives/a-80255380?maca=en-rss-en-all-1573-xml-mrss",
+   "ts": "17:36",
+   "age": 12
+  },
+  {
+   "t": "Рятував під час повені, пожеж, теракту. Історія життя і служби майора ДСНС з Франківська Андрія Шевчука",
+   "c": "society",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/ivano-frankivsk/1467618-ratuvav-pid-cas-poveni-pozez-teraktu-istoria-zitta-i-sluzbi-majora-dsns-z-frankivska-andria-sevcuka/",
+   "ts": "17:35",
    "age": 13
   },
   {
-   "t": "Зеленський: Японія надасть Україні ще $3,5 мільярда",
-   "c": "economy",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/19/8068497/",
-   "ts": "12:23",
-   "age": 15
-  },
-  {
-   "t": "Пасинок сера Ренальфа Файнса каже, що незліченна кількість людей відчайдушно бажають побачити його після рішення суду",
-   "c": "health",
-   "s": "BBC Health",
-   "u": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
-   "ts": "12:21",
-   "age": 16
-  },
-  {
-   "t": "Нова Зеландія лідирує, незважаючи на ще одне головне століття",
+   "t": "Кількість титульних боїв виросла у рази: президент WBC Ukraine розповів про роль офісу у Києві",
    "c": "sport",
-   "s": "BBC Sport",
-   "u": "https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko?at_medium=RSS&at_campaign=rss",
-   "ts": "12:21",
+   "s": "24 канал",
+   "u": "https://24tv.ua/boks-boyi-wbc-ukraine-mikola-kovalchuk-rozpoviv-pro-rozvitok_n3229431",
+   "ts": "17:31",
    "age": 16
   },
   {
-   "t": "Трагедія на гірськолижному курорті: 11-річний хлопчик зірвався зі схилу та загинув на очах у батька",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/svit/trahediia-na-hirskolyznomu-kurorti-11-richnyy-khlopchyk-zirvavsia-zi-skhylu-ta-zahynuv-na-ochakh-u-batka-3248063.html",
-   "ts": "12:21",
-   "age": 17
-  },
-  {
-   "t": "Я додала до вінегрету один незвичний інгредієнт — тепер готую його тільки так",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/stravy-do-novorichnykh-sviat/ia-dodala-do-vinehretu-odyn-nezvychnyy-inhrediyent-teper-hotuiu-yoho-tilky-tak-3246403.html",
-   "ts": "12:21",
-   "age": 17
-  },
-  {
-   "t": "Куди інвестує Concorde Capital? Мазепа розповів про проєкти в енергетиці та чому його не цікавить MilTech",
+   "t": "Ви не погана людина, якщо ви почуваєтеся дивно з приводу великої перемоги друга, каже експерт,— ось як з цим впоратися",
    "c": "economy",
+   "s": "CNBC",
+   "u": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
+   "ts": "17:30",
+   "age": 18
+  },
+  {
+   "t": "«Гідно зайти в армію можна, а гідно вийти — ні»: у Києві вимагали встановлення чітких термінів служби",
+   "c": "economy",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kyiv/1467615-gidno-zajti-v-armiu-mozna-a-gidno-vijti-ni-u-kievi-vimagali-vstanovlenna-citkih-terminiv-sluzbi/",
+   "ts": "17:29",
+   "age": 19
+  },
+  {
+   "t": "Тричі намагався вчинити самогубство: вихованець Барселони програв 300 тисяч євро на азартних іграх",
+   "c": "ukraine",
    "s": "NV",
-   "u": "https://biz.nv.ua/ukr/markets/chomu-concorde-capital-investuye-v-energetiku-ta-budivelni-materiali-igor-mazepa-na-iventi-nv-50669066.html",
-   "ts": "12:21",
-   "age": 17
+   "u": "https://sport.nv.ua/ukr/football/vihovanec-barseloni-prograv-300-tisyach-yevro-huan-karlos-hotiv-vchiniti-samogubstvo-50669531.html",
+   "ts": "17:29",
+   "age": 19
   },
   {
-   "t": "Внаслідок потужної повені в Еквадорі загинули 11 людей, ще більше зникли безвісти",
-   "c": "world",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss",
-   "ts": "12:17",
-   "age": 20
+   "t": "Як правильно заварювати імбирний чай: три секрети насиченого смаку",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/other/iak-pravylno-zavariuvaty-imbyrnyy-chay-try-sekrety-nasychenoho-smaku-3248243.html",
+   "ts": "17:27",
+   "age": 21
   },
   {
-   "t": "Повернення товару в магазин: скільки днів є та коли мають віддати гроші",
-   "c": "politics",
+   "t": "ЗСУ системно б'ють по Кримському мосту: в ISW пояснили, чого хоче досягти Україна",
+   "c": "war",
    "s": "24 канал",
-   "u": "https://24tv.ua/yakiy-termin-magazin-maye-povernuti-groshi-za-tovar-pravila-shtrafi_n3228724",
-   "ts": "12:15",
+   "u": "https://24tv.ua/udari-po-krimskomu-mostu-mayut-konkretnu-metu-shho-zadumali-sili_n3229429",
+   "ts": "17:27",
+   "age": 21
+  },
+  {
+   "t": "GitHub «виправляє» OpenAI Codex, звіти про помилки Claude Code висувають зловмисне програмне забезпечення",
+   "c": "cyber",
+   "s": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+   "ts": "17:26",
+   "age": 22
+  },
+  {
+   "t": "\"Це жах\": українець купив будинок у США за $5 тисяч і показав, що знайшов усередині",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/tsikavinki/tse-zakh-ukrayinets-kupyv-budynok-u-ssha-za-5-tysiach-i-pokazav-shcho-znayshov-useredyni-3248239.html",
+   "ts": "17:25",
    "age": 23
   },
   {
-   "t": "«Я розуміла, що маю бути там, де реально зупиняють ворога»: історія 21-річної навідниці танка з 5-ї бригади",
-   "c": "war",
-   "s": "АрміяInform",
-   "u": "https://armyinform.com.ua/2026/12/19/ya-rozumila-shho-mayu-buty-tam-de-realno-zupynyayut-voroga-istoriya-21-richnoyi-navidnyczi-tanka-z-5-yi-brygady/",
-   "ts": "12:14",
-   "age": 23
-  },
-  {
-   "t": "У Білій Церкві російська атака спричинила пожежу на автостоянці: горіли вантажівки",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/ataka-bilu-tserkvu-avtostoyantsi-zagorilisya-vantazhivki_n3229308",
-   "ts": "12:13",
-   "age": 25
-  },
-  {
-   "t": "Коли можна їхати під знак \"Рух заборонено\" і не отримати штраф",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/auto/koly_mozhna_yikhaty_pid_znak_rukh_zaboroneno_i_ne_otrymaty_shtraf_n78720",
-   "ts": "12:12",
-   "age": 26
-  },
-  {
-   "t": "Хай техніка працює, а родина - колядує: святкові подарунки від Фокстрот до Різдва",
-   "c": "war",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/life/_shcho-podaruvaty-na-rizdvo-2026-ta-novyi-rik-2027-idei-vid-foxtrot/1264151",
-   "ts": "12:10",
-   "age": 27
-  },
-  {
-   "t": "Сибіга назвав атаку на три судна біля Румунії доказом небажання РФ зупиняти війну",
+   "t": "У Сенаті США анонсували розслідування щодо рішення Трампа почати війну з Іраном",
    "c": "ukraine",
    "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/19/8068495/",
-   "ts": "12:09",
-   "age": 29
-  },
-  {
-   "t": "Біля чорноморського узбережжя Румунії три судна збили безпілотники",
-   "c": "eupo",
-   "s": "Politico Europe",
-   "u": "https://www.politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "ts": "12:05",
-   "age": 32
-  },
-  {
-   "t": "Ми боремось із шаленим фінансовим ресурсом Росії, – глава WBC Ukraine",
-   "c": "sport",
-   "s": "24 канал",
-   "u": "https://24tv.ua/povernennya-rosiyan-boksi-zavdyaki-chomu-rosiyski-bokseri-vistupayut_n3229292",
-   "ts": "12:05",
-   "age": 33
-  },
-  {
-   "t": "Вдруге за добу пролунали вибухи в районі Кримського мосту",
-   "c": "politics",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/krym/_vdruge-za-dobu-prolunali-vibuhi-v-rajoni-krimskogo-mostu/1264582",
-   "ts": "12:02",
-   "age": 35
-  },
-  {
-   "t": "«Dunesday» збирає шанувальників Marvel і Dune на аншлагові покази",
-   "c": "economy",
-   "s": "NYT Business",
-   "u": "https://www.nytimes.com/2026/12/19/style/avengers-doomsday-dune-part-three-double-feature.html",
-   "ts": "12:02",
-   "age": 36
+   "u": "https://www.pravda.com.ua/news/2026/12/19/8068527/",
+   "ts": "17:25",
+   "age": 23
   },
   {
    "t": "Святкові каталоги не мають цін. чому",
    "c": "economy",
    "s": "NYT Business",
    "u": "https://www.nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html",
-   "ts": "12:01",
-   "age": 36
+   "ts": "17:23",
+   "age": 25
   },
   {
-   "t": "Як китайські 3-D принтери допомогли подружжю з Юти розвинути компанію іграшок",
+   "t": "Донька Сінді Кроуфорд розійшлась з зіркою Marvel після майже двох років стосунків: що стало причиною",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/glamur/donka-sindi-krouford-roziyshlas-z-zirkoiu-marvel-pislia-mayze-dvokh-rokiv-stosunkiv-shcho-stalo-prychynoiu-3248235.html",
+   "ts": "17:22",
+   "age": 26
+  },
+  {
+   "t": "Взуття з гострим краєм може допомогти пояснити, чому артрит стопи був більш поширеним у заможних голландців",
+   "c": "science",
+   "s": "Phys.org",
+   "u": "https://phys.org/news/2026-12-foot-arthritis-common-wealthy-dutch.html",
+   "ts": "17:20",
+   "age": 28
+  },
+  {
+   "t": "БпЛА та ракети продовжують атакувати Росію: головне про прильоти по військових об'єктах і НПЗ",
    "c": "economy",
-   "s": "NYT Business",
-   "u": "https://www.nytimes.com/2026/12/19/business/toys-3-d-printers-wigglitz.html",
-   "ts": "12:01",
-   "age": 36
+   "s": "24 канал",
+   "u": "https://24tv.ua/udari-po-azovu-ilskomu-npz-shho-vidomo-tsey-moment_n3181422",
+   "ts": "17:20",
+   "age": 28
   },
   {
-   "t": "Дарсі Джека Лоудена стримує нову «Гордість і упередження»",
-   "c": "culture",
-   "s": "NYT Arts",
-   "u": "https://www.nytimes.com/2026/12/19/arts/television/darcy-jack-lowden-pride-and-prejudice.html",
-   "ts": "12:01",
-   "age": 36
-  },
-  {
-   "t": "«Біблії, немовлята, кордони й кулі». Гегсет виголосив промову, що викликала шквал критики та глузувань в інтернеті",
-   "c": "tech",
+   "t": "По судах у територіальних водах Румунії вдарили російські дрони, запущені з Криму — президент Дан",
+   "c": "war",
    "s": "NV",
-   "u": "https://nv.ua/ukr/world/countries/pit-gegset-zviv-svoyu-promovu-do-bibliji-ditey-kordoniv-i-kul-reakciji-u-ssha-50669490.html",
-   "ts": "12:01",
-   "age": 37
+   "u": "https://nv.ua/ukr/world/geopolitics/rosiyski-bezpilotniki-yaki-urazili-sudna-bilya-rumuniji-zapustili-z-krimu-dan-50669520.html",
+   "ts": "17:20",
+   "age": 28
   },
   {
-   "t": "Карикатурист уявляє дуже штучний інтелект Різдво",
-   "c": "culture",
-   "s": "NYT Arts",
-   "u": "https://www.nytimes.com/2026/12/19/arts/to-generate-the-perfect-christmas-use-a-most-wonderful-prompt.html",
-   "ts": "12:00",
-   "age": 37
+   "t": "\"Це серйозна загроза\": в ЄС засудили атаки дронів РФ на судна в територіальних водах Румунії",
+   "c": "eupo",
+   "s": "Європейська правда",
+   "u": "https://www.eurointegration.com.ua/news/2026/12/19/7252521/",
+   "ts": "17:19",
+   "age": 29
+  },
+  {
+   "t": "Злом Konami стосується до 2,24 мільйона облікових записів, починаючи з 2003 року",
+   "c": "cyber",
+   "s": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+   "ts": "17:17",
+   "age": 31
+  },
+  {
+   "t": "Дідухи, зірки та павуки: у Тернополі пластуни проводять майстерки, щоб підтримати ЗСУ",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/ternopil/1467628-diduhi-zirki-ta-pavuki-u-ternopoli-plastuni-provodat-majsterki-sob-pidtrimati-zsu/",
+   "ts": "17:17",
+   "age": 31
+  },
+  {
+   "t": "Критикує страви азійської кухні в Україні та ділиться враженнями у своєму блозі. Як японець Юя відвідав Чернігів",
+   "c": "ukraine",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/chernihiv/1467534-kritikue-stravi-azijskoi-kuhni-v-ukraini-ta-dilitsa-vrazennami-u-svoemu-blozi-ak-aponec-ua-vidvidav-cernigiv/",
+   "ts": "17:16",
+   "age": 32
+  },
+  {
+   "t": "Арахамія розповів про неформальні настрої серед російських перемовників і про те, чи хочуть вони кінця війни",
+   "c": "economy",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/world/countries/david-arahamiya-ociniv-nastroji-u-rosiyskiy-delegaciji-provoyenna-grupa-putina-50669298.html",
+   "ts": "17:16",
+   "age": 32
   }
  ]
 };
