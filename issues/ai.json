@@ -1,22 +1,22 @@
 {
  "ok": true,
- "updated": "09:32, 18.12.2026",
- "count24": 15,
+ "updated": "11:44, 19.12.2026",
+ "count24": 4,
  "items": [
   {
-   "t": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+   "t": "Anthropic хоче прискорити розвиток ШІ. Уолл-стріт робить ставку на прискорення.",
+   "s": "TechCrunch AI",
+   "u": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+  },
+  {
+   "t": "OpenAI додає живий відеочат до ChatGPT",
+   "s": "TechCrunch AI",
+   "u": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+  },
+  {
+   "t": "Грок дав пораду щодо самогубства людині, яка програла свої заощадження, йдеться в позові",
    "s": "TechCrunch AI",
    "u": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
-  },
-  {
-   "t": "Mistral takes aim at China’s open AI dominance with two new models",
-   "s": "TechCrunch AI",
-   "u": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
-  },
-  {
-   "t": "Claude will now let you trigger tasks and write emails by voice",
-   "s": "TechCrunch AI",
-   "u": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
   }
  ],
  "note": "Моніторинг TechCrunch AI · VentureBeat AI · без ключів."

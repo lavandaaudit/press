@@ -1,22 +1,22 @@
 {
  "ok": true,
- "updated": "09:32, 18.12.2026",
- "count24": 29,
+ "updated": "11:44, 19.12.2026",
+ "count24": 9,
  "items": [
   {
-   "t": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+   "t": "П'ять підроблених додатків Meta Muse в App Store від Apple захоплюють облікові записи Facebook, незважаючи на 2FA",
    "s": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+   "u": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
   },
   {
-   "t": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+   "t": "Хакери використовують два недоліки плагіна резервного копіювання Acronis, які загрожують серверам хостингу Linux",
    "s": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
+   "u": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
   },
   {
-   "t": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+   "t": "Новий бекдор SUOMIRAT на основі Rust із можливостями захисту від черв’яків, розгорнутий за допомогою атак ClickFix",
    "s": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+   "u": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
   }
  ],
  "note": "Моніторинг BleepingComputer · The Hacker News · без ключів."
