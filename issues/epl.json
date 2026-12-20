@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated": "11:44, 19.12.2026",
+ "updated": "09:55, 20.12.2026",
  "season": "2026/27",
  "table": [
   {
@@ -12,49 +12,49 @@
   {
    "rank": 2,
    "team": "Манчестер Сіті",
-   "played": 15,
-   "pts": 28
+   "played": 16,
+   "pts": 31
   },
   {
    "rank": 3,
+   "team": "Ліверпуль",
+   "played": 16,
+   "pts": 29
+  },
+  {
+   "rank": 4,
    "team": "Брайтон",
    "played": 15,
    "pts": 27
   },
   {
-   "rank": 4,
-   "team": "Ліверпуль",
-   "played": 15,
-   "pts": 26
-  },
-  {
    "rank": 5,
-   "team": "Брентфорд",
-   "played": 15,
-   "pts": 25
+   "team": "Лідс",
+   "played": 16,
+   "pts": 27
   },
   {
    "rank": 6,
-   "team": "Гулл Сіті",
-   "played": 15,
-   "pts": 24
+   "team": "Брентфорд",
+   "played": 16,
+   "pts": 25
   }
  ],
  "news": [
   {
-   "t": "Трансфер Центр НАЖИВО! Де Зербі каже, що Річарлісон «вирішує все»",
+   "t": "Аллен грає головну роль, коли Біллз завойовує чемпіонський титул АФК Схід, а Сіхокс перемагає Іглз",
    "s": "Sky Sports",
-   "u": "https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours"
+   "u": "https://www.skysports.com/nfl/news/12040/13625981/nfl-buffalo-bills-clinch-afc-east-title-with-win-over-chicago-bears-as-seattle-seahawks-beat-philadelphia-eagles"
   },
   {
-   "t": "Голова потрапляє в історичне століття з Австралією та Новою Зеландією навіть у другому тесті",
+   "t": "Англія добивається перемоги над Південною Африкою в першому випробуванні НАЖИВО!",
    "s": "Sky Sports",
-   "u": "https://www.skysports.com/cricket/news/12040/13625557/travis-head-takes-historic-century-at-the-adelaide-oval-with-australia-and-new-zealand-evenly-poised-in-second-test"
+   "u": "https://www.skysports.com/cricket/live-blog/12040/13625975/south-africa-vs-england-first-test-day-four-live-cricket-score-commentary-video-and-analysis-as-joe-roots-side-push-for-win-in-johannesburg"
   },
   {
-   "t": "Міллер хоче наступного бою з Ей Джеєм: «Я готовий вести переговори прямо зараз!»",
+   "t": "Грівз готовий до сутички Клеменса з більшою історією онлайн",
    "s": "Sky Sports",
-   "u": "https://www.skysports.com/boxing/news/12040/13625538/jarrell-miller-wants-anthony-joshua-fight-next-after-tony-yoka-im-ready-to-negotiate-right-now"
+   "u": "https://www.skysports.com/darts/news/12040/13623746/beau-greaves-is-set-to-take-on-gabriel-clemens-in-the-second-round-of-the-world-darts-championship-at-alexandra-palace"
   }
  ]
 }

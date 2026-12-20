@@ -1,8 +1,13 @@
 {
  "ok": true,
- "updated": "11:44, 19.12.2026",
- "count24": 4,
+ "updated": "09:55, 20.12.2026",
+ "count24": 2,
  "items": [
+  {
+   "t": "Anthropic обмежує дослідження штучного інтелекту заради безпеки — чи для того, щоб «забити» своїх конкурентів?",
+   "s": "TechCrunch AI",
+   "u": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+  },
   {
    "t": "Anthropic хоче прискорити розвиток ШІ. Уолл-стріт робить ставку на прискорення.",
    "s": "TechCrunch AI",
@@ -12,11 +17,6 @@
    "t": "OpenAI додає живий відеочат до ChatGPT",
    "s": "TechCrunch AI",
    "u": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
-  },
-  {
-   "t": "Грок дав пораду щодо самогубства людині, яка програла свої заощадження, йдеться в позові",
-   "s": "TechCrunch AI",
-   "u": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
   }
  ],
  "note": "Моніторинг TechCrunch AI · VentureBeat AI · без ключів."
