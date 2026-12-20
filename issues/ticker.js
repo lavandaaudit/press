@@ -1,247 +1,247 @@
 window.IBONARIUM_TICKER = {
- "updatedAt": "2026-12-20T21:15:00+02:00",
- "feedsOk": 40,
+ "updatedAt": "2026-12-21T01:21:23+02:00",
+ "feedsOk": 41,
  "feedsTotal": 55,
  "items": [
   {
-   "t": "Брифінги проти плану Кінга щодо лордів повинні бути припинені, говорить № 10",
-   "c": "politics",
-   "s": "BBC Politics",
-   "u": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
-   "ts": "21:08",
-   "age": 6
-  },
-  {
-   "t": "Румунія звинуватила Росію в атаках на три торговельні судна в Чорному морі",
-   "c": "war",
-   "s": "Мілітарний",
-   "u": "https://militarnyi.com/uk/news/rumuniia-zvynuvatyla-rosiiu-v-atakakh-na-try-torhovelni-sudna-v-chornomu-mori/",
-   "ts": "21:07",
-   "age": 7
-  },
-  {
-   "t": "\"Запозичена міць\": майбутній глава Бундесверу назвав слабкі місця Росії",
-   "c": "economy",
-   "s": "24 канал",
-   "u": "https://24tv.ua/maybutniy-glava-bundesveru-nazvav-strategichnu-slabkist-rosiyi_n3229875",
-   "ts": "21:06",
-   "age": 8
-  },
-  {
-   "t": "Сенат схвалив законопроекти про контроль над експортом чіпів штучного інтелекту на тлі скандалу з Nvidia, направленого до Палати представників",
+   "t": "Ф'ючерси на акції підвищуються після публікації тижня перемоги на Уолл-стріт: оновлення в реальному часі",
    "c": "economy",
    "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-   "ts": "21:06",
-   "age": 8
+   "u": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
+   "ts": "01:19",
+   "age": 1
   },
   {
-   "t": "102-річний українець, який пережив Голодомор, згадує, як втратив сім’ю від голоду",
+   "t": "Гравці МЮ повинні визнати битву за виліт - Руні",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&at_campaign=rss",
+   "ts": "01:17",
+   "age": 4
+  },
+  {
+   "t": "Міноборони Латвії хоче відмовитися від заводу Rheinmetall, що мав би виробляти снаряди на 300 мільйонів євро на рік",
+   "c": "economy",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1467963-minoboroni-latvii-hoce-vidmovitisa-vid-zavodu-rheinmetall-so-mav-bi-viroblati-snaradi-na-300-miljoniv-evro-na-rik/",
+   "ts": "01:03",
+   "age": 18
+  },
+  {
+   "t": "Українські F-16 затримуються на ремонті: ЗМІ назвали головну проблему",
    "c": "ukraine",
-   "s": "DW",
-   "u": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-xml-mrss",
-   "ts": "21:05",
-   "age": 10
+   "s": "ТСН",
+   "u": "https://tsn.ua/ato/ukrayinski-f-16-zatrymuiutsia-na-remonti-zmi-nazvaly-holovnu-problemu-3248883.html",
+   "ts": "01:00",
+   "age": 20
   },
   {
-   "t": "«Росія не є непереможною». Майбутній керівник Бундесверу після візиту в Україну оцінив втрати держави-агресора",
+   "t": "Іпсвіч звільняє менеджера О'Ніла лише через шість місяців",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
+   "ts": "00:54",
+   "age": 26
+  },
+  {
+   "t": "Світ не бачив такого з Другої світової: скільки людей зникли безвісти на війні в Україні",
+   "c": "war",
+   "s": "24 канал",
+   "u": "https://24tv.ua/viyna-ukrayini-mkchh-zayavili-pro-315-tisyach-zniklih-bezvisti_n3229663",
+   "ts": "00:53",
+   "age": 28
+  },
+  {
+   "t": "Баварія впевнена в угоді з Нгумохою - плітки понеділка",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/football/articles/cm366new5y0jo?at_medium=RSS&at_campaign=rss",
+   "ts": "00:48",
+   "age": 32
+  },
+  {
+   "t": "SpaceX припинила тестовий політ Starship через витік палива",
+   "c": "economy",
+   "s": "CNBC",
+   "u": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+   "ts": "00:39",
+   "age": 41
+  },
+  {
+   "t": "Актор із «Повільних коней» закликає покращити підтримку хворих на деменцію",
+   "c": "health",
+   "s": "BBC Health",
+   "u": "https://www.bbc.co.uk/news/videos/cw23jj3kxyd9o?at_medium=RSS&at_campaign=rss",
+   "ts": "00:37",
+   "age": 44
+  },
+  {
+   "t": "Кількість загиблих від вибуху на шахті в Індії зросла до 50, оскільки рятувальні роботи вступають у завершальну фазу",
+   "c": "world",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+   "ts": "00:28",
+   "age": 52
+  },
+  {
+   "t": "Живив базу десантників: партизани \"АТЕШ\" знищили трансформатор у Новоросійську",
+   "c": "war",
+   "s": "24 канал",
+   "u": "https://24tv.ua/vtrati-rosiyi-partizani-znishhili-transformator-novorosiysku_n3229607",
+   "ts": "00:23",
+   "age": 58
+  },
+  {
+   "t": "Кутя з медом, маком, родзинками і навіть на узварі: як варять головну різдвяну страву в різних регіонах України",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/exclusive/kutia-z-medom-makom-rodzynkamy-i-navit-na-uzvari-iak-variat-holovnu-rizdvianu-stravu-v-riznykh-rehionakh-ukrayiny-3248879.html",
+   "ts": "00:20",
+   "age": 60
+  },
+  {
+   "t": "Україна заявляє, що нові страйки на Кримському мосту Путіна призупиняють залізничний рух",
+   "c": "ukraine",
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "ts": "00:19",
+   "age": 62
+  },
+  {
+   "t": "Ситуація в європейському футболі під час зимової перерви",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/football/articles/c6800ekrn2j1o?at_medium=RSS&at_campaign=rss",
+   "ts": "00:18",
+   "age": 62
+  },
+  {
+   "t": "«Приготували тривожну валізу і молимося». Мешканці країн Балтії відверто розповіли NV, чи готові вони до вторгнення росіян",
    "c": "ukraine",
    "s": "NV",
-   "u": "https://nv.ua/ukr/world/geopolitics/bundesver-general-froyding-zayaviv-shcho-zalezhnist-vid-kitayu-dedali-bilshe-poslablyaye-rosiyu-50669686.html",
-   "ts": "21:03",
-   "age": 12
+   "u": "https://nv.ua/ukr/world/countries/krajini-baltiji-pered-zagrozoyu-rf-yak-v-estoniji-latviji-ta-litvi-gotuyutsya-do-viyni-50669333.html",
+   "ts": "00:18",
+   "age": 63
   },
   {
-   "t": "Вивчення сечі плямистих ліхтариків може допомогти дослідникам розробити способи боротьби з цими інвазивними комахами",
-   "c": "science",
-   "s": "Phys.org",
-   "u": "https://phys.org/news/2026-12-lanternflies-pee-ways-invasive-insects.html",
-   "ts": "21:00",
-   "age": 14
+   "t": "Вісім претендентів на перемогу. Стали відомі імена фіналістів Голосу країни 14",
+   "c": "ukraine",
+   "s": "NV",
+   "u": "https://life.nv.ua/ukr/znamenitosti/golos-krajini-14-hto-z-uchasnikiv-proyshov-do-finalu-ogolosheno-imena-vsih-finalistiv-video-50669695.html",
+   "ts": "00:16",
+   "age": 65
   },
   {
-   "t": "Шахраї підробляють CAPTCHA, щоб змушувати користувачів запускати шкідливі програми",
-   "c": "tech",
-   "s": "24 канал",
-   "u": "https://24tv.ua/yak-rozpiznati-pidroblenu-captcha-zahistiti-kompyuter-vid-virusiv_n3229433",
-   "ts": "21:00",
-   "age": 15
+   "t": "Учаснику \"Голосу країни-14\" довелося поступитися місцем: Могилевська у сльозах висунула умову",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/glamur/uchasnyku-holosu-krayiny-14-dovelosia-postupytysia-mistsem-mohylevska-u-slyozakh-vysunula-umovu-3248827.html",
+   "ts": "00:11",
+   "age": 69
   },
   {
-   "t": "Дайджест Ходлера 2026: ШІ-апокаліпсис, цикл біткойна підтверджено, Трамп перевершує все",
-   "c": "crypto",
-   "s": "Cointelegraph",
-   "u": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": "21:00",
-   "age": 15
+   "t": "Яке церковне свято в Україні 21 грудня",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/other/iake-tserkovne-sviato-v-ukrayini-21-hrudnia-3235675.html",
+   "ts": "00:05",
+   "age": 76
   },
   {
    "t": "\"Шахеди\" атакують Україну: де пролітають російські БпЛА",
    "c": "war",
    "s": "24 канал",
    "u": "https://24tv.ua/ataka-shahedami-21-grudnya-de-lunayut-vibuhi-yaki-naslidki_n3229874",
-   "ts": "20:57",
-   "age": 17
+   "ts": "00:04",
+   "age": 77
   },
   {
-   "t": "«Тобі буде некомфортно»: Путін заздалегідь попередив Трампа, що зіпсує атмосферу на G20",
-   "c": "eupo",
+   "t": "Наступ та звільнення біля Великої Новосілки, зачистка Добропілля. Фронт на Донеччині та Луганщині 21 грудня 2026 року",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1459605-nastup-ta-zvilnenna-bila-velikoi-novosilki-zacistka-dobropilla-front-na-doneccini-ta-lugansini-21-grudna-2026-roku/",
+   "ts": "00:03",
+   "age": 77
+  },
+  {
+   "t": "Сер Джонатан Прайс каже, що для діагностики деменції потрібна не лише листівка",
+   "c": "culture",
+   "s": "BBC Culture",
+   "u": "https://www.bbc.co.uk/news/articles/crz6q5zy4v1go?at_medium=RSS&at_campaign=rss",
+   "ts": "00:03",
+   "age": 78
+  },
+  {
+   "t": "Іменини 21 грудня: хто святкує День ангела та найкращі привітання",
+   "c": "ukraine",
    "s": "ТСН",
-   "u": "https://tsn.ua/svit/tobi-bude-nekomfortno-putin-zazdalehid-poperedyv-trampa-shcho-zipsuye-atmosferu-na-g20-3248811.html",
-   "ts": "20:57",
-   "age": 18
+   "u": "https://tsn.ua/other/imenyny-21-hrudnia-khto-sviatkuye-den-anhela-ta-naykrashchi-pryvitannia-3235683.html",
+   "ts": "00:01",
+   "age": 80
   },
   {
-   "t": "Полюючи на бійців Kurt&Company, ворожий FPV сам став їхньою здобиччю",
-   "c": "war",
-   "s": "АрміяInform",
-   "u": "https://armyinform.com.ua/2026/12/20/polyuyuchy-na-bijcziv-kurtcompany-vorozhyj-fpv-sam-stav-yihnoyu-zdobychchyu/",
-   "ts": "20:53",
-   "age": 21
+   "t": "Сліпі печерні креветки та інші дивні істоти ховаються під землею у Вашингтоні. Як вони туди потрапили?",
+   "c": "science",
+   "s": "Phys.org",
+   "u": "https://phys.org/news/2026-12-cave-shrimp-strange-creatures-underground.html",
+   "ts": "00:00",
+   "age": 81
   },
   {
-   "t": "Манчестер Юнайтед останнє місце таблиці на Різдво - що говорить нам історія?",
-   "c": "sport",
-   "s": "BBC Sport",
-   "u": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
-   "ts": "20:53",
-   "age": 21
+   "t": "Машинне навчання виявляє тисячі раніше невиявлених землетрусів біля Пуерто-Ріко",
+   "c": "science",
+   "s": "Phys.org",
+   "u": "https://phys.org/news/2026-12-machine-thousands-previously-undetected-earthquakes.html",
+   "ts": "00:00",
+   "age": 81
   },
   {
-   "t": "Загрози наступу росіян на Запоріжжя немає",
-   "c": "war",
+   "t": "День зимового сонцестояння 2026: красиві привітання у прозі та віршах, які подарують тепло найдовшої ночі",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/other/den-zymovoho-sontsestoiannia-2026-krasyvi-pryvitannia-u-prozi-ta-virshakh-iaki-podaruiut-teplo-naydovshoyi-nochi-3230663.html",
+   "ts": "00:00",
+   "age": 81
+  },
+  {
+   "t": "Росіяни атакували енергооб’єкт на Чернігівщині: понад 100 тисяч абонентів без світла",
+   "c": "economy",
    "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/20/8068639/",
-   "ts": "20:53",
-   "age": 22
+   "u": "https://www.pravda.com.ua/news/2026/12/20/8068651/",
+   "ts": "23:56",
+   "age": 85
   },
   {
-   "t": "Манчестер Юнайтед вперше за 90 років опинився в нижній половині таблиці АПЛ перед Різдвом",
-   "c": "sport",
-   "s": "NV",
-   "u": "https://sport.nv.ua/ukr/football/arsenal-peremig-manchester-yunayted-3-2-opustivsya-na-ostannye-misce-v-tablici-apl-50669685.html",
-   "ts": "20:52",
-   "age": 23
+   "t": "Провал саміту G20 у Маямі і «бунт» у Конгресі: як Україна та Європа готують відповідь Трампу і Путіну",
+   "c": "politics",
+   "s": "ТСН",
+   "u": "https://tsn.ua/exclusive/proval-samitu-g20-u-maiami-i-bunt-u-konhresi-iak-ukrayina-ta-yevropa-hotuiut-vidpovid-trampu-i-putinu-3248871.html",
+   "ts": "23:54",
+   "age": 86
   },
   {
-   "t": "ТЦК мобілізував заброньованого працівника супермаркету: подробиці справи на Запоріжжі",
+   "t": "Україна атакувала Москву балістикою: у Росії вперше публічно заговорили про ракетний удар",
    "c": "war",
    "s": "ТСН",
-   "u": "https://tsn.ua/ukrayina/ttsk-mobilizuvav-zabronyovanoho-pratsivnyka-supermarketu-podrobytsi-spravy-na-zaporizzi-3248807.html",
-   "ts": "20:51",
-   "age": 24
+   "u": "https://tsn.ua/zbroya/ukrayina-atakuvala-moskvu-balistykoiu-u-rosiyi-vpershe-publichno-zahovoryly-pro-raketnyy-udar-3248867.html",
+   "ts": "23:54",
+   "age": 86
   },
   {
-   "t": "Пенсії по інвалідності зміняться з 1 січня: які суми отримуватимуть українці у 2027 році",
-   "c": "economy",
-   "s": "24 канал",
-   "u": "https://24tv.ua/pensiya-po-invalidnosti-komu-narahuyut-dodatkovi-viplati-grudni_n3229826",
-   "ts": "20:51",
-   "age": 24
+   "t": "Режисер «Дюни» каже, що «у фільмі немає ШІ»",
+   "c": "ai",
+   "s": "TechCrunch AI",
+   "u": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+   "ts": "23:48",
+   "age": 92
   },
   {
-   "t": "Женев'єв Бюжольд, актриса серіалу \"Делікатність і сталь\", померла у віці 84 років",
-   "c": "world",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html",
-   "ts": "20:45",
-   "age": 29
-  },
-  {
-   "t": "Більшість черг будуть без світла: як діятимуть графіки на Львівщині 21 грудня",
+   "t": "Тренд із 2000-х повертається: високі уггі знову в моді",
    "c": "ukraine",
    "s": "24 канал",
-   "u": "https://24tv.ua/grafik-vidklyuchennya-svitla-lviv-grupa-de-yakoyi-godini-ne-bude_n2579848",
-   "ts": "20:45",
-   "age": 30
-  },
-  {
-   "t": "Топ на Різдво - Рейнджери МакІннеса нарешті стали справжньою угодою?",
-   "c": "sport",
-   "s": "BBC Sport",
-   "u": "https://www.bbc.co.uk/sport/football/articles/c62eedw4x7r8o?at_medium=RSS&at_campaign=rss",
-   "ts": "20:43",
-   "age": 31
-  },
-  {
-   "t": "У Міноборони Росії заявили, що Москву атакували українські \"балістичні\" ракети",
-   "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/rosiyi-zayavili-pro-ataku-ukrayinskih-balistichnih-raket-moskvu_n3229864",
-   "ts": "20:43",
-   "age": 32
-  },
-  {
-   "t": "Росіяни заявляють про наближення до Запоріжжя: у Силах оборони відповіли",
-   "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/spravdi-front-nablizivsya-do-zaporizhzhya-zsu-rozkrili-realnu_n3229863",
-   "ts": "20:43",
-   "age": 32
-  },
-  {
-   "t": "Як гордість і політика сприяли катастрофі повені в Непалі",
-   "c": "world",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
-   "ts": "20:41",
-   "age": 33
-  },
-  {
-   "t": "Де в Європі найвища соціальна пенсія без стажу: рейтинг виплат для українців",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/sotsialna-pensiya-bez-stazhu-yevropi-yakih-krayinah-vona-nayvishha_n3229860",
-   "ts": "20:41",
-   "age": 34
-  },
-  {
-   "t": "Дослідження раку були зірвані за Трампа",
-   "c": "economy",
-   "s": "NYT Business",
-   "u": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
-   "ts": "20:38",
-   "age": 36
-  },
-  {
-   "t": "Більше 60 палестинців заарештовано під час ізраїльських рейдів на окупованому Західному березі",
-   "c": "economy",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
-   "ts": "20:37",
-   "age": 37
-  },
-  {
-   "t": "Українська ППО знешкодила понад 8500 ворожих БПЛА за тиждень",
-   "c": "war",
-   "s": "АрміяInform",
-   "u": "https://armyinform.com.ua/2026/12/20/ukrayinska-ppo-zneshkodyla-ponad-8500-vorozhyh-bpla-za-tyzhden-%e2%80%94-genshtab-zsu/",
-   "ts": "20:34",
-   "age": 40
-  },
-  {
-   "t": "Недооцінені задоволення від інтернет-радіо",
-   "c": "tech",
-   "s": "TechCrunch",
-   "u": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
-   "ts": "20:34",
-   "age": 41
-  },
-  {
-   "t": "\"Манчестер Юнайтед\" після поразки від \"Арсеналу\" опинився в кінці турнірної таблиці Прем'єр-ліги",
-   "c": "world",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss",
-   "ts": "20:33",
-   "age": 41
-  },
-  {
-   "t": "«Тут інше трошки все». Олена Кравець розповіла, чому переїхала з дітьми до Івано-Франківська",
-   "c": "war",
-   "s": "NV",
-   "u": "https://life.nv.ua/ukr/znamenitosti/olena-kravec-nazvala-prichinu-chomu-perejihala-z-molodshimi-ditmi-do-ivano-frankivska-50669682.html",
-   "ts": "20:31",
-   "age": 44
+   "u": "https://24tv.ua/visoki-uggi-znovu-modi-yak-yih-nositi-vzimku-foto_n3229918",
+   "ts": "23:45",
+   "age": 95
   }
  ]
 };
