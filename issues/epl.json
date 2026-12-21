@@ -1,13 +1,13 @@
 {
  "ok": true,
- "updated": "09:55, 20.12.2026",
+ "updated": "14:04, 21.12.2026",
  "season": "2026/27",
  "table": [
   {
    "rank": 1,
    "team": "Арсенал",
-   "played": 15,
-   "pts": 34
+   "played": 16,
+   "pts": 37
   },
   {
    "rank": 2,
@@ -17,15 +17,15 @@
   },
   {
    "rank": 3,
-   "team": "Ліверпуль",
+   "team": "Брайтон",
    "played": 16,
-   "pts": 29
+   "pts": 30
   },
   {
    "rank": 4,
-   "team": "Брайтон",
-   "played": 15,
-   "pts": 27
+   "team": "Ліверпуль",
+   "played": 16,
+   "pts": 29
   },
   {
    "rank": 5,
@@ -42,19 +42,19 @@
  ],
  "news": [
   {
-   "t": "Аллен грає головну роль, коли Біллз завойовує чемпіонський титул АФК Схід, а Сіхокс перемагає Іглз",
+   "t": "Чемпіонат світу з дартсу НАЖИВО! О'Коннор, Менбі та Кросс після обіду",
    "s": "Sky Sports",
-   "u": "https://www.skysports.com/nfl/news/12040/13625981/nfl-buffalo-bills-clinch-afc-east-title-with-win-over-chicago-bears-as-seattle-seahawks-beat-philadelphia-eagles"
+   "u": "https://www.skysports.com/darts/live-blog/12040/13626026/world-darts-championship-rob-cross-archie-self-luke-humphries-and-nathan-aspinall-all-in-second-round-action-at-alexandra-palace"
   },
   {
-   "t": "Англія добивається перемоги над Південною Африкою в першому випробуванні НАЖИВО!",
+   "t": "Останні новини Ліверпуля: Червоні протистоять інтересу Баварії до Нгумохи",
    "s": "Sky Sports",
-   "u": "https://www.skysports.com/cricket/live-blog/12040/13625975/south-africa-vs-england-first-test-day-four-live-cricket-score-commentary-video-and-analysis-as-joe-roots-side-push-for-win-in-johannesburg"
+   "u": "https://www.skysports.com/football/live-blog/12040/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
   },
   {
-   "t": "Грівз готовий до сутички Клеменса з більшою історією онлайн",
+   "t": "Ref Дивіться НАЖИВО! Інцидент з Магуайром не є покаранням, оскільки Шервуд попереджає про \"репутацію\"",
    "s": "Sky Sports",
-   "u": "https://www.skysports.com/darts/news/12040/13623746/beau-greaves-is-set-to-take-on-gabriel-clemens-in-the-second-round-of-the-world-darts-championship-at-alexandra-palace"
+   "u": "https://www.skysports.com/football/live-blog/12040/13576553/ref-watch-premier-league-weekend-reaction-live-dermot-gallagher-assesses-the-big-refereeing-decisions"
   }
  ]
 }

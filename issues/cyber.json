@@ -1,22 +1,22 @@
 {
  "ok": true,
- "updated": "09:55, 20.12.2026",
- "count24": 2,
+ "updated": "14:04, 21.12.2026",
+ "count24": 6,
  "items": [
   {
-   "t": "Підроблені виправлення в OpenAI Codex, Claude Code GitHub Issues висувають зловмисне програмне забезпечення",
+   "t": "Європейський залізничний оператор Eurostar оголосив про витік даних",
    "s": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+   "u": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
   },
   {
-   "t": "Злом Konami стосується до 2,24 мільйона облікових записів, починаючи з 2003 року",
-   "s": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
-  },
-  {
-   "t": "П'ять підроблених додатків Meta Muse в App Store від Apple захоплюють облікові записи Facebook, незважаючи на 2FA",
+   "t": "Інвестиційне шахрайство поширює рутування Android і зловмисне програмне забезпечення iOS, націлене на понад 150 додатків для крипто-гаманців",
    "s": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
+   "u": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html"
+  },
+  {
+   "t": "Критичний недолік Keycloak, як повідомляється, використовувався для викрадення облікових записів",
+   "s": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
   }
  ],
  "note": "Моніторинг BleepingComputer · The Hacker News · без ключів."
