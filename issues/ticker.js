@@ -1,247 +1,247 @@
 window.IBONARIUM_TICKER = {
- "updatedAt": "2026-12-22T13:20:02+02:00",
- "feedsOk": 41,
+ "updatedAt": "2026-12-22T21:08:58+02:00",
+ "feedsOk": 40,
  "feedsTotal": 55,
  "items": [
   {
-   "t": "У Житомирі в ДТП травмувався 17-річний пішохід",
-   "c": "health",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/zhytomyr/1468632-u-zitomiri-v-dtp-travmuvavsa-17-ricnij-pisohid/",
-   "ts": "13:18",
-   "age": 1
-  },
-  {
-   "t": "У GTA 6 з'явився третій ігровий персонаж – малюка Томаса перетворили на озброєного бандита",
-   "c": "sport",
-   "s": "24 канал",
-   "u": "https://24tv.ua/gta-6-dodali-novogo-igrovogo-personazha-malyuk-tomas-priyednavsya_n3230913",
-   "ts": "13:18",
-   "age": 2
-  },
-  {
-   "t": "Розвідник попереду, ухилянти — позаду: на Буковині викрили схему незаконного переправлення за кордон",
-   "c": "war",
-   "s": "АрміяInform",
-   "u": "https://armyinform.com.ua/2026/12/22/rozvidnyk-poperedu-uhylyanty-%e2%80%94-pozadu-na-bukovyni-vykryly-shemu-nezakonnogo-perepravlennya-za-kordon/",
-   "ts": "13:17",
-   "age": 2
-  },
-  {
-   "t": "Сумська облрада затвердила звільнення дев'ятьох керівників комунальних закладів",
-   "c": "politics",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sumy/1468648-sumska-oblrada-zatverdila-zvilnenna-devatoh-kerivnikiv-komunalnih-zakladiv/",
-   "ts": "13:17",
-   "age": 2
-  },
-  {
-   "t": "Залийте це у відсік для порошку: затхлий запах із пральної машини швидко зникне",
+   "t": "Охайні люди ніколи не тримають на стільницях ці 5 речей: вони створюють багато безладу",
    "c": "ukraine",
    "s": "24 канал",
-   "u": "https://24tv.ua/yak-pozbutisya-zapahu-tsvili-pralnoyi-mashini-efektivne-ochishhennya_n3230808",
-   "ts": "13:16",
-   "age": 4
+   "u": "https://24tv.ua/shho-ne-varto-trimati-stilnitsyah-yaki-predmeti-stvoryuyut-haos_n3231162",
+   "ts": "21:06",
+   "age": 2
   },
   {
-   "t": "Майже половина збірної — з Чернівців: Пікулін про те, як очолив збірну України з карате",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/chernivtsi/1468624-majze-polovina-zbirnoi-z-cernivciv-pikulin-pro-te-ak-ocoliv-zbirnu-ukraini-z-karate/",
-   "ts": "13:15",
-   "age": 4
-  },
-  {
-   "t": "Партії Залужного, Зеленського та Терехова очолили парламентський рейтинг — грудневе опитування",
-   "c": "politics",
-   "s": "ТСН",
-   "u": "https://tsn.ua/politika/partiyi-zaluznoho-zelenskoho-ta-terekhova-ocholyly-parlamentskyy-reytynh-hrudneve-opytuvannia-3250259.html",
-   "ts": "13:14",
+   "t": "Опубліковано: Законопроект про експорт мікросхем штучного інтелекту: чому, коли та як Китай може прийняти рішення у відповідь",
+   "c": "economy",
+   "s": "CNBC",
+   "u": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
+   "ts": "21:03",
    "age": 5
   },
   {
-   "t": "Щонайменше п'ять ударів по Індустріальному району Харкова 22 грудня: двоє людей звернулись до медиків",
+   "t": "«Значна кількість прогалин» у різдвяних аптеках",
    "c": "health",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kharkiv/1468633-sonajmense-pat-udariv-po-industrialnomu-rajonu-harkova-22-grudna-dvoe-ludej-zvernulis-do-medikiv/",
-   "ts": "13:11",
+   "s": "BBC Health",
+   "u": "https://www.bbc.co.uk/news/articles/c6y443d2ln57o?at_medium=RSS&at_campaign=rss",
+   "ts": "21:03",
+   "age": 5
+  },
+  {
+   "t": "Скільки років стажу потрібно для пенсії в Європі та США: мінімальні пороги для українців",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/strahoviy-stazh-dlya-pensiyi-krayinah-yevropi-ssha-yak-yiyi-otrimati_n3231054",
+   "ts": "21:02",
+   "age": 6
+  },
+  {
+   "t": "Лікаря Марадони засудили до 10 років ув'язнення: хто ще отримав вироки у справі легенди футболу",
+   "c": "sport",
+   "s": "24 канал",
+   "u": "https://24tv.ua/diyego-maradona-likariv-legendi-argentini-viznali-vinnimi-smerti_n3231374",
+   "ts": "21:01",
+   "age": 7
+  },
+  {
+   "t": "Вчені виявили, що ризик захворювання коней змінюється залежно від пори року",
+   "c": "science",
+   "s": "Phys.org",
+   "u": "https://phys.org/news/2026-12-disease-horses-seasons-scientists.html",
+   "ts": "21:00",
    "age": 8
   },
   {
-   "t": "Іванті вимикає хмарні сервіси ITSM після кібератаки, керованої ШІ",
-   "c": "cyber",
-   "s": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-   "ts": "13:11",
+   "t": "Дослідження показують, що магнітна навігація пташенят черепах змінюється з часом",
+   "c": "science",
+   "s": "Phys.org",
+   "u": "https://phys.org/news/2026-12-magnetic-turtle-hatchlings-shifts.html",
+   "ts": "21:00",
    "age": 8
   },
   {
-   "t": "Зеленський анонсував розмову з Трампом, який \"дав всі сигнали\" щодо припинення вогню",
+   "t": "Музиканти, яких ми втратили у 2026 році",
+   "c": "culture",
+   "s": "NYT Arts",
+   "u": "https://www.nytimes.com/2026/12/22/arts/music/amplifier-musicians-we-lost-in-2026.html",
+   "ts": "21:00",
+   "age": 8
+  },
+  {
+   "t": "До України в розпал грудня суне \"весна\": синоптики розповіли, скільки триватиме нове потепління і назвали дати (мапа)",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/ukrayina/do-ukrayiny-v-rozpal-hrudnia-sune-vesna-synoptyky-rozpovily-skilky-tryvatyme-nove-poteplinnia-i-nazvaly-daty-mapa-3250707.html",
+   "ts": "21:00",
+   "age": 8
+  },
+  {
+   "t": "Чи карають за блимання фарами, попереджаючи про блокпости",
    "c": "politics",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/22/8068896/",
-   "ts": "13:11",
+   "s": "24 канал",
+   "u": "https://24tv.ua/auto/vodiiska_solidarnist_chy_karaiut_za_blymannia_faramy_poperedzhaiuchy_pro_blokposty_n78959",
+   "ts": "21:00",
+   "age": 8
+  },
+  {
+   "t": "Від сотні до кількох тисяч: скільки можна заробити на старих автомобільних дисках",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/skilki-platyat-za-stari-avtodiski-bruht-tsini-za-komplekt-grudni_n3230536",
+   "ts": "21:00",
+   "age": 8
+  },
+  {
+   "t": "Від 18 тисяч і вище: скільки насправді заробляють провідники Укрзалізниці",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/skilki-zaroblyayut-providniki-ukrzaliznitsi-2026-rotsi-rozmir_n3230508",
+   "ts": "21:00",
+   "age": 8
+  },
+  {
+   "t": "Трамп підтвердив угоду про продаж історичної будівлі біля Білого дому своєму бібліотечному фонду",
+   "c": "world",
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+   "ts": "20:59",
    "age": 9
   },
   {
-   "t": "Від 1 січня 2027 року надбавка для деяких пенсіонерів зросте до 14 тис. грн на рік: хто має право на гроші",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/ukrayina/vid-1-sichnia-2027-roku-nadbavka-dlia-deiakykh-pensioneriv-zroste-do-14-tys-hrn-na-rik-khto-maye-pravo-na-hroshi-3250195.html",
-   "ts": "13:09",
-   "age": 10
-  },
-  {
-   "t": "Запаси чіпів впали після того, як Палата ухвалила законопроект про посилення експортного контролю ШІ",
+   "t": "Джош Браун купує IBM, каже, що покупці тут «контролюють».",
    "c": "economy",
    "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-   "ts": "13:09",
-   "age": 10
+   "u": "https://www.cnbc.com/2026/12/22/josh-brown-buys-ibm-says-buyers-are-in-control-here.html",
+   "ts": "20:59",
+   "age": 9
   },
   {
-   "t": "Зеленський: Ворог хоче зробити два Запоріжжя",
-   "c": "ukraine",
+   "t": "Браян Робертс продає свою частку у власниках CNBC і MS NOW",
+   "c": "economy",
+   "s": "NYT Business",
+   "u": "https://www.nytimes.com/2026/12/22/business/media/brian-roberts-versant-stake-len-blavatnik.html",
+   "ts": "20:55",
+   "age": 13
+  },
+  {
+   "t": "Безпілотний заправник MQ-25 Stingray здійснив безперервний переліт на 1408 км",
+   "c": "war",
+   "s": "Мілітарний",
+   "u": "https://militarnyi.com/uk/news/bezpilotnyy-zapravnyk-mq-25-stingray-zdiysnyv-bezperervnyy-perelit-na-1408-km/",
+   "ts": "20:54",
+   "age": 13
+  },
+  {
+   "t": "Руїс залишає Брайтон лише через чотири місяці",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss",
+   "ts": "20:54",
+   "age": 14
+  },
+  {
+   "t": "Атака на Київ: пошкоджено багатоповерхівки, магазин та бізнес-центр, є постраждалі",
+   "c": "war",
    "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/22/8068895/",
-   "ts": "13:09",
-   "age": 11
+   "u": "https://www.pravda.com.ua/news/2026/12/22/8068962/",
+   "ts": "20:52",
+   "age": 16
   },
   {
-   "t": "Один загиблий та двоє травмованих: на Вінниччині сталися дві ДТП",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/vinnytsia/1468625-odin-zagiblij-ta-dvoe-travmovanih-na-vinniccini-stalisa-dvi-dtp/",
-   "ts": "13:09",
-   "age": 11
-  },
-  {
-   "t": "Опалювальний сезон у Миколаєві: як місто підготувалося до зими та які виклики залишаються для теплопостачання",
-   "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/mykolaiv/1423393-opaluvalnij-sezon-u-mikolaevi-ak-misto-pidgotuvalosa-do-zimi-ta-aki-vikliki-zalisautsa-dla-teplopostacanna/",
-   "ts": "13:08",
-   "age": 11
-  },
-  {
-   "t": "У Рівненському ліцеї замінили вікна та двері, пошкоджені внаслідок атаки БпЛА. Директор розповів, як вчилися цей час",
-   "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/rivne/1468603-u-rivnenskomu-licei-zaminili-vikna-ta-dveri-poskodzeni-vnaslidok-ataki-bpla-direktor-rozpoviv-ak-vcilisa-cej-cas/",
-   "ts": "13:08",
-   "age": 11
-  },
-  {
-   "t": "Через ці 3 помилки справи про карти побиту затягуються: українці постійно їх припускаються",
-   "c": "ukraine",
+   "t": "Путін робить ставку на зиму, щоб зламати Україну,",
+   "c": "economy",
    "s": "24 канал",
-   "u": "https://24tv.ua/oformlennya-karti-pobitu-polshhi-osnovni-pomilki-dokumentami_n3230902",
-   "ts": "13:08",
-   "age": 12
+   "u": "https://24tv.ua/kreml-gotuye-ukrayini-vazhku-zimu-yaku-strategiyu-obrav-putin_n3231375",
+   "ts": "20:52",
+   "age": 16
   },
   {
-   "t": "Фестиваль Вирій оголосив дати 2027 року",
-   "c": "culture",
+   "t": "Як за часів Дніпра-1: форвард збірної України втратив п’ять мільйонів євро трансферної вартості",
+   "c": "sport",
    "s": "NV",
-   "u": "https://nv.ua/ukr/kultura/viriy-2027-festival-ogolosiv-dati-ta-start-prodazhu-kvitkiv-50670160.html",
-   "ts": "13:08",
-   "age": 12
+   "u": "https://sport.nv.ua/ukr/football/dovbik-podeshevshav-na-p-yat-milyoniv-yevro-rinkova-vartist-transfermarkt-50670296.html",
+   "ts": "20:52",
+   "age": 16
   },
   {
-   "t": "“Кодування” від алкоголю закінчилось смертю: у Вінниці сталась моторошна трагедія",
-   "c": "health",
-   "s": "ТСН",
-   "u": "https://tsn.ua/exclusive/koduvannia-vid-alkoholiu-zakinchylos-smertiu-u-vinnytsi-stalas-motoroshna-trahediia-3250251.html",
-   "ts": "13:07",
-   "age": 12
-  },
-  {
-   "t": "Зеленський про звільнення Залужного: У нього є багато радників, які радять йому займатись політичними кроками",
-   "c": "politics",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/22/8068893/",
-   "ts": "13:06",
-   "age": 14
-  },
-  {
-   "t": "Український інді-розробник створив гру Quantum Odyssey, яка візуалізує квантову логіку: над розробкою працював понад 9 років, а гравцями можуть стати навіть підлітки",
-   "c": "tech",
-   "s": "Dev.ua",
-   "u": "https://dev.ua/news/quantum-odyssey-1797935501",
-   "ts": "13:06",
-   "age": 14
-  },
-  {
-   "t": "Юрій Кучин повернувся до обов'язків ректора медуніверситету Богомольця",
-   "c": "society",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kyiv/1468609-urij-kucin-povernuvsa-do-obovazkiv-rektora-meduniversitetu-bogomolca/",
-   "ts": "13:05",
-   "age": 14
-  },
-  {
-   "t": "«Надзвичайна відповідь», оскільки благодійна організація збирає 13 мільйонів фунтів стерлінгів для порятунку історичного маєтку",
-   "c": "science",
-   "s": "BBC Science",
-   "u": "https://www.bbc.co.uk/news/articles/c85yy395w999o?at_medium=RSS&at_campaign=rss",
-   "ts": "13:04",
-   "age": 15
-  },
-  {
-   "t": "Кремль робить ставку на зрив мирних переговорів - ISW",
-   "c": "politics",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/politics/_kreml-robit-stavku-na-zriv-mirnih-peregovoriv-isw/1264743",
-   "ts": "13:04",
-   "age": 15
-  },
-  {
-   "t": "Навіщо досвідчені господарі взимку підвішують у курнику шкарпетку з харчовою содою",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/other/navishcho-dosvidcheni-hospodari-vzymku-pidvishuiut-u-kurnyku-shkarpetku-z-kharchovoiu-sodoiu-3248471.html",
-   "ts": "13:04",
-   "age": 15
-  },
-  {
-   "t": "Посунься, Дюна 3. Британські вчені дослідили поведінку червів у космосі",
-   "c": "science",
-   "s": "NV",
-   "u": "https://techno.nv.ua/ukr/popscience/minilaboratoriya-maybutnogo-yak-britanskiy-eksperiment-na-mks-pidgotuye-poloti-na-misyac-50670071.html",
-   "ts": "13:03",
+   "t": "Lasar’s Group знищили російської техніки на $16 мільярдів",
+   "c": "war",
+   "s": "АрміяInform",
+   "u": "https://armyinform.com.ua/2026/12/22/lasars-group-znyshhyly-rosijskoyi-tehniky-na-16-milyardiv/",
+   "ts": "20:51",
    "age": 17
   },
   {
-   "t": "Патріоти перемогли Чіфс після драматичного пізнього тачдауну",
-   "c": "sport",
-   "s": "BBC Sport",
-   "u": "https://www.bbc.co.uk/sport/american-football/videos/cwp995ymzlv9o?at_medium=RSS&at_campaign=rss",
-   "ts": "13:01",
+   "t": "Німецька поліція розслідує підлітка, який стоїть за платформою для продажу наркотиків Prime Market, створеною за допомогою штучного інтелекту",
+   "c": "cyber",
+   "s": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+   "ts": "20:50",
    "age": 18
   },
   {
-   "t": "Економічний союз вигнанців: Росія рятує Іран від тотальної блокади США",
-   "c": "economy",
+   "t": "Вчені виявили білок, який зберігає здоров'я сусідніх стовбурових клітин крові",
+   "c": "science",
+   "s": "Phys.org",
+   "u": "https://phys.org/news/2026-12-scientists-protein-blood-stem-cells.html",
+   "ts": "20:50",
+   "age": 18
+  },
+  {
+   "t": "Зеленський пояснив, яку роль Китай може відіграти у мирних переговорах щодо України",
+   "c": "politics",
    "s": "24 канал",
-   "u": "https://24tv.ua/torgivlya-iranu-rosiyi-yak-moskva-dopomagaye-tegeranu-obiyti_n3230954",
-   "ts": "13:01",
+   "u": "https://24tv.ua/kitay-mirnih-peregovorah-shhodo-ukrayini-zelenskiy-poyasniv-rol_n3231376",
+   "ts": "20:49",
    "age": 19
   },
   {
-   "t": "Економісти припускають, що компанії можуть прикривати реальні причини скорочень впровадженням ШІ, щоб не розчаровувати інвесторів",
-   "c": "tech",
-   "s": "Dev.ua",
-   "u": "https://dev.ua/news/mozhlyvo-kompanii-lyshe-prykryvaiut-skorochennia-shi-shkoiu-1797936208",
-   "ts": "13:01",
+   "t": "Ізраїль Айзенкот приземляється у Флориді для першої зустрічі з Трампом",
+   "c": "economy",
+   "s": "CNBC",
+   "u": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
+   "ts": "20:49",
    "age": 19
   },
   {
-   "t": "Пожежі унаслідок бойових дій на Миколаївщині призвели до мільйонних збитків довкіллю",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/mykolaiv/1468583-pozezi-unaslidok-bojovih-dij-na-mikolaivsini-prizveli-do-miljonnih-zbitkiv-dovkillu/",
-   "ts": "13:00",
-   "age": 19
+   "t": "Шостий чоловік ув'язнений за сексуальне насильство над британкою у справі, схожій на Пеліко",
+   "c": "politics",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case?traffic_source=rss",
+   "ts": "20:47",
+   "age": 20
+  },
+  {
+   "t": "Особливості мозку. Жінки виявилися стійкішими до ранніх проявів хвороби Альцгеймера, ніж чоловіки",
+   "c": "health",
+   "s": "NV",
+   "u": "https://techno.nv.ua/ukr/medicine/hvoroba-alcgeymera-zhinki-demonstruyut-stiykist-do-rannih-vikovih-zmin-mozku-50670246.html",
+   "ts": "20:47",
+   "age": 21
+  },
+  {
+   "t": "Маленька сонячна енергія натрапила на великий блокпост",
+   "c": "war",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/2026/12/22/climate/plug-in-solar-new-york.html",
+   "ts": "20:46",
+   "age": 22
+  },
+  {
+   "t": "Брук закінчив кар'єру, щоб зустрітися з Юбенком у Манчестері",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/boxing/articles/cmpdwdlyjxgno?at_medium=RSS&at_campaign=rss",
+   "ts": "20:46",
+   "age": 22
+  },
+  {
+   "t": "Роксана Гей захищає Rumpus від звинувачень A.I.",
+   "c": "books",
+   "s": "NYT Books",
+   "u": "https://www.nytimes.com/2026/12/22/books/roxane-gay-the-rumpus-ai.html",
+   "ts": "20:45",
+   "age": 23
   }
  ]
 };
