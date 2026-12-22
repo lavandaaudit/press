@@ -1,22 +1,22 @@
 {
  "ok": true,
- "updated": "14:04, 21.12.2026",
- "count24": 6,
+ "updated": "11:20, 22.12.2026",
+ "count24": 22,
  "items": [
   {
-   "t": "Європейський залізничний оператор Eurostar оголосив про витік даних",
+   "t": "США звинуватили членів ShinyHunters в роботі хакерського форуму BreachForums",
    "s": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
+   "u": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/"
   },
   {
-   "t": "Інвестиційне шахрайство поширює рутування Android і зловмисне програмне забезпечення iOS, націлене на понад 150 додатків для крипто-гаманців",
+   "t": "США оприлюднили звинувачення ShinyHunters щодо ймовірних зломів понад 60 компаній",
    "s": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html"
+   "u": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html"
   },
   {
-   "t": "Критичний недолік Keycloak, як повідомляється, використовувався для викрадення облікових записів",
-   "s": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
+   "t": "Apple виправляє вразливість iPhone Zero-Day, яку підозрюють у цілеспрямованих атаках",
+   "s": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
   }
  ],
  "note": "Моніторинг BleepingComputer · The Hacker News · без ключів."

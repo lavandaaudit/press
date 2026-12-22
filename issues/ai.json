@@ -1,22 +1,22 @@
 {
  "ok": true,
- "updated": "14:04, 21.12.2026",
- "count24": 5,
+ "updated": "11:20, 22.12.2026",
+ "count24": 11,
  "items": [
   {
-   "t": "Anthropic обмежує дослідження штучного інтелекту заради безпеки — чи для того, щоб «забити» своїх конкурентів?",
+   "t": "OpenAI послаблює обмеження на свої моделі для професіоналів кібербезпеки",
    "s": "TechCrunch AI",
-   "u": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+   "u": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
   },
   {
-   "t": "Anthropic хоче прискорити розвиток ШІ. Уолл-стріт робить ставку на прискорення.",
+   "t": "Anthropic випускає нові моделі Sonnet і Opus із покращеними навичками 3D",
    "s": "TechCrunch AI",
-   "u": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+   "u": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
   },
   {
-   "t": "OpenAI додає живий відеочат до ChatGPT",
+   "t": "OpenAI шукає партнерів для GPT-Ada, потужної неопублікованої моделі ШІ",
    "s": "TechCrunch AI",
-   "u": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+   "u": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
   }
  ],
  "note": "Моніторинг TechCrunch AI · VentureBeat AI · без ключів."
