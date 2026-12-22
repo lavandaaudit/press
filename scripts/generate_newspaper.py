@@ -653,10 +653,12 @@ def tint(hex_color, frac=0.14):
     return HexColor('#%02x%02x%02x' % (mix(pr, r), mix(pg, g), mix(pb, b)))
 
 HEAD_SIZES = {
-    'lead': [46, 42, 38, 34, 30, 27, 24],
-    'big': [30, 28, 26, 24, 22, 20],
-    'mid': [20, 19, 18, 17, 16, 15],
-    'small': [14.5, 14, 13, 12.5, 12],
+    # кеглі зменшено на крок (~8%): заголовки вміщуються целиком,
+    # а на смугах лишається більше місця для тексту й рубрик
+    'lead': [42, 38, 34, 31, 28, 25, 22],
+    'big': [27, 25, 23, 21, 19, 18],
+    'mid': [18.5, 17.5, 16.5, 15.5, 14.5, 14],
+    'small': [13.5, 13, 12.5, 12, 11.5],
 }
 HEAD_MAXH = {'lead': 132, 'big': 84, 'mid': 56, 'small': 42}
 
@@ -1128,16 +1130,21 @@ def photo_card(c, st, x, y, w, h, ctx):
     return used
 
 
+# гарантована квота записів у дайджесті для вузьких спеціалізованих рубрик
+# (SPECIAL_CATS оголошено нижче, перед версткою сторінок)
+MIN_SPECIAL_Q = 2
+
+
 def digest_block(c, x, y, w, h, ctx, cols=3):
-    """Індекс випуску: усі матеріали номера за рубриками, колонки заповнюються
-    повністю (розподіл збалансований, зайві записи просто не вміщаються)."""
+    """Індекс випуску: УСІ рубрики номера — кожна з 16 категорій представлена
+    своїм чіпом-заголовком (включно з вузькими спеціалізованими, як-от
+    «КНИЖКОВИЙ РИНОК», який раніше відсікався в кінці). Щоб усе вмістилося,
+    великі рубрики отримують квоту записів: блок спершу обмірюється з щедрою
+    квотою, і якщо не вміщується — квота зменшується (рубрика «зменшується»,
+    але її заголовок лишається завжди); вузькі спеціалізовані рубрики мають
+    гарантований мінімум записів, щоб книжкова тема була помітна щодня."""
     _dbg(c, x, y, w, h)
-    segs = []
-    for cat in CATS:
-        if ctx.counts.get(cat):
-            segs.append(('h', cat, CAT_LABEL[cat]))
-            for s in ctx.queues[cat]:
-                segs.append(('i', cat, s))
+    cats_present = [cat for cat in CATS if ctx.counts.get(cat)]
     col_w = (w - (cols - 1) * GUT) / cols
     positions = [(x + i * (col_w + GUT), col_w) for i in range(cols)]
 
@@ -1146,15 +1153,36 @@ def digest_block(c, x, y, w, h, ctx, cols=3):
         return (f'<font color="#6f6a60">{hhmm}</font>  <b>{esc(s["title"])}</b>'
                 f' <font color="#6f6a60">· {esc(s["source"])}</font>')
 
-    # попередній обмір: збалансувати колонки
-    heights = []
-    for kind, cat, val in segs:
-        if kind == 'h':
+    def entry_h(cat, s):
+        p, ph = make_par(entry_html(s, cat), ST['digest'], col_w)
+        return ph + 3.5
+
+    def quota_fn(q):
+        # спеціалізовані рубрики (європолітика, кібератаки, ШІ, книжковий
+        # ринок) не обрізаються нижче гарантованого мінімуму
+        return lambda cat: max(q, MIN_SPECIAL_Q) if cat in SPECIAL_CATS else q
+
+    def build_segs(qfun):
+        segs, heights, total = [], [], 0.0
+        for cat in cats_present:
+            segs.append(('h', cat, CAT_LABEL[cat]))
             heights.append(23.0)
-        else:
-            p, ph = make_par(entry_html(val, cat), ST['digest'], col_w)
-            heights.append(ph + 3.5)
-    total = sum(heights)
+            total += 23.0
+            for s in ctx.queues[cat][:qfun(cat)]:
+                eh = entry_h(cat, s)
+                segs.append(('i', cat, s))
+                heights.append(eh)
+                total += eh
+        return segs, heights, total
+
+    # ємність трьох колонок із запасом на відступи
+    budget = cols * (h - 8)
+    segs = heights = None
+    for q in (6, 5, 4, 3, 2, 1):
+        segs, heights, total = build_segs(quota_fn(q))
+        if total <= budget:
+            break
+    # попередній обмір: збалансувати колонки
     # ціль на колонку: баланс за обсягом, але не більший за фізичну висоту
     per_col = min(total / cols, h - 8)
     targets = [min(per_col * (i + 1), total) for i in range(cols)]
@@ -1185,8 +1213,10 @@ def digest_block(c, x, y, w, h, ctx, cols=3):
                     ci += 1
                     cy = y
                     cx, cw = positions[ci]
+                elif cy - 58 >= y - h + 4:
+                    pass  # в останній колонці чіп рубрики все одно з'явиться
                 else:
-                    # в останній колонці місця на рубрику + записи немає — пропустити
+                    # місця немає навіть на чіп — пропустити
                     continue
             _, chh = color_chip(c, val, cx, cy, cat_color(cat), size=8.2)
             cy -= chh + 6
@@ -1481,7 +1511,18 @@ def section_title(c, text, ytop, accent=None):
         c.line(M, ytop - 4, M + 210, ytop - 4)
         c.setFillColor(INK)
     c.setFillColor(INK)
-    _spaced(c, M, ytop - 30, text.upper(), 'Serif-Bold', 21, 2.2)
+    # авто-підбір кегля: довгий заголовок дня (наприклад «ЄВРОПЕЙСЬКА
+    # ПОЛІТИКА · КІБЕРБЕЗПЕКА · ШІ · КНИЖКОВИЙ РИНОК») мусить вміститися
+    # у смугу целиком, а не обрізатися на «… · КНИ»
+    txt = text.upper()
+    avail = PW - 2 * M - 8
+    size, cs = 19.0, 2.2
+    while size > 13.0:
+        if stringWidth(txt, 'Serif-Bold', size) + cs * (len(txt) - 1) <= avail:
+            break
+        size -= 0.5
+        cs = max(1.0, cs * 0.96)
+    _spaced(c, M, ytop - 30, txt, 'Serif-Bold', size, cs)
     c.setLineWidth(0.6)
     c.line(M, ytop - 44, PW - M, ytop - 44)
     return 56
@@ -1525,20 +1566,36 @@ def _halftone(d, box, color, rng, step=9, r0=1.2, r1=3.4):
 
 
 def _cover_badge(d, W, H, m, S, number, date_d):
-    """Бейдж випуску в куті обкладинки (спільний для мозаїки й генеративки)."""
+    """Бейдж випуску в куті обкладинки (спільний для мозаїки й генеративки).
+    Ширину бокса виводимо з фактичної ширини тексту (d.textlength), тому
+    «ВИПУСК № NNN» за будь-якого номера й шрифту лишається всередині рамки;
+    якщо бейдж ширший за обкладинку — кегль обережно зменшується."""
     fpath = _find_font('liberationsans-bold.ttf', 'dejavusans-bold.ttf')
-    f_big = ImageFont.truetype(fpath, int(30 * S)) if fpath else ImageFont.load_default()
-    f_sm = ImageFont.truetype(fpath, int(13 * S)) if fpath else ImageFont.load_default()
+    big = f'ВИПУСК № {number:03d}'
+    small = date_d.strftime('%d.%m.%Y').upper() + ' · КИЇВ · 09:03'
+    pad = int(14 * S)                       # внутрішні поля тексту
+    size_big = max(10, int(30 * S))
+    size_sm = max(8, int(13 * S))
+    bw_needed = int(250 * S)                # базова ширина (сумісна зі старою)
+    f_big = f_sm = None
+    for _ in range(6):
+        f_big = (ImageFont.truetype(fpath, size_big) if fpath
+                 else ImageFont.load_default())
+        f_sm = (ImageFont.truetype(fpath, size_sm) if fpath
+                else ImageFont.load_default())
+        bw_needed = int(max(d.textlength(big, font=f_big),
+                            d.textlength(small, font=f_sm))) + 2 * pad
+        if bw_needed <= W - 2 * m:          # бейдж вміщується в обкладинку
+            break
+        size_big = max(10, int(size_big * 0.85))
+        size_sm = max(8, int(size_sm * 0.85))
     bh_ = int(64 * S)
-    bx1, by1 = W - m - int(250 * S), H - m - bh_
+    bx1, by1 = max(m, W - m - bw_needed), H - m - bh_
     d.rectangle((bx1 - int(4 * S), by1 - int(4 * S), W - m + int(4 * S), H - m + int(4 * S)),
                 outline=(249, 246, 238), width=max(2, int(1.6 * S)))
     d.rectangle((bx1, by1, W - m, H - m), fill=(24, 21, 17))
-    d.text((bx1 + int(14 * S), by1 + int(7 * S)),
-           f'ВИПУСК № {number:03d}', font=f_big, fill=(249, 246, 238))
-    d.text((bx1 + int(14 * S), by1 + int(44 * S)),
-           date_d.strftime('%d.%m.%Y').upper() + ' · КИЇВ · 09:03',
-           font=f_sm, fill=(236, 233, 225))
+    d.text((bx1 + pad, by1 + int(7 * S)), big, font=f_big, fill=(249, 246, 238))
+    d.text((bx1 + pad, by1 + int(44 * S)), small, font=f_sm, fill=(236, 233, 225))
 
 
 # ── арт-фільтри обкладинки ─────────────────────────────────────────────
