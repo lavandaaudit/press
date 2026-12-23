@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>IBONARIUM PRESS — щоденна автоматична газета</title>
-<meta name="description" content="IBONARIUM PRESS — щоденна газета, що створюється автоматично: новини України та світу, 16 рубрик, колонки кібератак і ШІ, два розвороти A3 у PDF, генерація щодня о 09:03 за київським часом.">
+<meta name="description" content="IBONARIUM PRESS — щоденна газета, що створюється автоматично: новини України та світу, 16 рубрик, колонки кібератак і ШІ, два розвороти A3 у PDF, генерація щодня о 09:00 за київським часом (повтори о 09:15, 09:30, 09:45).">
 <meta name="theme-color" content="#0a0907">
 <link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="%23181511"/><rect x="8" y="40" width="48" height="6" fill="%23B42B1E"/><rect x="8" y="46" width="16" height="6" fill="%231E7A45"/><rect x="24" y="46" width="16" height="6" fill="%231D5F8A"/><rect x="40" y="46" width="16" height="6" fill="%23C2570B"/><circle cx="32" cy="24" r="14" fill="none" stroke="%23f9f6ee" stroke-width="2"/><text x="32" y="30" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="15" fill="%23f9f6ee">IP</text></svg>'>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -167,6 +167,18 @@ section:first-of-type{border-top:none}
 @media (max-width:640px){ .feedlist .fi{grid-template-columns:52px 1fr auto} .feedlist .c{display:none} }
 
 /* ── архів ── */
+/* Скрол-бокс: архів росте щодня, але сторінка більше не росте разом з ним —
+   список обмежений по висоті й прокручується всередині себе. */
+.arcscroll{max-height:clamp(330px,52vh,540px); overflow-y:auto; overscroll-behavior:contain;
+  padding:6px 10px 12px 6px; border:1.5px solid var(--ink); background:rgba(21,18,13,.5);
+  box-shadow:inset 0 -18px 14px -14px rgba(10,9,7,.85);
+  scrollbar-width:thin; scrollbar-color:var(--ink) var(--panel2)}
+.arcscroll::-webkit-scrollbar{width:10px}
+.arcscroll::-webkit-scrollbar-track{background:var(--panel2); border-left:1px solid var(--line)}
+.arcscroll::-webkit-scrollbar-thumb{background:var(--ink); border:2px solid var(--panel2); border-radius:1px}
+.arcscroll::-webkit-scrollbar-thumb:hover{background:#B42B1E}
+.archint{font-family:var(--mono); font-size:.62rem; letter-spacing:.18em; color:var(--dim);
+  text-align:center; margin-top:10px}
 .arcgrid{display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:clamp(12px,2vw,20px)}
 .arc{border:1.5px solid var(--ink); background:var(--panel); overflow:hidden; transition:transform .15s, box-shadow .15s;
   box-shadow:4px 4px 0 var(--line2)}
@@ -227,7 +239,7 @@ footer .rainbow{width:100%; height:6px; display:flex}
       <circle cx="32" cy="32" r="20.5" fill="none" stroke="currentColor" stroke-width=".7"/>
       <text x="32" y="38.2" text-anchor="middle" font-size="16.5" font-family="Georgia,serif" font-weight="700" fill="currentColor">IP</text>
       <defs><path id="c1" d="M32 10.2 a21.8 21.8 0 1 1 -0.01 0"/></defs>
-      <text font-size="4.4" letter-spacing="1.05" fill="currentColor" font-family="JetBrains Mono,monospace"><textPath href="#c1">IBONARIUM PRESS · AUTOMATED DAILY · KYIV · 09:03 ·</textPath></text>
+      <text font-size="4.4" letter-spacing="1.05" fill="currentColor" font-family="JetBrains Mono,monospace"><textPath href="#c1">IBONARIUM PRESS · AUTOMATED DAILY · KYIV · 09:00 ·</textPath></text>
     </svg>
     <div class="brand"><b>ibonarium press</b><span>щоденна газета · automated</span></div>
     <nav>
@@ -268,7 +280,7 @@ footer .rainbow{width:100%; height:6px; display:flex}
     <div id="leadBlock">
       <span class="chip" id="leadChip" style="background:#B42B1E">МАТЕРІАЛ ДНЯ</span>
       <h1 id="leadTitle">Щоденна газета, яку збирає машина</h1>
-      <p class="leadtext" id="leadText">Щодня о 09:03 за київським часом генератор збирає новини України
+      <p class="leadtext" id="leadText">Щодня о 09:00 за київським часом генератор збирає новини України
         та світу з відкритих RSS-джерел, сортує за 16 рубриками, перекладає, верстає
         два розвороти A3 і публікує PDF з обкладинкою-мозаїкою з фотографій дня.</p>
       <p class="leadmeta" id="leadMeta">IBONARIUM PRESS · АВТОМАТИЧНА РЕДАКЦІЯ</p>
@@ -303,7 +315,7 @@ footer .rainbow{width:100%; height:6px; display:flex}
     <div class="stat"><div class="bar" style="background:#B42B1E"></div><b>16</b><span>рубрик-категорій</span></div>
     <div class="stat"><div class="bar" style="background:#1D5F8A"></div><b>4</b><span>сторінки A3 у PDF</span></div>
     <div class="stat"><div class="bar" style="background:#1E7A45"></div><b id="statTotal">120+</b><span>матеріалів щодня</span></div>
-    <div class="stat"><div class="bar" style="background:#C2570B"></div><b>09:03</b><span>щодня, Київ</span></div>
+    <div class="stat"><div class="bar" style="background:#C2570B"></div><b>09:00</b><span>щодня, Київ</span></div>
   </div>
 </div>
 
@@ -315,10 +327,10 @@ footer .rainbow{width:100%; height:6px; display:flex}
         <span class="kick">Mechanism</span>
         <h2>Щоденний цикл генерації</h2>
       </div>
-      <span class="mono muted" style="font-size:.72rem">WORKFLOW: DAILY.YML · CRON 09:03 KYIV</span>
+      <span class="mono muted" style="font-size:.72rem">WORKFLOW: DAILY.YML · CRON 09:00 KYIV · ПОВТОРИ 09:15 / 09:30 / 09:45</span>
     </div>
     <div class="spec">
-      <div><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="3" width="12" height="11" rx="1"/><path d="M2 6.5h12M5 1.5v3M11 1.5v3"/></svg>Оновлення щодня о 9:03</div>
+      <div><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="3" width="12" height="11" rx="1"/><path d="M2 6.5h12M5 1.5v3M11 1.5v3"/></svg>Оновлення щодня о 9:00</div>
       <div><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 2h7l3 3v9H3z"/><path d="M10 2v3h3M5.5 8h5M5.5 11h5"/></svg>2 розвороти A3 (PDF)</div>
       <div><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 3h12M2 6.5h12M2 10h8M2 13.5h6"/></svg>Новини України та світу</div>
       <div><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M9 1L3 9h4l-1 6 6-8H8z"/></svg>Обкладинка малюється щодня</div>
@@ -345,7 +357,8 @@ footer .rainbow{width:100%; height:6px; display:flex}
     </div>
     <div id="issueBody">
       <div class="nodata" id="issueEmpty">Перший випуск ще не згенеровано. Увімкніть GitHub Actions
-        (вкладка <code>Actions</code> → <code>Run workflow</code>) — газета зʼявиться тут о 09:03 за київським часом,
+        (вкладка <code>Actions</code> → <code>Run workflow</code>) — газета зʼявиться тут о 09:00 за київським часом
+        (повтори о 09:15, 09:30 і 09:45, якщо ранкова спроба не вдалася),
         а файл лежатиме в <code>issues/&lt;дата&gt;.pdf</code>.</div>
     </div>
   </div>
@@ -377,9 +390,12 @@ footer .rainbow{width:100%; height:6px; display:flex}
       </div>
       <span class="mono muted" style="font-size:.72rem" id="arcCount"></span>
     </div>
-    <div class="arcgrid" id="arcGrid">
-      <div class="nodata">Архів порожній. Кожен день тут зʼявлятиметься новий випуск із превʼю розворотів і PDF.</div>
+    <div class="arcscroll">
+      <div class="arcgrid" id="arcGrid">
+        <div class="nodata">Архів порожній. Кожен день тут зʼявлятиметься новий випуск із превʼю розворотів і PDF.</div>
+      </div>
     </div>
+    <div class="archint" id="arcHint">↑ НАЙНОВІШІ ВГОРІ · ПРОКРУТІТЬ, ЩОБ ПОБАЧИТИ ВСІ ВИПУСКИ ↓</div>
   </div>
 </section>
 
@@ -410,7 +426,7 @@ footer .rainbow{width:100%; height:6px; display:flex}
     </div>
     <div class="cols">
       <div>
-        <p><b>IBONARIUM PRESS</b> — щоденна газета, яку збирає і верстує машина. Щодня о 09:03
+        <p><b>IBONARIUM PRESS</b> — щоденна газета, яку збирає і верстує машина. Щодня о 09:00
           за київським часом генератор збирає новини з відкритих RSS-джерел України та світу,
           сортує їх за шістнадцятьма категоріями (від оборони до кібератак і ШІ, плюс
           європейська політика та європейський книжковий ринок), складає короткі
@@ -460,7 +476,7 @@ footer .rainbow{width:100%; height:6px; display:flex}
       <circle cx="32" cy="32" r="20.5" fill="none" stroke="currentColor" stroke-width=".7"/>
       <text x="32" y="38.2" text-anchor="middle" font-size="16.5" font-family="Georgia,serif" font-weight="700" fill="currentColor">IP</text>
       <defs><path id="c2" d="M32 10.2 a21.8 21.8 0 1 1 -0.01 0"/></defs>
-      <text font-size="4.4" letter-spacing="1.05" fill="currentColor" font-family="JetBrains Mono,monospace"><textPath href="#c2">IBONARIUM PRESS · AUTOMATED DAILY · KYIV · 09:03 ·</textPath></text>
+      <text font-size="4.4" letter-spacing="1.05" fill="currentColor" font-family="JetBrains Mono,monospace"><textPath href="#c2">IBONARIUM PRESS · AUTOMATED DAILY · KYIV · 09:00 ·</textPath></text>
     </svg>
     <div class="fbrand"><b>ibonarium press</b><span>automated edition</span></div>
     <div class="flinks">
@@ -616,7 +632,7 @@ function renderTodayCard(latest) {
   $('tcNo').textContent = '№ ' + String(latest.number).padStart(3, '0');
   const st = $('tcStatus'), stt = $('tcStatusText');
   if (ready) { st.classList.remove('wait'); stt.textContent = 'ВИПУСК ГОТОВИЙ'; }
-  else { st.classList.add('wait'); stt.textContent = 'ГЕНЕРАЦІЯ О 09:03'; }
+  else { st.classList.add('wait'); stt.textContent = 'ГЕНЕРАЦІЯ О 09:00'; }
   if (latest.spreads && latest.spreads[0]) {
     const img = $('tcCover');
     img.src = smallPreview(latest.spreads[0]);
