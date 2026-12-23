@@ -1,16 +1,16 @@
-name: Щоденний випуск — 09:03 за київським часом
+name: Щоденний випуск — 09:00 за київським часом
 
 on:
   schedule:
-    # GitHub Actions приймає cron лише в UTC. Два ранкові рядки покривають
-    # літній (EEST, UTC+3) і зимовий (EET, UTC+2) час: рівно один із них
-    # щодня дорівнює ~09:03 за Києвом, другий guard пропускає.
-    # Третій рядок — денна страховка: якщо ранковий запуск упав, був
-    # пропущений чи завис, випуск усе одно вийде того ж дня.
-    # Дедуплікація нижче гарантує, що випуск генерується РІВНО ОДИН раз.
-    - cron: '3 6 * * *'    # ~09:03 Київ улітку / 08:03 узимку (guard пропустить)
-    - cron: '3 7 * * *'    # ~09:03 Київ узимку / 10:03 улітку (guard пропустить)
-    - cron: '0 12 * * *'   # страховка: ~14:00 Київ — запуск, лише якщо випуску ще немає
+    # GitHub Actions приймає cron лише в UTC. Два рядки покривають літній
+    # (EEST, UTC+3) і зимовий (EET, UTC+2) Київ: рівно один із них щодня
+    # дорівнює 09:00 за Києвом, другий потрапляє на 08:00/10:00 і guard
+    # його пропускає. Повтори 09:15 / 09:30 / 09:45 — це НЕ окремі cron-рядки:
+    # сам запуск у кроці «Драбина спроб» чекає і верстає повторно, тому
+    # GitHub не може «загубити» проміжні спроби (як це сталося 18–23.12,
+    # коли планувальник пропускав і ранкові, і страхові запуски).
+    - cron: '0 6 * * *'    # 09:00 Київ улітку / 08:00 узимку (guard пропустить)
+    - cron: '0 7 * * *'    # 09:00 Київ узимку / 10:00 улітку (guard пропустить)
   workflow_dispatch:
     inputs:
       force:
@@ -20,39 +20,24 @@ on:
 
 permissions:
   contents: write
-  actions: write          # дозвіл скасувати завислі запуски цього workflow
 
 concurrency:
   group: edition
-  # Новий запуск (насамперед ручний) НЕ чекатиме в черзі за повільним або
-  # завислим: він скасує його й піде сам. Раніше ручний запуск о 09:00
-  # «не запускався» — стояв у черзі за ранковим cron-запуском.
+  # Ручний запуск (кнопка Run workflow) миттєво стає на місце повільного
+  # ранкового, а не висить у черзі за ним.
   cancel-in-progress: true
 
 jobs:
   edition:
     runs-on: ubuntu-latest
-    timeout-minutes: 30   # завислий запуск помирає сам за 30 хв і звільняє чергу
+    # Драбина: до 4 спроб верстки + 3 паузи по 15 хв між ними + установка
+    # залежностей. 120 хв — стеля безпеки; зазвичай усе завершується за 10–15 хв.
+    timeout-minutes: 120
 
     steps:
-      - name: Самолікування — скасувати завислі попередні запуски
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          ME=${{ github.run_id }}
-          for st in in_progress queued; do
-            for id in $(gh run list --workflow=daily.yml --status "$st" \
-                        --json databaseId --jq '.[].databaseId'); do
-              if [ "$id" != "$ME" ]; then
-                echo "Скасую завислий запуск $id ($st)…"
-                gh run cancel "$id" || true
-              fi
-            done
-          done
-
       - uses: actions/checkout@v4
 
-      - name: Чи потрібен випуск? (дедуплікація за датою, а не за годинником)
+      - name: Чи потрібен випуск? (дедуплікація за датою + вікно 09:00–09:59)
         id: guard
         env:
           EVENT: ${{ github.event_name }}
@@ -60,17 +45,18 @@ jobs:
         run: |
           TODAY=$(TZ=Europe/Kyiv date +%F)
           HM=$(TZ=Europe/Kyiv date +%H%M)
+          echo "Київ: $HM · дата: $TODAY · подія: $EVENT · force: $FORCE"
           if [ "$FORCE" = "true" ]; then
-            echo "Ручний перезапуск із force — перегенеровую випуск за $TODAY."
+            echo "Ручний запуск із force — перегенеровую випуск за $TODAY."
             echo "run=true" >> "$GITHUB_OUTPUT"
           elif [ -f "issues/${TODAY}.pdf" ]; then
-            echo "Випуск за $TODAY уже вийшов — пропускаю."
+            echo "Випуск за $TODAY уже вийшов — більше нічого не робимо до 09:00 наступного дня."
             echo "run=false" >> "$GITHUB_OUTPUT"
-          elif [ "$EVENT" = "schedule" ] && [ "$((10#$HM))" -lt 900 ]; then
-            echo "Сезонний ранковий дубль ($HM за Києвом, ще до 09:00) — пропускаю."
+          elif [ "$EVENT" = "schedule" ] && { [ "$((10#$HM))" -lt 900 ] || [ "$((10#$HM))" -gt 959 ]; }; then
+            echo "Позасезонний запуск ($HM за Києвом — поза вікном 09:00–09:59) — пропускаю."
             echo "run=false" >> "$GITHUB_OUTPUT"
           else
-            echo "Випуску за $TODAY ще немає (Київ: $HM) — генеруємо."
+            echo "Випуску за $TODAY ще немає — входимо в драбину спроб."
             echo "run=true" >> "$GITHUB_OUTPUT"
           fi
 
@@ -89,28 +75,77 @@ jobs:
         if: steps.guard.outputs.run == 'true'
         run: pip install -r requirements.txt
 
-      - name: Генерація випуску (RSS → верстка → PDF → дані сайту)
+      # ДРАБИНА СПРОБ. Поки випуск за сьогодні не опубліковано, запуск сам
+      # повторює верстку о 09:00 → 09:15 → 09:30 → 09:45 за Києвом.
+      # Як тільки PDF вийшов (наш коміт чи чужий) — негайний вихід: до
+      # 09:00 наступного дня жодних оновлень.
+      - name: Драбина спроб — 09:00 / 09:15 / 09:30 / 09:45 за Києвом
         if: steps.guard.outputs.run == 'true'
-        run: python scripts/generate_newspaper.py
-
-      - name: Публікація (коміт у репозиторій → Pages оновиться сам)
-        if: steps.guard.outputs.run == 'true'
+        env:
+          FORCE: ${{ inputs.force == true || inputs.force == 'true' }}
         run: |
+          set -uo pipefail
+          TODAY=$(TZ=Europe/Kyiv date +%F)
+
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          rm -rf issues/.tmp
-          git pull --rebase --autostash origin main || true
-          git add issues
-          if git diff --cached --quiet; then
-            echo "Немає змін — коміт не потрібен"
-          else
+
+          publish () {
+            rm -rf issues/.tmp
+            git pull --rebase --autostash origin main || true
+            git add issues
+            if git diff --cached --quiet; then
+              echo "Генератор не записав нових файлів — випуск, схоже, уже опубліковано."
+              return 0
+            fi
             git commit -m "Випуск $(TZ=Europe/Kyiv date +%F) [skip ci]"
+            local i
             for i in 1 2 3; do
-              if git push; then exit 0; fi
+              if git push; then return 0; fi
               echo "push не пройшов (спроба $i) — підтягую нові коміти і пробую ще"
               git pull --rebase --autostash origin main || true
               sleep 5
             done
             echo "Не вдалося запушити після 3 спроб"
-            exit 1
+            return 1
+          }
+
+          published () {
+            [ "$FORCE" = "true" ] && return 1
+            git pull --rebase --autostash origin main >/dev/null 2>&1 || true
+            [ -f "issues/${TODAY}.pdf" ]
+          }
+
+          for T in 540 555 570 585; do
+            T_HM=$(printf '%02d:%02d' $(( T / 60 )) $(( T % 60 )))
+            if published; then
+              echo "Випуск за $TODAY уже опубліковано — драбину завершено достроково."
+              exit 0
+            fi
+            NOW=$(( 10#$(TZ=Europe/Kyiv date +%H) * 60 + 10#$(TZ=Europe/Kyiv date +%M) ))
+            if [ "$NOW" -lt "$T" ]; then
+              S=$(( (T - NOW) * 60 - 10#$(TZ=Europe/Kyiv date +%S) ))
+              if [ "$S" -gt 0 ]; then
+                echo "Випуску ще немає — наступна спроба о $T_HM за Києвом (пауза ${S} с)…"
+                sleep "$S"
+              fi
+            fi
+            echo "=== Спроба о $(TZ=Europe/Kyiv date +%H:%M) за Києвом (ціль $T_HM) ==="
+            if python scripts/generate_newspaper.py; then
+              if publish; then
+                echo "Випуск за $TODAY опубліковано. До 09:00 наступного дня оновлень не буде."
+                exit 0
+              fi
+              echo "Публікація не вдалася — перейду до наступної спроби."
+            else
+              echo "Генерація впала — перейду до наступної спроби."
+            fi
+          done
+
+          if published; then
+            echo "Випуск за $TODAY опубліковано (іншим запуском)."
+            exit 0
           fi
+          echo "Усі чотири спроби (09:00 / 09:15 / 09:30 / 09:45) вичерпано — випуск не вийшов."
+          echo "Наступна автоматична спроба — завтра о 09:00 за Києвом (або кнопка Run workflow)."
+          exit 1
