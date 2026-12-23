@@ -1,22 +1,22 @@
 {
  "ok": true,
- "updated": "11:20, 22.12.2026",
- "count24": 22,
+ "updated": "14:53, 23.12.2026",
+ "count24": 16,
  "items": [
   {
-   "t": "США звинуватили членів ShinyHunters в роботі хакерського форуму BreachForums",
+   "t": "Хакери розгортають DarkSword на новинних сайтах, щоб викрасти паролі iPhone, повідомлення та крипто-гаманці",
+   "s": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
+  },
+  {
+   "t": "Гігант фінансових послуг Voya розкриває витік даних, що впливає на консультантів",
    "s": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/"
+   "u": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
   },
   {
-   "t": "США оприлюднили звинувачення ShinyHunters щодо ймовірних зломів понад 60 компаній",
+   "t": "Зловмисник Scylla повернувся, використовуючи вкрадені облікові дані ScyllaDB уже було видалено з Jenkins",
    "s": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html"
-  },
-  {
-   "t": "Apple виправляє вразливість iPhone Zero-Day, яку підозрюють у цілеспрямованих атаках",
-   "s": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+   "u": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
   }
  ],
  "note": "Моніторинг BleepingComputer · The Hacker News · без ключів."
