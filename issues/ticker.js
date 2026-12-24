@@ -1,247 +1,247 @@
 window.IBONARIUM_TICKER = {
- "updatedAt": "2026-12-24T10:41:14+02:00",
- "feedsOk": 40,
+ "updatedAt": "2026-12-24T18:21:08+02:00",
+ "feedsOk": 39,
  "feedsTotal": 55,
  "items": [
   {
-   "t": "Провалилися під кригу: на Черкащині за добу врятували двох людей",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/cherkasy/1469468-provalilisa-pid-krigu-na-cerkasini-za-dobu-vratuvali-dvoh-ludej/",
-   "ts": "10:38",
-   "age": 2
-  },
-  {
-   "t": "OpenAI припиняє підтримку ChatGPT та Codex для Mac на базі Intel",
-   "c": "tech",
-   "s": "Dev.ua",
-   "u": "https://dev.ua/news/openai-prypyniaie-pidtrymku-chatgpt-ta-codex-dlia-mac-na-bazi-intel-1798100627",
-   "ts": "10:36",
-   "age": 5
-  },
-  {
-   "t": "Новини Індії: над Нью-Делі спускається густий туман",
-   "c": "world",
-   "s": "DW",
-   "u": "https://www.dw.com/en/india-news-dense-fog-descends-over-new-delhi/live-80290669?maca=en-rss-en-all-1573-xml-mrss",
-   "ts": "10:36",
-   "age": 5
-  },
-  {
-   "t": "Tabi Nails замість звичного френча: це найнезвичніший манікюр на рік Кози, який шокує і захоплює",
+   "t": "Росія створює зону безпеки у Курській області,",
    "c": "ukraine",
    "s": "24 канал",
-   "u": "https://24tv.ua/manikyur-rik-vognyanoyi-kozi-dizayn-tabi-nails-iz-kopittsyami_n3232307",
-   "ts": "10:33",
-   "age": 8
+   "u": "https://24tv.ua/putin-zayaviv-pro-zonu-bezpeki-kordoni-ukrayinoyu-yaki-shhe-plani_n3232763",
+   "ts": "18:20",
+   "age": 0
   },
   {
-   "t": "У Миргороді жінка викрадала іграшки та статуетки з могил загиблих військових: суд",
-   "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/poltava/1469457-u-mirgorodi-zinka-vikradala-igraski-ta-statuetki-z-mogil-zagiblih-vijskovih-sud/",
-   "ts": "10:32",
-   "age": 8
+   "t": "Надсильні поля виявляють часткове плато намагніченості в квантовому магніті кагоме",
+   "c": "science",
+   "s": "Phys.org",
+   "u": "https://phys.org/news/2026-12-ultrastrong-fields-reveal-fractional-magnetization.html",
+   "ts": "18:20",
+   "age": 1
   },
   {
-   "t": "24 грудня у Вінниці через ремонтні роботи тимчасово не буде води, опалення та електроенергії",
-   "c": "economy",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/vinnytsia/1469471-24-grudna-u-vinnici-cerez-remontni-roboti-timcasovo-ne-bude-vodi-opalenna-ta-elektroenergii/",
-   "ts": "10:32",
-   "age": 8
+   "t": "Модель перевіряє сценарії зберігання CO₂ швидше, ніж повне фізичне моделювання",
+   "c": "science",
+   "s": "Phys.org",
+   "u": "https://phys.org/news/2026-12-screens-storage-scenarios-faster-full.html",
+   "ts": "18:20",
+   "age": 1
   },
   {
-   "t": "На Львівщині внаслідок наїзду автобуса загинув 35-річний пішохід",
+   "t": "Путін хоче, щоб в Україні провели територіальний референдум",
    "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/lviv/1469460-na-lvivsini-vnaslidok-naizdu-avtobusa-zaginuv-35-ricnij-pisohid/",
-   "ts": "10:31",
+   "s": "24 канал",
+   "u": "https://24tv.ua/putin-hoche-referendumu-ukrayini-shhodo-teritoriy-shho-zayaviv_n3232760",
+   "ts": "18:19",
+   "age": 1
+  },
+  {
+   "t": "У Святвечір головнокомандувач ЗСУ звернувся до військових та їхніх родин",
+   "c": "war",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/24/8069340/",
+   "ts": "18:15",
+   "age": 6
+  },
+  {
+   "t": "Соковита свинина, ніжний лосось і рум'яна птиця: 5 святкових гарячих страв на всі смаки",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/garyachi-stravi-svyatkoviy-stil-5-retseptiv-myasa-ribi-ptitsi_n3232578",
+   "ts": "18:15",
+   "age": 6
+  },
+  {
+   "t": "Як кафетерій і саркофаг надихнули вигляд «Дюни: Частина третя»",
+   "c": "culture",
+   "s": "NYT Arts",
+   "u": "https://www.nytimes.com/2026/12/24/movies/dune-part-three-visual-influences.html",
+   "ts": "18:14",
+   "age": 7
+  },
+  {
+   "t": "Одна помилка під час прання – і ремонт неминучий: що не можна кидати в барабан узимку",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/shho-ne-mozhna-prati-pralniy-mashini-vzimku-3-rechi-yaki-mozhut_n3232753",
+   "ts": "18:12",
    "age": 9
   },
   {
-   "t": "Прогноз: за цін нижче $100 за барель у Вашингтона мало стимулів знімати блокаду Ірану",
+   "t": "«Генерал Черешня» потрапила до фіналу американської програми з протидії дронам",
    "c": "war",
    "s": "Мілітарний",
-   "u": "https://militarnyi.com/uk/blogs/prohnoz-za-tsin-nyzche-100-za-barel-u-vashynhtona-malo-stymuliv-znimaty-blokadu-iranu/",
-   "ts": "10:31",
+   "u": "https://militarnyi.com/uk/news/heneral-chereshnia-potrapyla-do-finalu-amerykanskoyi-prohramy-z-protydiyi-dronam/",
+   "ts": "18:11",
+   "age": 9
+  },
+  {
+   "t": "Чим заправити овочевий салат замість майонезу: простий рецепт",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/other/iak-pryhotuvaty-ovochevyy-salat-na-sviata-bez-mayonezu-sekret-niznoyi-zapravky-z-yohurtu-3247431.html",
+   "ts": "18:11",
    "age": 10
   },
   {
-   "t": "Острівець спокою чи пастка? Чого чекати українцям від різдвяних переговорів Трампа і Путіна",
-   "c": "war",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/politics/_ostrivec-spokoyu-chi-pastka-cogo-chekati-ukrayincyam-vid-rizdvyanih-peregovoriv-trampa-i-putina/1264838",
-   "ts": "10:30",
-   "age": 10
-  },
-  {
-   "t": "\"Якщо ЄС не почне мислити нестандартно щодо України – у нас просто закінчиться час\"",
-   "c": "ukraine",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/articles/2026/12/24/8069231/",
-   "ts": "10:30",
-   "age": 11
-  },
-  {
-   "t": "Крузак ціною у 2,2 мільйона: Верховний Суд остаточно конфіскував Toyota Land Cruiser 200 в експоліцейського",
-   "c": "culture",
-   "s": "24 канал",
-   "u": "https://24tv.ua/auto/kruzak_tsinoiu_u_22_miliona_verkhovnyi_sud_ostatochno_konfiskuvav_toyota_land_cruiser_200_v_ekspolitseiskoho_n79010",
-   "ts": "10:30",
-   "age": 11
-  },
-  {
-   "t": "Офіційний курс валюти в переддень Різдва: чи подешевшав долар 24 грудня",
-   "c": "economy",
-   "s": "24 канал",
-   "u": "https://24tv.ua/kurs-dolara-24-grudnya-2026-podeshevshaye-valyuta-svyatvechir_n3231780",
-   "ts": "10:30",
-   "age": 11
-  },
-  {
-   "t": "Що справді важливо на Святвечір: заборони та головні традиції",
+   "t": "Росія \"допомогла\": в Узбекистані через паливну кризу \"полетіли голови\"",
    "c": "ukraine",
    "s": "24 канал",
-   "u": "https://24tv.ua/shho-ne-mozhna-robiti-svyatvechir-golovni-zaboroni-obryadi_n3225098",
-   "ts": "10:30",
-   "age": 11
-  },
-  {
-   "t": "Польща розгорне систему виявлення дронів уздовж кордонів із Росією, Білоруссю та Україною",
-   "c": "war",
-   "s": "Мілітарний",
-   "u": "https://militarnyi.com/uk/news/polshcha-rozhorne-systemu-vyiavlennia-droniv-uzdovz-kordoniv-iz-rosiyeiu-bilorussiu-ta-ukrayinoiu/",
-   "ts": "10:28",
+   "u": "https://24tv.ua/defitsit-palnogo-uzbekistani-chomu-zvilnyayut-chinovnikiv-yaka_n3232739",
+   "ts": "18:09",
    "age": 12
   },
   {
-   "t": "Цей ідіотизм закінчиться смертями людей: до чого призвів безоплатний проїзд у Києві",
-   "c": "ukraine",
+   "t": "Не лише ціна та площа: на що варто звернути увагу під час вибору квартири",
+   "c": "economy",
    "s": "24 канал",
-   "u": "https://24tv.ua/bezkoshtovniy-proyizd-kiyevi-prizviv-do-transportnogo-kolapsu_n3232296",
-   "ts": "10:28",
-   "age": 13
+   "u": "https://24tv.ua/yak-obrati-kvartiru-ukrayini-shho-zvertati-uvagu-krim-tsini-ploshhi_n3232199",
+   "ts": "18:09",
+   "age": 12
   },
   {
-   "t": "Велика втеча з Джуманджі на Різдво, драма про гнів держави та пригоди у світі Angry Birds — що дивитись у кіно цього тижня",
-   "c": "culture",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/kultura/dzhumandzhi-velika-vtecha-angry-birds-u-kino-3-5-zahoplivih-prem-yer-tizhnya-z-24-grudnya-50670645.html",
-   "ts": "10:28",
-   "age": 13
-  },
-  {
-   "t": "Зі звалища — у сталеливарну піч. Шведські вчені знайшли спосіб замінити вугілля в металургії старими шинами",
-   "c": "science",
-   "s": "NV",
-   "u": "https://techno.nv.ua/ukr/popscience/vidpracovani-shini-noviy-resurs-dlya-viplavki-stali-zamist-vugillya-50670619.html",
-   "ts": "10:28",
-   "age": 13
-  },
-  {
-   "t": "Зеленський закликав не відновлювати бойові дії після святкового перемир'я",
-   "c": "politics",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1469472-zelenskij-zaklikav-ne-vidnovluvati-bojovi-dii-pisla-svatkovogo-peremira/",
-   "ts": "10:27",
-   "age": 14
-  },
-  {
-   "t": "«Україна першою в Європі це зробила». Чим унікальна балістична програма Києва, які є проблеми та чому Сапсан не полетів — інтерв'ю із Самусем",
-   "c": "tech",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/ukraine/events/balistichni-raketi-ukrajini-mihaylo-samus-pro-fire-point-sapsan-i-uspihi-50670541.html",
-   "ts": "10:27",
-   "age": 14
-  },
-  {
-   "t": "І знову Мала Токмачка. Навіщо окупанти кинули танки й бронетехніку на прорив на Оріхівському напрямку за години до режиму тиші — оцінка ISW",
-   "c": "war",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/ukraine/events/mala-tokmachka-ta-orihivskiy-napryamok-masshtabniy-mehanizovaniy-proriv-rf-zaznav-nevdachi-50670623.html",
-   "ts": "10:25",
-   "age": 16
-  },
-  {
-   "t": "Ф'ючерси на акції зростають, оскільки акції на фішки, продовження торгової угоди підтримують ралі наприкінці року: актуальні оновлення",
+   "t": "У цілорічному різдвяному містечку процвітає бізнес",
    "c": "economy",
    "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
-   "ts": "10:24",
+   "u": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+   "ts": "18:08",
+   "age": 13
+  },
+  {
+   "t": "«З Різдвом Христовим і Славою Україні»: Бельгія поставила під ялинку України 10 F-16",
+   "c": "war",
+   "s": "Euromaidan Press",
+   "u": "https://euromaidanpress.com/2026/12/24/merry-christmas-and-slava-ukraini-belgium-puts-10-f-16s-under-ukraines-christmas-tree/",
+   "ts": "18:07",
+   "age": 13
+  },
+  {
+   "t": "Підсилили ефект у 10 тисяч разів. Як високозаряджені іони допоможуть налаштувати ядерні годинники",
+   "c": "science",
+   "s": "NV",
+   "u": "https://techno.nv.ua/ukr/popscience/toriy-229-nova-shema-vimiryuvannya-vlastivostey-yadra-kitayski-fiziki-vidkrili-metod-50670729.html",
+   "ts": "18:05",
    "age": 16
   },
   {
-   "t": "Клінт Іствуд помер: стала відома причина смерті легендарного актора",
+   "t": "Чому AfD хоче знову розплутати дебати щодо COVID",
+   "c": "eupo",
+   "s": "DW Німеччина",
+   "u": "https://www.dw.com/en/why-the-afd-wants-to-unravel-the-covid-debate-again/a-80291573?maca=en-rss-en-ger-1023-xml-mrss",
+   "ts": "18:05",
+   "age": 16
+  },
+  {
+   "t": "Двоє індійських екіпажів зникли безвісти після того, як танкери зіткнулися з берегами Оману",
+   "c": "war",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+   "ts": "18:04",
+   "age": 16
+  },
+  {
+   "t": "«Росія не здатна вкрасти наше Різдво»: Зеленський звернувся до українців у Святвечір",
    "c": "ukraine",
    "s": "ТСН",
-   "u": "https://tsn.ua/glamur/klint-istvud-pomer-stala-vidoma-prychyna-smerti-lehendarnoho-aktora-3251763.html",
-   "ts": "10:24",
+   "u": "https://tsn.ua/ukrayina/rosiia-ne-zdatna-vkrasty-nashe-rizdvo-zelenskyy-zvernuvsia-do-ukrayintsiv-u-sviatvechir-3252235.html",
+   "ts": "18:03",
    "age": 17
   },
   {
-   "t": "Святвечір 2026 року: що категорично не можна робити 24 грудня",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/other/sviatvechir-2026-roku-shcho-katehorychno-ne-mozna-robyty-24-hrudnia-3202435.html",
-   "ts": "10:24",
+   "t": "Світло, яке не здолає темрява: у Чернігові військові капелани записали різдвяну колядку",
+   "c": "war",
+   "s": "АрміяInform",
+   "u": "https://armyinform.com.ua/2026/12/24/svitlo-yake-ne-zdolaye-temryava-u-chernigovi-vijskovi-kapelany-zapysaly-rizdvyanu-kolyadku/",
+   "ts": "18:03",
    "age": 17
   },
   {
-   "t": "Транспортний колапс у Києві: як працюють мости та курсує транспорт після атаки",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/ataka-kiyiv-24-grudnya-perekriti-dva-mosti-avtobusi-perepovneni_n3232316",
-   "ts": "10:24",
-   "age": 17
-  },
-  {
-   "t": "Від голих жінок до рослин-мутантів: що приховує Рукопис Войнича і чому його неможливо прочитати",
-   "c": "books",
-   "s": "24 канал",
-   "u": "https://24tv.ua/rukopis-voynicha-chomu-nihto-ne-mozhe-rozshifruvati-tsyu-zagadkovu_n3231443",
-   "ts": "10:24",
-   "age": 17
-  },
-  {
-   "t": "Що читати у 2027-му. Добірка книжок від лідерів українського бізнесу, економістів та дипломатів",
+   "t": "«Зальємо як є, ракету все одно не витримає». НАБУ оприлюднило деталі корупційної схеми на захисті енергетики Київщини — відео",
    "c": "economy",
    "s": "NV",
-   "u": "https://biz.nv.ua/ukr/experts/shcho-chitati-u-2027-dobirka-vidan-vid-lideriv-biznesu-mvf-ta-diplomativ-50662229.html",
-   "ts": "10:24",
-   "age": 17
+   "u": "https://nv.ua/ukr/ukraine/events/nabu-oprilyudnilo-detali-shemi-na-budivnictvi-zahistu-pidstanciy-kijivshchini-video-50670811.html",
+   "ts": "18:02",
+   "age": 19
   },
   {
-   "t": "Від особистих див до масштабних ініціатив: як Фонд Ріната Ахметова змінював життя українців у 2026 році",
+   "t": "Чому цього року технології змусили нас почуватися божевільними",
+   "c": "ai",
+   "s": "TechCrunch AI",
+   "u": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+   "ts": "18:01",
+   "age": 19
+  },
+  {
+   "t": "Бактерії можуть мати спільний захист від вірусів, що є потенційною перешкодою для фагової терапії",
+   "c": "science",
+   "s": "Phys.org",
+   "u": "https://phys.org/news/2026-12-bacteria-defenses-viruses-potential-hurdle.html",
+   "ts": "18:00",
+   "age": 21
+  },
+  {
+   "t": "Тест на знання природи: чи зможете впізнати 9 дерев лише за одним листочком",
    "c": "ukraine",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/project/fond-rinata-ahmetova-2026-yak-dopomig-postrazhdalim-vid-obstriliv-ta-yaki-plani-na-2027-rik-50667954.html",
-   "ts": "10:23",
-   "age": 18
+   "s": "ТСН",
+   "u": "https://tsn.ua/tsikavinki/test-na-znannia-pryrody-chy-zmozete-vpiznaty-9-derev-lyshe-za-odnym-lystochkom-3252119.html",
+   "ts": "18:00",
+   "age": 21
   },
   {
-   "t": "Дворазова олімпійська чемпіонка з гірськолижного спорту Бріньйоне оголосила дату останнього старту в кар'єрі",
+   "t": "Комарі, які не кусають людей, виявляють менший розрив у слуху між самцями та самками",
+   "c": "science",
+   "s": "Phys.org",
+   "u": "https://phys.org/news/2026-12-mosquitoes-dont-humans-reveal-smaller.html",
+   "ts": "18:00",
+   "age": 21
+  },
+  {
+   "t": "Ціна вражає: новий гіперкар Ferrari F80 подорожчав удвічі за дев'ять місяців",
+   "c": "economy",
+   "s": "24 канал",
+   "u": "https://24tv.ua/auto/tsina_vrazhaie_novyi_hiperkar_ferrari_f80_podorozhchav_udvichi_za_deviat_misiatsiv_n79037",
+   "ts": "18:00",
+   "age": 21
+  },
+  {
+   "t": "\"Моє рідне Запоріжжя\": ексфутболіст Динамо вийшов із щемливою заявою на тлі атак по місту",
    "c": "sport",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1469465-dvorazova-olimpijska-cempionka-z-girskoliznogo-sportu-brinjone-ogolosila-datu-ostannogo-startu-v-kareri/",
-   "ts": "10:22",
-   "age": 18
+   "s": "24 канал",
+   "u": "https://24tv.ua/sergiy-sidorchuk-vidreaguvav-obstil-ridnogo-zaporizhzhya-shho_n3232684",
+   "ts": "18:00",
+   "age": 21
   },
   {
-   "t": "У Дніпрі сталося часткове знеструмлення тягових підстанцій: як курсує електротранспорт",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/dnipro/1469466-u-dnipri-stalosa-castkove-znestrumlenna-tagovih-pidstancij-ak-kursue-elektrotransport/",
-   "ts": "10:21",
-   "age": 19
+   "t": "Як не прогадати з образом на Новий рік: 3 ідеальні сукні, які вже перевірила Амаль Клуні",
+   "c": "politics",
+   "s": "24 канал",
+   "u": "https://24tv.ua/sukni-amal-kluni-ideyi-svyatkovih-obraziv-kopiyuyemo-zirku-elegantno_n3232430",
+   "ts": "18:00",
+   "age": 21
   },
   {
-   "t": "Російська сторона дотримується режиму припинення вогню на Чернігівщині, — прикордонники",
+   "t": "Вчені створили їстівну батарейку у формі локшини для медичних імплантів",
+   "c": "health",
+   "s": "24 канал",
+   "u": "https://24tv.ua/yistivna-batareyka-dlya-medichnih-implantiv-pratsyuye-do-24-godin_n3232392",
+   "ts": "18:00",
+   "age": 21
+  },
+  {
+   "t": "Різдвяне перемир’я, масований удар по Києву та розгром танкової армади під Малою Токмачкою: огляд подій війни 24 грудня",
+   "c": "war",
+   "s": "24 канал",
+   "u": "https://24tv.ua/oglyad-podiy-viyni-karta-boyovih-diy-24-grudnya-peremirya-ye_n3232358",
+   "ts": "18:00",
+   "age": 21
+  },
+  {
+   "t": "Найщиріші побажання на Різдво 2026 – святкові листівки та зворушливі вірші",
    "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/chernihiv/1469453-rosijska-storona-dotrimuetsa-rezimu-pripinenna-vognu-na-cernigivsini-prikordonniki/",
-   "ts": "10:21",
-   "age": 19
+   "s": "24 канал",
+   "u": "https://24tv.ua/rizdvom-hristovim-2026-krasivi-kartinki-virshi-ukrayinskoyu-shhob_n3231532",
+   "ts": "18:00",
+   "age": 21
   }
  ]
 };
