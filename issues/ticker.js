@@ -1,247 +1,247 @@
 window.IBONARIUM_TICKER = {
- "updatedAt": "2026-12-23T22:34:20+02:00",
+ "updatedAt": "2026-12-24T03:20:51+02:00",
  "feedsOk": 39,
  "feedsTotal": 55,
  "items": [
   {
-   "t": "Український боксер Богачук отримав першого суперника у 2027 році: з ким і коли бій",
-   "c": "sport",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1469392-ukrainskij-bokser-bogacuk-otrimav-persogo-supernika-u-2027-roci-z-kim-i-koli-bij/",
-   "ts": "22:33",
-   "age": 1
-  },
-  {
-   "t": "Зеленський просив Трампа запобігти російській атаці напередодні Різдва",
-   "c": "politics",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1469395-zelenskij-prosiv-trampa-zapobigti-rosijskij-ataci-naperedodni-rizdva/",
-   "ts": "22:32",
-   "age": 2
-  },
-  {
-   "t": "\"Тиха ніч\" посеред війни: як колядка об'єднала і змусила ворогів вийти з окопів у 1914 році",
-   "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/rizdvyane-peremirya-1914-roku-yak-pisnya-tiha-nich-obyednala_n3231633",
-   "ts": "22:32",
-   "age": 2
-  },
-  {
-   "t": "Його ноти палали у Львові, а він відновлював їх по пам'яті: трагедія композитора Барвінського",
+   "t": "Роксана Гей захищає Rumpus від звинувачень A.I. використання",
    "c": "culture",
-   "s": "24 канал",
-   "u": "https://24tv.ua/vasil-barvinskiy-chomu-yogo-rukopisi-spalili-podviryi-lvivskoyi_n3232153",
-   "ts": "22:31",
+   "s": "NYT Arts",
+   "u": "https://www.nytimes.com/2026/12/22/books/roxane-gay-the-rumpus-ai.html",
+   "ts": "03:17",
    "age": 3
   },
   {
-   "t": "\"Україна переживає надзвичайно складний час\": Дерюгіна зробила нову заяву",
-   "c": "culture",
-   "s": "24 канал",
-   "u": "https://24tv.ua/zayava-irini-deryuginoyi-shho-napisala-kolishnya-druzhina-blohina_n3232120",
-   "ts": "22:30",
-   "age": 4
-  },
-  {
-   "t": "Колись гарячі акції Goldman Sachs охололи. Що може сприяти відскоку у 2027 році",
-   "c": "economy",
-   "s": "CNBC",
-   "u": "https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html",
-   "ts": "22:23",
-   "age": 10
-  },
-  {
-   "t": "51-річне паркувальне місце Клінта Іствуда розповіло все про епоху Голлівуду",
-   "c": "economy",
-   "s": "NYT Business",
-   "u": "https://www.nytimes.com/2026/12/23/business/media/clint-eastwood-hollywood-warner-bros.html",
-   "ts": "22:23",
+   "t": "У той час як Трамп наполягає на Кубі щодо нового лідера, спадкоємець Кастро робить крок вперед",
+   "c": "war",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
+   "ts": "03:09",
    "age": 11
   },
   {
-   "t": "Російський Ростов опинився під масованою атакою: у Мережі з’явилися кадри",
-   "c": "society",
-   "s": "ТСН",
-   "u": "https://tsn.ua/svit/rosiyskyy-rostov-opynyvsia-pid-masovanoiu-atakoiu-u-merezi-ziavylysia-kadry-3251531.html",
-   "ts": "22:22",
-   "age": 11
-  },
-  {
-   "t": "SpaceX заявляє, що виявила «масове» несанкціоноване використання дронів в Україні після обмеження швидкості Starlink",
+   "t": "Акції найбільше піднялися опівдні: Hub Group, Disney, Anthropic, FTAI Aviation тощо",
    "c": "economy",
    "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-   "ts": "22:22",
-   "age": 11
+   "u": "https://www.cnbc.com/2026/12/23/stocks-making-the-biggest-moves-wednesday-rare-earth-miners-ai-chipmakers-anthropic-more.html",
+   "ts": "03:01",
+   "age": 19
   },
   {
-   "t": "Індекс S&P 500 зростає, відкидаючи гарячі звіти про інфляцію, оскільки ринки, як очікується, продовжать відновлення наприкінці року: актуальні оновлення",
-   "c": "economy",
-   "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
-   "ts": "22:21",
-   "age": 12
-  },
-  {
-   "t": "Україна діятиме дзеркально в разі порушення РФ режиму припинення вогню на свята",
+   "t": "Російські війська просунулися на Запоріжжі: DeepState оновив мапу",
    "c": "ukraine",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/world/geopolitics/pripinennya-vognyu-na-svyata-ukrajina-reaguvatime-dzerkalno-u-razi-porushen-50670571.html",
-   "ts": "22:21",
-   "age": 13
-  },
-  {
-   "t": "Несанкціоноване використання: у компанії Маска відповіли, чому обмежили швидкість Starlink в Україні",
-   "c": "tech",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/np/_nesankcionovane-vikoristannya-u-kompaniyi-maska-vidpovili-chomu-obmezhili-shvidkist-starlink-v-ukrayini/1264853",
-   "ts": "22:20",
-   "age": 13
-  },
-  {
-   "t": "Безпілотники MoonFall формуються перед місією 2028 року з дослідження південного полюса Місяця",
-   "c": "science",
-   "s": "Phys.org",
-   "u": "https://phys.org/news/2026-12-moonfall-drones-mission-scout-lunar.html",
-   "ts": "22:20",
-   "age": 14
-  },
-  {
-   "t": "Багатошаровий графен містить незвичайні магнітні та надпровідні стани на своїх поверхнях",
-   "c": "science",
-   "s": "Phys.org",
-   "u": "https://phys.org/news/2026-12-stacked-graphene-hosts-unusual-magnetic.html",
-   "ts": "22:20",
-   "age": 14
-  },
-  {
-   "t": "Австралійські агентства призупиняють онлайн-послуги на свята, щоб перешкодити хакерам",
-   "c": "cyber",
-   "s": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-   "ts": "22:19",
-   "age": 14
-  },
-  {
-   "t": "Зірковий український боксер повертається після поразки нокаутом: він битиметься з кривдником Дерев’янченка",
-   "c": "sport",
-   "s": "NV",
-   "u": "https://sport.nv.ua/ukr/boxing/sergiy-bogachuk-dzhalil-gekett-koli-vidbudetsya-biy-ukrajincya-50670567.html",
-   "ts": "22:14",
+   "s": "ТСН",
+   "u": "https://tsn.ua/ukrayina/rosiyski-viyska-prosunulysia-na-zaporizzi-deepstate-onovyv-mapu-video-3251595.html",
+   "ts": "03:00",
    "age": 20
   },
   {
-   "t": "На Кіровоградщині 24 грудня діятиме графік відключення електрики",
+   "t": "Том Лі захищає платіжний пакет Bitmine на 188 мільйонів доларів, оскільки акції та ефір зазнають значних втрат",
    "c": "economy",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kropyvnytskiy/1469224-na-kirovogradsini-24-grudna-diatime-grafik-vidklucenna-elektriki/",
-   "ts": "22:12",
-   "age": 21
+   "s": "CNBC",
+   "u": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+   "ts": "02:40",
+   "age": 40
   },
   {
-   "t": "Штучний інтелект Google Агент прибув. Спробуйте виконати ці 5 завдань.",
+   "t": "Кетрін Поллард стала першою жінкою, яка тимчасово очолила ООН",
+   "c": "world",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
+   "ts": "02:40",
+   "age": 40
+  },
+  {
+   "t": "Торговельне перемир'я між США і Китаєм продовжено на півроку",
    "c": "tech",
-   "s": "NYT Technology",
-   "u": "https://www.nytimes.com/2026/12/23/technology/personaltech/google-gemini-ai-agent.html",
-   "ts": "22:11",
-   "age": 22
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+   "ts": "02:39",
+   "age": 41
   },
   {
-   "t": "Від перших страв до ароматної випічки: як мультиварка полегшить побут",
+   "t": "Таїланд звернувся до Росії через ймовірне вербування 39 громадян на війну проти України",
    "c": "ukraine",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/world/geopolitics/tajiland-zvernuvsya-do-rosiji-pereviryayut-dolyu-39-zaverbovanih-gromadyan-50670591.html",
+   "ts": "02:35",
+   "age": 45
+  },
+  {
+   "t": "До 5 січня частині українців доведеться оновити бронювання: хто підпадає під нові вимоги",
+   "c": "health",
    "s": "24 канал",
-   "u": "https://24tv.ua/yak-obrati-multivarku-shho-slid-zvernuti-uvagu_n3231940",
-   "ts": "22:09",
-   "age": 25
+   "u": "https://24tv.ua/bronyuvannya-kogo-stosuyetsya-nova-kvota-95_n3231966",
+   "ts": "02:31",
+   "age": 49
   },
   {
-   "t": "Україна планує у 2027 році бути готовою закрити всі переговорні розділи щодо вступу до ЄС",
-   "c": "culture",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/politics/_ukrayina-planuye-u-2027-roci-buti-gotovoyu-zakriti-vsi-peregovorni-rozdili-schodo-vstupu-do-es/1264854",
-   "ts": "22:06",
-   "age": 27
+   "t": "Атака напередодні Різдва. Що тепер зроблять наші партнери?",
+   "c": "ukraine",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/opinion/dambu-vishgoroda-mogli-zruynuvati-viyskoviy-analitik-pro-reakciyu-zahodu-na-udari-23-grudnya-50670537.html",
+   "ts": "02:31",
+   "age": 49
   },
   {
-   "t": "Хороший список: 6 речей, якими можна розвеселити свій день",
-   "c": "culture",
-   "s": "NYT Arts",
-   "u": "https://www.nytimes.com/2026/12/23/briefing/the-good-list-tree-on-fire.html",
-   "ts": "22:06",
-   "age": 28
+   "t": "Масована атака на Київ: ракета влучила в автомобіль із родиною, поранений батько врятував дитину (відео, фото)",
+   "c": "war",
+   "s": "ТСН",
+   "u": "https://kyiv.tsn.ua/kyiv/masovana-ataka-na-kyyiv-raketa-vluchyla-v-avtomobil-iz-rodynoiu-poranenyy-batko-vriatuvav-dytynu-video-foto-3251591.html",
+   "ts": "02:30",
+   "age": 50
   },
   {
    "t": "Частка материнської компанії Golden State Warriors продається приблизно за 11 мільярдів доларів",
    "c": "economy",
    "s": "CNBC",
    "u": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
-   "ts": "22:04",
-   "age": 29
+   "ts": "02:27",
+   "age": 53
   },
   {
-   "t": "Благодійна організація пропонує 50 тисяч фунтів стерлінгів за вкрадені медалі екс-міністра",
-   "c": "politics",
-   "s": "BBC Politics",
-   "u": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
-   "ts": "22:04",
-   "age": 29
-  },
-  {
-   "t": "Роки роботи під загрозою: що буде з пенсією, якщо не оцифрувати трудову книжку",
+   "t": "Ф'ючерси на акції зростають, оскільки акції на фішки, продовження торгової угоди підтримують ралі наприкінці року: актуальні оновлення",
    "c": "economy",
-   "s": "24 канал",
-   "u": "https://24tv.ua/elektronna-trudova-knizhka-paperova-yak-podati-dokumenti-cherez_n3232075",
-   "ts": "22:03",
-   "age": 31
+   "s": "CNBC",
+   "u": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+   "ts": "02:23",
+   "age": 56
   },
   {
-   "t": "Мої книжкові відкриття",
-   "c": "books",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/blogs/shcho-pochitati-5-knizhok-yaki-radit-spivachka-nata-zhizhchenko-i-odna-na-yaku-vona-duzhe-chekaye-50670501.html",
-   "ts": "22:03",
-   "age": 31
+   "t": "5 тривожних способів, як ШІ може назавжди змінити конфіденційність",
+   "c": "crypto",
+   "s": "Cointelegraph",
+   "u": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": "02:20",
+   "age": 60
   },
   {
-   "t": "Сили оборони забезпечать дотримання тиші на різдвяно-новорічні свята,",
+   "t": "Україна звернулася до SpaceX і ВПС США через обмеження Starlink: чого вимагає Київ",
+   "c": "tech",
+   "s": "ТСН",
+   "u": "https://tsn.ua/politika/ukrayina-zvernulasia-do-spacex-i-vps-ssha-cherez-obmezennia-starlink-choho-vymahaye-kyyiv-3251587.html",
+   "ts": "02:02",
+   "age": 78
+  },
+  {
+   "t": "Анвар з Малайзії пережив вихід з Barisan Nasional, але попереду важкі випробування",
    "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/pripinennya-vognyu-rizdvo-noviy-rik-genshtab-nazvav-dati-peremirya_n3232142",
-   "ts": "22:02",
-   "age": 31
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
+   "ts": "02:01",
+   "age": 79
   },
   {
-   "t": "«Іграшкова інфляція» вдарила по цінах на різдвяні подарунки в США",
+   "t": "Війна в Ірані в прямому ефірі: безпілотники хуситів націлені на Ер-Ріяд; В Ормузі горять 4 танкери",
    "c": "economy",
    "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss",
-   "ts": "22:01",
-   "age": 33
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
+   "ts": "02:00",
+   "age": 80
   },
   {
-   "t": "Катерина Осадча розповіла, які книжки читає з синами на Різдво і протягом свят",
+   "t": "Росіяни майже добу атакували Київ: 10 загиблих, понад 40 постраждалих",
    "c": "ukraine",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/24/8069214/",
+   "ts": "01:59",
+   "age": 81
+  },
+  {
+   "t": "Трамп назвав різдвяне перемир’я між Україною та РФ «важливим кроком до миру»",
+   "c": "politics",
    "s": "NV",
-   "u": "https://nv.ua/ukr/books/katya-osadcha-nazvala-6-knig-yaki-chitaye-z-ditmi-na-rizdvo-50670566.html",
-   "ts": "22:01",
-   "age": 33
+   "u": "https://nv.ua/ukr/world/geopolitics/donald-tramp-nazvav-rizdvyane-peremir-ya-vazhlivim-krokom-do-miru-50670589.html",
+   "ts": "01:59",
+   "age": 81
   },
   {
-   "t": "Втрати Волині: у боях з РФ полягли ще шестеро воїнів",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/lutsk/1468999-vtrati-volini-u-boah-z-rf-polagli-se-sestero-voiniv/",
-   "ts": "22:00",
-   "age": 33
+   "t": "Інформаційний бюлетень Inside India: один із найбільших у світі цифрових ринків намагається стримувати соціальні мережі та використання ШІ дітьми",
+   "c": "economy",
+   "s": "CNBC",
+   "u": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
+   "ts": "01:58",
+   "age": 82
   },
   {
-   "t": "Охолодження блокує CO₂, уже захоплений амінами, у схожі на лід кристали",
+   "t": "SpaceX Маска заявляє, що обмежила Starlink в Україні через використання дронів",
+   "c": "tech",
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+   "ts": "01:54",
+   "age": 86
+  },
+  {
+   "t": "«Акула чи тюлень?» - Повернення форми Sanderson on Sale",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/rugby-union/articles/c50mmzv7z930o?at_medium=RSS&at_campaign=rss",
+   "ts": "01:43",
+   "age": 96
+  },
+  {
+   "t": "Компанії США шукають нові джерела рідкісноземельних елементів на фоні торговельних суперечок з Китаєм",
+   "c": "economy",
+   "s": "NYT Business",
+   "u": "https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html",
+   "ts": "01:42",
+   "age": 98
+  },
+  {
+   "t": "М'янма призупинить наступ на Різдво, оскільки авіаудари тривають",
+   "c": "politics",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
+   "ts": "01:37",
+   "age": 103
+  },
+  {
+   "t": "Кетрін Поллард склала присягу тимчасово виконуючого обов’язки голови ООН через глухий кут керівництва",
+   "c": "world",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
+   "ts": "01:36",
+   "age": 104
+  },
+  {
+   "t": "У день найбільшої подорожі перед Різдвом у США панує негода",
+   "c": "war",
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+   "ts": "01:35",
+   "age": 105
+  },
+  {
+   "t": "SpaceX щойно зробив великий крок до багаторазових ракет з історичною подвійною фіксацією. Ось що кажуть аналітики",
+   "c": "economy",
+   "s": "CNBC",
+   "u": "https://www.cnbc.com/2026/12/23/spacex-historic-double-catch-analyst-reaction.html",
+   "ts": "01:31",
+   "age": 109
+  },
+  {
+   "t": "Ракети РФ під час масованої атаки пролітали над Білоруссю: Сибіга закликав посилити тиск на Мінськ",
+   "c": "war",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/24/8069213/",
+   "ts": "01:31",
+   "age": 109
+  },
+  {
+   "t": "У скелі був схований скарб пізньої бронзової доби зі 111 артефактами",
    "c": "science",
-   "s": "Phys.org",
-   "u": "https://phys.org/news/2026-12-cooling-captured-amines-ice-crystals.html",
-   "ts": "22:00",
-   "age": 34
+   "s": "Gazeta.ua",
+   "u": "https://gazeta.ua/articles/history/_u-skeli-buv-shovanij-skarb-piznoyi-bronzovoyi-dobi-zi-111-artefaktami/1264830",
+   "ts": "01:30",
+   "age": 110
+  },
+  {
+   "t": "Підпілля \"Свободи Росії\" заявило про збитки режиму Путіна на понад 10 мільйонів доларів",
+   "c": "economy",
+   "s": "24 канал",
+   "u": "https://24tv.ua/operatsiya-ambar-rosiyi-svoboda-rosiyi-zayavilo-pro-zbitki-10_n3231932",
+   "ts": "01:30",
+   "age": 110
   }
  ]
 };
