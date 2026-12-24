@@ -1,247 +1,247 @@
 window.IBONARIUM_TICKER = {
- "updatedAt": "2026-12-24T19:26:21+02:00",
+ "updatedAt": "2026-12-24T23:56:16+02:00",
  "feedsOk": 39,
  "feedsTotal": 55,
  "items": [
   {
-   "t": "Ґлен Хансард вшанував пам'ять у передріздвяному буску",
+   "t": "Сонце не приходить – організуємо: як місто в Норвегії провело світло на площу дзеркалом",
+   "c": "politics",
+   "s": "24 канал",
+   "u": "https://24tv.ua/misto-ryukan-norvegiyi-yogo-gigantski-sonyachni-dzerkala_n3232844",
+   "ts": "23:55",
+   "age": 0
+  },
+  {
+   "t": "«Штучний» огляд: служити людині",
    "c": "culture",
-   "s": "BBC Culture",
-   "u": "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo?at_medium=RSS&at_campaign=rss",
-   "ts": "19:21",
+   "s": "NYT Arts",
+   "u": "https://www.nytimes.com/2026/12/24/movies/artificial-review-andrew-garfield.html",
+   "ts": "23:54",
+   "age": 2
+  },
+  {
+   "t": "Чим корисний аерогриль: головні переваги приготування їжі без зайвої олії",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/aerogril-zamist-skovoridki-chomu-golovni-perevagi-tehniki_n3232804",
+   "ts": "23:53",
+   "age": 3
+  },
+  {
+   "t": "Вперше за час війни: у Запоріжжі засяяла головна ялинка міста – святкове відео",
+   "c": "war",
+   "s": "24 канал",
+   "u": "https://24tv.ua/vpershe-za-chas-viyni-zaporizhzhi-zasyayala-golovna-yalinka-mista_n3232835",
+   "ts": "23:50",
    "age": 5
   },
   {
-   "t": "Зміна кольору лазера перенаправляє електрони від однієї молекули без переміщення променя",
-   "c": "science",
-   "s": "Phys.org",
-   "u": "https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html",
-   "ts": "19:20",
-   "age": 6
-  },
-  {
-   "t": "Через російські атаки: на Різдво українці будуть без світла",
-   "c": "economy",
-   "s": "24 канал",
-   "u": "https://24tv.ua/vidklyuchennya-svitla-rizdvo-25-grudnya-yaki-grafiki-diyatimut_n3232784",
-   "ts": "19:18",
-   "age": 7
-  },
-  {
-   "t": "У Києві дозволили рух Подільським мостом з правого на лівий берег",
-   "c": "society",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/24/8069346/",
-   "ts": "19:17",
-   "age": 9
-  },
-  {
-   "t": "Не треба вдавати, що все гаразд: священник дав щирі поради щодо святкування Різдва під час війни",
-   "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/rizdvo-2026-yak-svyatkuvati-pid-chas-viyni-poradi-svyashhennika_n3231610",
-   "ts": "19:17",
-   "age": 9
-  },
-  {
-   "t": "Зеленський і Путін кажуть, що перемир'я в основному триває, оскільки Україна та союзники закликають до продовження",
-   "c": "politics",
-   "s": "BBC World",
-   "u": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-   "ts": "19:14",
-   "age": 11
-  },
-  {
-   "t": "Астронавти виходять у відкритий космос напередодні Різдва, щоб замінити насос охолодження МКС",
-   "c": "science",
-   "s": "Phys.org",
-   "u": "https://phys.org/news/2026-12-astronauts-christmas-eve-spacewalk-iss.html",
-   "ts": "19:12",
-   "age": 13
-  },
-  {
-   "t": "Акції зростають, оскільки інвестори роблять ставку на ралі Санта-Клауса під час скороченої сесії: оновлення в реальному часі",
-   "c": "economy",
-   "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
-   "ts": "19:11",
+   "t": "Кіт раптом почав ховатися від господаря: коли така поведінка має насторожити",
+   "c": "health",
+   "s": "ТСН",
+   "u": "https://tsn.ua/tsikavinki/kit-raptom-pochav-khovatysia-vid-hospodaria-koly-taka-povedinka-maye-nastorozyty-3249535.html",
+   "ts": "23:42",
    "age": 14
   },
   {
-   "t": "Понад 4 700 реактивних дронів та ракети \"Філін\": Ігнат розповів, як РФ масштабує удари по Україні",
-   "c": "war",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/np/_ponad-4-700-reaktivnih-droniv-ta-raketi-filin-ignat-rozpoviv-yak-rf-masshtabuye-udari-po-ukrayini/1264923",
-   "ts": "19:11",
-   "age": 15
-  },
-  {
-   "t": "Гетманцев відповів на запитання УП про вибірковість податкових перевірок",
+   "t": "Українці зустрінуть Різдво з відключеннями світла: які графіки діятимуть 25 грудня",
    "c": "economy",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/24/8069345/",
-   "ts": "19:11",
+   "s": "ТСН",
+   "u": "https://tsn.ua/ukrayina/ukrayintsi-zustrinut-rizdvo-z-vidkliuchenniamy-svitla-iaki-hrafiky-diiatymut-25-hrudnia-3252307.html",
+   "ts": "23:41",
    "age": 15
   },
   {
-   "t": "Радянські звички геть, підзвітність: реформи командування в Україні дійдуть до Нацгвардії у 2027 році, – начальник Олександр Півненко",
-   "c": "ukraine",
-   "s": "Euromaidan Press",
-   "u": "https://euromaidanpress.com/2026/12/24/soviet-habits-out-accountability-in-ukraines-command-reforms-will-reach-national-guard-in-2027-chief-oleksandr-pivnenko-says/",
-   "ts": "19:10",
-   "age": 15
-  },
-  {
-   "t": "Смертельний вірус вирвався на волю. Як боротьба з кроликами в Австралії обернулася кризою для Європи",
-   "c": "science",
-   "s": "NV",
-   "u": "https://techno.nv.ua/ukr/popscience/virus-miksomatozu-yak-borotba-z-krolikami-zminila-avstraliyu-ta-yevropu-50670732.html",
-   "ts": "19:09",
-   "age": 17
-  },
-  {
-   "t": "Відомий український гуморист на Святвечір показався в лікарні і повідомив про перенесену операцію",
-   "c": "health",
-   "s": "ТСН",
-   "u": "https://tsn.ua/glamur/vidomyy-ukrayinskyy-humoryst-na-sviatvechir-pokazavsia-v-likarni-i-povidomyv-pro-perenesenu-operatsiiu-3252287.html",
-   "ts": "19:06",
-   "age": 20
-  },
-  {
-   "t": "У Києві п’яний чоловік підірвав гранату в магазині: є постраждалі",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://kyiv.tsn.ua/kyiv/u-kyyevi-pianyy-cholovik-pidirvav-hranatu-v-mahazyni-ye-postrazdali-3252283.html",
-   "ts": "19:05",
-   "age": 20
-  },
-  {
-   "t": "Київ зазнав найсильнішого удару по енергетичній інфраструктурі за всю історію, швидкого повернення до графіків не буде",
-   "c": "economy",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/economics/_kiyiv-zaznav-najsilnishogo-udaru-po-energetichnij-infrastrukturi-za-vsyu-istoriyu-shvidkogo-povernennya-do-grafikiv-ne-bude/1264922",
-   "ts": "19:04",
-   "age": 22
-  },
-  {
-   "t": "Блискавка вбила футболістів під час матчу",
+   "t": "Рідкісний спорткар Міхаеля Шумахера продадуть на аукціоні за мільйони євро",
    "c": "sport",
    "s": "24 канал",
-   "u": "https://24tv.ua/pid-chas-udaru-bliskavki-pivdenniy-afritsi-zaginuli-futbolisti_n3232641",
-   "ts": "19:04",
-   "age": 22
+   "u": "https://24tv.ua/mihael-shumaher-ridkisniy-sportkar-legendi-formuli-1-vistavili_n3232680",
+   "ts": "23:40",
+   "age": 16
   },
   {
-   "t": "Як зробити Різдво особливим: українські традиції та сучасні ідеї святкування",
-   "c": "ukraine",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/life/_ak-zrobiti-rizdvo-osoblivim-ukrayinski-tradiciyi-ta-suchasni-ideyi-svyatkuvannya/1264171",
-   "ts": "19:03",
+   "t": "Екіпаж, який вийшов у відкритий космос напередодні Різдва, стикається з «повторними проблемами» під час термінового ремонту",
+   "c": "science",
+   "s": "BBC Science",
+   "u": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss",
+   "ts": "23:34",
+   "age": 21
+  },
+  {
+   "t": "Сили безпілотних систем підняли над Києвом Вифлеємську зірку за допомогою дрона",
+   "c": "war",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/24/8069361/",
+   "ts": "23:33",
    "age": 23
   },
   {
-   "t": "Путін каже, що отримав доповідь військових про дотримання перемир'я з обох сторін",
-   "c": "war",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/24/8069344/",
-   "ts": "19:02",
-   "age": 24
-  },
-  {
-   "t": "«Україна тримається на людях» — Міністр оборони Євгеній Хмара привітав українців із Різдвом",
-   "c": "war",
-   "s": "АрміяInform",
-   "u": "https://armyinform.com.ua/2026/12/24/ukrayina-trymayetsya-na-lyudyah-ministr-oborony-yevgenij-hmara-pryvitav-ukrayincziv-iz-rizdvom/",
-   "ts": "19:01",
-   "age": 25
-  },
-  {
-   "t": "Росія понад 100 разів порушила різдвяне перемир’я",
-   "c": "war",
-   "s": "Мілітарний",
-   "u": "https://militarnyi.com/uk/news/rosiia-ponad-100-raziv-porushyla-rizdviane-peremyria-henshtab/",
-   "ts": "19:00",
-   "age": 25
-  },
-  {
-   "t": "Який предмет ви першим прибрали б із цієї кімнати: тест про можливі причини вашого неспокою",
+   "t": "Частина перейшла до ПЦ України: скільки церков досі підпорядковуються московському патріархату",
    "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/tsikavinki/iakyy-predmet-vy-pershym-prybraly-b-iz-tsiyeyi-kimnaty-test-pro-mozlyvi-prychyny-vashoho-nespokoiu-3251403.html",
-   "ts": "19:00",
+   "s": "24 канал",
+   "u": "https://24tv.ua/moskovskiy-patriarhat-ukrayini-skilki-tserkov-pereyshli-do-ptsu_n3232434",
+   "ts": "23:33",
+   "age": 23
+  },
+  {
+   "t": "Емоційна данина музикантів Глену Хансарду напередодні Різдва",
+   "c": "culture",
+   "s": "BBC Culture",
+   "u": "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo?at_medium=RSS&at_campaign=rss",
+   "ts": "23:31",
    "age": 25
   },
   {
-   "t": "Молекулярна форма допомагає сенсору розрізняти схожі молекули газу",
-   "c": "science",
-   "s": "Phys.org",
-   "u": "https://phys.org/news/2026-12-molecular-sensor-similar-gas-molecules.html",
-   "ts": "19:00",
-   "age": 26
+   "t": "Шторми викликають хаос у відпустці у США",
+   "c": "world",
+   "s": "DW",
+   "u": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-all-1573-xml-mrss",
+   "ts": "23:31",
+   "age": 25
   },
   {
-   "t": "Brent по 60, 80 чи 100 доларів: які ціни на нафту прогнозують у 2027 році",
+   "t": "Блакитні шоломи ООН: хто ризикує життям заради збереження миру?",
+   "c": "world",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss",
+   "ts": "23:29",
+   "age": 27
+  },
+  {
+   "t": "«Шейх-шпигун» ОАЕ відмовляється від 49% акцій у запропонованому сім’єю Трампа криптобанку, повідомляє джерело",
    "c": "economy",
-   "s": "24 канал",
-   "u": "https://24tv.ua/tsini-naftu-2027-rotsi-shho-virishit-opek-skilki-koshtuvatime_n3230456",
-   "ts": "19:00",
-   "age": 26
+   "s": "CNBC",
+   "u": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+   "ts": "23:23",
+   "age": 32
   },
   {
-   "t": "Король Бельгії використовує різдвяне послання, щоб закликати покласти край політичній кризі",
-   "c": "politics",
+   "t": "Шторми напередодні Різдва принесли в США хаос і попередження про повені",
+   "c": "war",
    "s": "BBC World",
-   "u": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-   "ts": "18:58",
-   "age": 28
-  },
-  {
-   "t": "Як зі старого светра зробити теплі шкарпетки: знадобляться лише голка та нитка",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/other/iak-zi-staroho-svetra-zrobyty-tepli-shkarpetky-znadobliatsia-lyshe-holka-ta-nytka-3249087.html",
-   "ts": "18:58",
-   "age": 28
-  },
-  {
-   "t": "Сучасні українські колядки: 10 різдвяних пісень, які зворушують до сліз",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/other/suchasni-ukrayinski-koliadky-10-rizdvianykh-pisen-iaki-zvorushuiut-do-sliz-3247619.html",
-   "ts": "18:56",
-   "age": 29
-  },
-  {
-   "t": "Маліновський забив дебютний гол за Трабзонспор у Кубку Туреччини — відео",
-   "c": "ukraine",
-   "s": "NV",
-   "u": "https://sport.nv.ua/ukr/football/malinovskiy-zabiv-pershiy-gol-za-trabzonspor-kubok-turechchini-50670822.html",
-   "ts": "18:55",
-   "age": 31
-  },
-  {
-   "t": "Путін пояснив, чому раптово залишив саміт G20: до чого тут вимкнена камера",
-   "c": "politics",
-   "s": "24 канал",
-   "u": "https://24tv.ua/putin-poyasniv-chomu-zalishiv-samit-g20-organizatori-nibito-vimknuli_n3232777",
-   "ts": "18:53",
+   "u": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+   "ts": "23:22",
    "age": 33
   },
   {
-   "t": "Путін зганьбився перед Токаєвим і заїкався в прямому ефірі: Казахстан остаточно втрачено",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/putin-zabuv-imya-prezidenta-kazahstanu-zganbivsya-pryamomu-efiri_n3232589",
-   "ts": "18:52",
-   "age": 34
+   "t": "Маск зірвався через критику Starlink в Україні: назвав американського конгресмена зрадником",
+   "c": "tech",
+   "s": "ТСН",
+   "u": "https://tsn.ua/svit/mask-zirvavsia-cherez-krytyku-starlink-v-ukrayini-nazvav-amerykanskoho-konhresmena-zradnykom-3252415.html",
+   "ts": "23:17",
+   "age": 38
   },
   {
-   "t": "Цей фрукт може покращувати роботу серця: дослідники зробили несподіване відкриття",
-   "c": "science",
+   "t": "«Подарунки роздають лише на Різдво». Бельгія потролила Трампа та збірну США у святковому відео",
+   "c": "sport",
+   "s": "NV",
+   "u": "https://sport.nv.ua/ukr/football/belgiya-potrolila-trampa-ta-zbirnu-ssha-diskvalifikaciya-baloguna-50670841.html",
+   "ts": "23:15",
+   "age": 41
+  },
+  {
+   "t": "Як зробити оселю затишнішою взимку без ремонту: одна деталь змінить увесь інтер’єр",
+   "c": "ukraine",
    "s": "ТСН",
-   "u": "https://tsn.ua/zdorovya/tsey-frukt-moze-pokrashchuvaty-robotu-sertsia-doslidnyky-zrobyly-nespodivane-vidkryttia-3252279.html",
-   "ts": "18:51",
-   "age": 34
+   "u": "https://tsn.ua/other/iak-zrobyty-oseliu-zatyshnishoiu-vzymku-bez-remontu-odna-detal-zminyt-uves-interyer-3249499.html",
+   "ts": "23:14",
+   "age": 42
+  },
+  {
+   "t": "250 років тому Вашингтон перетнув Делавер",
+   "c": "culture",
+   "s": "NYT Arts",
+   "u": "https://www.nytimes.com/2026/12/24/arts/washington-crossing-delaware-250-semiquincentennial.html",
+   "ts": "23:13",
+   "age": 43
+  },
+  {
+   "t": "«Попри напруженість у галузі мікросхем». США та Китай домовилися продовжити торговельне перемир’я на пів року",
+   "c": "tech",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/world/geopolitics/torgovelne-peremir-ya-ssha-i-kitayu-yaki-zalishayutsya-obmezhennya-shchodo-chipiv-50670840.html",
+   "ts": "23:13",
+   "age": 43
+  },
+  {
+   "t": "Мирні переговори щодо війни в Україні: що зараз відомо",
+   "c": "politics",
+   "s": "24 канал",
+   "u": "https://24tv.ua/mirni-peregovori-ukrayini-rosiyi-ostanni-zayavi-putina-trampa_n3170603",
+   "ts": "23:11",
+   "age": 45
+  },
+  {
+   "t": "Попри святкове перемир’я: від початку доби на фронті сталося 99 бойових зіткнень, РФ залучила понад 2500 дронів",
+   "c": "war",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/ukraine/events/peremir-ya-na-svyatvechir-zsu-zafiksuvali-99-zitknen-i-2537-droniv-za-dobu-50670837.html",
+   "ts": "23:06",
+   "age": 50
+  },
+  {
+   "t": "В рази краще і легше за \"Шубу\": яскравий буряковий рулет з оселедцем як з ресторану",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/buryakoviy-rulet-oseledtsem-vershkovim-sirom-svyatkoviy-retsept_n3232603",
+   "ts": "23:05",
+   "age": 51
+  },
+  {
+   "t": "Календар матчів збірної України у 2027 році: де та коли гратиме команда",
+   "c": "sport",
+   "s": "24 канал",
+   "u": "https://24tv.ua/vidbir-yevro-2028-kalendar-matchiv-zbirnoyi-ukrayini_n3217351",
+   "ts": "23:05",
+   "age": 51
+  },
+  {
+   "t": "Поганий настрій у святкові дні? П’ять способів цьому зарадити",
+   "c": "ukraine",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/blogs/shcho-robiti-yakshcho-u-svyata-pogirshuyetsya-nastriy-p-yat-porad-psihologa-50670576.html",
+   "ts": "23:03",
+   "age": 53
+  },
+  {
+   "t": "Найбільший з 2018 року. Фотографи зафіксували різдвяний супермісяць у різних куточках світу",
+   "c": "ukraine",
+   "s": "NV",
+   "u": "https://techno.nv.ua/ukr/popscience/supermisyac-u-grudni-naybilsha-povnya-z-2018-roku-pered-rizdvom-50670733.html",
+   "ts": "23:01",
+   "age": 55
+  },
+  {
+   "t": "Понад 2 тисячі будинків у Києві залишилися без опалення після атаки РФ: коли відновлять",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://kyiv.tsn.ua/kyiv/ponad-2-tysiachi-budynkiv-u-kyyevi-zalyshylysia-bez-opalennia-pislia-ataky-rf-koly-vidnovliat-3252403.html",
+   "ts": "23:00",
+   "age": 56
+  },
+  {
+   "t": "Герої, яким хочеться кричати \"зупинись\": фільми про саморуйнування та фатальні рішення",
+   "c": "culture",
+   "s": "24 канал",
+   "u": "https://24tv.ua/filmi-pro-samoruynuvannya-fatalni-rishennya-shist-istoriy_n3232185",
+   "ts": "23:00",
+   "age": 56
+  },
+  {
+   "t": "BBC Inside Science",
+   "c": "science",
+   "s": "BBC Science",
+   "u": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa?at_medium=RSS&at_campaign=rss",
+   "ts": "23:00",
+   "age": 56
+  },
+  {
+   "t": "Під водою опинилися цілі села й місто: як в Україні створили водойму, більшу за Люксембург",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/kremenchutske-vodoshovishhe-yak-ukrayini-stvorili-more-zatopivshi_n3232254",
+   "ts": "22:58",
+   "age": 58
   }
  ]
 };
