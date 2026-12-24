@@ -1,8 +1,13 @@
 {
  "ok": true,
- "updated": "14:53, 23.12.2026",
- "count24": 6,
+ "updated": "12:16, 24.12.2026",
+ "count24": 4,
  "items": [
+  {
+   "t": "Всередині Anthropic агенти штучного інтелекту керують шоу, а люди намагаються їх наздогнати",
+   "s": "TechCrunch AI",
+   "u": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+  },
   {
    "t": "OpenAI послаблює обмеження на свої моделі для професіоналів кібербезпеки",
    "s": "TechCrunch AI",
@@ -12,11 +17,6 @@
    "t": "Anthropic випускає нові моделі Sonnet і Opus із покращеними навичками 3D",
    "s": "TechCrunch AI",
    "u": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
-  },
-  {
-   "t": "OpenAI шукає партнерів для GPT-Ada, потужної неопублікованої моделі ШІ",
-   "s": "TechCrunch AI",
-   "u": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
   }
  ],
  "note": "Моніторинг TechCrunch AI · VentureBeat AI · без ключів."
