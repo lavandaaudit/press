@@ -1,247 +1,247 @@
 window.IBONARIUM_TICKER = {
- "updatedAt": "2026-12-25T19:56:02+02:00",
- "feedsOk": 40,
+ "updatedAt": "2026-12-26T00:43:56+02:00",
+ "feedsOk": 39,
  "feedsTotal": 55,
  "items": [
   {
-   "t": "Фінал Холостяка 2026: Вʼячеслав Кравцов приголомшив всіх і поламав стандарти шоу",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/holostyak-2026-final-divitis-onlayn-oglyad-ostannogo-vipusku_n3232576",
-   "ts": "19:48",
-   "age": 7
-  },
-  {
-   "t": "Хмарно і без опадів: погода на Тернопільщині 26 грудня",
-   "c": "society",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/ternopil/1470066-hmarno-i-bez-opadiv-pogoda-na-ternopilsini-26-grudna/",
-   "ts": "19:48",
-   "age": 8
-  },
-  {
-   "t": "Відома тенісистка вагітна від свого тренера: пара поділилася зворушливою новиною на Різдво",
-   "c": "sport",
-   "s": "24 канал",
-   "u": "https://24tv.ua/laura-zigemund-nimetska-tenisistka-zavagitnila-vid-svogo-trenera_n3233255",
-   "ts": "19:48",
-   "age": 8
-  },
-  {
-   "t": "У Росії ведмеді почали масово нападати на людей: серед причин — війна в Україні",
+   "t": "У сучасних війнах заборона на нанесення ударів по цивільних цілях розривається",
    "c": "war",
-   "s": "ТСН",
-   "u": "https://tsn.ua/svit/u-rosiyi-vedmedi-pochaly-masovo-napadaty-na-liudey-sered-prychyn-viyna-v-ukrayini-3252911.html",
-   "ts": "19:43",
-   "age": 12
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
+   "ts": "00:30",
+   "age": 13
   },
   {
-   "t": "Бюджет Києва у 2026 році: Кличко розповів, скільки грошей зібрали та на що витратили",
-   "c": "economy",
-   "s": "24 канал",
-   "u": "https://24tv.ua/byudzhet-kiyeva-2026-rotsi-skilki-groshey-nadiyshlo-shho-misto_n3233253",
-   "ts": "19:43",
-   "age": 12
-  },
-  {
-   "t": "Сікорський привітав Україну з Різдвом і подякував українським військовим",
-   "c": "eupo",
-   "s": "Європейська правда",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/25/7252830/",
-   "ts": "19:42",
-   "age": 14
-  },
-  {
-   "t": "Кличко назвав мільярдні витрати держави на безоплатний проїзд у транспорті Києва",
-   "c": "ukraine",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/politics/_klichko-nazvav-milyardni-vitrati-derzhavi-na-bezoplatnij-proyizd-u-transporti-kiyeva/1265012",
-   "ts": "19:40",
-   "age": 15
-  },
-  {
-   "t": "З двома захисниками з Чернігівщини попрощалися на Різдво",
-   "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/chernihiv/1469962-z-dvoma-zahisnikami-z-cernigivsini-poprosalisa-na-rizdvo/",
-   "ts": "19:36",
-   "age": 19
-  },
-  {
-   "t": "Росіяни не дотрималися перемир’я: посеред дня вбили чоловіка просто на дорозі",
-   "c": "war",
-   "s": "ТСН",
-   "u": "https://tsn.ua/ukrayina/rosiiany-ne-dotrymalysia-peremyria-posered-dnia-vbyly-cholovika-prosto-na-dorozi-3252907.html",
-   "ts": "19:32",
-   "age": 23
-  },
-  {
-   "t": "«Здійснилася моя мрія». Jerry Heil презентувала свій перший композиторський твір для хору та оркестру Щедрівковий вінок",
+   "t": "Не стримували сліз. Як Любов Конате і Тетяна Бевз попрощалися з В’ячеславом Кравцовим у фіналі шоу Холостяк 15",
    "c": "ukraine",
    "s": "NV",
-   "u": "https://nv.ua/ukr/kultura/jerry-heil-predstavila-sviy-pershiy-kompozitorskiy-tvir-dlya-horu-ta-orkestru-video-50670979.html",
-   "ts": "19:32",
-   "age": 24
+   "u": "https://life.nv.ua/ukr/znamenitosti/lyubov-konate-i-tetyana-bevz-u-finali-holostyak-15-postavili-na-misce-v-yacheslava-kravcova-podrobici-50671015.html",
+   "ts": "00:26",
+   "age": 17
   },
   {
-   "t": "TAYANNA висловилась про перехідний вік у 14-річного сина і як виховує його без батька",
+   "t": "Різдвяне перемир'я між Росією та Україною завершилося без повідомлень про великі удари",
+   "c": "ukraine",
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "ts": "00:23",
+   "age": 20
+  },
+  {
+   "t": "Різдвяне перемир’я завершилося: у Києві та Запоріжжі знову вибухи",
    "c": "ukraine",
    "s": "ТСН",
-   "u": "https://tsn.ua/glamur/tayanna-vyslovylas-pro-perekhidnyy-vik-u-14-richnoho-syna-i-iak-vykhovuye-yoho-bez-batka-3250443.html",
-   "ts": "19:30",
-   "age": 25
+   "u": "https://tsn.ua/ukrayina/rizdviane-peremyria-zavershylosia-u-kyyevi-ta-zaporizzi-znovu-vybukhy-3253011.html",
+   "ts": "00:22",
+   "age": 21
   },
   {
-   "t": "Родини загиблих цивільних отримуватимуть по 100 тис. гривень допомоги",
-   "c": "ukraine",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/politics/_rodini-zagiblih-civilnih-otrimuvatimut-po-100-tis-griven-dopomogi/1265013",
-   "ts": "19:30",
-   "age": 25
-  },
-  {
-   "t": "Росіяни атакували евакуаційне авто на Запоріжжі під час перемир'я: жінка загинула",
-   "c": "war",
+   "t": "Будівництво бальної зали Трампа розкрило таємне укриття Білого дому часів Другої світової війни",
+   "c": "politics",
    "s": "24 канал",
-   "u": "https://24tv.ua/rizdvyane-peremirya-ne-zupinilo-okupantiv-zaporizhzhi-atakuvali_n3233249",
-   "ts": "19:29",
+   "u": "https://24tv.ua/bunker-bilogo-domu-chasiv-drugoyi-svitovoyi-shho-rozkrilo-budivnitstvo_n3232958",
+   "ts": "00:17",
    "age": 26
   },
   {
-   "t": "Перша смерть від грипу цього епідсезону: лікарка-епідеміологиня розповіла про ситуацію із захворюваністю у Кривому Розі",
-   "c": "health",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/dnipro/1470102-persa-smert-vid-gripu-cogo-epidsezonu-likarka-epidemiologina-rozpovila-pro-situaciu-iz-zahvoruvanistu-u-krivomu-rozi/",
-   "ts": "19:28",
-   "age": 28
-  },
-  {
-   "t": "Коордштаб: 989 українських військових перебуває в «сірому» полоні РФ",
-   "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1470101-koordstab-989-ukrainskih-vijskovih-perebuvae-v-siromu-poloni-rf/",
-   "ts": "19:26",
+   "t": "Фотографії: святкування Різдва по всьому світу",
+   "c": "world",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
+   "ts": "00:14",
    "age": 29
   },
   {
-   "t": "60 років разом: подружжя з Ромен відзначило діамантове весілля",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sumy/1470106-60-rokiv-razom-podruzza-z-romen-vidznacilo-diamantove-vesilla/",
-   "ts": "19:24",
-   "age": 31
-  },
-  {
-   "t": "\"Не було значних атак\": у командуванні США оцінили першу добу різдвяного перемир'я",
+   "t": "Іран погрожує інфраструктурі ШІ США у разі відновлення війни. Що поставлено на карту?",
    "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/pripinennya-vognyu-viyni-komanduvanni-ssha-otsinili-pershu-dobu_n3233248",
-   "ts": "19:23",
-   "age": 32
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+   "ts": "00:13",
+   "age": 30
   },
   {
-   "t": "Командування армії США в Європі заявило про відсутність \"значних атак\" між РФ та Україною за добу",
+   "t": "У Києві прогриміли вибухи: ворог атакував столицю балістикою",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/kiyevi-progrimili-vibuhi-2612-vorog-vdariv-balistikoyu-novini_n3233339",
+   "ts": "00:13",
+   "age": 30
+  },
+  {
+   "t": "Одразу після завершення перемир’я. Росія атакує Україну балістикою, ракети рухаються на Київ",
+   "c": "war",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/ukraine/events/v-ukrajini-ogolosili-zagrozu-balistiki-raketa-v-napryamku-kiyeva-50671016.html",
+   "ts": "00:09",
+   "age": 34
+  },
+  {
+   "t": "Після завершення перемир'я росіяни відразу вдарили балістикою по Києву: влучили в інфраструктуру",
    "c": "war",
    "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/25/8069456/",
-   "ts": "19:23",
-   "age": 33
-  },
-  {
-   "t": "Перед Новим роком приберіть це з дому: 10 речей, які притягують невдачі",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/tsikavinki/pered-novym-rokom-pryberit-tse-z-domu-10-rechey-iaki-prytiahuiut-nevdachi-3250539.html",
-   "ts": "19:21",
+   "u": "https://www.pravda.com.ua/news/2026/12/26/8069469/",
+   "ts": "00:08",
    "age": 35
   },
   {
-   "t": "Король Британії у різдвяному зверненні застеріг від загроз, пов'язаних з ШІ",
-   "c": "eupo",
-   "s": "Європейська правда",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/25/7252829/",
-   "ts": "19:18",
+   "t": "Яке церковне свято в Україні 26 грудня",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/other/iake-tserkovne-sviato-v-ukrayini-26-hrudnia-3239443.html",
+   "ts": "00:05",
    "age": 38
   },
   {
-   "t": "«Розірвала звʼязку»: рекордсменка збірної Гренландії ризикує пропустити перші етапи Кубка світу з біатлону у 2027 році",
+   "t": "Іменини 26 грудня: хто святкує День ангела та найкращі привітання",
    "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1470078-rozirvala-zvazku-rekordsmenka-zbirnoi-grenlandii-rizikue-propustiti-persi-etapi-kubka-svitu-z-biatlonu-u-2027-roci/",
-   "ts": "19:17",
-   "age": 38
+   "s": "ТСН",
+   "u": "https://tsn.ua/other/imenyny-26-hrudnia-khto-sviatkuye-den-anhela-ta-naykrashchi-pryvitannia-3239451.html",
+   "ts": "00:01",
+   "age": 42
   },
   {
-   "t": "У Луцьку на аукціоні для ЗСУ продають 29 патріотичних ялинкових іграшок",
-   "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/lutsk/1469217-u-lucku-na-aukcioni-dla-zsu-prodaut-29-patrioticnih-alinkovih-igrasok/",
-   "ts": "19:16",
-   "age": 40
-  },
-  {
-   "t": "Поліг від удару дроном: громада Черкащини попрощається із захисником",
-   "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/cherkasy/1469953-polig-vid-udaru-dronom-gromada-cerkasini-poprosaetsa-iz-zahisnikom/",
-   "ts": "19:16",
-   "age": 40
-  },
-  {
-   "t": "Дружина футболіста Полісся звинуватила його у зраді та показала листування з іншою дівчиною — фото",
-   "c": "sport",
-   "s": "NV",
-   "u": "https://sport.nv.ua/ukr/football/maksima-bragaru-zvinuvatili-u-zradi-listuvannya-z-inshoyu-divchinoyu-50670981.html",
-   "ts": "19:15",
-   "age": 41
-  },
-  {
-   "t": "Путін поскаржився, що його камеру вимкнули під час саміту G20",
-   "c": "culture",
-   "s": "24 канал",
-   "u": "https://24tv.ua/putin-poyasniv-chomu-znik-ekrana-pid-chas-samitu-g20_n3233241",
-   "ts": "19:14",
-   "age": 41
-  },
-  {
-   "t": "\"Ці традиції треба зберігати\": у Києві сотні людей пройшли різдвяною ходою із зірками",
+   "t": "2 січня: яке свято — державне, церковне, міжнародне",
    "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/kiyevi-sotni-lyudey-proyshli-rizdvyanoyu-hodoyu-iz-zirkami-foto_n3233244",
-   "ts": "19:11",
+   "s": "ТСН",
+   "u": "https://tsn.ua/other/2-sichnia-iake-sviato-derzavne-tserkovne-miznarodne-3247023.html",
+   "ts": "00:00",
+   "age": 43
+  },
+  {
+   "t": "Собор Пресвятої Богородиці: привітання на свято, картинки українською мовою, вірші і проза",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/ukrayina/sobor-presvyatoyi-bogorodici-privitannya-na-svyato-kartinki-ukrayinskoyu-movoyu-virshi-i-proza-2238055.html",
+   "ts": "00:00",
+   "age": 43
+  },
+  {
+   "t": "Аналітик критикує закриття Al Jazeera в Пакистані",
+   "c": "world",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
+   "ts": "23:58",
    "age": 45
   },
   {
-   "t": "Тернопільській бібліотеці подарували книжки польською мовою",
-   "c": "books",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/ternopil/1470086-ternopilskij-biblioteci-podaruvali-knizki-polskou-movou/",
-   "ts": "19:10",
+   "t": "Один фрегат на цілий регіон: НАТО бракує кораблів для стеження за російським флотом в Арктиці",
+   "c": "war",
+   "s": "24 канал",
+   "u": "https://24tv.ua/rosiya-naroshhuye-pidvodniy-flot-nato-shukaye-sposobi-kontrolyuvati_n3233331",
+   "ts": "23:57",
    "age": 46
   },
   {
-   "t": "На Вінниччині завершується сезон виробництва цукру: скільки виготовили",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/vinnytsia/1469973-na-vinniccini-zaversuetsa-sezon-virobnictva-cukru-skilki-vigotovili/",
-   "ts": "19:09",
-   "age": 47
+   "t": "Після тріумфу над Ф'юрі: з ким Джошуа може провести наступний бій",
+   "c": "sport",
+   "s": "24 канал",
+   "u": "https://24tv.ua/entoni-dzhoshua-nastupniy-supernik-kim-britanskiy-bokser-zustrinetsya_n3233091",
+   "ts": "23:57",
+   "age": 46
   },
   {
-   "t": "Попри перемир’я, внаслідок російських атак у Херсонській області поранені п’ятеро людей",
+   "t": "Російський військовий літак міг порушити повітряний простір Фінляндії 25 грудня",
+   "c": "war",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/25/8069468/",
+   "ts": "23:55",
+   "age": 48
+  },
+  {
+   "t": "Учений NASA розгадав таємницю Вифлеємської зірки: що насправді могло привести волхвів до Ісуса",
+   "c": "tech",
+   "s": "ТСН",
+   "u": "https://tsn.ua/tsikavinki/uchenyy-nasa-rozhadav-tayemnytsiu-vyfleyemskoyi-zirky-shcho-naspravdi-mohlo-pryvesty-volkhviv-do-isusa-3253003.html",
+   "ts": "23:54",
+   "age": 49
+  },
+  {
+   "t": "Оператор Lido Launchnodes для виходу з валідаторів Ethereum після порушення безпеки",
+   "c": "crypto",
+   "s": "Cointelegraph",
+   "u": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": "23:50",
+   "age": 53
+  },
+  {
+   "t": "Одним пенсіонерам додадуть більше, іншим менше: як проіндексують виплати у 2027 році",
+   "c": "war",
+   "s": "24 канал",
+   "u": "https://24tv.ua/indeksatsiya-pensiy-2027-rotsi-yak-zminyatsya-viplati-ukrayintsiv_n3233304",
+   "ts": "23:47",
+   "age": 56
+  },
+  {
+   "t": "Чи наздожене Україна Польщу на безкоштовній маршрутці",
    "c": "ukraine",
    "s": "NV",
-   "u": "https://nv.ua/ukr/ukraine/events/ataki-rf-v-hersonskiy-oblasti-pid-chas-rizdvyanogo-peremir-ya-p-yatero-civilnih-buli-poraneni-50670978.html",
-   "ts": "19:09",
-   "age": 47
+   "u": "https://nv.ua/ukr/opinion/tramp-shchos-gotuye-pid-noviy-rik-oglyad-rinkiv-vid-sergiya-fursi-50670817.html",
+   "ts": "23:38",
+   "age": 65
   },
   {
-   "t": "Папа Римський згадав Україну у різдвяному зверненні: що сказав про війну",
+   "t": "Російський дрон поцілив в авто на Запоріжжі: 1 загибла, 2 поранених",
+   "c": "war",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/25/8069467/",
+   "ts": "23:36",
+   "age": 67
+  },
+  {
+   "t": "Десерти на Новий рік 2027: 3 ефектні рецепти торта, тістечок і цукерок для святкового столу",
    "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/deserti-noviy-rik-2027-3-retsepti-torta-tistechok-tsukerok_n3233328",
+   "ts": "23:35",
+   "age": 68
+  },
+  {
+   "t": "Андрій Шевченко показав рідкісне фото з дружиною та чотирма синами на Різдво",
+   "c": "sport",
+   "s": "NV",
+   "u": "https://sport.nv.ua/ukr/football/andriy-shevchenko-podilivsya-foto-z-rodinoyu-privitannya-z-rizdvom-50671013.html",
+   "ts": "23:33",
+   "age": 70
+  },
+  {
+   "t": "Граната у коробці з-під цукерок: на Вінниччині керівнику фабрики підготували \"подарунок\"",
+   "c": "society",
    "s": "ТСН",
-   "u": "https://tsn.ua/svit/papa-rymskyy-zhadav-ukrayinu-u-rizdvianomu-zvernenni-shcho-skazav-pro-viynu-3252903.html",
-   "ts": "19:08",
-   "age": 47
+   "u": "https://tsn.ua/ukrayina/hranata-u-korobtsi-z-pid-tsukerok-na-vinnychchyni-kerivnyku-fabryky-pidhotuvaly-podarunok-3252999.html",
+   "ts": "23:32",
+   "age": 71
+  },
+  {
+   "t": "Змішання культур. На Храмовій горі в Єрусалимі знайшли рідкісну печатку із зображенням грецької богині",
+   "c": "science",
+   "s": "NV",
+   "u": "https://techno.nv.ua/ukr/popscience/glinyana-pechatka-ellinistichnogo-periodu-iz-zobrazhennyam-tihe-znaydena-v-yerusalimi-50666218.html",
+   "ts": "23:29",
+   "age": 74
+  },
+  {
+   "t": "Колишній маєток Тейлор Свіфт продали за 6,9 мільйона доларів: який вигляд він має",
+   "c": "economy",
+   "s": "24 канал",
+   "u": "https://24tv.ua/kolishniy-mayetok-teylor-svift-los-andzhelesi-yakiy-viglyad-maye_n3233322",
+   "ts": "23:21",
+   "age": 82
+  },
+  {
+   "t": "Перше різдвяне перемир'я завершилось: з початку доби росіяни здійснили 38 атак на фронті",
+   "c": "war",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/25/8069466/",
+   "ts": "23:21",
+   "age": 82
+  },
+  {
+   "t": "Майже 3000 дронів і 144 обстріли: як Росія \"дотримувалася\" різдвяного перемир’я",
+   "c": "war",
+   "s": "ТСН",
+   "u": "https://tsn.ua/ato/mayze-3000-droniv-i-144-obstrily-iak-rosiia-dotrymuvalasia-rizdvianoho-peremyria-3252995.html",
+   "ts": "23:18",
+   "age": 85
   }
  ]
 };
