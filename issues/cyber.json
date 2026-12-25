@@ -1,22 +1,22 @@
 {
  "ok": true,
- "updated": "12:16, 24.12.2026",
- "count24": 22,
+ "updated": "12:13, 25.12.2026",
+ "count24": 10,
  "items": [
   {
-   "t": "Дослідники виявили понад 40 сховищ облич, що обіймаються, які використовуються для тестування атак на інфраструктуру ШІ",
+   "t": "Помилка сертифіката iOS може дозволити зловмисникам змусити iPhone відкривати PDF-файли AirDrop без дотику",
    "s": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
+   "u": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
   },
   {
-   "t": "Зловмисники використовують 3 критичні недоліки Trellix HX, включаючи недолік виконання команд CVSS 10.0",
+   "t": "Витік ключа Adoptium, який використовувався для підпису списку Temurin 17 Marketplace зі зміненою URL-адресою для завантаження",
    "s": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+   "u": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
   },
   {
-   "t": "Хакери використовують два Quantum CatDV Zero-Days для створення облікових записів адміністратора та запису файлів",
+   "t": "Google виявив бекдор Linux, прихований у пакеті Anacron, який поставляється з Ubuntu і Debian",
    "s": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+   "u": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
   }
  ],
  "note": "Моніторинг BleepingComputer · The Hacker News · без ключів."

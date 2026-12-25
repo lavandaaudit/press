@@ -1,22 +1,22 @@
 {
  "ok": true,
- "updated": "12:16, 24.12.2026",
- "count24": 4,
+ "updated": "12:13, 25.12.2026",
+ "count24": 3,
  "items": [
+  {
+   "t": "На захист антикапіталістичних поетів агентів ШІ OpenAI",
+   "s": "TechCrunch AI",
+   "u": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+  },
+  {
+   "t": "Популярний додаток для справ Things тепер працює з ChatGPT і Claude",
+   "s": "TechCrunch AI",
+   "u": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+  },
   {
    "t": "Всередині Anthropic агенти штучного інтелекту керують шоу, а люди намагаються їх наздогнати",
    "s": "TechCrunch AI",
    "u": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
-  },
-  {
-   "t": "OpenAI послаблює обмеження на свої моделі для професіоналів кібербезпеки",
-   "s": "TechCrunch AI",
-   "u": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
-  },
-  {
-   "t": "Anthropic випускає нові моделі Sonnet і Opus із покращеними навичками 3D",
-   "s": "TechCrunch AI",
-   "u": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
   }
  ],
  "note": "Моніторинг TechCrunch AI · VentureBeat AI · без ключів."
