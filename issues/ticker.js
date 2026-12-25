@@ -1,247 +1,247 @@
 window.IBONARIUM_TICKER = {
- "updatedAt": "2026-12-25T13:02:40+02:00",
+ "updatedAt": "2026-12-25T19:37:18+02:00",
  "feedsOk": 40,
  "feedsTotal": 55,
  "items": [
   {
-   "t": "У стильному костюмі за майже 30 тисяч і з ретрозачіскою: Джамала відвідала прем'єру \"Щедрика\"",
-   "c": "culture",
-   "s": "24 канал",
-   "u": "https://24tv.ua/dzhamala-vidvidala-premyeru-baletu-shhedrik-odna-pisnya-milyoni_n3233039",
-   "ts": "13:00",
-   "age": 1
-  },
-  {
-   "t": "Дощ уночі та до 6 градусів тепла: якою буде погода у Чернівцях та області 26 грудня",
-   "c": "society",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/chernivtsi/1469931-dos-unoci-ta-do-6-gradusiv-tepla-akou-bude-pogoda-u-cernivcah-ta-oblasti-26-grudna/",
-   "ts": "13:00",
-   "age": 2
-  },
-  {
-   "t": "Польським танкам потрібна допомога: яку важку бронетехніку замовили на роки вперед",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/auto/polskym_tankam_potribna_dopomoha_yaku_vazhku_bronetekhniku_zamovyly_na_roky_vpered_n79056",
-   "ts": "13:00",
-   "age": 2
-  },
-  {
-   "t": "Український айтівець створив застосунок з догляду за домашніми улюбленцями «все в одному». Який функціонал Petico",
-   "c": "tech",
-   "s": "Dev.ua",
-   "u": "https://dev.ua/news/ukrainskyi-aitivets-stvoryv-zastosunok-z-dohliadu-za-domashnimy-uliublentsiamy-vse-v-odnomu-yakyi-funktsional-petico-1798123004",
-   "ts": "13:00",
-   "age": 2
-  },
-  {
-   "t": "Не рослини, не тварини й навіть не гриби: на Харківщині відкрили вид, якого досі не знала наука",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kharkiv/1469956-ne-roslini-ne-tvarini-j-navit-ne-gribi-na-harkivsini-vidkrili-vid-akogo-dosi-ne-znala-nauka/",
-   "ts": "12:58",
-   "age": 3
-  },
-  {
-   "t": "Roblox виплатить $75 млн у справі про безпеку дітей на платформі",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/culture/1469939-roblox-viplatit-75-mln-u-spravi-pro-bezpeku-ditej-na-platformi/",
-   "ts": "12:58",
-   "age": 3
-  },
-  {
-   "t": "«Нам просто ніким буде вивозити людей». Голова Координаційного гумцентру — про нові правила бронювання чоловіків",
+   "t": "Король Чарльз попереджає про А.І. Небезпеки в різдвяному зверненні",
    "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kharkiv/1469892-nam-prosto-nikim-bude-vivoziti-ludej-golova-koordinacijnogo-gumcentru-pro-novi-pravila-bronuvanna-colovikiv/",
-   "ts": "12:58",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
+   "ts": "19:33",
    "age": 4
   },
   {
-   "t": "Трампа запитали, якими будуть заходи у разі порушення перемир'я між Україною і РФ",
-   "c": "politics",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/politics/_trampa-zapitali-yakimi-budut-zahodi-u-razi-porushennya-peremirya-mizh-ukrayinoyu-i-rf/1264969",
-   "ts": "12:58",
-   "age": 4
-  },
-  {
-   "t": "Курс валют на 25 грудня: скільки коштують долар та євро на Різдво",
-   "c": "economy",
-   "s": "Економічна правда",
-   "u": "https://epravda.com.ua/finances/kursi-valyut-gotivkoviy-dolar-znizivsya-yevro-podorozhchav-25-grudnya-829102/",
-   "ts": "12:57",
+   "t": "«Здійснилася моя мрія». Jerry Heil презентувала свій перший композиторський твір для хору та оркестру Щедрівковий вінок",
+   "c": "ukraine",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/kultura/jerry-heil-predstavila-sviy-pershiy-kompozitorskiy-tvir-dlya-horu-ta-orkestru-video-50670979.html",
+   "ts": "19:32",
    "age": 5
   },
   {
-   "t": "В Івано-Франківську оголосили підозру 21-річному водію, який скоїв смертельну ДТП — прокуратура",
-   "c": "society",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/ivano-frankivsk/1469926-v-ivano-frankivsku-ogolosili-pidozru-21-ricnomu-vodiu-akij-skoiv-smertelnu-dtp-prokuratura/",
-   "ts": "12:56",
-   "age": 6
+   "t": "Родини загиблих цивільних отримуватимуть по 100 тис. гривень допомоги",
+   "c": "ukraine",
+   "s": "Gazeta.ua",
+   "u": "https://gazeta.ua/articles/politics/_rodini-zagiblih-civilnih-otrimuvatimut-po-100-tis-griven-dopomogi/1265013",
+   "ts": "19:30",
+   "age": 7
   },
   {
-   "t": "Прем’єр Британії відповів на претензії Аргентини на Фолклендські острови",
-   "c": "culture",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/25/8069407/",
-   "ts": "12:54",
+   "t": "Шторми в США залишили понад 200 000 людей без світла, а подорожі перервано на Різдво",
+   "c": "world",
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+   "ts": "19:30",
+   "age": 7
+  },
+  {
+   "t": "Росіяни атакували евакуаційне авто на Запоріжжі під час перемир'я: жінка загинула",
+   "c": "war",
+   "s": "24 канал",
+   "u": "https://24tv.ua/rizdvyane-peremirya-ne-zupinilo-okupantiv-zaporizhzhi-atakuvali_n3233249",
+   "ts": "19:29",
    "age": 8
   },
   {
-   "t": "Фронтмен The Rolling Stones Мік Джаггер привітав українців із Різдвом",
+   "t": "Перша смерть від грипу цього епідсезону: лікарка-епідеміологиня розповіла про ситуацію із захворюваністю у Кривому Розі",
+   "c": "health",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/dnipro/1470102-persa-smert-vid-gripu-cogo-epidsezonu-likarka-epidemiologina-rozpovila-pro-situaciu-iz-zahvoruvanistu-u-krivomu-rozi/",
+   "ts": "19:28",
+   "age": 9
+  },
+  {
+   "t": "Коордштаб: 989 українських військових перебуває в «сірому» полоні РФ",
    "c": "war",
    "s": "Суспільне",
-   "u": "https://suspilne.media/culture/1469922-frontmen-the-rolling-stones-mik-dzagger-privitav-ukrainciv-iz-rizdvom/",
-   "ts": "12:53",
-   "age": 8
-  },
-  {
-   "t": "Така лише одна в Україні: у якому місті розташована ратуша зі справжнім золотим куполом",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/ivano-frankivska-ratusha-yiyi-kupol-pokritiy-spravzhnim-zolotom_n3232119",
-   "ts": "12:52",
+   "u": "https://suspilne.media/1470101-koordstab-989-ukrainskih-vijskovih-perebuvae-v-siromu-poloni-rf/",
+   "ts": "19:26",
    "age": 10
   },
   {
-   "t": "Маланка в Україні: звідки походить свято, чому люди перевдягалися в чортів та ведмедів і як відзначають досі",
-   "c": "culture",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/science-life/_malanka-v-ukrayini-zvidki-pohodit-svyato-chomu-lyudi-perevdyagalisya-v-chortiv-i-vedmediv-i-yak-vidznachayut-v-nash-chas/1264954",
-   "ts": "12:51",
-   "age": 11
-  },
-  {
-   "t": "Будівництво – на паузу, працювати вночі: сусід Китаю шукає вихід з енергокризи",
-   "c": "economy",
-   "s": "24 канал",
-   "u": "https://24tv.ua/energetichna-kriza-kirgizstani-chomu-zupinyayut-budivnitstvo_n3233030",
-   "ts": "12:51",
-   "age": 11
-  },
-  {
-   "t": "\"Щедрик\" спершу не був колядкою: як Кошиць і Вільговський зробили з нього гімн Різдва",
+   "t": "60 років разом: подружжя з Ромен відзначило діамантове весілля",
    "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/oleksandr-koshits-piter-vilgovskiy-yak-shhedrik-stav-svitovim_n3233037",
-   "ts": "12:50",
-   "age": 12
-  },
-  {
-   "t": "Jerry Heil, Джамала, Ірена Карпа та інші. Українські знаменитості відвідали прем'єру нового балету Щедрик",
-   "c": "culture",
-   "s": "NV",
-   "u": "https://life.nv.ua/ukr/znamenitosti/jerry-heil-dzhamala-ta-irena-karpa-u-vishukanih-vechirnih-obrazah-z-yavilisya-na-prem-yeri-baletu-shchedrik-50670903.html",
-   "ts": "12:49",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sumy/1470106-60-rokiv-razom-podruzza-z-romen-vidznacilo-diamantove-vesilla/",
+   "ts": "19:24",
    "age": 13
   },
   {
-   "t": "Зниження цін на відпочинок у Буковелі: коли вартість житла падає на 43%",
-   "c": "economy",
+   "t": "\"Не було значних атак\": у командуванні США оцінили першу добу різдвяного перемир'я",
+   "c": "war",
    "s": "24 канал",
-   "u": "https://24tv.ua/znizhennya-tsin-vidpochinok-bukoveli-koli-padayut-tsini-prozhivannya_n3232998",
-   "ts": "12:48",
+   "u": "https://24tv.ua/pripinennya-vognyu-viyni-komanduvanni-ssha-otsinili-pershu-dobu_n3233248",
+   "ts": "19:23",
    "age": 14
   },
   {
-   "t": "Уряд підтримав запуск ШІ-помічника, який допомагатиме суддям штрафувати українців за порушення ПДР",
-   "c": "politics",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/ukraine/events/shi-pomichnik-u-sudah-pilotniy-proyekt-dlya-rozglyadu-sprav-pro-porushennya-pdr-50670918.html",
-   "ts": "12:47",
-   "age": 15
-  },
-  {
-   "t": "На Закарпатті рятувальники допомогли 17-річному туристу з Києва, який заблукав у горах",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/uzhhorod/1469902-na-zakarpatti-ratuvalniki-dopomogli-17-ricnomu-turistu-z-kieva-akij-zablukav-u-gorah/",
-   "ts": "12:46",
-   "age": 15
-  },
-  {
-   "t": "НАБУ та САП повідомили про нові підозри двом учасникам справи «Карфаген»",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1469949-nabu-ta-sap-povidomili-pro-novi-pidozri-dvom-ucasnikam-spravi-karfagen/",
-   "ts": "12:45",
-   "age": 16
-  },
-  {
-   "t": "В Києві на кладовищі виявили уламки російської ракети",
+   "t": "Командування армії США в Європі заявило про відсутність \"значних атак\" між РФ та Україною за останню добу",
    "c": "war",
    "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/25/8069406/",
-   "ts": "12:45",
+   "u": "https://www.pravda.com.ua/news/2026/12/25/8069456/",
+   "ts": "19:23",
+   "age": 14
+  },
+  {
+   "t": "Стародавні кістки свідчать про те, що неандертальці, можливо, не були канібалами, якими ми їх вважали",
+   "c": "science",
+   "s": "Phys.org",
+   "u": "https://phys.org/news/2026-12-ancient-bones-neanderthals-cannibals-thought.html",
+   "ts": "19:20",
    "age": 17
   },
   {
-   "t": "Темно чи ні: що насправді відчуває плід в лоні матері – відповідь вчених",
-   "c": "science",
-   "s": "ТСН",
-   "u": "https://tsn.ua/nauka_it/temno-chy-ni-shcho-naspravdi-vidchuvaye-plid-v-loni-materi-vidpovid-vchenykh-3252639.html",
-   "ts": "12:44",
-   "age": 18
+   "t": "Король Британії у різдвяному зверненні застеріг від загроз, пов'язаних з ШІ",
+   "c": "eupo",
+   "s": "Європейська правда",
+   "u": "https://www.eurointegration.com.ua/news/2026/12/25/7252829/",
+   "ts": "19:18",
+   "age": 19
   },
   {
-   "t": "«Щоб з війни не вигнали» – командир батальйону БпС бригади «Хижак» Борис Красовський про поліцейських на фронті",
-   "c": "war",
-   "s": "Мілітарний",
-   "u": "https://militarnyi.com/uk/articles/shchob-z-viyny-ne-vyhnaly-komandyr-batalyonu-bps-bryhady-khyzak-borys-krasovskyy-pro-politseyskykh-na-fronti/",
-   "ts": "12:44",
-   "age": 18
-  },
-  {
-   "t": "«Особливі обійми тим, хто на передовій». Мальдера зворушливо привітав українців з Різдвом",
-   "c": "sport",
-   "s": "NV",
-   "u": "https://sport.nv.ua/ukr/football/andrea-maldera-privitav-ukrajinciv-iz-rizdvom-trener-zgadav-viyskovih-50670917.html",
-   "ts": "12:44",
-   "age": 18
-  },
-  {
-   "t": "Відомий тенісист пропустить Australian Open-2027 через помилку свого агента",
-   "c": "sport",
-   "s": "NV",
-   "u": "https://sport.nv.ua/ukr/tennis/chzhan-chzhichzhen-propustit-kvalifikaciyu-australian-open-2027-pomilka-agenta-50670919.html",
-   "ts": "12:44",
-   "age": 18
-  },
-  {
-   "t": "iPhone міг відкрити файл від хакерів без жодного натискання: Apple виправила баг",
-   "c": "cyber",
-   "s": "24 канал",
-   "u": "https://24tv.ua/hakeri-mogli-zahopiti-iphone-cherez-airdrop-apple-vipustila-vipravlennya_n3232989",
-   "ts": "12:42",
-   "age": 20
-  },
-  {
-   "t": "Зареєстрував для ФСБ 66 Старлінків і планував активувати ще понад 100: СБУ затримала ще одного підозрюваного",
-   "c": "tech",
+   "t": "«Розірвала звʼязку»: рекордсменка збірної Гренландії ризикує пропустити перші етапи Кубка світу з біатлону у 2027 році",
+   "c": "ukraine",
    "s": "Суспільне",
-   "u": "https://suspilne.media/kyiv/1469907-zareestruvav-dla-fsb-66-starlinkiv-i-planuvav-aktivuvati-se-ponad-100-sbu-zatrimala-se-odnogo-pidozruvanogo/",
-   "ts": "12:41",
+   "u": "https://suspilne.media/sport/1470078-rozirvala-zvazku-rekordsmenka-zbirnoi-grenlandii-rizikue-propustiti-persi-etapi-kubka-svitu-z-biatlonu-u-2027-roci/",
+   "ts": "19:17",
    "age": 20
   },
   {
-   "t": "Не пригощайте цим собаку на Різдво: які продукти можуть зашкодити улюбленцю",
+   "t": "У Луцьку на аукціоні для ЗСУ продають 29 патріотичних ялинкових іграшок",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/lutsk/1469217-u-lucku-na-aukcioni-dla-zsu-prodaut-29-patrioticnih-alinkovih-igrasok/",
+   "ts": "19:16",
+   "age": 21
+  },
+  {
+   "t": "Поліг від удару дроном: громада Черкащини попрощається із захисником",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/cherkasy/1469953-polig-vid-udaru-dronom-gromada-cerkasini-poprosaetsa-iz-zahisnikom/",
+   "ts": "19:16",
+   "age": 21
+  },
+  {
+   "t": "Дружина футболіста Полісся звинуватила його у зраді та показала листування з іншою дівчиною — фото",
+   "c": "sport",
+   "s": "NV",
+   "u": "https://sport.nv.ua/ukr/football/maksima-bragaru-zvinuvatili-u-zradi-listuvannya-z-inshoyu-divchinoyu-50670981.html",
+   "ts": "19:15",
+   "age": 22
+  },
+  {
+   "t": "Путін поскаржився, що його камеру вимкнули під час саміту G20",
+   "c": "culture",
+   "s": "24 канал",
+   "u": "https://24tv.ua/putin-poyasniv-chomu-znik-ekrana-pid-chas-samitu-g20_n3233241",
+   "ts": "19:14",
+   "age": 23
+  },
+  {
+   "t": "\"Ці традиції треба зберігати\": у Києві сотні людей пройшли різдвяною ходою із зірками",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/kiyevi-sotni-lyudey-proyshli-rizdvyanoyu-hodoyu-iz-zirkami-foto_n3233244",
+   "ts": "19:11",
+   "age": 26
+  },
+  {
+   "t": "Тернопільській бібліотеці подарували книжки польською мовою",
+   "c": "books",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/ternopil/1470086-ternopilskij-biblioteci-podaruvali-knizki-polskou-movou/",
+   "ts": "19:10",
+   "age": 27
+  },
+  {
+   "t": "На Вінниччині завершується сезон виробництва цукру: скільки виготовили",
+   "c": "ukraine",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/vinnytsia/1469973-na-vinniccini-zaversuetsa-sezon-virobnictva-cukru-skilki-vigotovili/",
+   "ts": "19:09",
+   "age": 28
+  },
+  {
+   "t": "Попри перемир’я, внаслідок російських атак у Херсонській області поранені п’ятеро людей",
+   "c": "ukraine",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/ukraine/events/ataki-rf-v-hersonskiy-oblasti-pid-chas-rizdvyanogo-peremir-ya-p-yatero-civilnih-buli-poraneni-50670978.html",
+   "ts": "19:09",
+   "age": 28
+  },
+  {
+   "t": "Папа Римський згадав Україну у різдвяному зверненні: що сказав про війну",
    "c": "ukraine",
    "s": "ТСН",
-   "u": "https://tsn.ua/other/ne-pryhoshchayte-tsym-sobaku-na-rizdvo-iaki-produkty-mozut-zashkodyty-uliublentsiu-3252231.html",
-   "ts": "12:41",
-   "age": 21
+   "u": "https://tsn.ua/svit/papa-rymskyy-zhadav-ukrayinu-u-rizdvianomu-zvernenni-shcho-skazav-pro-viynu-3252903.html",
+   "ts": "19:08",
+   "age": 28
   },
   {
-   "t": "Від польоту за Місяць до «зептовсесвіту»: 7 відкриттів 2026 року, які вразили світ",
+   "t": "У Румунії знайшли предмети, які можуть бути уламками ракети, що випустив F-16",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1470060-u-rumunii-znajsli-predmeti-aki-mozut-buti-ulamkami-raketi-so-vipustiv-f-16/",
+   "ts": "19:07",
+   "age": 30
+  },
+  {
+   "t": "Знайдіть 10 відмінностей за чотири хвилини: різдвяна головоломка для найуважніших",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/tsikavinki/znaydit-10-vidminnostey-za-chotyry-khvylyny-rizdviana-holovolomka-dlia-nayuvaznishykh-3251511.html",
+   "ts": "19:05",
+   "age": 32
+  },
+  {
+   "t": "Секрет святкового напою: як фізика та келих керують бульбашками в шампанському",
    "c": "science",
    "s": "ТСН",
-   "u": "https://tsn.ua/nauka_it/vid-polyotu-za-misiats-do-zeptovsesvitu-7-vidkryttiv-2026-roku-iaki-vrazyly-svit-3251907.html",
-   "ts": "12:41",
-   "age": 21
+   "u": "https://tsn.ua/nauka_it/sekret-sviatkovoho-napoiu-iak-fizyka-ta-kelykh-keruiut-bulbashkamy-v-shampanskomu-3252895.html",
+   "ts": "19:05",
+   "age": 32
+  },
+  {
+   "t": "Живопис та вінтажні ялинкові прикраси: як мистецтво допомогло переселенці з Білопілля пережити втрати",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sumy/1469900-zivopis-ta-vintazni-alinkovi-prikrasi-ak-mistectvo-dopomoglo-pereselenci-z-bilopilla-pereziti-vtrati/",
+   "ts": "19:04",
+   "age": 32
+  },
+  {
+   "t": "«За мене старіша в декілька разів»: ікону тітки у своїй оселі зберігає жителька Рівненщини",
+   "c": "ukraine",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/rivne/1468580-za-mene-starisa-v-dekilka-raziv-ikonu-titki-u-svoij-oseli-zberigae-zitelka-rivnensini/",
+   "ts": "19:03",
+   "age": 33
+  },
+  {
+   "t": "Ким насправді були найперші колядники у світі: пояснення священника ПЦУ",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/hto-buli-pershimi-kolyadnikami-shho-kazhut-ptsu-vidpovid-svyashhennika_n3231638",
+   "ts": "19:03",
+   "age": 34
+  },
+  {
+   "t": "Яка Україна нам потрібна",
+   "c": "ukraine",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/opinion/kirilo-budanov-pro-vikliki-viyni-z-rosiyeyu-ta-yaka-ukrajina-nam-potribna-50669800.html",
+   "ts": "19:03",
+   "age": 34
+  },
+  {
+   "t": "Німеччина таємно активізує підготовку до можливої війни та переписує законодавство",
+   "c": "war",
+   "s": "Gazeta.ua",
+   "u": "https://gazeta.ua/articles/world-life/_nimechchina-tayemno-aktivizuye-pidgotovku-do-mozhlivoyi-vijni-ta-perepisuye-zakonodavstvo/1265010",
+   "ts": "19:02",
+   "age": 34
   }
  ]
 };
