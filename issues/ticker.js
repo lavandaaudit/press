@@ -1,247 +1,247 @@
 window.IBONARIUM_TICKER = {
- "updatedAt": "2026-12-25T04:45:50+02:00",
- "feedsOk": 39,
+ "updatedAt": "2026-12-25T12:12:58+02:00",
+ "feedsOk": 40,
  "feedsTotal": 55,
  "items": [
   {
-   "t": "Трамп пообіцяв Україні \"трохи\" ракет до Patriot та оцінив різдвяне перемир'я",
+   "t": "Трамп розглядає удари по Кубі, але Рубіо закликає до обережності - WSJ",
    "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/tramp-poobitsyav-ukrayini-raketi-do-patriot-vislovivsya-pro-peremirya_n3232876",
-   "ts": "04:41",
-   "age": 4
+   "s": "Gazeta.ua",
+   "u": "https://gazeta.ua/articles/politics/_tramp-rozglyadaye-udari-po-kubi-ale-rubio-zaklikaye-do-oberezhnosti-wsj/1264962",
+   "ts": "12:12",
+   "age": 0
   },
   {
-   "t": "Впав на сцені, а зал вимагав пенальті. Як на Різдво гравці Манчестер Сіті ставали героями Попелюшки й Аладдіна",
-   "c": "sport",
-   "s": "NV",
-   "u": "https://sport.nv.ua/ukr/football/manchester-siti-istoriya-rizdvyanih-tradiciji-futbolistiv-u-1960-1970-h-rokah-50670177.html",
-   "ts": "04:30",
-   "age": 15
+   "t": "На Тернопільщині держпідприємство сплатило майже два мільйони гривень за незаконно зрубані дерева",
+   "c": "politics",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/ternopil/1467470-na-ternopilsini-derzpidpriemstvo-splatilo-majze-dva-miljoni-griven-za-nezakonno-zrubani-dereva/",
+   "ts": "12:11",
+   "age": 1
   },
   {
-   "t": "Мідь стикається з дефіцитом інвестицій у видобуток 332 мільярдів доларів, навіть якщо ціни падають",
-   "c": "economy",
-   "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
-   "ts": "04:26",
-   "age": 19
-  },
-  {
-   "t": "«Конкуренція перейде у відкриту форму». Інтерв'ю з Фесенком — про відставку Залужного, нового посла в США та призначення Клімкіна у Францію",
-   "c": "war",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/ukraine/politics/vidstavka-zaluzhnogo-fesenko-ociniv-perspektivi-ta-priznachennya-klimkina-novini-ukrajini-50670465.html",
-   "ts": "04:25",
-   "age": 20
-  },
-  {
-   "t": "25 грудня 1991 – відставка Горбачова: як фіктивний президент визнав ліквідацію власної держави",
+   "t": "Базова соціальна допомога: уряд починає експеримент на малозабезпечених українцях",
    "c": "politics",
    "s": "24 канал",
-   "u": "https://24tv.ua/chomu-gorbachov-pishov-vidstavku-25-grudnya-1991-roku-yak-tse_n3232203",
-   "ts": "04:23",
-   "age": 22
+   "u": "https://24tv.ua/odna-viplata-zamist-pyati-yakiy-viglyad-matime-nova-sistema-sotsdopomogi_n3233000",
+   "ts": "12:11",
+   "age": 1
   },
   {
-   "t": "Довіра до Трампа втрачена: чому Європа приховує від США плани ударів України по Росії",
-   "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/yevropa-prihovuye-vid-ssha-plani-udariv-ukrayini-po-rosiyi-chomu_n3232319",
-   "ts": "04:20",
-   "age": 25
-  },
-  {
-   "t": "Ксеноморфи з Чужого реальні? Науковці пояснили, чи здатен Всесвіт породити космічних монстрів",
-   "c": "culture",
-   "s": "NV",
-   "u": "https://techno.nv.ua/ukr/popscience/chi-znayut-inoplanetyani-spivchuttya-vcheni-ocinili-shansi-zustriti-v-kosmosi-dobru-civilizaciyu-50670646.html",
-   "ts": "04:12",
-   "age": 33
-  },
-  {
-   "t": "«Росіяни скористаються цим». Чим небезпечне перемир’я на фронті та як новий етап операції Вівальді зірвав плани РФ — інтерв'ю з Романенком",
-   "c": "war",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/ukraine/events/peremir-ya-na-fronti-u-chomu-nebezpeka-ta-shcho-daye-etap-repriza-u-vivaldi-novini-ukrajini-50670768.html",
-   "ts": "04:10",
-   "age": 35
-  },
-  {
-   "t": "Roblox виплатить $75 млн через позов щодо безпеки дітей: що відомо",
+   "t": "Зекономили на вугіллі: ДБР заявило про викриття схеми на понад 21,5 млн грн під час закупівель для ЗСУ",
    "c": "economy",
-   "s": "ТСН",
-   "u": "https://tsn.ua/svit/roblox-vyplatyt-75-mln-cherez-pozov-shchodo-bezpeky-ditey-shcho-vidomo-3252455.html",
-   "ts": "04:09",
-   "age": 36
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kyiv/1469905-zekonomili-na-vugilli-dbr-zaavilo-pro-vikritta-shemi-na-ponad-215-mln-grn-pid-cas-zakupivel-dla-zsu/",
+   "ts": "12:10",
+   "age": 2
   },
   {
-   "t": "6 найбільших запитань про криптобезпеку цього року",
-   "c": "crypto",
-   "s": "Cointelegraph",
-   "u": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": "03:49",
-   "age": 56
+   "t": "«Ми всі на варті Різдва»",
+   "c": "war",
+   "s": "АрміяInform",
+   "u": "https://armyinform.com.ua/2026/12/25/my-vsi-na-varti-rizdva-minoborony-vitaye-ukrayincziv-zi-svyatom/",
+   "ts": "12:10",
+   "age": 2
   },
   {
-   "t": "Папа закликає до миру під час Святвечірньої меси",
+   "t": "Холостяк-15: де дивитися онлайн та чого очікувати від фіналу",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/holostyak-final-2026-de-divitis-onlayn-chogo-ochikuvati-vid-finalu_n3233014",
+   "ts": "12:10",
+   "age": 2
+  },
+  {
+   "t": "Менш ніж через два тижні після повідомлення про відсутність нових Патріотів Трамп каже, що Україна їх отримає",
+   "c": "war",
+   "s": "Euromaidan Press",
+   "u": "https://euromaidanpress.com/2026/12/25/less-than-two-weeks-after-reportedly-signaling-no-new-patriots-trump-says-ukraine-will-get-some/",
+   "ts": "12:09",
+   "age": 3
+  },
+  {
+   "t": "Окупанти «націоналізували» у Криму ще три виноробні, виноградники та недобудований цех",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/crimea/1469909-okupanti-nacionalizuvali-u-krimu-se-tri-vinorobni-vinogradniki-ta-nedobudovanij-ceh/",
+   "ts": "12:06",
+   "age": 6
+  },
+  {
+   "t": "У Ніжині затримали підозрюваного, який намагався викрасти гроші та ноутбук із банку",
+   "c": "economy",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/chernihiv/1469914-u-nizini-zatrimali-pidozruvanogo-akij-namagavsa-vikrasti-grosi-ta-noutbuk-iz-banku/",
+   "ts": "12:05",
+   "age": 7
+  },
+  {
+   "t": "Україна: різдвяне перемир'я в основному тримається, незважаючи на незначні порушення",
+   "c": "ukraine",
+   "s": "DW",
+   "u": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-all-1573-xml-mrss",
+   "ts": "12:03",
+   "age": 9
+  },
+  {
+   "t": "Клінт Іствуд: художник-протеїст, шепот Оскара та модний інфлюенсер",
+   "c": "culture",
+   "s": "NYT Arts",
+   "u": "https://www.nytimes.com/2026/12/25/arts/clint-eastwood-movies-oscars.html",
+   "ts": "12:01",
+   "age": 11
+  },
+  {
+   "t": "Ворожнечі та багатство: спадкоємиця французької фрі подає до суду на сімейну фірму",
+   "c": "eupo",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
+   "ts": "12:01",
+   "age": 11
+  },
+  {
+   "t": "6 нових фільмів, про які наші критики говорять цього тижня",
+   "c": "culture",
+   "s": "NYT Arts",
+   "u": "https://www.nytimes.com/2026/12/25/movies/6-new-movies-our-critics-are-talking-about-this-week.html",
+   "ts": "12:01",
+   "age": 11
+  },
+  {
+   "t": "Хочете угоду на конфіскований автомобіль? Готель, пов'язаний з наркотиками? Цей аукціон для вас.",
+   "c": "politics",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/2026/12/25/world/americas/mexico-narco-auction.html",
+   "ts": "12:01",
+   "age": 11
+  },
+  {
+   "t": "Російські загрози в Європі зростають. Компанії хочуть захистити себе.",
+   "c": "economy",
+   "s": "NYT Business",
+   "u": "https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html",
+   "ts": "12:00",
+   "age": 12
+  },
+  {
+   "t": "Катар, маючи власний величезний резервуар газу, купує в Америки",
+   "c": "economy",
+   "s": "NYT Business",
+   "u": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
+   "ts": "12:00",
+   "age": 12
+  },
+  {
+   "t": "А.І. Агент зробив мої святкові покупки. Це (переважно) врятувало Різдво.",
+   "c": "economy",
+   "s": "NYT Business",
+   "u": "https://www.nytimes.com/2026/12/25/business/ai-agent-christmas-shopping.html",
+   "ts": "12:00",
+   "age": 12
+  },
+  {
+   "t": "28 цікавих речей, якими можна зайнятися в Нью-Йорку напередодні Нового року",
+   "c": "culture",
+   "s": "NYT Arts",
+   "u": "https://www.nytimes.com/2026/12/25/arts/nyc-new-years-eve-things-to-do.html",
+   "ts": "12:00",
+   "age": 12
+  },
+  {
+   "t": "На Різдво у Хмельницькому нагадали про військовополонених і безвісти зниклих",
+   "c": "economy",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/khmelnytskiy/1469850-na-rizdvo-u-hmelnickomu-nagadali-pro-vijskovopolonenih-i-bezvisti-zniklih/",
+   "ts": "12:00",
+   "age": 12
+  },
+  {
+   "t": "«Гаррі Поттер» як драма епохи? HBO спирається на ностальгію 90-х.",
+   "c": "culture",
+   "s": "NYT Arts",
+   "u": "https://www.nytimes.com/2026/12/25/arts/television/harry-potter-and-the-philosophers-stone-hbo.html",
+   "ts": "12:00",
+   "age": 12
+  },
+  {
+   "t": "«Штучний» акторський посібник: Хто грає Сема Альтмана та інших",
+   "c": "economy",
+   "s": "NYT Business",
+   "u": "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html",
+   "ts": "12:00",
+   "age": 12
+  },
+  {
+   "t": "Священик, який став ді-джеєм",
    "c": "world",
    "s": "NYT World",
-   "u": "https://www.nytimes.com/2026/12/24/world/europe/pope-leo-christmas-eve-mass.html",
-   "ts": "03:34",
-   "age": 71
+   "u": "https://www.nytimes.com/2026/12/25/world/europe/priest-dj.html",
+   "ts": "12:00",
+   "age": 12
   },
   {
-   "t": "\"Треба бути відвертими\": експерт пояснив, на яку сторону Трамп остаточно став у 2026 році",
-   "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/donald-tramp-volodimir-putin-shho-pokazav-2026-rik_n3232295",
-   "ts": "03:29",
-   "age": 76
-  },
-  {
-   "t": "Помер Лі Стрінгер, який написав знамениті мемуари про бездомність",
-   "c": "books",
-   "s": "NYT Books",
-   "u": "https://www.nytimes.com/2026/12/24/nyregion/caverly-lee-stringer-dead.html",
-   "ts": "03:25",
-   "age": 80
-  },
-  {
-   "t": "Шторм напередодні Різдва приніс США хаос і попередження про повінь",
-   "c": "war",
-   "s": "BBC World",
-   "u": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-   "ts": "03:21",
-   "age": 84
-  },
-  {
-   "t": "Християни Гази відзначають четверте Різдво на тлі геноциду",
-   "c": "world",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss",
-   "ts": "03:19",
-   "age": 86
-  },
-  {
-   "t": "Укрзалізниця у грудні перевезла на експорт майже 40% менше зерна, ніж торік",
-   "c": "ukraine",
-   "s": "NV",
-   "u": "https://biz.nv.ua/ukr/markets/eksport-zerna-zalizniceyu-obsyagi-vpali-na-39-u-grudni-porivnyano-z-2025-50670851.html",
-   "ts": "03:17",
-   "age": 88
-  },
-  {
-   "t": "Лівія знову відкриває міжнародний аеропорт Тріполі після 12 років закриття",
-   "c": "economy",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
-   "ts": "03:15",
-   "age": 90
-  },
-  {
-   "t": "Трамп заявив про намір обмежити доступ Китаю до передових американських чипів",
-   "c": "tech",
-   "s": "ТСН",
-   "u": "https://tsn.ua/svit/tramp-zaiavyv-pro-namir-obmezyty-dostup-kytaiu-do-peredovykh-amerykanskykh-chypiv-3252451.html",
-   "ts": "03:07",
-   "age": 98
-  },
-  {
-   "t": "ЗМІ: Єврейська громада Запоріжжя готується до екстреної евакуації",
-   "c": "ukraine",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/25/8069366/",
-   "ts": "02:55",
-   "age": 110
-  },
-  {
-   "t": "Пробудження о третій годині ночі. Як популярний святковий напій впливає на якість сну",
-   "c": "ukraine",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/food/drink/vpliv-alkogolyu-na-son-chomu-vino-za-vechereyu-porushuye-vidpochinok-50670234.html",
-   "ts": "02:51",
-   "age": 114
-  },
-  {
-   "t": "На окупованій ЗАЕС запасів дизельного пального вистачить приблизно на 20 діб блекауту",
-   "c": "ukraine",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/ukraine/events/zaporizka-aes-zapasi-dizelnogo-palnogo-popovnili-dlya-20-dib-rezervu-50670846.html",
-   "ts": "02:50",
-   "age": 115
-  },
-  {
-   "t": "Ховався близько місяця в трубі: в Україні вперше взяли в полон мексиканця",
+   "t": "Парковка чи схованка: чому автомобіль опинився на дні Трубежа",
    "c": "ukraine",
    "s": "24 канал",
-   "u": "https://24tv.ua/ukrayini-vpershe-vzyali-polon-meksikantsya-detali-vid-hochu-zhiti_n3232387",
-   "ts": "02:43",
-   "age": 122
+   "u": "https://24tv.ua/auto/parkovka_chy_skhovanka_chomu_avtomobil_opynyvsia_na_dni_trubezhu_n79054",
+   "ts": "12:00",
+   "age": 12
   },
   {
-   "t": "Путін визначив план-максимум до 24 лютого. До чого готуватися",
-   "c": "ukraine",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/opinion/putin-dav-zavdannya-shchodo-zaporizhzhya-politolog-pro-plan-maksimum-kremlya-do-24-lyutogo-50670644.html",
-   "ts": "02:31",
-   "age": 134
-  },
-  {
-   "t": "«Шейх-шпигун» ОАЕ відмовляється від 49% акцій у запропонованому сім’єю Трампа криптобанку, повідомляє джерело",
-   "c": "economy",
-   "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-   "ts": "02:22",
-   "age": 143
-  },
-  {
-   "t": "Трамп каже, що Рубіо «багато розмовляє» з Кубою, називає острів «країною-невдахою»",
-   "c": "politics",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
-   "ts": "02:21",
-   "age": 144
-  },
-  {
-   "t": "Як це працювати в різдвяну зміну - від тих, хто на передовій NHS",
-   "c": "health",
-   "s": "BBC Health",
-   "u": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&at_campaign=rss",
-   "ts": "02:06",
-   "age": 158
-  },
-  {
-   "t": "Війна в Ірані в прямому ефірі: США стверджують, що Іран «бреше» про наїзд танкерів на шахти в Ормузі",
+   "t": "\"Путін продовжує отримувати подарунки й просто чекає на нові\": інтерв'ю експосла США в Україні про політику Трампа і шанси на допомогу Києву",
    "c": "war",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
-   "ts": "02:00",
-   "age": 165
+   "s": "24 канал",
+   "u": "https://24tv.ua/peregovori-rosiyeyu-garantiyi-bezpeki-raketi-patriot-intervyu_n3232902",
+   "ts": "12:00",
+   "age": 12
   },
   {
-   "t": "Пола нокаутували перед фарсовим протистоянням KSI",
+   "t": "«Ви ризикуєте життями». Шотландський футболіст помер від розриву кишківника після різдвяного матчу на крижаному полі",
    "c": "sport",
-   "s": "BBC Sport",
-   "u": "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo?at_medium=RSS&at_campaign=rss",
-   "ts": "01:52",
-   "age": 173
-  },
-  {
-   "t": "Австралійський материк перше за 20 років святкує біле Різдво",
-   "c": "health",
-   "s": "BBC World",
-   "u": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-   "ts": "01:45",
-   "age": 180
-  },
-  {
-   "t": "У Києві без тепла залишилися 2100 багатоповерхівок: відновлення може тривати до семи днів",
-   "c": "ukraine",
    "s": "NV",
-   "u": "https://nv.ua/ukr/kyiv/punkti-nezlamnosti-u-kiyevi-vidnovlennya-tepla-pislya-ataki-ta-poshkodzhen-50670849.html",
-   "ts": "01:41",
-   "age": 184
+   "u": "https://sport.nv.ua/ukr/football/dzheyms-meyn-pomer-pislya-travmi-na-matchi-gibernian-tragediya-na-rizdvo-1909-roku-50670458.html",
+   "ts": "12:00",
+   "age": 12
+  },
+  {
+   "t": "Від «Архангела» до сучасного воїна: як українське мистецтво переосмислює образ захисника",
+   "c": "tech",
+   "s": "AIN.UA",
+   "u": "https://ain.ua/2026/12/23/vid-arxangela-do-sucasnogo-voyina-iak-ukrayinske-mistectvo-pereosmisliuje-obraz-zaxisnika/",
+   "ts": "12:00",
+   "age": 12
+  },
+  {
+   "t": "«Хроніки Нарнії», «Діти крові й кістки» та «Таємниця служниці»: які книжки екранізують у 2027 році",
+   "c": "culture",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/culture/1469898-hroniki-narnii-diti-krovi-j-kistki-ta-taemnica-sluznici-aki-knizki-ekranizuut-u-2027-roci/",
+   "ts": "11:59",
+   "age": 13
+  },
+  {
+   "t": "Грант від Світового банку: на що Україна отримає понад 13 мільйонів доларів",
+   "c": "economy",
+   "s": "24 канал",
+   "u": "https://24tv.ua/granti-dlya-ukrayini-yaki-ekologichni-proyekti-zaluchat-groshi_n3233021",
+   "ts": "11:59",
+   "age": 13
+  },
+  {
+   "t": "Не вистачає одного року стажу: як вийти на пенсію за таких обставин",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/stazh-dlya-pensiyi-shho-robiti-koli-brakuye-odnogo-roku_n3232178",
+   "ts": "11:58",
+   "age": 14
+  },
+  {
+   "t": "«Сьогодні Різдво в Україні». Ігор Кравчук із Житомирщини про дві зими в російському полоні",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/zhytomyr/1469860-sogodni-rizdvo-v-ukraini-igor-kravcuk-iz-zitomirsini-pro-dvi-zimi-v-rosijskomu-poloni/",
+   "ts": "11:56",
+   "age": 16
   }
  ]
 };
