@@ -3,7 +3,7 @@
 """
 IBONARIUM PRESS — автоматизована щоденна газета.
 
-Щодня о 09:00 за Києвом (повтори 09:15/09:30/09:45, поки випуск не вийде) скрипт:
+Щодня вранці за Києвом (щойно спрацьовує щоденний workflow) скрипт:
   1. збирає новини з RSS-джерел України та світу;
   2. сортує за категоріями: Україна, світ, політика, економіка,
      технології, культура, спорт;
@@ -424,6 +424,14 @@ def first_sentence(text, maxlen=220):
 IMG_EXT = re.compile(r'\.(jpe?g|png|webp)(\?|$)', re.I)
 IMG_TAG = re.compile(r'<img[^>]+src=["\']?(https?://[^"\'> ]+)', re.I)
 
+# Файли-заглушки, які фіди віддають замість фото матеріалу: Суспільне, наприклад,
+# майже до кожної новини прикладає default.jpg — темну заставку «СУСПІЛЬНЕ
+# НОВИНИ» з логотипом. Такий кадр у газеті виглядає як «закрите» фото, тому
+# ці URL відсіюємо ще на етапі збору (разом із логотипами й аватарами нижче).
+PLACEHOLDER_RX = re.compile(
+    r'/(default|placeholder|noimage|no-image|no_image|noimageavailable|'
+    r'stub|blank|empty)\.[a-z0-9]{2,5}(\?|$)', re.I)
+
 
 def entry_images(e):
     urls = []
@@ -448,7 +456,8 @@ def entry_images(e):
             u = 'https:' + u
         low = u.lower()
         if u.startswith('http') and IMG_EXT.search(u) and \
-                'logo' not in low and 'sprite' not in low and 'avatar' not in low and '.svg' not in low:
+                'logo' not in low and 'sprite' not in low and 'avatar' not in low and '.svg' not in low \
+                and not PLACEHOLDER_RX.search(low):
             if u not in seen:
                 seen.add(u)
                 out.append(u)
@@ -585,7 +594,49 @@ def collect_news(max_stories=90):
 
 
 # ---------------------------------------------------------------- зображення
+# URL, що вже розпізнано як заставку/логотип (мемо в межах процесу: одне фото
+# перевіряється один раз, навіть якщо його брали кілька блоків верстки)
+_IMG_BLOCKED = set()
+
+
+def is_brand_screen(im):
+    """Чи схожий кадр на заставку телеканалу / плакат-картку (логотип і текст
+    на темному тлі).
+
+    Ознаки заставки (калібровано на заставці «СУСПІЛЬНЕ НОВИНИ» та
+    промо-картках телеканалів): темне тло (>55% пікселів майже чорні),
+    невелика частка світлого тексту/логотипа, майже немає кольорового
+    сюжету і велика однорідність — щонайменше 38% кадру лежить у вузькій
+    смузі яскравості навколо моди (пласке тло). Реальне фото — навіть
+    темний нічний або ч/б кадр — має «шумний» тоновий розкид: у перевірених
+    знімків однорідність не перевищує 0.35, у заставок — не нижче 0.41.
+    """
+    try:
+        rgb = im.convert('RGB').resize((64, 36))
+        px = list(rgb.getdata())
+    except Exception:
+        return False
+    n = len(px) or 1
+    dark = lit = colorful = 0
+    hist = [0] * 256
+    for r, g, b in px:
+        v = (r * 299 + g * 587 + b * 114) // 1000
+        hist[v] += 1
+        if v < 46:
+            dark += 1
+        elif v > 205:
+            lit += 1
+        if max(r, g, b) - min(r, g, b) > 36:
+            colorful += 1
+    mode = max(range(256), key=lambda i: hist[i])
+    uniform = sum(hist[max(0, mode - 3):mode + 4]) / n
+    return (dark / n >= 0.55 and lit / n <= 0.30 and colorful / n <= 0.10
+            and uniform >= 0.38)
+
+
 def prep_image(url, ratio, max_w=1500):
+    if url in _IMG_BLOCKED:
+        return None
     key = hashlib.md5(f'{url}|{ratio:.2f}'.encode()).hexdigest()[:16] + '.jpg'
     path = os.path.join(TMP, key)
     if os.path.exists(path) and os.path.getsize(path) > 0:
@@ -596,6 +647,12 @@ def prep_image(url, ratio, max_w=1500):
         im = Image.open(io.BytesIO(r.content))
         im.load()
         im = im.convert('RGB')
+        if is_brand_screen(im):
+            # заставка з логотипом замість фото — іншу верстку не засмічує,
+            # а матеріал отримає наступне своє зображення (якщо воно є)
+            _IMG_BLOCKED.add(url)
+            print(f'  [~] заставка-логотип замість фото — пропускаю: {url[:90]}')
+            return None
         w, h = im.size
         if w < 300 or h < 180:
             return None
@@ -862,12 +919,22 @@ def draw_byline(c, st, x, y):
 
 
 def draw_img_block(c, st, x, y, w, h, ctx):
-    """Фото з підписом; повертає зайняту висоту (0 — якщо фото немає)."""
-    url = next((u for u in st['images'] if u not in ctx.used_urls), None)
-    if not url or h < 56:
+    """Фото з підписом; повертає зайняту висоту (0 — якщо фото немає).
+    Якщо перше зображення матеріалу — заставка/логотип або не завантажилось,
+    пробуємо наступні фото цього матеріалу; якщо придатного немає — блок
+    просто не малюється, а слот заповнює текст чи фото іншого матеріалу."""
+    if h < 56:
         return 0.0
-    path = prep_image(url, w / h)
-    if not path:
+    path = None
+    url = None
+    for cand in st['images']:
+        if cand in ctx.used_urls:
+            continue
+        path = prep_image(cand, w / h)
+        if path:
+            url = cand
+            break
+    if not path or not url:
         return 0.0
     ctx.used_urls.add(url)
     c.drawImage(path, x, y - h, w, h)
@@ -1237,8 +1304,8 @@ def imprint_box(c, x, y, w, h, date_d, number, ctx):
     c.setFont('Serif-Bold', 10.5)
     c.drawString(x + 10, y - 18, 'ПРО ЦЕЙ ВИПУСК')
     srcs = ', '.join(ctx.sources_sample[:7])
-    txt = (f'Випуск № {number:03d} згенеровано автоматично о 09:00 за київським часом '
-           f'{fmt_date_uk(date_d)}. Матеріали зібрано з відкритих RSS-джерел: {srcs} '
+    txt = (f'Випуск № {number:03d} згенеровано автоматично, {fmt_date_uk(date_d)}. '
+           f'Матеріали зібрано з відкритих RSS-джерел: {srcs} '
            'та інших. Повні тексти — за посиланнями на першоджерела на сайті видання. '
            'IBONARIUM PRESS — щоденна газета, яку збирає і верстає машина.')
     stl = ParagraphStyle('im', fontName='Serif', fontSize=8.6, leading=11.6, textColor=INK)
@@ -1572,7 +1639,7 @@ def _cover_badge(d, W, H, m, S, number, date_d):
     якщо бейдж ширший за обкладинку — кегль обережно зменшується."""
     fpath = _find_font('liberationsans-bold.ttf', 'dejavusans-bold.ttf')
     big = f'ВИПУСК № {number:03d}'
-    small = date_d.strftime('%d.%m.%Y').upper() + ' · КИЇВ · 09:00'
+    small = date_d.strftime('%d.%m.%Y').upper() + ' · КИЇВ · ЩОДЕННА'
     pad = int(14 * S)                       # внутрішні поля тексту
     size_big = max(10, int(30 * S))
     size_sm = max(8, int(13 * S))
@@ -2503,11 +2570,13 @@ def main():
     if not args.no_cover:
         try:
             # спершу пробуємо мозаїку з фото дня: топ-матеріали з зображеннями
-            # (фото з водяним лого джерела — на обкладинку не беремо)
+            # (фото з водяним лого джерела та заставки-логотипи — на обкладинку
+            # не беруться; запас кандидатів збільшено, щоб після відсіювання
+            # заставок і недовантажених фото їх лишилося достатньо)
             tiles = []
             cands = [st for st in sorted(pool, key=lambda s: s['score'], reverse=True)
                      if st['images']
-                     and st['source'] not in COVER_EXCLUDE_SOURCES][:12]
+                     and st['source'] not in COVER_EXCLUDE_SOURCES][:24]
             if cands:
                 with ThreadPoolExecutor(max_workers=8) as ex:
                     futs = {ex.submit(prep_image, st['images'][0], 1.60, 900): st
