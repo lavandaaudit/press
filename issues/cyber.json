@@ -1,22 +1,22 @@
 {
  "ok": true,
- "updated": "12:13, 25.12.2026",
- "count24": 10,
+ "updated": "11:43, 26.12.2026",
+ "count24": 8,
  "items": [
   {
-   "t": "Помилка сертифіката iOS може дозволити зловмисникам змусити iPhone відкривати PDF-файли AirDrop без дотику",
+   "t": "Nexi Breach розкриває дані карток приблизно з 42 000 транзакцій, включаючи деякі CVV",
    "s": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+   "u": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
   },
   {
-   "t": "Витік ключа Adoptium, який використовувався для підпису списку Temurin 17 Marketplace зі зміненою URL-адресою для завантаження",
+   "t": "WebRTC Skimmer міг вкрасти дані кредитних карток понад 32 000 клієнтів Supré",
    "s": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
+   "u": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
   },
   {
-   "t": "Google виявив бекдор Linux, прихований у пакеті Anacron, який поставляється з Ubuntu і Debian",
+   "t": "Операція з кібершахрайства під керівництвом ІНТЕРПОЛу вилучила 142 мільйони доларів США, ідентифікувала 5760 підозрюваних",
    "s": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+   "u": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
   }
  ],
  "note": "Моніторинг BleepingComputer · The Hacker News · без ключів."
