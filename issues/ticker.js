@@ -1,15 +1,87 @@
 window.IBONARIUM_TICKER = {
- "updatedAt": "2026-12-26T22:45:42+02:00",
- "feedsOk": 39,
+ "updatedAt": "2026-12-26T23:04:08+02:00",
+ "feedsOk": 40,
  "feedsTotal": 55,
  "items": [
   {
-   "t": "Як українці 18−23 років заробляють і стають фінансово самостійними — дослідження",
+   "t": "Важкий час для впливових людей",
    "c": "tech",
+   "s": "TechCrunch",
+   "u": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+   "ts": "22:56",
+   "age": 7
+  },
+  {
+   "t": "У цих містах Польщі найвищий рівень злочинності: вони популярні серед українців",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/riven-zlochinnosti-polshhi-yakih-mistah-vin-nayvishhiy_n3233632",
+   "ts": "22:56",
+   "age": 8
+  },
+  {
+   "t": "Повінь, пов’язана з Ель-Ніньо, зсуви вбили 17 людей в Еквадорі",
+   "c": "science",
+   "s": "Phys.org",
+   "u": "https://phys.org/news/2026-12-el-niolinked-landslides-ecuador.html",
+   "ts": "22:52",
+   "age": 11
+  },
+  {
+   "t": "Астронавти здійснять другий вихід у відкритий космос, щоб замінити насос охолодження МКС",
+   "c": "science",
+   "s": "Phys.org",
+   "u": "https://phys.org/news/2026-12-astronauts-spacewalk-iss-cooling.html",
+   "ts": "22:52",
+   "age": 12
+  },
+  {
+   "t": "Пенсія буде меншою на 75%: чому українці можуть залишитись без грошей після свят",
+   "c": "politics",
+   "s": "24 канал",
+   "u": "https://24tv.ua/pensiya-ukrayini-skorotyat-komu-chomu-zmenshat-viplati_n3233306",
+   "ts": "22:48",
+   "age": 16
+  },
+  {
+   "t": "Онлайн нічних атак Росії: у Запоріжжі пожежа у багатоповерхівці, у Львові пролунали вибухи",
+   "c": "ukraine",
    "s": "NV",
-   "u": "https://biz.nv.ua/ukr/finance/viyna-v-ukrajini-ta-robota-dlya-molodi-skilki-zaroblyayut-ukrajinci-vikom-vid-18-do-23-rokiv-50668619.html",
+   "u": "https://nv.ua/ukr/ukraine/events/rosiyski-ataki-na-ukrajinu-v-nich-z-26-na-27-grudnya-2026-roku-vsi-podrobici-onlayn-50671124.html",
+   "ts": "22:48",
+   "age": 16
+  },
+  {
+   "t": "У натовпі в Нігерії загинула 21 людина, яка чекала їжі та різдвяних подарунків",
+   "c": "world",
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+   "ts": "22:45",
+   "age": 18
+  },
+  {
+   "t": "Двоє людей загинули під час атаки хуситів на столицю Саудівської Аравії, повідомляє влада",
+   "c": "world",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
+   "ts": "22:45",
+   "age": 18
+  },
+  {
+   "t": "Заголовок: Росія масовано атакує захід України, запустили нові цілі: де зараз небезпечно (мапа)",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/ukrayina/zaholovok-rosiia-masovano-atakuye-zakhid-ukrayiny-zapustyly-novi-tsili-de-zaraz-nebezpechno-mapa-3253611.html",
+   "ts": "22:44",
+   "age": 19
+  },
+  {
+   "t": "Москва націлилась на Варшаву?: Польща відкрила вогонь по дронах РФ, біля кордонів засікли літак — всі детал",
+   "c": "war",
+   "s": "ТСН",
+   "u": "https://tsn.ua/svit/rosiyskyy-litak-rozvidnyk-znovu-nablyzyvsia-do-polshchi-varshava-pidniala-vynyshchuvachi-3253535.html",
    "ts": "22:43",
-   "age": 2
+   "age": 20
   },
   {
    "t": "Конфлікт на Кіровоградщині завершився стріляниною: троє поранених підлітків у лікарні",
@@ -17,15 +89,23 @@ window.IBONARIUM_TICKER = {
    "s": "NV",
    "u": "https://nv.ua/ukr/ukraine/events/strilyanina-u-kam-yanci-troye-nepovnolitnih-distali-poranennya-50671127.html",
    "ts": "22:43",
-   "age": 2
+   "age": 21
   },
   {
-   "t": "Онлайн нічних атак Росії: у Запоріжжі пожежа у багатоповерхівці, у Львові пролунали вибухи",
-   "c": "ukraine",
+   "t": "Як українці 18−23 років заробляють і стають фінансово самостійними — дослідження",
+   "c": "tech",
    "s": "NV",
-   "u": "https://nv.ua/ukr/ukraine/events/rosiyski-ataki-na-ukrajinu-v-nich-z-26-na-27-grudnya-2026-roku-vsi-podrobici-onlayn-50671124.html",
-   "ts": "22:40",
-   "age": 5
+   "u": "https://biz.nv.ua/ukr/finance/viyna-v-ukrajini-ta-robota-dlya-molodi-skilki-zaroblyayut-ukrajinci-vikom-vid-18-do-23-rokiv-50668619.html",
+   "ts": "22:43",
+   "age": 21
+  },
+  {
+   "t": "«Ми вже не чекали на порятунок»: як військові переобладнали наземного робота й евакуювали людей",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1470365-mi-vze-ne-cekali-na-poratunok-ak-vijskovi-pereobladnali-nazemnogo-robota-j-evakuuvali-ludej-video/",
+   "ts": "22:42",
+   "age": 21
   },
   {
    "t": "Росіяни атакували критичну інфраструктуру на Хмельниччині, пошкоджено будинки",
@@ -33,7 +113,15 @@ window.IBONARIUM_TICKER = {
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/26/8069560/",
    "ts": "22:39",
-   "age": 6
+   "age": 25
+  },
+  {
+   "t": "За другий день «різдвяного» перемир'я екіпажі «Проліски» евакуювали із прифронту Донеччини 183 людини",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1470363-za-drugij-den-rizdvanogo-peremira-ekipazi-proliski-evakuuvali-iz-prifrontu-doneccini-183-ludini/",
+   "ts": "22:39",
+   "age": 25
   },
   {
    "t": "«Бачила все на власні очі». Христина Решетнік відповіла на припущення, що фінал Холостяка перезняли",
@@ -41,7 +129,15 @@ window.IBONARIUM_TICKER = {
    "s": "NV",
    "u": "https://life.nv.ua/ukr/znamenitosti/holostyak-2026-hristina-reshetnik-ziznalasya-chi-mogli-pereznyati-final-z-v-yacheslavom-kravcovim-50671131.html",
    "ts": "22:32",
-   "age": 13
+   "age": 32
+  },
+  {
+   "t": "«Моїй дитині з цією кулею жити все життя» — мама дівчини, яку поранили в селищі Кам'янець на Кіровоградщині",
+   "c": "ukraine",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kropyvnytskiy/1470366-moij-ditini-z-cieu-kuleu-ziti-vse-zitta-mama-divcini-aku-poranili-v-selisi-kamanec-na-kirovogradsini/",
+   "ts": "22:31",
+   "age": 32
   },
   {
    "t": "Потенційний трансфер Довбика спричинив фінансові проблеми в європейському клубі",
@@ -49,7 +145,7 @@ window.IBONARIUM_TICKER = {
    "s": "24 канал",
    "u": "https://24tv.ua/artem-dovbik-transfer-pereyde-futbolist-zbirnoyi-ukrayini-valensiyu_n3233658",
    "ts": "22:30",
-   "age": 15
+   "age": 34
   },
   {
    "t": "Сирійська мати та маленька донька депортовані з Німеччини",
@@ -57,7 +153,7 @@ window.IBONARIUM_TICKER = {
    "s": "DW Німеччина",
    "u": "https://www.dw.com/en/syrian-mother-and-toddler-daughter-deported-from-germany/a-80298655?maca=en-rss-en-ger-1023-xml-mrss",
    "ts": "22:30",
-   "age": 15
+   "age": 34
   },
   {
    "t": "У Львові пролунали вибухи: місто атакують реактивні дрони",
@@ -65,7 +161,7 @@ window.IBONARIUM_TICKER = {
    "s": "24 канал",
    "u": "https://24tv.ua/lvovi-prolunali-vibuhi-misto-atakuyut-reaktivni-droni_n3233665",
    "ts": "22:27",
-   "age": 18
+   "age": 37
   },
   {
    "t": "Тисячі людей прислухаються до заклику Нетаньяху провести новий антиурядовий мітинг в Ізраїлі",
@@ -73,7 +169,15 @@ window.IBONARIUM_TICKER = {
    "s": "NYT World",
    "u": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
    "ts": "22:26",
-   "age": 19
+   "age": 37
+  },
+  {
+   "t": "Частина Миколаєва залишилася без світла через аварію",
+   "c": "ukraine",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/mykolaiv/1470369-castina-mikolaeva-zalisilasa-bez-svitla-cerez-avariu/",
+   "ts": "22:26",
+   "age": 37
   },
   {
    "t": "На фронті за день 130 боїв, на Покровському напрямку відбито 20 атак",
@@ -81,7 +185,7 @@ window.IBONARIUM_TICKER = {
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/26/8069559/",
    "ts": "22:26",
-   "age": 19
+   "age": 38
   },
   {
    "t": "Ідеальний зимовий глінтвейн удома: 2 перевірені рецепти – класичний і безалкогольний",
@@ -89,7 +193,7 @@ window.IBONARIUM_TICKER = {
    "s": "24 канал",
    "u": "https://24tv.ua/glintveyn-udoma-retsept-klasichnogo-bezalkogolnogo-napoyu_n3233616",
    "ts": "22:26",
-   "age": 19
+   "age": 38
   },
   {
    "t": "Ірак у стані підвищеної готовності після того, як Катаїб Хезболла погрожує посольству США",
@@ -97,15 +201,23 @@ window.IBONARIUM_TICKER = {
    "s": "Al Jazeera",
    "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
    "ts": "22:22",
-   "age": 22
+   "age": 41
   },
   {
-   "t": "Арбітр \"запанікував\" - Іраола критикує рахунок Халла",
+   "t": "Пошкоджені будинки та автомобілі: наслідки російського обстрілу Хмельниччини 26 грудня",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/khmelnytskiy/1470367-poskodzeni-budinki-ta-avtomobili-naslidki-rosijskogo-obstrilu-hmelniccini-26-grudna/",
+   "ts": "22:22",
+   "age": 41
+  },
+  {
+   "t": "Арбітр \"запанікував\" - Іраола критикував рахунок Халла",
    "c": "sport",
    "s": "BBC Sport",
    "u": "https://www.bbc.co.uk/sport/football/videos/c3ewwx9d49nlo?at_medium=RSS&at_campaign=rss",
    "ts": "22:22",
-   "age": 23
+   "age": 42
   },
   {
    "t": "Манчестер Юнайтед і Барселона дивляться на Матету - недільні плітки",
@@ -113,7 +225,7 @@ window.IBONARIUM_TICKER = {
    "s": "BBC Sport",
    "u": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo?at_medium=RSS&at_campaign=rss",
    "ts": "22:21",
-   "age": 24
+   "age": 42
   },
   {
    "t": "Трагедія в італійському футболі: 19-річний гравець помер уві сні",
@@ -121,7 +233,7 @@ window.IBONARIUM_TICKER = {
    "s": "NV",
    "u": "https://sport.nv.ua/ukr/football/samuele-espozito-pomer-u-19-rokiv-futbolist-portichi-pishov-iz-zhittya-uvi-sni-50671133.html",
    "ts": "22:21",
-   "age": 24
+   "age": 43
   },
   {
    "t": "Перете кухонні рушники разом з одягом? : ця звичка може створити проблеми",
@@ -129,119 +241,7 @@ window.IBONARIUM_TICKER = {
    "s": "ТСН",
    "u": "https://tsn.ua/other/perete-kukhonni-rushnyky-razom-z-odiahom-tsia-zvychka-moze-stvoryty-problemy-3253607.html",
    "ts": "22:20",
-   "age": 25
-  },
-  {
-   "t": "Гомес не знає, чому його попросили залишити поле",
-   "c": "sport",
-   "s": "BBC Sport",
-   "u": "https://www.bbc.co.uk/sport/football/videos/c6dxx90npvvdo?at_medium=RSS&at_campaign=rss",
-   "ts": "22:19",
-   "age": 26
-  },
-  {
-   "t": "Чи є гріхом зміна імені у паспорті: священник відповів",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/ukrayina/chy-ye-hrikhom-zmina-imeni-u-pasporti-sviashchennyk-vidpoviv-3253603.html",
-   "ts": "22:19",
-   "age": 26
-  },
-  {
-   "t": "Рубіо знаходить в історії план нового імперіалізму США",
-   "c": "world",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
-   "ts": "22:18",
-   "age": 27
-  },
-  {
-   "t": "Ворог атакував багатоповерхівку у Запоріжжі: палають кілька поверхів",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/rosiya-atakuvala-bagatopoverhivku-zaporizhzhi-26-grudnya-troh_n3233660",
-   "ts": "22:16",
-   "age": 29
-  },
-  {
-   "t": "Росія вдарила просто по багатоповерхівці у великому обласному центрі: спалахнула пожежа — перші деталі",
-   "c": "society",
-   "s": "ТСН",
-   "u": "https://tsn.ua/ukrayina/rosiia-vdaryla-prosto-po-bahatopoverkhivtsi-u-velykomu-oblasnomu-tsentri-spalakhnula-pozeza-pershi-detali-3253595.html",
-   "ts": "22:15",
-   "age": 30
-  },
-  {
-   "t": "В Одесі водій збив чотирьох дітей на пішохідному переході — фото",
-   "c": "ukraine",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/ukraine/events/dtp-v-odesi-chetvero-ditey-potrapili-do-likarni-pislya-najizdu-avtomobilya-50671132.html",
-   "ts": "22:14",
-   "age": 31
-  },
-  {
-   "t": "Росія атакує Україну \"Шахедами\", тривога лунає у Львові: де ще є небезпека атаки",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/ataka-bpla-sogodni-26-grudnya-kudi-rosiya-zapustila-droni-raketi_n3233342",
-   "ts": "22:11",
-   "age": 34
-  },
-  {
-   "t": "Росія обстріляла Київ ракетами незабаром після закінчення першого різдвяного перемир'я",
-   "c": "economy",
-   "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
-   "ts": "22:05",
-   "age": 40
-  },
-  {
-   "t": "У Сербії збили дрон поблизу заводу вибухівки, де два тижні тому стався масштабний вибух",
-   "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/serbski-viyskovi-zbili-bezpilotnik-poblizu-zavodu-persha-iskra_n3233651",
-   "ts": "22:04",
-   "age": 40
-  },
-  {
-   "t": "У Харкові є річка, яку майже ніхто не бачить: де вона ховається і як дала назву цілому району",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/richka-nemishlya-harkovi-de-vona-protikaye-chomu-yiyi-chest-nazvali_n3232301",
-   "ts": "22:04",
-   "age": 41
-  },
-  {
-   "t": "Шторка для душу вже неактуальна: чим її замінити, щоб у ванній не було плісняви",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/other/shtorka-dlia-dushu-vze-neaktualna-chym-yiyi-zaminyty-shchob-u-vanniy-ne-bulo-plisniavy-3253591.html",
-   "ts": "22:02",
    "age": 43
-  },
-  {
-   "t": "На Кіровоградщині сталася стрілянина, постраждали неповнолітні",
-   "c": "society",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/26/8069557/",
-   "ts": "22:02",
-   "age": 43
-  },
-  {
-   "t": "Корецький та Хмара анонсували посилення ППО Запоріжжя та області",
-   "c": "war",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/life/_koreckij-ta-hmara-anonsuvali-posilennya-ppo-zaporizhzhya-ta-oblasti/1265061",
-   "ts": "22:00",
-   "age": 44
-  },
-  {
-   "t": "Глостер посідає третє місце після перемоги в Сейлі",
-   "c": "sport",
-   "s": "BBC Sport",
-   "u": "https://www.bbc.co.uk/sport/rugby-union/articles/cw20x3xljnx8o?at_medium=RSS&at_campaign=rss",
-   "ts": "21:57",
-   "age": 47
   }
  ]
 };
