@@ -1,246 +1,246 @@
 window.IBONARIUM_TICKER = {
- "updatedAt": "2026-12-26T12:34:30+02:00",
- "feedsOk": 40,
+ "updatedAt": "2026-12-26T18:14:25+02:00",
+ "feedsOk": 39,
  "feedsTotal": 55,
  "items": [
   {
-   "t": "Є влучання та численні вибухи: у російській Пермі дрони атакували важливі об'єкти ВПК",
-   "c": "war",
+   "t": "Росія пригрозила продовжити війну без гарантій безпеки, які її влаштують",
+   "c": "politics",
    "s": "24 канал",
-   "u": "https://24tv.ua/ye-vluchannya-chislenni-vibuhi-rosiyskiy-permi-droni-atakuvali_n3233455",
-   "ts": "12:32",
+   "u": "https://24tv.ua/rosiya-visunula-umovu-dlya-pripinennya-viyni-shho-vimagaye-kreml_n3233581",
+   "ts": "18:12",
    "age": 2
   },
   {
-   "t": "99 пам'ятників у 44 країнах світу: кому з українців встановили найбільше монументів за кордоном",
+   "t": "Dacia Logan проїхала понад мільйон кілометрів з рідним двигуном: що ремонтували за 18 років",
    "c": "ukraine",
    "s": "24 канал",
-   "u": "https://24tv.ua/taras-shevchenko-maye-pamyatniki-44-krayinah-skilki-yih-zagalom_n3233139",
-   "ts": "12:32",
-   "age": 2
-  },
-  {
-   "t": "Росіян зобов'язали виступати в «нейтральному» статусі на Грендслемі з дзюдо через санкції ЄС: РФ відмовилася від участі",
-   "c": "politics",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1470210-rosian-zobovazali-vistupati-v-nejtralnomu-statusi-na-grendslemi-z-dzudo-cerez-sankcii-es-rf-vidmovilasa-vid-ucasti/",
-   "ts": "12:30",
-   "age": 3
-  },
-  {
-   "t": "Нацбанк встановив курс валют на вихідні і понеділок",
-   "c": "economy",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/economics/_nacbank-vstanoviv-kurs-valyut-na-vihidni-i-ponedilok/1265039",
-   "ts": "12:28",
+   "u": "https://24tv.ua/auto/dacia_logan_proikhala_ponad_milion_kilometriv_iz_ridnym_dvyhunom_shcho_remontuvaly_za_18_rokiv_n79084",
+   "ts": "18:08",
    "age": 6
   },
   {
-   "t": "Окупанти імітують відновлення мосту через Керченську протоку, наражаючи водіїв на небезпеку",
-   "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/crimea/1470219-okupanti-imituut-vidnovlenna-mostu-cerez-kercensku-protoku-narazauci-vodiiv-na-nebezpeku-cistikov/",
-   "ts": "12:25",
-   "age": 8
-  },
-  {
-   "t": "Наїхав на відбійник: на Чернігівщині відсторонили від керування нетверезого водія",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/chernihiv/1470224-naihav-na-vidbijnik-na-cernigivsini-vidstoronili-vid-keruvanna-netverezogo-vodia/",
-   "ts": "12:22",
-   "age": 12
-  },
-  {
-   "t": "Російський літак міг залетіти до Фінляндії: ЗМІ припустили, що це був за борт",
-   "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/an-124-vps-rosiyi-mig-porushiti-povitryaniy-prostir-finlyandiyi_n3233451",
-   "ts": "12:20",
-   "age": 14
-  },
-  {
-   "t": "Головна порада на співбесіді від CEO ІТ-компанії: будьте готові пояснити, як ви виявляли помилки ШІ",
-   "c": "tech",
-   "s": "Dev.ua",
-   "u": "https://dev.ua/news/holovna-porada-na-spivbesidi-vid-ceo-it-kompanii-1798277429",
-   "ts": "12:20",
-   "age": 14
-  },
-  {
-   "t": "У Нігерії 19 людей загинули у тисняві через фейк про роздачу їжі з нагоди Різдва",
-   "c": "society",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1470221-u-nigerii-19-ludej-zaginuli-u-tisnavi-cerez-fejk-pro-rozdacu-izi-z-nagodi-rizdva/",
-   "ts": "12:19",
-   "age": 15
-  },
-  {
-   "t": "Майже 40 тисяч гривень — зарплата водія тролейбуса: на Хмельниччині роботодавці пропонують понад 2,5 тисячі вакансій",
-   "c": "economy",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/khmelnytskiy/1449999-majze-40-tisac-griven-zarplata-vodia-trolejbusa-na-hmelniccini-robotodavci-proponuut-ponad-25-tisaci-vakansij/",
-   "ts": "12:15",
-   "age": 19
-  },
-  {
-   "t": "До 50 тисяч гривень на місяць: скільки насправді заробляють водії маршруток в Україні",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/skilki-zaroblyayut-vodiyi-avtobusiv-marshrutok-ukrayini-zarplati_n3232424",
-   "ts": "12:15",
-   "age": 19
-  },
-  {
-   "t": "Зелена ялинка вже не в тренді: яким буде новорічний дизайн 2026/2027 року",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/other/zelena-ialynka-vze-ne-v-trendi-iakym-bude-novorychnyy-dyzayn-20262027-roku-3209823.html",
-   "ts": "12:14",
-   "age": 20
-  },
-  {
-   "t": "Ведмеді закріплюють місце в плей-офф, оскільки Біллз наближається до першого сіяного AFC",
+   "t": "Бавумські битви перед тим, як Англія звільнить Південну Африку на 247",
    "c": "sport",
    "s": "BBC Sport",
-   "u": "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo?at_medium=RSS&at_campaign=rss",
-   "ts": "12:13",
+   "u": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss",
+   "ts": "18:04",
+   "age": 10
+  },
+  {
+   "t": "Київ, Одеса та Чернігів. Як проходила різдвяна хода в різних містах України — фото, відео",
+   "c": "ukraine",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/socium/rizdvyana-hoda-v-riznih-oblastyah-ukrajini-koristuvachi-pokazali-kadri-v-threads-50671096.html",
+   "ts": "18:03",
+   "age": 11
+  },
+  {
+   "t": "Росіяни розкуповують нові будинки, побудовані на українському «цвинтарі»",
+   "c": "ukraine",
+   "s": "DW",
+   "u": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-all-1573-xml-mrss",
+   "ts": "18:03",
+   "age": 11
+  },
+  {
+   "t": "Мокрий сніг і тумани - яка погода буде у найближчі дні",
+   "c": "ukraine",
+   "s": "Gazeta.ua",
+   "u": "https://gazeta.ua/articles/life/_mokrij-snig-i-tumani-yaka-pogoda-bude-u-najblizhchi-dni/1265052",
+   "ts": "18:02",
+   "age": 11
+  },
+  {
+   "t": "Батько-мільярдер і життя подалі від камер: що відомо про дітей Джеффа Безоса",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/diti-dzheffa-bezosa-shho-vidomo-pro-chotiroh-spadkoyemtsiv-milyardera_n3233570",
+   "ts": "18:00",
+   "age": 14
+  },
+  {
+   "t": "17 найкращих стартапів у автомобільній, транспортній, космічній та оборонній сферах від Disrupt Startup Battlefield",
+   "c": "tech",
+   "s": "TechCrunch",
+   "u": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+   "ts": "18:00",
+   "age": 14
+  },
+  {
+   "t": "Луламба став наймолодшим володарем короля Георга",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/horse-racing/articles/c94ggjdzrngvo?at_medium=RSS&at_campaign=rss",
+   "ts": "17:59",
+   "age": 14
+  },
+  {
+   "t": "Одразу після завершення перемир’я Росія атакувала Київ балістикою, є загиблий і 14 поранених, столиця частково без води та світла — головне",
+   "c": "war",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/ukraine/events/v-ukrajini-ogolosili-zagrozu-balistiki-raketa-v-napryamku-kiyeva-50671016.html",
+   "ts": "17:58",
+   "age": 16
+  },
+  {
+   "t": "У Харкові російський дрон влучив біля АЗС: загинув водій автомобіля",
+   "c": "war",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/26/8069536/",
+   "ts": "17:57",
+   "age": 17
+  },
+  {
+   "t": "Почеттіно хоче, щоб гравці МЮ ігнорували чутки про трансфери",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss",
+   "ts": "17:56",
+   "age": 17
+  },
+  {
+   "t": "Кілька грецьких островів накрили шторми та повені: затоплені будинки, перекриті дороги",
+   "c": "eupo",
+   "s": "Європейська правда",
+   "u": "https://www.eurointegration.com.ua/news/2026/12/26/7252852/",
+   "ts": "17:55",
+   "age": 19
+  },
+  {
+   "t": "Черги на десятки метрів і порожні крани: Київ після атаки РФ залишився без води — де її набрати",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/exclusive/cherhy-na-desiatky-metriv-i-porozni-krany-kyyiv-pislia-ataky-rf-zalyshyvsia-bez-vody-de-yiyi-nabraty-3253495.html",
+   "ts": "17:54",
    "age": 20
   },
   {
-   "t": "На Буковині частково змінюють русло Черемошу — чому це потрібно та чи завершать їх до кінця року",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/chernivtsi/1469577-na-bukovini-castkovo-zminuut-ruslo-ceremosu-comu-ce-potribno-ta-ci-zaversat-ih-do-kinca-roku/",
-   "ts": "12:13",
-   "age": 21
+   "t": "Король Чарльз попереджає про А.І. Небезпеки в різдвяному зверненні",
+   "c": "war",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
+   "ts": "17:53",
+   "age": 20
   },
   {
-   "t": "Для супутників Starlink. SpaceX отримала патент на лазерні канали зв’язку, що передають телефонні дані",
+   "t": "Saab стала однією з лідерів оборонного ринку Європи завдяки Gripen: чим особливий винищувач",
    "c": "tech",
-   "s": "NV",
-   "u": "https://techno.nv.ua/ukr/innovations/spacex-lazerniy-obmin-trafikom-mizh-suputnikami-starlink-direct-to-cell-50671028.html",
-   "ts": "12:13",
+   "s": "24 канал",
+   "u": "https://24tv.ua/saab-rozvivaye-vinishhuvach-gripen-chomu-yevropa-zatsikavilasya_n3233577",
+   "ts": "17:53",
    "age": 21
   },
   {
-   "t": "Пенсії у 2027 році перерахують по-новому: хто отримає на 1200 гривень більше",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/pensiya-2027-rotsi-pererahunok-yak-rozrahuyut-viplati-hto-otrimaye_n3231167",
-   "ts": "12:12",
-   "age": 22
+   "t": "Резюме прем’єри «Гаррі Поттер і філософський камінь»: назад до Гоґвортсу",
+   "c": "culture",
+   "s": "NYT Arts",
+   "u": "https://www.nytimes.com/2026/12/26/arts/television/harry-potter-and-the-philosophers-stone-premiere-recap.html",
+   "ts": "17:52",
+   "age": 21
   },
   {
-   "t": "«Думали, хоч трохи буде тихіше після перемирʼя»: як жителі Дніпровського району Києва пережили нічну атаку",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kyiv/1444943-dumali-hoc-trohi-bude-tihise-pisla-peremira-ak-ziteli-dniprovskogo-rajonu-kieva-perezili-nicnu-ataku/",
-   "ts": "12:10",
+   "t": "Українські F-16 застрягли на ремонті в Бельгії через дефіцит двигунів",
+   "c": "war",
+   "s": "Мілітарний",
+   "u": "https://militarnyi.com/uk/news/ukrayinski-f-16-zastriahly-na-remonti-v-belhiyi-cherez-defitsyt-dvyhuniv/",
+   "ts": "17:51",
    "age": 23
   },
   {
-   "t": "Від молодіжки NAVI до світового визнання: український гравець CS 2 опинився серед еліти HLTV",
-   "c": "sport",
-   "s": "24 канал",
-   "u": "https://24tv.ua/dem0n-uviyshov-do-top-20-gravtsiv-hltv-yak-kuvavsya-uspih-vihovantsya_n3233435",
-   "ts": "12:10",
+   "t": "77-ма бригада ДШВ показала щоденну роботу артилерійського розрахунку",
+   "c": "war",
+   "s": "АрміяInform",
+   "u": "https://armyinform.com.ua/2026/12/26/77-ma-brygada-dshv-pokazala-shhodennu-robotu-artylerijskogo-rozrahunku/",
+   "ts": "17:50",
+   "age": 23
+  },
+  {
+   "t": "Японія заплатить на 50 відсотків більше за присутність військ США",
+   "c": "world",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html",
+   "ts": "17:50",
    "age": 24
   },
   {
-   "t": "У Києві після атаки почалися проблеми з водою: які райони без водопостачання",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/ukrayina/u-kyyevi-pislia-ataky-pochalysia-problemy-z-vodoiu-iaki-rayony-bez-vodopostachannia-3253279.html",
-   "ts": "12:09",
+   "t": "Перевірка фактів: чи потрапили ви на ці вірусні фейки у 2026 році?",
+   "c": "war",
+   "s": "DW",
+   "u": "https://www.dw.com/en/fact-check-did-you-fall-for-these-viral-fakes-in-2026/a-80270048?maca=en-rss-en-all-1573-xml-mrss",
+   "ts": "17:50",
    "age": 24
   },
   {
-   "t": "Перший удар після перемир'я – по теплу, світлу й воді: Корецький розповів про цілі Росії",
+   "t": "У Києві відновили 4330 пошкоджених багатоповерхівок, постраждалі отримали виплати,",
    "c": "economy",
    "s": "24 канал",
-   "u": "https://24tv.ua/rosiya-vdarila-po-teplu-svitlu-vodi-koretskiy-rozpoviv-pro-naslidki_n3233446",
-   "ts": "12:09",
+   "u": "https://24tv.ua/klichko-prozvituvav-pro-vidnovlennya-budinkiv-kiyevi-dopomogu_n3233575",
+   "ts": "17:48",
    "age": 25
   },
   {
-   "t": "Пакистан закриває Ісламабадське бюро Al Jazeera",
-   "c": "politics",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
-   "ts": "12:08",
+   "t": "Кім Чен Ин відкрив у Північній Кореї новий гірськолижний курорт для туристів з Китаю та Росії - фото",
+   "c": "ukraine",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/world/countries/girskolizhniy-kurort-u-kndr-kim-chen-in-vidkriv-noviy-ob-yekt-u-samdzhiyoni-dlya-kitayciv-i-rosiyan-50671108.html",
+   "ts": "17:48",
    "age": 26
   },
   {
-   "t": "\"Кладовище\" ворожої техніки: \"Азов\" показав, чим закінчився масштабний штурм РФ перед Різдвом",
-   "c": "war",
-   "s": "ТСН",
-   "u": "https://tsn.ua/ato/kladovyshche-vorozoyi-tekhniky-azov-pokazav-chym-zakinchyvsia-masshtabnyy-shturm-rf-pered-rizdvom-3253271.html",
-   "ts": "12:06",
-   "age": 27
-  },
-  {
-   "t": "За два дні «перемир'я» зі Слов'янська та Черкаської громади евакуювали 246 людей, серед них 45 дітей",
-   "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/donbas/1470209-za-dva-dni-peremira-zi-slovanska-ta-cerkaskoi-gromadi-evakuuvali-246-ludej-sered-nih-45-ditej/",
-   "ts": "12:06",
-   "age": 27
-  },
-  {
-   "t": "Гучний трансфер: форварда збірної України чекають у Барселоні",
-   "c": "sport",
-   "s": "24 канал",
-   "u": "https://24tv.ua/artem-dovbik-napadnika-zbirnoyi-ukrayini-chekayut-barseloni_n3233437",
-   "ts": "12:05",
-   "age": 29
-  },
-  {
-   "t": "Пожежа через удар РФ, гаджети для здоров'я ветеранів, незаконна порубка лісу. Головні новини Дніпра та області 26 грудня",
-   "c": "health",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/dnipro/1470168-golovni-novini-dnipra-ta-oblasti-26-grudna-3/",
-   "ts": "12:04",
-   "age": 29
-  },
-  {
-   "t": "Ракетний удар по Києву: чотири райони міста залишилися без води. Кличко показав зруйнований об'єкт інфраструктури — відео",
-   "c": "war",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/kyiv/ataka-na-kijiv-pislya-peremir-ya-u-yakih-rayonah-nemaye-vodi-klichko-pokazav-video-pislya-obstrilu-50671063.html",
-   "ts": "12:04",
-   "age": 30
-  },
-  {
-   "t": "Як розігріти вчорашню їжу, щоб вона смакувала як свіжа: 5 простих хитрощів",
+   "t": "У Харкові та передмісті російські безпілотники атакували цивільні авто: є загиблі",
    "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/other/iak-rozihrity-vchorashniu-yizu-shchob-vona-smakuvala-iak-sviza-5-prostykh-khytroshchiv-3253275.html",
-   "ts": "12:03",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/ukraine/events/na-harkivshchini-droni-rf-atakuvali-civilni-avtomobili-zaginuli-lyudi-50671089.html",
+   "ts": "17:47",
+   "age": 27
+  },
+  {
+   "t": "Al Jazeera відповідає на закриття Пакистаном свого представництва в Ісламабаді",
+   "c": "world",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
+   "ts": "17:46",
+   "age": 28
+  },
+  {
+   "t": "Капітан збірної Англії Рут повертається після травми",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/cricket/articles/cx244n8z0m82o?at_medium=RSS&at_campaign=rss",
+   "ts": "17:45",
+   "age": 28
+  },
+  {
+   "t": "Ірак обіцяє відповісти «залізним кулаком», коли міліція погрожує посольству США",
+   "c": "politics",
+   "s": "DW",
+   "u": "https://www.dw.com/en/iraq-vows-iron-fist-response-as-militia-threatens-us-embassy/a-80298358?maca=en-rss-en-all-1573-xml-mrss",
+   "ts": "17:45",
+   "age": 29
+  },
+  {
+   "t": "Щонайменше 20 загиблих, коли Нігерія потерпає від другої різдвяної катастрофи за два дні",
+   "c": "world",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+   "ts": "17:43",
    "age": 30
   },
   {
-   "t": "Росіяни місяць готували масштабний штурм напередодні Різдва і за 12 годин втратили 350 військових – \"Азов\"",
-   "c": "war",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/26/8069502/",
-   "ts": "12:03",
+   "t": "За 700 євро. Тіна Кароль з’явилася у сукні від бренду, який носять Кейт Міддлтон і королева Летиція",
+   "c": "tech",
+   "s": "NV",
+   "u": "https://life.nv.ua/ukr/znamenitosti/tina-karol-odyagla-suknyu-za-700-yevro-vid-brendu-yakiy-nosit-keyt-middlton-foto-50671106.html",
+   "ts": "17:43",
    "age": 31
   },
   {
-   "t": "Як Роберт Еггерс поєднує жахи з історією у «Вервульфі»",
-   "c": "culture",
-   "s": "NYT Arts",
-   "u": "https://www.nytimes.com/2026/12/26/movies/robert-eggers-werwulf-clip.html",
-   "ts": "12:02",
-   "age": 32
-  },
-  {
-   "t": "Рецензія на книгу: «The Shadow Stream», Кірк Ломбард",
-   "c": "books",
-   "s": "NYT Books",
-   "u": "https://www.nytimes.com/2026/12/26/books/review/kirk-lombard-the-shadow-stream.html",
-   "ts": "12:02",
+   "t": "Прихильники \"Хезболли\" блокують дорогу до аеропорту Бейрута через відновлення протестів",
+   "c": "society",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
+   "ts": "17:42",
    "age": 32
   }
  ]
