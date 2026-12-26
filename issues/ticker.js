@@ -1,247 +1,247 @@
 window.IBONARIUM_TICKER = {
- "updatedAt": "2026-12-26T18:39:25+02:00",
- "feedsOk": 40,
+ "updatedAt": "2026-12-26T22:45:42+02:00",
+ "feedsOk": 39,
  "feedsTotal": 55,
  "items": [
   {
-   "t": "На Івано-Франківщині попрощаються з ветераном Дмитром Тучаком",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/ivano-frankivsk/1470326-na-ivano-frankivsini-poprosautsa-z-veteranom-dmitrom-tucakom/",
-   "ts": "18:37",
-   "age": 1
+   "t": "Як українці 18−23 років заробляють і стають фінансово самостійними — дослідження",
+   "c": "tech",
+   "s": "NV",
+   "u": "https://biz.nv.ua/ukr/finance/viyna-v-ukrajini-ta-robota-dlya-molodi-skilki-zaroblyayut-ukrajinci-vikom-vid-18-do-23-rokiv-50668619.html",
+   "ts": "22:43",
+   "age": 2
   },
   {
-   "t": "Шоу про Гаррі Поттера HBO транслювали 2,7 мільйона користувачів у перший день, оскільки кількість переглядів британських різдвяних телеканалів падає",
-   "c": "culture",
-   "s": "BBC Culture",
-   "u": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
-   "ts": "18:34",
-   "age": 4
+   "t": "Конфлікт на Кіровоградщині завершився стріляниною: троє поранених підлітків у лікарні",
+   "c": "health",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/ukraine/events/strilyanina-u-kam-yanci-troye-nepovnolitnih-distali-poranennya-50671127.html",
+   "ts": "22:43",
+   "age": 2
   },
   {
-   "t": "У Дубні пролунав вибух: у місті зникло світло",
+   "t": "Онлайн нічних атак Росії: у Запоріжжі пожежа у багатоповерхівці, у Львові пролунали вибухи",
    "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/dubni-prolunav-vibuh-misti-zniklo-svitlo_n3233596",
-   "ts": "18:33",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/ukraine/events/rosiyski-ataki-na-ukrajinu-v-nich-z-26-na-27-grudnya-2026-roku-vsi-podrobici-onlayn-50671124.html",
+   "ts": "22:40",
    "age": 5
   },
   {
-   "t": "\"Як можна було мовчати\": Олійникова висловила жорсткі претензії до Світоліної та Костюк",
-   "c": "sport",
-   "s": "24 канал",
-   "u": "https://24tv.ua/elina-svitolina-marta-kostyuk-slova-oleksandri-oliynikovoyi-pro_n3233589",
-   "ts": "18:31",
-   "age": 7
-  },
-  {
-   "t": "Льотчики 831-ї бригади тактичної авіації знищили логістичний маршрут росіян",
+   "t": "Росіяни атакували критичну інфраструктуру на Хмельниччині, пошкоджено будинки",
    "c": "war",
-   "s": "АрміяInform",
-   "u": "https://armyinform.com.ua/2026/12/26/lotchyky-831-yi-brygady-taktychnoyi-aviacziyi-znyshhyly-logistychnyj-marshrut-rosiyan/",
-   "ts": "18:31",
-   "age": 7
-  },
-  {
-   "t": "Прощання з легендою. 10 фільмів Клінта Іствуда, які має переглянути кожен",
-   "c": "culture",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/opinion/10-vidatnih-filmiv-klinta-istvuda-50670354.html",
-   "ts": "18:31",
-   "age": 8
-  },
-  {
-   "t": "«Різдво — це для всіх». У Франківську організували святкові обіди для нужденних, самотніх та переселенців",
-   "c": "society",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/ivano-frankivsk/1470314-rizdvo-ce-dla-vsih-u-frankivsku-organizuvali-svatkovi-obidi-dla-nuzdennih-samotnih-ta-pereselenciv/",
-   "ts": "18:30",
-   "age": 8
-  },
-  {
-   "t": "Збільшать парк удвічі: Криволап пояснив, як бельгійські F-16 та Gripen змінять ситуацію в небі",
-   "c": "eupo",
-   "s": "24 канал",
-   "u": "https://24tv.ua/posilennya-aviatsiyi-ukrayini-pro-f-16-vinishhuvachi-gripen-rozpoviv_n3233582",
-   "ts": "18:30",
-   "age": 9
-  },
-  {
-   "t": "«Абсолютне лихо» - яке місце займає Груєв у списку шокуючих автоголів?",
-   "c": "sport",
-   "s": "BBC Sport",
-   "u": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
-   "ts": "18:28",
-   "age": 10
-  },
-  {
-   "t": "Сестри-близнючки з кенійським корінням: як родина переселенців із Харкова облаштувала життя в Луцьку",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/lutsk/1469027-sestri-bliznucki-z-kenijskim-korinnam-ak-rodina-pereselenciv-iz-harkova-oblastuvala-zitta-v-lucku/",
-   "ts": "18:27",
-   "age": 11
-  },
-  {
-   "t": "«Одна з головних мрій». 17-річний стрибун у воду Марк Гриценко з націлився на Олімпіаду-2028",
-   "c": "sport",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1470301-odna-z-golovnih-mrij-stribun-u-vodu-mark-gricenko-z-nacilivsa-na-olimpiadu-2028/",
-   "ts": "18:27",
-   "age": 11
-  },
-  {
-   "t": "Сибіга закликав партнерів посилити підтримку України на тлі відновлення російських атак",
-   "c": "ukraine",
    "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/26/8069539/",
-   "ts": "18:26",
+   "u": "https://www.pravda.com.ua/news/2026/12/26/8069560/",
+   "ts": "22:39",
+   "age": 6
+  },
+  {
+   "t": "«Бачила все на власні очі». Христина Решетнік відповіла на припущення, що фінал Холостяка перезняли",
+   "c": "ukraine",
+   "s": "NV",
+   "u": "https://life.nv.ua/ukr/znamenitosti/holostyak-2026-hristina-reshetnik-ziznalasya-chi-mogli-pereznyati-final-z-v-yacheslavom-kravcovim-50671131.html",
+   "ts": "22:32",
    "age": 13
   },
   {
-   "t": "Роутер у цих місцях краще не ставити: Wi-Fi почне працювати значно гірше",
-   "c": "tech",
-   "s": "ТСН",
-   "u": "https://tsn.ua/other/router-u-tsykh-mistsiakh-krashche-ne-stavyty-wi-fi-pochne-pratsiuvaty-znachno-hirshe-3238319.html",
-   "ts": "18:23",
-   "age": 16
-  },
-  {
-   "t": "Знижки на мобільний зв'язок для пенсіонерів: як отримати пільговий тариф",
-   "c": "economy",
+   "t": "Потенційний трансфер Довбика спричинив фінансові проблеми в європейському клубі",
+   "c": "sport",
    "s": "24 канал",
-   "u": "https://24tv.ua/tarifi-dlya-pensioneriv-mobilniy-yak-pidklyuchiti-naydeshevshiy_n3232050",
-   "ts": "18:23",
-   "age": 16
+   "u": "https://24tv.ua/artem-dovbik-transfer-pereyde-futbolist-zbirnoyi-ukrayini-valensiyu_n3233658",
+   "ts": "22:30",
+   "age": 15
   },
   {
-   "t": "Відродження традицій і вшанування воїнів: у Житомирі провели різдвяну ходу",
-   "c": "economy",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/zhytomyr/1470310-vidrodzenna-tradicij-i-vsanuvanna-voiniv-u-zitomiri-proveli-rizdvanu-hodu/",
-   "ts": "18:22",
-   "age": 16
+   "t": "Сирійська мати та маленька донька депортовані з Німеччини",
+   "c": "eupo",
+   "s": "DW Німеччина",
+   "u": "https://www.dw.com/en/syrian-mother-and-toddler-daughter-deported-from-germany/a-80298655?maca=en-rss-en-ger-1023-xml-mrss",
+   "ts": "22:30",
+   "age": 15
   },
   {
-   "t": "Ракетний удар по Києву: кількість постраждалих зросла до 15, семеро у тяжкому стані",
-   "c": "health",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/kyiv/ataka-rf-na-kijiv-26-grudnya-zrosla-kilkist-postrazhdalih-50671112.html",
-   "ts": "18:22",
-   "age": 17
-  },
-  {
-   "t": "У Черкасах легковик в'їхав у будинок: є травмовані",
-   "c": "health",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/cherkasy/1470323-u-cerkasah-legkovik-vihav-u-budinok-e-travmovani/",
-   "ts": "18:21",
-   "age": 17
-  },
-  {
-   "t": "Звуки вибухів було чутно в Миколаєві: що відомо",
+   "t": "У Львові пролунали вибухи: місто атакують реактивні дрони",
    "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/mykolaiv/1470325-zvuki-vibuhiv-bulo-cutno-v-mikolaevi-so-vidomo/",
-   "ts": "18:21",
-   "age": 17
+   "s": "24 канал",
+   "u": "https://24tv.ua/lvovi-prolunali-vibuhi-misto-atakuyut-reaktivni-droni_n3233665",
+   "ts": "22:27",
+   "age": 18
   },
   {
-   "t": "Загальноміська коляда відбулась у Хмельницькому",
-   "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/khmelnytskiy/1470293-zagalnomiska-kolada-vidbulas-u-hmelnickomu/",
-   "ts": "18:20",
+   "t": "Тисячі людей прислухаються до заклику Нетаньяху провести новий антиурядовий мітинг в Ізраїлі",
+   "c": "politics",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+   "ts": "22:26",
    "age": 19
   },
   {
-   "t": "На Сумщині у 2026 році відновили 23 пошкоджені російськими обстрілами заклади освіти",
+   "t": "На фронті за день 130 боїв, на Покровському напрямку відбито 20 атак",
    "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sumy/1470324-na-sumsini-u-2026-roci-vidnovili-23-poskodzeni-rosijskimi-obstrilami-zakladi-osviti/",
-   "ts": "18:19",
-   "age": 20
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/26/8069559/",
+   "ts": "22:26",
+   "age": 19
   },
   {
-   "t": "Російські інженери стверджують, що підняли швидкості дронів-коптерів на 30% надпростим рішенням із нахилом моторів",
-   "c": "tech",
-   "s": "AIN.UA",
-   "u": "https://ain.ua/2026/12/24/rosiiski-inzeneri-stverdzuiut-shho-pidniali-svidkosti-zenitnix-droniv-na-30-nadprostim-risenniam-z-naxilom-motoriv/",
-   "ts": "18:18",
-   "age": 21
+   "t": "Ідеальний зимовий глінтвейн удома: 2 перевірені рецепти – класичний і безалкогольний",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/glintveyn-udoma-retsept-klasichnogo-bezalkogolnogo-napoyu_n3233616",
+   "ts": "22:26",
+   "age": 19
   },
   {
-   "t": "На фронті виникла нова проблема з американським Starshield: Стерненко розкрив подробиці",
-   "c": "war",
-   "s": "ТСН",
-   "u": "https://tsn.ua/ukrayina/na-fronti-vynykla-nova-problema-z-amerykanskym-starshield-sternenko-rozkryv-podrobytsi-3253515.html",
-   "ts": "18:17",
+   "t": "Ірак у стані підвищеної готовності після того, як Катаїб Хезболла погрожує посольству США",
+   "c": "world",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
+   "ts": "22:22",
    "age": 22
   },
   {
-   "t": "«Зустріч з легендою». Ющенко опублікував різдвяне фото з псом Патроном",
-   "c": "politics",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/lifestyle/viktor-yushchenko-zustrivsya-z-psom-patronom-foto-bilya-rizdvyanoji-yalinki-50671113.html",
-   "ts": "18:15",
+   "t": "Арбітр \"запанікував\" - Іраола критикує рахунок Халла",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/football/videos/c3ewwx9d49nlo?at_medium=RSS&at_campaign=rss",
+   "ts": "22:22",
+   "age": 23
+  },
+  {
+   "t": "Манчестер Юнайтед і Барселона дивляться на Матету - недільні плітки",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo?at_medium=RSS&at_campaign=rss",
+   "ts": "22:21",
    "age": 24
   },
   {
-   "t": "Замість Європи — Китай. Як санкції G7 змінили маршрути російських діамантів",
-   "c": "politics",
+   "t": "Трагедія в італійському футболі: 19-річний гравець помер уві сні",
+   "c": "sport",
    "s": "NV",
-   "u": "https://biz.nv.ua/ukr/economics/rosiyski-diamanti-pishli-v-kitay-i-oae-pid-zmishanoyu-markoyu-a-dubay-pobiv-rekord-torgivli-50671110.html",
-   "ts": "18:15",
+   "u": "https://sport.nv.ua/ukr/football/samuele-espozito-pomer-u-19-rokiv-futbolist-portichi-pishov-iz-zhittya-uvi-sni-50671133.html",
+   "ts": "22:21",
    "age": 24
   },
   {
-   "t": "«Хвилююсь, чи знову не зупинять пенсію». Ідентифікація пенсіонерів: розповіді людей з ТОТ, поради юристки, пояснення ПФУ",
+   "t": "Перете кухонні рушники разом з одягом? : ця звичка може створити проблеми",
    "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/donbas/1469703-hviluus-ci-znovu-ne-zupinat-pensiu-identifikacia-pensioneriv-rozpovidi-ludej-z-tot-poradi-uristki-poasnenna-pfu/",
-   "ts": "18:14",
-   "age": 24
-  },
-  {
-   "t": "У прикордонному містечку Бангладеш наростають заворушення перед запланованим поверненням Шейх Хасіни",
-   "c": "society",
-   "s": "BBC World",
-   "u": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-   "ts": "18:14",
+   "s": "ТСН",
+   "u": "https://tsn.ua/other/perete-kukhonni-rushnyky-razom-z-odiahom-tsia-zvychka-moze-stvoryty-problemy-3253607.html",
+   "ts": "22:20",
    "age": 25
   },
   {
-   "t": "«Я добре розумію історичний контекст війни та її значення для України»: «Рись» працювала в музеї, а нині керує дронами",
+   "t": "Гомес не знає, чому його попросили залишити поле",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/football/videos/c6dxx90npvvdo?at_medium=RSS&at_campaign=rss",
+   "ts": "22:19",
+   "age": 26
+  },
+  {
+   "t": "Чи є гріхом зміна імені у паспорті: священник відповів",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/ukrayina/chy-ye-hrikhom-zmina-imeni-u-pasporti-sviashchennyk-vidpoviv-3253603.html",
+   "ts": "22:19",
+   "age": 26
+  },
+  {
+   "t": "Рубіо знаходить в історії план нового імперіалізму США",
+   "c": "world",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
+   "ts": "22:18",
+   "age": 27
+  },
+  {
+   "t": "Ворог атакував багатоповерхівку у Запоріжжі: палають кілька поверхів",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/rosiya-atakuvala-bagatopoverhivku-zaporizhzhi-26-grudnya-troh_n3233660",
+   "ts": "22:16",
+   "age": 29
+  },
+  {
+   "t": "Росія вдарила просто по багатоповерхівці у великому обласному центрі: спалахнула пожежа — перші деталі",
+   "c": "society",
+   "s": "ТСН",
+   "u": "https://tsn.ua/ukrayina/rosiia-vdaryla-prosto-po-bahatopoverkhivtsi-u-velykomu-oblasnomu-tsentri-spalakhnula-pozeza-pershi-detali-3253595.html",
+   "ts": "22:15",
+   "age": 30
+  },
+  {
+   "t": "В Одесі водій збив чотирьох дітей на пішохідному переході — фото",
+   "c": "ukraine",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/ukraine/events/dtp-v-odesi-chetvero-ditey-potrapili-do-likarni-pislya-najizdu-avtomobilya-50671132.html",
+   "ts": "22:14",
+   "age": 31
+  },
+  {
+   "t": "Росія атакує Україну \"Шахедами\", тривога лунає у Львові: де ще є небезпека атаки",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/ataka-bpla-sogodni-26-grudnya-kudi-rosiya-zapustila-droni-raketi_n3233342",
+   "ts": "22:11",
+   "age": 34
+  },
+  {
+   "t": "Росія обстріляла Київ ракетами незабаром після закінчення першого різдвяного перемир'я",
+   "c": "economy",
+   "s": "CNBC",
+   "u": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+   "ts": "22:05",
+   "age": 40
+  },
+  {
+   "t": "У Сербії збили дрон поблизу заводу вибухівки, де два тижні тому стався масштабний вибух",
    "c": "war",
-   "s": "АрміяInform",
-   "u": "https://armyinform.com.ua/2026/12/26/ya-dobre-rozumiyu-istorychnyj-kontekst-vijny-ta-yiyi-znachennya-dlya-ukrayiny-rys-praczyuvala-v-muzeyi-a-nyni-keruye-dronamy/",
-   "ts": "18:14",
-   "age": 25
-  },
-  {
-   "t": "Судові спори та боротьба за майно: як спадкоємці можуть захищати свої права",
-   "c": "society",
    "s": "24 канал",
-   "u": "https://24tv.ua/hto-maye-pravo-spadshhinu-ukrayini-chergi-spadkuvannya-obovyazkova_n3230498",
-   "ts": "18:14",
-   "age": 25
+   "u": "https://24tv.ua/serbski-viyskovi-zbili-bezpilotnik-poblizu-zavodu-persha-iskra_n3233651",
+   "ts": "22:04",
+   "age": 40
   },
   {
-   "t": "«Замість кроку до миру, Кремль продовжив убивства» — в Литві засудили удари РФ по Україні по закінченню режиму тиші",
+   "t": "У Харкові є річка, яку майже ніхто не бачить: де вона ховається і як дала назву цілому району",
    "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1470320-zamist-kroku-do-miru-kreml-prodovziv-ubivstva-v-litvi-zasudili-udari-rf-po-ukraini-po-zakincennu-rezimu-tisi/",
-   "ts": "18:12",
-   "age": 27
+   "s": "24 канал",
+   "u": "https://24tv.ua/richka-nemishlya-harkovi-de-vona-protikaye-chomu-yiyi-chest-nazvali_n3232301",
+   "ts": "22:04",
+   "age": 41
   },
   {
-   "t": "Або наша схема, або продовження війни: у Кремлі висунули ультиматум команді Трампа",
-   "c": "politics",
-   "s": "24 канал",
-   "u": "https://24tv.ua/rosiya-visunula-umovu-dlya-pripinennya-viyni-shho-vimagaye-kreml_n3233581",
-   "ts": "18:12",
-   "age": 27
+   "t": "Шторка для душу вже неактуальна: чим її замінити, щоб у ванній не було плісняви",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/other/shtorka-dlia-dushu-vze-neaktualna-chym-yiyi-zaminyty-shchob-u-vanniy-ne-bulo-plisniavy-3253591.html",
+   "ts": "22:02",
+   "age": 43
+  },
+  {
+   "t": "На Кіровоградщині сталася стрілянина, постраждали неповнолітні",
+   "c": "society",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/26/8069557/",
+   "ts": "22:02",
+   "age": 43
+  },
+  {
+   "t": "Корецький та Хмара анонсували посилення ППО Запоріжжя та області",
+   "c": "war",
+   "s": "Gazeta.ua",
+   "u": "https://gazeta.ua/articles/life/_koreckij-ta-hmara-anonsuvali-posilennya-ppo-zaporizhzhya-ta-oblasti/1265061",
+   "ts": "22:00",
+   "age": 44
+  },
+  {
+   "t": "Глостер посідає третє місце після перемоги в Сейлі",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/rugby-union/articles/cw20x3xljnx8o?at_medium=RSS&at_campaign=rss",
+   "ts": "21:57",
+   "age": 47
   }
  ]
 };
