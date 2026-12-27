@@ -1,247 +1,247 @@
 window.IBONARIUM_TICKER = {
- "updatedAt": "2026-12-27T22:58:32+02:00",
+ "updatedAt": "2026-12-28T01:41:31+02:00",
  "feedsOk": 40,
  "feedsTotal": 55,
  "items": [
   {
-   "t": "Студентський рух Сербії оголосив про перемогу на президентських виборах",
-   "c": "politics",
-   "s": "BBC World",
-   "u": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-   "ts": "22:57",
-   "age": 0
-  },
-  {
-   "t": "Заворушення під керівництвом Нетаньяху є першим випробуванням для нового уряду Ізраїлю",
+   "t": "Російські дрони атакують Україну, є загроза балістики: де зараз небезпечно",
    "c": "war",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
-   "ts": "22:48",
-   "age": 9
+   "s": "24 канал",
+   "u": "https://24tv.ua/rosiya-atakuye-ukrayinu-reaktivnimi-bpla-de-lunaye-povitryana_n3234017",
+   "ts": "01:33",
+   "age": 8
   },
   {
-   "t": "Інтер зважує крок Доннарумми - плітки понеділка",
-   "c": "sport",
-   "s": "BBC Sport",
-   "u": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&at_campaign=rss",
-   "ts": "22:48",
+   "t": "Трамп попередив конгресменів про ризик Третьої світової війни через обмеження експорту чипів до Китаю",
+   "c": "tech",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/world/geopolitics/tramp-poperediv-pro-rizik-tretoji-svitovoji-cherez-eksport-chipiv-do-kitayu-50671270.html",
+   "ts": "01:33",
+   "age": 8
+  },
+  {
+   "t": "У Японії знайшли чотири кам'яні гробниці VI століття, поховані під пемзою вулкана",
+   "c": "science",
+   "s": "Gazeta.ua",
+   "u": "https://gazeta.ua/articles/history/_u-aponiyi-znajshli-chotiri-kamyani-grobnici-vi-stolittya-pohovani-pid-pemzoyu-vulkana/1265075",
+   "ts": "01:30",
    "age": 10
   },
   {
-   "t": "У Елізабет Холмс нова команда юристів",
-   "c": "tech",
-   "s": "TechCrunch",
-   "u": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
-   "ts": "22:46",
-   "age": 11
-  },
-  {
-   "t": "У Сербії на президентських виборах перемагає кандидат від Студентського списку, він отримав майже 84% голосів",
-   "c": "politics",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/world/countries/u-serbiji-na-prezidentskih-viborah-peremagaye-kandidat-vid-studentskogo-ruhu-vin-otrimav-mayzhe-84-golosiv-50671261.html",
-   "ts": "22:46",
+   "t": "Планують віддати Кремлю: у МЗС заявили про спробу Росії вкрасти заповідник \"Бирючий\"",
+   "c": "culture",
+   "s": "24 канал",
+   "u": "https://24tv.ua/rosiya-namagayetsya-privlasniti-zapovidnik-biryuchiy-hersonshhini_n3233759",
+   "ts": "01:29",
    "age": 12
   },
   {
-   "t": "Трамп погрожує США заборонити грошові перекази, щоб зупинити ймовірних сомалійських «шахраїв»",
-   "c": "politics",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
-   "ts": "22:45",
-   "age": 13
+   "t": "Від балістичних ракет до операцій на серці: шість північнокорейських лікарів закінчили російське навчання, оскільки воєнний союз Москви з Пхеньяном поглиблюється",
+   "c": "health",
+   "s": "Euromaidan Press",
+   "u": "https://euromaidanpress.com/2026/12/28/from-ballistic-missiles-to-heart-surgeries-six-north-korean-doctors-finish-russian-training-as-moscows-wartime-alliance-with-pyongyang-deepens/",
+   "ts": "01:28",
+   "age": 12
   },
   {
-   "t": "У Сербії оголосили попередні результати виборів",
-   "c": "politics",
-   "s": "24 канал",
-   "u": "https://24tv.ua/vibori-serbiyi-27-grudnya-shho-vidomo-pro-poperedni-rezultati_n3234044",
-   "ts": "22:45",
-   "age": 13
-  },
-  {
-   "t": "\"Голос країни-14\": Пивоваров довів до сліз фіналістку зізнанням про її минуле після запального номеру",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/glamur/holos-krayiny-14-pyvovarov-doviv-do-sliz-finalistku-ziznanniam-pro-yiyi-mynule-pislia-zapalnoho-nomeru-3254075.html",
-   "ts": "22:42",
-   "age": 16
-  },
-  {
-   "t": "На фронті 131 зіткнення, найбільше на Гуляйпільському напрямку",
-   "c": "war",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/27/8069656/",
-   "ts": "22:40",
+   "t": "Ф'ючерси на акції мало змінилися напередодні останнього торгового тижня 2026 року: оновлення в реальному часі",
+   "c": "economy",
+   "s": "CNBC",
+   "u": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+   "ts": "01:22",
    "age": 18
   },
   {
-   "t": "Хусити запустили 14 балістичних ракет і безпілотників у напрямку єменського Таїзу",
-   "c": "war",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
-   "ts": "22:37",
-   "age": 21
+   "t": "Дві перемоги та жодного чистого матчу з дев’яти – Арсенал продовжує давати надії іншим клубам",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss",
+   "ts": "01:21",
+   "age": 19
   },
   {
-   "t": "106 дій проти Європи за рік: Сибіга навів тривожну статистику російських провокацій",
-   "c": "tech",
-   "s": "24 канал",
-   "u": "https://24tv.ua/rosiyski-provokatsiyi-proti-nato-pochastishali-skilki-vipadkiv_n3234037",
-   "ts": "22:36",
-   "age": 21
+   "t": "Як Решфорд дав Манчестер Юнайтед дещо інше в ролі номер дев'ять",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss",
+   "ts": "01:21",
+   "age": 20
   },
   {
-   "t": "Клименко пояснив, чому НАБУ та САП досі не повідомили про підозру «Мексиканцю» Буркіну",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1470604-klimenko-poasniv-comu-nabu-ta-sap-dosi-ne-povidomili-pro-pidozru-meksikancu-burkinu/",
-   "ts": "22:36",
-   "age": 22
-  },
-  {
-   "t": "Росія може готуватися до війни за межами України: FT розкрило тривожні ознаки",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/svit/rosiia-moze-hotuvatysia-do-viyny-za-mezamy-ukrayiny-ft-rozkrylo-tryvozni-oznaky-3254083.html",
-   "ts": "22:35",
-   "age": 22
-  },
-  {
-   "t": "Британія вважає, що для проведення референдуму щодо возз’єднання Ірландії немає підстав",
-   "c": "ukraine",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/27/8069655/",
-   "ts": "22:35",
+   "t": "Ґрівз входить в історію, перемагаючи, виходячи до 1/8 фіналу",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
+   "ts": "01:18",
    "age": 23
   },
   {
-   "t": "Могилевська дізналася ім'я свого суперфіналіста на \"Голосі країни-14\": ним став військовий журналіст",
-   "c": "war",
-   "s": "ТСН",
-   "u": "https://tsn.ua/glamur/mohylevska-diznalasia-imia-svoho-superfinalista-na-holosi-krayiny-14-nym-stav-viyskovyy-zurnalist-3254067.html",
-   "ts": "22:32",
-   "age": 26
-  },
-  {
-   "t": "Квест, щоб скасувати вимирання",
-   "c": "science",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html",
-   "ts": "22:31",
-   "age": 27
-  },
-  {
-   "t": "Росія обміняла бразильську зірку пляжного футболу на шпигуна, який намагався влаштуватись в Міжнародний кримінальний суд у Гаазі — WP",
-   "c": "sport",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/world/geopolitics/braziliya-ekstraduvala-rosiyskogo-shpiguna-cherkasova-v-obmin-na-futbolistku-shcho-vidomo-50671255.html",
-   "ts": "22:31",
-   "age": 27
-  },
-  {
-   "t": "Керівник САП заявив про покращення співпраці з Офісом генпрокурора після виїзду Кравченка з України",
-   "c": "politics",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1470598-kerivnik-sap-zaaviv-pro-pokrasenna-spivpraci-z-ofisom-genprokurora-pisla-viizdu-kravcenka-z-ukraini/",
-   "ts": "22:29",
-   "age": 28
-  },
-  {
-   "t": "Що означає бажання поспати після обіду: лікарі попередили про небезпечний сигнал",
-   "c": "health",
-   "s": "ТСН",
-   "u": "https://tsn.ua/other/shcho-oznachaye-bazannia-pospaty-pislia-obidu-likari-poperedyly-pro-nebezpechnyy-syhnal-3254087.html",
-   "ts": "22:29",
-   "age": 28
-  },
-  {
-   "t": "Упав під час тренування: 26-річний футболіст раптово помер через два тижні після весілля",
-   "c": "sport",
-   "s": "NV",
-   "u": "https://sport.nv.ua/ukr/football/godfri-bitok-stiven-pomer-u-26-rokiv-tragediya-pid-chas-trenuvannya-50671258.html",
-   "ts": "22:28",
+   "t": "Аварія човна в Еквадорі забрала життя щонайменше шести осіб під час шторму, викликаного Ель-Ніньо",
+   "c": "world",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
+   "ts": "01:11",
    "age": 30
   },
   {
-   "t": "Тигри грабують Бат, щоб штурмувати назад на вершину Према",
+   "t": "«VAR потребує більше камер» – Френк незадоволений, але чи був Хаверц м’ячом у ворота?",
    "c": "sport",
    "s": "BBC Sport",
-   "u": "https://www.bbc.co.uk/sport/rugby-union/articles/c6x2e9emj5deo?at_medium=RSS&at_campaign=rss",
-   "ts": "22:27",
-   "age": 31
+   "u": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
+   "ts": "01:01",
+   "age": 39
   },
   {
-   "t": "Єнот напився і розніс магазин алкоголю – за рік він приніс притулку понад 310 тисяч доларів",
-   "c": "economy",
-   "s": "24 канал",
-   "u": "https://24tv.ua/yenot-napivsya-magazini-alkogolyu-zibrav-ponad-310-tisyach-dolariv_n3233077",
-   "ts": "22:23",
-   "age": 35
+   "t": "Чи слід було виключити гол Арсеналу за гру в руку?",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo?at_medium=RSS&at_campaign=rss",
+   "ts": "01:01",
+   "age": 40
   },
   {
-   "t": "\"Голос країни-14\": Тіна Кароль заговорила про новий роман і звернулася до учасника з проханням",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/glamur/holos-krayiny-14-tina-karol-zahovoryla-pro-novyy-shliub-i-zvernulasia-do-uchasnyka-z-prokhanniam-3254063.html",
-   "ts": "22:22",
-   "age": 36
-  },
-  {
-   "t": "Дослідження показує, що зміна статі може захистити популяції анемони від ризику вимирання",
-   "c": "science",
-   "s": "Phys.org",
-   "u": "https://phys.org/news/2026-12-sex-anemonefish-populations-extinction.html",
-   "ts": "22:20",
-   "age": 38
-  },
-  {
-   "t": "Поклада можуть допитати як свідка у справі «Карфаген»",
+   "t": "Україна проводить таємні операції проти Росії в Африці та на Близькому Сході",
    "c": "ukraine",
    "s": "Суспільне",
-   "u": "https://suspilne.media/1470602-poklada-mozut-dopitati-ak-svidka-u-spravi-karfagen-klimenko/",
-   "ts": "22:19",
-   "age": 39
+   "u": "https://suspilne.media/1470609-ukraina-provodit-taemni-operacii-proti-rosii-v-africi-ta-na-blizkomu-shodi-nyt/",
+   "ts": "00:59",
+   "age": 41
   },
   {
-   "t": "Огляд книги: «Журнал» Бена Ласмана",
-   "c": "books",
-   "s": "NYT Books",
-   "u": "https://www.nytimes.com/2026/12/27/books/review/magazine-ben-lasman.html",
-   "ts": "22:18",
-   "age": 39
+   "t": "Ніяких веж. Немає посад. Росія полює за кожним сигналом. Як український спецназ залишається на зв’язку в тилу Росії?",
+   "c": "ukraine",
+   "s": "Euromaidan Press",
+   "u": "https://euromaidanpress.com/2026/12/28/no-towers-no-positions-russia-hunting-every-signal-how-do-ukraines-special-forces-stay-connected-behind-russian-lines/",
+   "ts": "00:59",
+   "age": 42
   },
   {
-   "t": "NV збирає на зарядні станції для батальйону безпілотних систем ДШВ",
+   "t": "Трамп каже, що дозволить законопроекту про експортний контроль стати законом без його підпису",
    "c": "economy",
-   "s": "NV",
-   "u": "https://biz.nv.ua/ukr/finance/zbir-nv-na-zaryadni-stanciji-dlya-238-go-batalyonu-chorniy-sokil-50657134.html",
-   "ts": "22:15",
+   "s": "CNBC",
+   "u": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+   "ts": "00:58",
    "age": 43
   },
   {
-   "t": "НРК для спостережень та удари по логістиці окупантів: ситуація на Олександрівському відтинку фронту",
+   "t": "Трамп заявив, що не підпише законопроект, який встановлює жорсткі обмеження на експорт мікросхем ШІ",
+   "c": "economy",
+   "s": "BBC Business",
+   "u": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+   "ts": "00:57",
+   "age": 43
+  },
+  {
+   "t": "Законодавці відмовляються від потенційної війни з Кубою, оскільки Трамп посилює погрози",
+   "c": "economy",
+   "s": "CNBC",
+   "u": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
+   "ts": "00:45",
+   "age": 55
+  },
+  {
+   "t": "Герасимов авансом \"захоплював\" землі ще у 2025 році: порівняння карт РИА Новости і Deep State",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/analitiki-vikrili-brehnyu-kartah-gerasimova-rosiyani-domalovuvali_n3233723",
+   "ts": "00:45",
+   "age": 56
+  },
+  {
+   "t": "Обрано президента Сербії: що він казав про Україну та чи буде підтимувати Путіна",
+   "c": "politics",
+   "s": "ТСН",
+   "u": "https://tsn.ua/svit/obrano-prezydenta-serbiyi-shcho-vin-kazav-pro-ukrayinu-ta-chy-bude-pidtymuvaty-putina-3254127.html",
+   "ts": "00:41",
+   "age": 59
+  },
+  {
+   "t": "Лікар із сектору Газа Хуссам Абу Сафія перебуває під вартою в Ізраїлі третій рік",
+   "c": "world",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
+   "ts": "00:41",
+   "age": 60
+  },
+  {
+   "t": "Щоб оновити образ цієї зими: 5 найтрендовіших відтінків для фарбування волосся",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/5-naytrendovishih-vidtinkiv-dlya-farbuvannya-volossya-tsiyeyi_n3234063",
+   "ts": "00:39",
+   "age": 61
+  },
+  {
+   "t": "Рекордний гімалайський сніг і дощ підвищує загрозу сходження лавин і зсувів",
+   "c": "world",
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+   "ts": "00:37",
+   "age": 63
+  },
+  {
+   "t": "Україна вперше вразила ціль у РФ лише власними балістичними ракетами, у Польщі впав дрон «Герань-5». 1769 день війни",
    "c": "war",
    "s": "Суспільне",
-   "u": "https://suspilne.media/zaporizhzhia/1470042-nrk-dla-sposterezen-ta-udari-po-logistici-okupantiv-situacia-na-oleksandrivskomu-vidtinku-frontu/",
-   "ts": "22:13",
-   "age": 44
+   "u": "https://suspilne.media/1470610-ukraina-vperse-vrazila-cil-u-rf-lise-vlasnimi-balisticnimi-raketami-u-polsi-vpav-dron-geran-5-1769-den-vijni/",
+   "ts": "00:36",
+   "age": 65
   },
   {
-   "t": "Ніколи не зливайте це в раковину, навіть із гарячою водою: поширена побутова помилка",
-   "c": "ukraine",
+   "t": "У Росії повідомляють про повторну атаку на Смоленський авіазавод: що відомо",
+   "c": "war",
    "s": "ТСН",
-   "u": "https://tsn.ua/other/nikoly-ne-zlyvayte-tse-v-rakovynu-navit-iz-hariachoiu-vodoiu-poshyrena-pobutova-pomylka-3254079.html",
-   "ts": "22:13",
-   "age": 45
+   "u": "https://tsn.ua/svit/u-rosiyi-povidomliaiut-pro-povtornu-ataku-na-smolenskyy-aviazavod-shcho-vidomo-video-3254123.html",
+   "ts": "00:31",
+   "age": 69
   },
   {
-   "t": "Відключення електрики у Кіровоградській області: графік на 28 грудня",
-   "c": "economy",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kropyvnytskiy/1470594-vidklucenna-elektriki-u-kirovogradskij-oblasti-grafik-na-28-grudna/",
-   "ts": "22:12",
-   "age": 46
+   "t": "«Це шалені кошти». На скільки зростуть депутатські заробітки у 2027-му та чи задоволені народні обранці цим — розбір NV",
+   "c": "politics",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/ukraine/politics/zarplati-deputativ-2027-yak-zrostut-hto-proti-pidvishchennya-ta-komu-vse-odno-ne-vistachaye-50670814.html",
+   "ts": "00:20",
+   "age": 81
+  },
+  {
+   "t": "Після ракетного удару в російському Смоленську горить авіазавод – пабліки",
+   "c": "war",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/28/8069660/",
+   "ts": "00:18",
+   "age": 83
+  },
+  {
+   "t": "Український виробник роботів DevDroid представив SIMBA Droid 40 з автоматичним 40-мм гранатометом. Він може вражати війська в окопах на відстані до 1500 метрів",
+   "c": "tech",
+   "s": "Euromaidan Press",
+   "u": "https://euromaidanpress.com/2026/12/28/ukrainian-robot-maker-devdroid-unveils-simba-droid-40-with-automatic-40-mm-grenade-launcher-it-can-hit-troops-in-trenches-up-to-1500-m-away/",
+   "ts": "00:17",
+   "age": 84
+  },
+  {
+   "t": "\"Газпром\" екстрено зупинив прокачку: \"Атеш\" підірвав газопровід у Ленінградській області",
+   "c": "politics",
+   "s": "24 канал",
+   "u": "https://24tv.ua/atesh-pidirvav-vazhlivu-magistral-leningradskiy-oblasti-video_n3233718",
+   "ts": "00:17",
+   "age": 84
+  },
+  {
+   "t": "Новорічне меню. П’ять рецептів для святкового столу",
+   "c": "ukraine",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/blogs/shcho-cikavogo-prigotuvati-na-noviy-rik-5-receptiv-yevgena-klopotenka-50670579.html",
+   "ts": "00:16",
+   "age": 85
+  },
+  {
+   "t": "Росія атакує Україну реактивними шахедами і КАБами — онлайн",
+   "c": "ukraine",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/ukraine/events/rosiyski-ataki-na-ukrajinu-v-nich-z-27-na-28-grudnya-vsi-podrobici-onlayn-50671260.html",
+   "ts": "00:14",
+   "age": 87
   }
  ]
 };
