@@ -1,22 +1,22 @@
 {
  "ok": true,
- "updated": "11:43, 26.12.2026",
- "count24": 8,
+ "updated": "09:02, 27.12.2026",
+ "count24": 4,
  "items": [
+  {
+   "t": "Orlando Health підтверджує збій, спричинений кібератакою ARTEX на основі штучного інтелекту",
+   "s": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+  },
+  {
+   "t": "Coinbase підтверджує експлойт на Різдво після виведення 80 мільйонів доларів криптовалюти",
+   "s": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
+  },
   {
    "t": "Nexi Breach розкриває дані карток приблизно з 42 000 транзакцій, включаючи деякі CVV",
    "s": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
-  },
-  {
-   "t": "WebRTC Skimmer міг вкрасти дані кредитних карток понад 32 000 клієнтів Supré",
-   "s": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
-  },
-  {
-   "t": "Операція з кібершахрайства під керівництвом ІНТЕРПОЛу вилучила 142 мільйони доларів США, ідентифікувала 5760 підозрюваних",
-   "s": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
   }
  ],
  "note": "Моніторинг BleepingComputer · The Hacker News · без ключів."
