@@ -1,247 +1,247 @@
 window.IBONARIUM_TICKER = {
- "updatedAt": "2026-12-27T09:45:10+02:00",
+ "updatedAt": "2026-12-27T16:24:35+02:00",
  "feedsOk": 39,
  "feedsTotal": 55,
  "items": [
   {
-   "t": "Від скріпки на дискеті до штучного суперінтелекту. Українець створив мобільну гру, в якій гравець стає ШІ та проходить шлях від перевірки правопису до AGI",
-   "c": "tech",
-   "s": "Dev.ua",
-   "u": "https://dev.ua/news/vid-skripky-na-dysketi-do-shtuchnoho-superintelektu-ukrainets-stvoryv-mobilnu-hru-pro-evoliutsiiu-shi-1798356731",
-   "ts": "09:42",
-   "age": 3
+   "t": "ЗМІ повідомляють, що безпілотник збитий поблизу сербського заводу, де ймовірна атака російського безпілотника забрала життя 20 осіб",
+   "c": "war",
+   "s": "Euromaidan Press",
+   "u": "https://euromaidanpress.com/2026/12/27/drone-downed-near-serbian-plant-where-suspected-russian-drone-attack-killed-20-earlier-media-report/",
+   "ts": "16:21",
+   "age": 2
   },
   {
-   "t": "\"Випадкові\" вибухи в Європі мають спільну ознаку: WSJ вказало на цікаву деталь з часом",
-   "c": "politics",
+   "t": "Київ назвав російську ціль для своєї балістичної ракети «Сапсан» — установки, яка живить «Іскандери» та «Кінжали»",
+   "c": "war",
+   "s": "Euromaidan Press",
+   "u": "https://euromaidanpress.com/2026/12/27/kyiv-names-a-russian-target-for-its-sapsan-ballistic-missile-a-plant-that-feeds-iskanders-and-kinzhals/",
+   "ts": "16:20",
+   "age": 4
+  },
+  {
+   "t": "Росія вбила вагітну жінку в Миколаєві: під ударом були багатоповерхівка і трамвай",
+   "c": "ukraine",
    "s": "24 канал",
-   "u": "https://24tv.ua/vibuhi-yevropi-wsj-viyavilo-spilnu-oznaku-mozhlivih-diversiy_n3233755",
-   "ts": "09:39",
+   "u": "https://24tv.ua/rosiya-vbila-vagitnu-zhinku-mikolayevi-pid-udarom-buli-bagatopoverhivka_n3233925",
+   "ts": "16:18",
    "age": 6
   },
   {
-   "t": "У ДТП на Криворіжжі травмувався чоловік: водія судитимуть за керування напідпитку",
-   "c": "health",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/dnipro/1470423-u-dtp-na-krivorizzi-travmuvavsa-colovik-vodia-suditimut-za-keruvanna-napidpitku/",
-   "ts": "09:38",
-   "age": 7
+   "t": "Надії на мітинг Санта-Клауса стикаються з проблемами експорту мікросхем. Як ми позиціонуємо наше портфоліо",
+   "c": "economy",
+   "s": "CNBC",
+   "u": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
+   "ts": "16:17",
+   "age": 6
   },
   {
-   "t": "\"Могла \"ненавмисно\" запустити ракету\": у Міноборони Фінляндії виправдали атаку Росії",
-   "c": "war",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/world-life/_mogla-nenavmisno-zapustiti-raketu-u-minoboroni-finlyandiyi-vipravdali-ataku-rosiyi/1265069",
-   "ts": "09:36",
+   "t": "В Україні колись вивергалися вулкани: де вони були та що залишилося від них сьогодні",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/vulkani-ukrayini-de-kolis-viruvala-lava-shho-zalishilosya-vid_n3232264",
+   "ts": "16:16",
    "age": 8
   },
   {
-   "t": "Не вдалося врятувати: унаслідок атаки на Прикарпаття загинув чоловік",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/prikarpatti-progrimili-vibuhi_n3233727",
-   "ts": "09:33",
-   "age": 12
-  },
-  {
-   "t": "Їм обіцяли славу за російськомовні хіти, але вони сказали \"ні\": зірки, які обрали Україну",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/ukrayinski-zirki-yaki-nikoli-ne-spivali-rosiyskoyu-hto-voni_n3233697",
-   "ts": "09:30",
-   "age": 15
-  },
-  {
-   "t": "На Степана не робіть цього: головні заборони на 27 грудня за народними звичаями",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/shho-ne-mozhna-robiti-stepana-27-grudnya-narodni-traditsiyi_n3227305",
-   "ts": "09:30",
-   "age": 15
-  },
-  {
-   "t": "Внаслідок падіння БпЛА у Яблунівці на Чернігівщині пошкоджений будинок культури",
-   "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/chernihiv/1470420-vnaslidok-padinna-bpla-u-ablunivci-na-cernigivsini-poskodzenij-budinok-kulturi/",
-   "ts": "09:29",
-   "age": 15
-  },
-  {
-   "t": "Росіяни двома хвилями дронів атакували Кривий Ріг: у місті масштабний блекаут",
+   "t": "Я працював з понад 1000 дітей. Найкращий спосіб допомогти, коли ваша дитина нервує — у будь-якому віці",
    "c": "economy",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/27/8069582/",
-   "ts": "09:28",
-   "age": 17
+   "s": "CNBC",
+   "u": "https://www.cnbc.com/make-it/2026/12/27/how-to-help-a-nervous-child-by-age.html",
+   "ts": "16:15",
+   "age": 9
   },
   {
-   "t": "Скільки релігійних громад на Черкащині не перейшли до ПЦУ — дані аналітики",
+   "t": "Шампанське вже не в моді: чим здивувати гостей у новорічну ніч – алкогольні й безалкогольні ідеї",
    "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/cherkasy/1469877-skilki-religijnih-gromad-na-cerkasini-ne-perejsli-do-pcu-dani-analitiki/",
-   "ts": "09:28",
-   "age": 17
-  },
-  {
-   "t": "Щоб перевірка на блокпосту не закінчилася скандалом: що закон каже про права людей",
-   "c": "war",
    "s": "24 канал",
-   "u": "https://24tv.ua/perevirka-dokumentiv-blokpostu-shho-oglyadayut-vruchayut-povistki_n3232514",
-   "ts": "09:28",
-   "age": 17
+   "u": "https://24tv.ua/napoyi-noviy-rik-2027-kokteyli-glintveyn-bezalkogolniy-punsh_n3233751",
+   "ts": "16:15",
+   "age": 9
   },
   {
-   "t": "\"Негайно припинити погрози\": Китай закликав США не починати військову операцію проти Куби",
-   "c": "war",
+   "t": "\"Найогидніший\" візуальний ефект у GTA 6 нарешті можна буде вимкнути, але є нюанс",
+   "c": "ukraine",
    "s": "24 канал",
-   "u": "https://24tv.ua/kitay-zaklikav-ssha-ne-pochinati-viyskovu-operatsiyu-proti-kubi_n3233753",
-   "ts": "09:27",
+   "u": "https://24tv.ua/gta-6-pribere-efekt-yakiy-bisiv-gravtsiv-insayderi-znayshli-prihovanu_n3233848",
+   "ts": "16:08",
+   "age": 16
+  },
+  {
+   "t": "Розлучення в Україні: скільки коштуватиме розірвання шлюбу у 2027 році та куди звертатися",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/rozluchennya-ukrayini-2027-yaki-dokumenti-potribni-dlya-rozluchennya_n3230594",
+   "ts": "16:07",
    "age": 17
   },
   {
-   "t": "Дев'ятеро людей загинули в тисняві на стадіоні в Камеруні перед концертом Тіакола",
-   "c": "culture",
-   "s": "BBC World",
-   "u": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-   "ts": "09:26",
-   "age": 18
+   "t": "«Ніяких зауважень не було». Експертка з мови тіла проаналізувала спілкування Кейт Міддлтон з падчеркою Пітера Філліпса під час різдвяної прогулянки",
+   "c": "ukraine",
+   "s": "NV",
+   "u": "https://life.nv.ua/ukr/znamenitosti/yak-keyt-middlton-sprovokuvala-chutki-pro-rozkol-u-korolivskiy-rodini-analiz-ekspertki-50671217.html",
+   "ts": "16:07",
+   "age": 17
   },
   {
-   "t": "Рідкісну книгу про Хоббіта, знайдену в Oxfam, продають за 5200 фунтів",
-   "c": "culture",
-   "s": "BBC Culture",
-   "u": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o?at_medium=RSS&at_campaign=rss",
-   "ts": "09:25",
-   "age": 19
+   "t": "Стеження за військовим кораблем США, поміченим біля Куби",
+   "c": "war",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss",
+   "ts": "16:02",
+   "age": 21
   },
   {
-   "t": "«Київстар», Vodafone і lifecell анонсували зміни цін на послуги. Що зміниться з 1 січня",
-   "c": "tech",
-   "s": "Dev.ua",
-   "u": "https://dev.ua/news/taryfy-1798355976",
-   "ts": "09:25",
-   "age": 20
-  },
-  {
-   "t": "Планові відключення світла на Житомирщині 27 грудня: графік",
-   "c": "economy",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/zhytomyr/1470371-planovi-vidklucenna-svitla-na-zitomirsini-27-grudna-grafik/",
-   "ts": "09:23",
+   "t": "У Києві внаслідок російської атаки пошкоджений житловий будинок, є загиблий і постраждалий",
+   "c": "ukraine",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/kyiv/ataka-na-kijiv-poshkodzhena-p-yatipoverhivka-u-dniprovskomu-rayoni-ye-zagibliy-50671221.html",
+   "ts": "16:02",
    "age": 22
   },
   {
-   "t": "Жінка, яка пройшла шлях від банкрутства до допомоги іншим у вирішенні грошових проблем",
-   "c": "economy",
-   "s": "BBC Business",
-   "u": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss",
-   "ts": "09:22",
-   "age": 22
+   "t": "Черговий терор Києва: дрон РФ влучив у будинок в Дніпровському районі — є загиблий і поранений",
+   "c": "war",
+   "s": "ТСН",
+   "u": "https://kyiv.tsn.ua/kyiv/cherhovyy-teror-stolytsi-rosiiany-vdaryly-po-kyyevu-poshkodzeno-budynok-3253935.html",
+   "ts": "16:01",
+   "age": 23
   },
   {
-   "t": "Тренер з паркуру допомагає дітям знайти сміливість",
+   "t": "Пасажирів залізничного транспорту в деяких частинах Великобританії закликають не подорожувати через збої та «надзвичайну зайнятість»",
    "c": "economy",
    "s": "BBC Business",
-   "u": "https://www.bbc.co.uk/news/articles/cqgllkrpj407o?at_medium=RSS&at_campaign=rss",
-   "ts": "09:20",
+   "u": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+   "ts": "16:00",
+   "age": 23
+  },
+  {
+   "t": "Росіяни сидять без тепла, а олігархи замислюються про бунт: Путін власними руками добиває свій режим",
+   "c": "politics",
+   "s": "24 канал",
+   "u": "https://24tv.ua/problemi-rosiyskoyi-ekonomiki-shho-vidbuvayetsya-rosiyi_n3233762",
+   "ts": "16:00",
    "age": 24
   },
   {
-   "t": "Росія підступно атакувала Одещину: спалахнув склад із харчами",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/ukrayina/rosiia-pidstupno-atakuvala-odeshchynu-spalakhnuv-sklad-iz-kharchamy-foto-3253739.html",
-   "ts": "09:18",
+   "t": "Верховен знову вийде на ринг: коли чекати на повернення нідерландця",
+   "c": "sport",
+   "s": "24 канал",
+   "u": "https://24tv.ua/riko-verhoven-gotuyetsya-do-povernennya-ring-pislya-porazki-vid_n3233678",
+   "ts": "16:00",
+   "age": 24
+  },
+  {
+   "t": "Кубок світу з біатлону – розклад гонок сезону 2026/2027",
+   "c": "sport",
+   "s": "24 канал",
+   "u": "https://24tv.ua/kubok-svitu-biatlonu-rozklad-gonok-sezonu-20262027_n3182252",
+   "ts": "16:00",
+   "age": 24
+  },
+  {
+   "t": "Захід будує стіни. Спочатку побудуйте свій план Б",
+   "c": "crypto",
+   "s": "Cointelegraph",
+   "u": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": "16:00",
+   "age": 24
+  },
+  {
+   "t": "У Києві БпЛА влучив у 5-поверхівку, є загиблий і постраждалі",
+   "c": "war",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/27/8069614/",
+   "ts": "15:58",
    "age": 26
   },
   {
-   "t": "Лагман, кебаб і пахлава. NV називає популярні вітчизняні ресторани кримськотатарської кухні й вивчає їхні меню",
-   "c": "ukraine",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/food/restaurants/restorani-krimskotatarskoji-kuhni-nv-nazvav-populyarni-zakladi-kiyeva-lvova-ta-odesi-50662283.html",
-   "ts": "09:18",
-   "age": 27
-  },
-  {
-   "t": "Нова схема Менкс може платити землевласникам за допомогу природі",
-   "c": "science",
-   "s": "BBC Science",
-   "u": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko?at_medium=RSS&at_campaign=rss",
-   "ts": "09:17",
-   "age": 27
-  },
-  {
-   "t": "Чому Шейх Хасіна хоче повернутися до Бангладеш, незважаючи на смертний вирок",
+   "t": "Херсонщина: поранених під час перемир'я посадовців МВА вдалося евакуювати лише через три дні",
    "c": "war",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss",
-   "ts": "09:17",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/27/8069613/",
+   "ts": "15:56",
    "age": 28
   },
   {
-   "t": "Головний храм православного світу збудували за рекородний термін",
-   "c": "ukraine",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/history/_golovnij-hram-pravoslavnogo-svitu-zbuduvali-za-rekorodnij-termin/1064689",
-   "ts": "09:15",
-   "age": 29
-  },
-  {
-   "t": "Картина нерадісна. Промисловість РФ просідає, а розрив між багатими й бідними регіонами вже не заховати — статистика",
-   "c": "economy",
+   "t": "«Не кажу про часи Шевченка та Реброва»: Кендзьорек розповів про потенціал нинішнього Динамо",
+   "c": "sport",
    "s": "NV",
-   "u": "https://biz.nv.ua/ukr/economics/kriza-v-rf-b-ye-po-zavodah-restoranah-i-gamancyah-a-byudzhetniy-deficit-zagrozhuye-spadom-u-2027mu-50671143.html",
-   "ts": "09:15",
-   "age": 30
-  },
-  {
-   "t": "Бобри та їх дитинча створюють нове водно-болотне середовище існування",
-   "c": "science",
-   "s": "BBC Science",
-   "u": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo?at_medium=RSS&at_campaign=rss",
-   "ts": "09:14",
-   "age": 30
-  },
-  {
-   "t": "Перший удар з червня: Ізраїль ліквідував головного військового командира \"Хезболли\"",
-   "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/izrayil-likviduvav-golovnogo-viyskovogo-komandira-hezbolli-bilal_n3233746",
-   "ts": "09:14",
-   "age": 30
-  },
-  {
-   "t": "Президент Фінляндії визнав занепокоєння Росії безпекою у Балтійському морі",
-   "c": "politics",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/27/8069581/",
-   "ts": "09:14",
+   "u": "https://sport.nv.ua/ukr/football/dinamo-kendzorek-ociniv-shansi-na-povernennya-do-ligi-chempioniv-50671215.html",
+   "ts": "15:53",
    "age": 31
   },
   {
-   "t": "ШІ, який поміститься на комп’ютері. Японія випустила відкриту модель на 8,6 млрд параметрів, яка займає всього 5,5 ГБ",
+   "t": "UPD. «Коляд, коляд, коляда, в \"Іскандера\" знов біда». Українські ракети «Нептуна», «Фламінго» і балістичні «Cапсан» та FP-7 атакували завод компонентів для «Іскандерів» і «Кинджалі",
    "c": "tech",
    "s": "Dev.ua",
-   "u": "https://dev.ua/news/yaponiia-1798355114",
-   "ts": "09:13",
-   "age": 32
+   "u": "https://dev.ua/news/ataka-1798354185",
+   "ts": "15:53",
+   "age": 31
   },
   {
-   "t": "Наркодиспансер приєднають до психілікарні: які зміни чекають на медзаклади Полтавщини 2027-го",
-   "c": "health",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/poltava/1469143-narkodispanser-priednaut-do-psihilikarni-aki-zmini-cekaut-na-medzakladi-poltavsini-2027-go/",
-   "ts": "09:12",
-   "age": 32
+   "t": "Новини Німеччини: поліція розслідує гомофобний напад у берлінському барі",
+   "c": "eupo",
+   "s": "DW",
+   "u": "https://www.dw.com/en/germany-news-police-probe-homophobic-attack-at-berlin-bar/live-80300799?maca=en-rss-en-all-1573-xml-mrss",
+   "ts": "15:53",
+   "age": 31
   },
   {
-   "t": "На Сумщині за добу 45 обстрілів: у Сумській громаді зруйновано будинок",
+   "t": "Бразильські добровольці підрозділу «Guerreros»: шлях до «Любарта», рекрутинг і підготовка",
    "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sumy/1470419-na-sumsini-za-dobu-45-obstriliv-u-sumskij-gromadi-zrujnovano-budinok/",
-   "ts": "09:10",
-   "age": 34
+   "s": "АрміяInform",
+   "u": "https://armyinform.com.ua/2026/12/27/brazylski-dobrovolczi-pidrozdilu-guerreros-shlyah-do-lyubarta-rekrutyng-i-pidgotovka/",
+   "ts": "15:49",
+   "age": 35
+  },
+  {
+   "t": "Фінські та російські прикордонники зустрінуться, щоб обговорити інцидент з ракетою",
+   "c": "war",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/27/8069612/",
+   "ts": "15:49",
+   "age": 35
+  },
+  {
+   "t": "11 символів епохи. Кого Україна і світ втратили у 2026-му",
+   "c": "ukraine",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/ukraine/events/vtrati-2026-hto-z-vidomih-diyachiv-i-lideriv-ukrajini-ta-svitu-pishov-iz-zhittya-50665748.html",
+   "ts": "15:45",
+   "age": 39
+  },
+  {
+   "t": "Ядерна діяльність Ірану «сильніша, ніж раніше», каже керівник атомної енергетики",
+   "c": "economy",
+   "s": "CNBC",
+   "u": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
+   "ts": "15:42",
+   "age": 42
+  },
+  {
+   "t": "Росіяни вдарили дронами по п’ятиповерхівці у Кременчуці: є загибла та 26 поранених",
+   "c": "war",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/27/8069596/",
+   "ts": "15:40",
+   "age": 44
+  },
+  {
+   "t": "Флеш заявив, що інформація про нові обмеження Starshield в Україні не підтвердилася",
+   "c": "politics",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/ukraine/events/zboji-u-starlink-obmezhennya-vid-spacex-ne-pidtverdilisya-zayaviv-flesh-50671219.html",
+   "ts": "15:39",
+   "age": 45
+  },
+  {
+   "t": "Флеш спростував нові обмеження Starlink з боку США, але повідомив про додаткові засоби глушіння терміналів у росіян",
+   "c": "tech",
+   "s": "Dev.ua",
+   "u": "https://dev.ua/news/flesh-1798378261",
+   "ts": "15:39",
+   "age": 45
   }
  ]
 };
