@@ -1,247 +1,247 @@
 window.IBONARIUM_TICKER = {
- "updatedAt": "2026-12-27T21:39:57+02:00",
+ "updatedAt": "2026-12-27T22:58:32+02:00",
  "feedsOk": 40,
  "feedsTotal": 55,
  "items": [
   {
-   "t": "Польська прокуратура розслідує вибух дрона: це могла бути реактивна \"Герань-5\"",
-   "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/padinnya-drona-polshhi-prokuratura-vvazhaye-shho-tse-buv-reaktivniy_n3234023",
-   "ts": "21:38",
-   "age": 1
+   "t": "Студентський рух Сербії оголосив про перемогу на президентських виборах",
+   "c": "politics",
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+   "ts": "22:57",
+   "age": 0
   },
   {
-   "t": "Марія Музичук йде у топ-3 шахового ЧС-2026 з рапіду після другого дня: таблиця",
-   "c": "sport",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1470582-maria-muzicuk-jde-u-top-3-sahovogo-cs-2026-z-rapidu-pisla-drugogo-dna-tablica/",
-   "ts": "21:36",
-   "age": 3
-  },
-  {
-   "t": "Судан каже, що воєнізовані формування здійснили транскордонну атаку з Ефіопії",
+   "t": "Заворушення під керівництвом Нетаньяху є першим випробуванням для нового уряду Ізраїлю",
    "c": "war",
    "s": "NYT World",
-   "u": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html",
-   "ts": "21:34",
-   "age": 5
+   "u": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
+   "ts": "22:48",
+   "age": 9
   },
   {
-   "t": "Які пільги держава надає дружинам УБД у 2027 році: повний перелік",
-   "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/pilgi-dlya-druzhin-ubd-2027-yak-otrimati-znizhku-komunalku-dopomogu_n3233933",
-   "ts": "21:34",
-   "age": 5
+   "t": "Інтер зважує крок Доннарумми - плітки понеділка",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&at_campaign=rss",
+   "ts": "22:48",
+   "age": 10
   },
   {
-   "t": "Ізраїль завдав хвилі ударів по східному Лівану після вбивства військового командира Хезболли",
-   "c": "economy",
-   "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html",
-   "ts": "21:33",
-   "age": 6
+   "t": "У Елізабет Холмс нова команда юристів",
+   "c": "tech",
+   "s": "TechCrunch",
+   "u": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+   "ts": "22:46",
+   "age": 11
   },
   {
-   "t": "Google каже, що додає огорожі, щоб Gemini не послабив криптографію",
-   "c": "ai",
-   "s": "TechCrunch AI",
-   "u": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-   "ts": "21:32",
-   "age": 7
-  },
-  {
-   "t": "Атака реактивними шахедами на Київ: були прильоти у багатоповерхівки та автосервіс, є загиблий, кількість поранених зростає",
-   "c": "ukraine",
+   "t": "У Сербії на президентських виборах перемагає кандидат від Студентського списку, він отримав майже 84% голосів",
+   "c": "politics",
    "s": "NV",
-   "u": "https://nv.ua/ukr/kyiv/ataka-na-kijiv-poshkodzhena-p-yatipoverhivka-u-dniprovskomu-rayoni-ye-zagibliy-50671221.html",
-   "ts": "21:31",
-   "age": 8
+   "u": "https://nv.ua/ukr/world/countries/u-serbiji-na-prezidentskih-viborah-peremagaye-kandidat-vid-studentskogo-ruhu-vin-otrimav-mayzhe-84-golosiv-50671261.html",
+   "ts": "22:46",
+   "age": 12
   },
   {
-   "t": "Фінал \"Голосу країни-14\" – чим вражали учасники та хто пройшов далі",
-   "c": "ukraine",
+   "t": "Трамп погрожує США заборонити грошові перекази, щоб зупинити ймовірних сомалійських «шахраїв»",
+   "c": "politics",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
+   "ts": "22:45",
+   "age": 13
+  },
+  {
+   "t": "У Сербії оголосили попередні результати виборів",
+   "c": "politics",
    "s": "24 канал",
-   "u": "https://24tv.ua/golos-krayini-final-2026-vistupi-uchasnikiv-hto-proyshov-do-superfinalu_n3234006",
-   "ts": "21:27",
-   "age": 12
+   "u": "https://24tv.ua/vibori-serbiyi-27-grudnya-shho-vidomo-pro-poperedni-rezultati_n3234044",
+   "ts": "22:45",
+   "age": 13
+  },
+  {
+   "t": "\"Голос країни-14\": Пивоваров довів до сліз фіналістку зізнанням про її минуле після запального номеру",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/glamur/holos-krayiny-14-pyvovarov-doviv-do-sliz-finalistku-ziznanniam-pro-yiyi-mynule-pislia-zapalnoho-nomeru-3254075.html",
+   "ts": "22:42",
+   "age": 16
+  },
+  {
+   "t": "На фронті 131 зіткнення, найбільше на Гуляйпільському напрямку",
+   "c": "war",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/27/8069656/",
+   "ts": "22:40",
+   "age": 18
+  },
+  {
+   "t": "Хусити запустили 14 балістичних ракет і безпілотників у напрямку єменського Таїзу",
+   "c": "war",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+   "ts": "22:37",
+   "age": 21
+  },
+  {
+   "t": "106 дій проти Європи за рік: Сибіга навів тривожну статистику російських провокацій",
+   "c": "tech",
+   "s": "24 канал",
+   "u": "https://24tv.ua/rosiyski-provokatsiyi-proti-nato-pochastishali-skilki-vipadkiv_n3234037",
+   "ts": "22:36",
+   "age": 21
+  },
+  {
+   "t": "Клименко пояснив, чому НАБУ та САП досі не повідомили про підозру «Мексиканцю» Буркіну",
+   "c": "ukraine",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1470604-klimenko-poasniv-comu-nabu-ta-sap-dosi-ne-povidomili-pro-pidozru-meksikancu-burkinu/",
+   "ts": "22:36",
+   "age": 22
+  },
+  {
+   "t": "Росія може готуватися до війни за межами України: FT розкрило тривожні ознаки",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/svit/rosiia-moze-hotuvatysia-do-viyny-za-mezamy-ukrayiny-ft-rozkrylo-tryvozni-oznaky-3254083.html",
+   "ts": "22:35",
+   "age": 22
+  },
+  {
+   "t": "Британія вважає, що для проведення референдуму щодо возз’єднання Ірландії немає підстав",
+   "c": "ukraine",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/27/8069655/",
+   "ts": "22:35",
+   "age": 23
+  },
+  {
+   "t": "Могилевська дізналася ім'я свого суперфіналіста на \"Голосі країни-14\": ним став військовий журналіст",
+   "c": "war",
+   "s": "ТСН",
+   "u": "https://tsn.ua/glamur/mohylevska-diznalasia-imia-svoho-superfinalista-na-holosi-krayiny-14-nym-stav-viyskovyy-zurnalist-3254067.html",
+   "ts": "22:32",
+   "age": 26
+  },
+  {
+   "t": "Квест, щоб скасувати вимирання",
+   "c": "science",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html",
+   "ts": "22:31",
+   "age": 27
+  },
+  {
+   "t": "Росія обміняла бразильську зірку пляжного футболу на шпигуна, який намагався влаштуватись в Міжнародний кримінальний суд у Гаазі — WP",
+   "c": "sport",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/world/geopolitics/braziliya-ekstraduvala-rosiyskogo-shpiguna-cherkasova-v-obmin-na-futbolistku-shcho-vidomo-50671255.html",
+   "ts": "22:31",
+   "age": 27
+  },
+  {
+   "t": "Керівник САП заявив про покращення співпраці з Офісом генпрокурора після виїзду Кравченка з України",
+   "c": "politics",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1470598-kerivnik-sap-zaaviv-pro-pokrasenna-spivpraci-z-ofisom-genprokurora-pisla-viizdu-kravcenka-z-ukraini/",
+   "ts": "22:29",
+   "age": 28
+  },
+  {
+   "t": "Що означає бажання поспати після обіду: лікарі попередили про небезпечний сигнал",
+   "c": "health",
+   "s": "ТСН",
+   "u": "https://tsn.ua/other/shcho-oznachaye-bazannia-pospaty-pislia-obidu-likari-poperedyly-pro-nebezpechnyy-syhnal-3254087.html",
+   "ts": "22:29",
+   "age": 28
+  },
+  {
+   "t": "Упав під час тренування: 26-річний футболіст раптово помер через два тижні після весілля",
+   "c": "sport",
+   "s": "NV",
+   "u": "https://sport.nv.ua/ukr/football/godfri-bitok-stiven-pomer-u-26-rokiv-tragediya-pid-chas-trenuvannya-50671258.html",
+   "ts": "22:28",
+   "age": 30
   },
   {
    "t": "Тигри грабують Бат, щоб штурмувати назад на вершину Према",
    "c": "sport",
    "s": "BBC Sport",
    "u": "https://www.bbc.co.uk/sport/rugby-union/articles/c6x2e9emj5deo?at_medium=RSS&at_campaign=rss",
-   "ts": "21:25",
-   "age": 14
-  },
-  {
-   "t": "Чашки кави без пластику краще для планети чи просто маркетинг?",
-   "c": "economy",
-   "s": "DW",
-   "u": "https://www.dw.com/en/are-plastic-free-coffee-pods-better-for-the-planet-or-just-marketing/a-79983624?maca=en-rss-en-all-1573-xml-mrss",
-   "ts": "21:25",
-   "age": 14
-  },
-  {
-   "t": "«Потрібно все зважити»: Клименко ще не вирішив, чи братиме участь у конкурсі на посаду керівника САП",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1470587-vse-potribno-zvaziti-klimenko-se-ne-virisiv-ci-bratime-ucast-u-konkursi-na-posadu-kerivnika-sap/",
-   "ts": "21:23",
-   "age": 16
-  },
-  {
-   "t": "Наслідки атак, хода звіздарів, ситуація після перемир'я. Головні новини Дніпра та області 27 грудня",
-   "c": "economy",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/dnipro/1470413-golovni-novini-dnipra-ta-oblasti-27-grudna-2/",
-   "ts": "21:23",
-   "age": 16
-  },
-  {
-   "t": "Батько, син і палиця, яка розморозила їхні крижані стосунки",
-   "c": "economy",
-   "s": "NYT Business",
-   "u": "https://www.nytimes.com/2026/12/26/business/stick-shift-end-days-holdouts.html",
-   "ts": "21:20",
-   "age": 19
-  },
-  {
-   "t": "Понад рік вважався зниклим безвісти. Підтвердилася загибель військового з Франківщини Михайла Вінтоняка",
-   "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/ivano-frankivsk/1470586-ponad-rik-vvazavsa-zniklim-bezvisti-pidtverdilasa-zagibel-vijskovogo-z-frankivsini-mihajla-vintonaka/",
-   "ts": "21:18",
-   "age": 21
-  },
-  {
-   "t": "Ведуча \"Голосу країни-14\" після ДТП показалася у фіналі шоу й розповіла про талісман від Пивоварова",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/glamur/veducha-holosu-krayiny-14-pislia-dtp-pokazalasia-u-finali-shou-y-rozpovila-pro-talisman-vid-pyvovarova-3254019.html",
-   "ts": "21:18",
-   "age": 21
-  },
-  {
-   "t": "\"Доки перемагатиме бізнес\": Фіцо вигадав, чому триває війна в Україні",
-   "c": "economy",
-   "s": "24 канал",
-   "u": "https://24tv.ua/viyna-ukrayini-fitso-vvazhaye-shho-boyovi-diyi-trivayut-cherez_n3234020",
-   "ts": "21:17",
-   "age": 22
-  },
-  {
-   "t": "Пасажирів залізничного транспорту в деяких частинах Великобританії закликають не подорожувати через збої та «надзвичайну зайнятість»",
-   "c": "economy",
-   "s": "BBC Business",
-   "u": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-   "ts": "21:16",
-   "age": 23
-  },
-  {
-   "t": "Відключення світла на Хмельниччині: повідомили графік на 28 грудня",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/khmelnytskiy/1469538-vidklucenna-svitla-na-hmelniccini-povidomili-grafik-na-28-grudna/",
-   "ts": "21:15",
-   "age": 24
-  },
-  {
-   "t": "Військові пенсіонери можуть отримати більше: яку доплату передбачили у 2027 році",
-   "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/doplata-do-pensiyi-za-rodichiv-hto-maye-pravo-viplati-2027-rotsi_n3233850",
-   "ts": "21:15",
-   "age": 24
-  },
-  {
-   "t": "Почеттіно \"так задоволений\" перемогою над Форестом",
-   "c": "sport",
-   "s": "BBC Sport",
-   "u": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo?at_medium=RSS&at_campaign=rss",
-   "ts": "21:14",
-   "age": 25
-  },
-  {
-   "t": "Канцлер Австрії закликав готуватись до можливої війни Євросоюзу та Росії",
-   "c": "eupo",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/world/geopolitics/avstriya-maye-gotuvatisya-do-mozhlivoji-viyni-rosiji-ta-yes-zayava-kanclera-shtokera-50671253.html",
-   "ts": "21:14",
-   "age": 25
-  },
-  {
-   "t": "Сербія: Голосування завершується, країна чекає на нового президента",
-   "c": "eupo",
-   "s": "DW Євросоюз",
-   "u": "https://www.dw.com/en/serbia-voting-wraps-up-as-country-awaits-new-president/a-80299723?maca=en-rss-en-eu-2092-xml-mrss",
-   "ts": "21:13",
-   "age": 26
-  },
-  {
-   "t": "Погодинні вимкнення електроенергії в Запоріжжі та області: графік на 28 грудня",
-   "c": "economy",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/zaporizhzhia/1470488-pogodinni-vimknenna-elektroenergii-v-zaporizzi-ta-oblasti-grafik-na-28-grudna/",
-   "ts": "21:08",
+   "ts": "22:27",
    "age": 31
   },
   {
-   "t": "\"Голос країни-14\": фінал феєрично відкрили зірки попередніх сезонів і змусили аплодувати стоячи",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/glamur/holos-krayiny-14-final-feyerychno-vidkryly-zirky-poperednikh-sezoniv-i-zmusyly-aploduvaty-stoiachy-3254015.html",
-   "ts": "21:08",
-   "age": 31
-  },
-  {
-   "t": "Давні адвокати Елізабет Холмс більше не будуть її представляти",
+   "t": "Єнот напився і розніс магазин алкоголю – за рік він приніс притулку понад 310 тисяч доларів",
    "c": "economy",
-   "s": "NYT Business",
-   "u": "https://www.nytimes.com/2026/12/27/business/elizabeth-holmes-legal-team.html",
-   "ts": "21:07",
-   "age": 32
-  },
-  {
-   "t": "Астронавти завершили шестигодинний вихід у відкритий космос, щоб полагодити несправний насос на МКС",
-   "c": "world",
-   "s": "BBC World",
-   "u": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
-   "ts": "21:07",
-   "age": 32
-  },
-  {
-   "t": "У Ковелі на Волині через атаку БпЛА загинула людина, ще одна постраждала",
-   "c": "war",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/27/8069650/",
-   "ts": "21:07",
-   "age": 32
-  },
-  {
-   "t": "Російські дрони атакують Україну: небезпека зберігається в кількох регіонах",
-   "c": "war",
    "s": "24 канал",
-   "u": "https://24tv.ua/rosiya-atakuye-ukrayinu-reaktivnimi-bpla-de-lunaye-povitryana_n3234017",
-   "ts": "21:07",
-   "age": 32
-  },
-  {
-   "t": "Легендарна українська чемпіонка зробила заяву після смерті путіністки Тарасової",
-   "c": "sport",
-   "s": "24 канал",
-   "u": "https://24tv.ua/oksana-bayul-ukrayinska-chempionka-vidreaguvala-smert-tetyani_n3234008",
-   "ts": "21:07",
-   "age": 32
-  },
-  {
-   "t": "\"Манчестер Юнайтед\" обіграв \"Ноттінгем Форест\" з рахунком 2:0 і залишив зону вильоту",
-   "c": "world",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
-   "ts": "21:04",
+   "u": "https://24tv.ua/yenot-napivsya-magazini-alkogolyu-zibrav-ponad-310-tisyach-dolariv_n3233077",
+   "ts": "22:23",
    "age": 35
+  },
+  {
+   "t": "\"Голос країни-14\": Тіна Кароль заговорила про новий роман і звернулася до учасника з проханням",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/glamur/holos-krayiny-14-tina-karol-zahovoryla-pro-novyy-shliub-i-zvernulasia-do-uchasnyka-z-prokhanniam-3254063.html",
+   "ts": "22:22",
+   "age": 36
+  },
+  {
+   "t": "Дослідження показує, що зміна статі може захистити популяції анемони від ризику вимирання",
+   "c": "science",
+   "s": "Phys.org",
+   "u": "https://phys.org/news/2026-12-sex-anemonefish-populations-extinction.html",
+   "ts": "22:20",
+   "age": 38
+  },
+  {
+   "t": "Поклада можуть допитати як свідка у справі «Карфаген»",
+   "c": "ukraine",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1470602-poklada-mozut-dopitati-ak-svidka-u-spravi-karfagen-klimenko/",
+   "ts": "22:19",
+   "age": 39
+  },
+  {
+   "t": "Огляд книги: «Журнал» Бена Ласмана",
+   "c": "books",
+   "s": "NYT Books",
+   "u": "https://www.nytimes.com/2026/12/27/books/review/magazine-ben-lasman.html",
+   "ts": "22:18",
+   "age": 39
+  },
+  {
+   "t": "NV збирає на зарядні станції для батальйону безпілотних систем ДШВ",
+   "c": "economy",
+   "s": "NV",
+   "u": "https://biz.nv.ua/ukr/finance/zbir-nv-na-zaryadni-stanciji-dlya-238-go-batalyonu-chorniy-sokil-50657134.html",
+   "ts": "22:15",
+   "age": 43
+  },
+  {
+   "t": "НРК для спостережень та удари по логістиці окупантів: ситуація на Олександрівському відтинку фронту",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/zaporizhzhia/1470042-nrk-dla-sposterezen-ta-udari-po-logistici-okupantiv-situacia-na-oleksandrivskomu-vidtinku-frontu/",
+   "ts": "22:13",
+   "age": 44
+  },
+  {
+   "t": "Ніколи не зливайте це в раковину, навіть із гарячою водою: поширена побутова помилка",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/other/nikoly-ne-zlyvayte-tse-v-rakovynu-navit-iz-hariachoiu-vodoiu-poshyrena-pobutova-pomylka-3254079.html",
+   "ts": "22:13",
+   "age": 45
+  },
+  {
+   "t": "Відключення електрики у Кіровоградській області: графік на 28 грудня",
+   "c": "economy",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kropyvnytskiy/1470594-vidklucenna-elektriki-u-kirovogradskij-oblasti-grafik-na-28-grudna/",
+   "ts": "22:12",
+   "age": 46
   }
  ]
 };
