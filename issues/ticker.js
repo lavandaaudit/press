@@ -1,247 +1,247 @@
 window.IBONARIUM_TICKER = {
- "updatedAt": "2026-12-27T09:00:27+02:00",
- "feedsOk": 40,
+ "updatedAt": "2026-12-27T09:45:10+02:00",
+ "feedsOk": 39,
  "feedsTotal": 55,
  "items": [
   {
-   "t": "Туман взимку: як їздити безпечно та не потрапити в ДТП",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/auto/tuman_vzymku_yak_yizdyty_bezpechno_ta_ne_potrapyty_v_dtp_n79064",
-   "ts": "09:00",
-   "age": 0
+   "t": "Від скріпки на дискеті до штучного суперінтелекту. Українець створив мобільну гру, в якій гравець стає ШІ та проходить шлях від перевірки правопису до AGI",
+   "c": "tech",
+   "s": "Dev.ua",
+   "u": "https://dev.ua/news/vid-skripky-na-dysketi-do-shtuchnoho-superintelektu-ukrainets-stvoryv-mobilnu-hru-pro-evoliutsiiu-shi-1798356731",
+   "ts": "09:42",
+   "age": 3
   },
   {
-   "t": "США стягують військові сили до Куби: Трамп розглядає варіанти операції проти влади острова",
-   "c": "war",
+   "t": "\"Випадкові\" вибухи в Європі мають спільну ознаку: WSJ вказало на цікаву деталь з часом",
+   "c": "politics",
    "s": "24 канал",
-   "u": "https://24tv.ua/ssha-kuba-tramp-rozglyadaye-viyskovi-stsenariyi_n3233734",
-   "ts": "08:58",
-   "age": 2
+   "u": "https://24tv.ua/vibuhi-yevropi-wsj-viyavilo-spilnu-oznaku-mozhlivih-diversiy_n3233755",
+   "ts": "09:39",
+   "age": 6
   },
   {
-   "t": "Миру в 2027 році не буде: що нам показало різдвяне перемир'я",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/naslidki-peremirya-yak-peregovorniy-protses-viglyadatime-2027_n3233399",
-   "ts": "08:58",
-   "age": 2
+   "t": "У ДТП на Криворіжжі травмувався чоловік: водія судитимуть за керування напідпитку",
+   "c": "health",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/dnipro/1470423-u-dtp-na-krivorizzi-travmuvavsa-colovik-vodia-suditimut-za-keruvanna-napidpitku/",
+   "ts": "09:38",
+   "age": 7
   },
   {
-   "t": "ЗС РФ атакували 229 ударними дронами 27 грудня Україну - Повітряні сили",
+   "t": "\"Могла \"ненавмисно\" запустити ракету\": у Міноборони Фінляндії виправдали атаку Росії",
    "c": "war",
    "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/politics/_zs-rf-atakuvali-229-udarnimi-dronami-27-grudnya-vkrayinu-povitryani-sili/1265068",
-   "ts": "08:57",
-   "age": 2
-  },
-  {
-   "t": "Політ російського дрона, що впав у Польщі, перервала українська РЕБ",
-   "c": "war",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/27/8069578/",
-   "ts": "08:55",
-   "age": 5
-  },
-  {
-   "t": "Головні новини Дніпра та області 27 грудня",
-   "c": "economy",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/dnipro/1470413-golovni-novini-dnipra-ta-oblasti-27-grudna-2/",
-   "ts": "08:54",
-   "age": 5
-  },
-  {
-   "t": "Вночі РФ атакувала Одещину: горіли склад молочної продукції та вісім вантажівок",
-   "c": "society",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/odesa/1470415-vnoci-rf-atakuvala-odesinu-gorili-sklad-molocnoi-produkcii-ta-visim-vantazivok/",
-   "ts": "08:53",
-   "age": 6
-  },
-  {
-   "t": "На Миколаївщині 15-річного підлітка госпіталізували після ДТП на пішохідному переході",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/mykolaiv/1470408-na-mikolaivsini-15-ricnogo-pidlitka-gospitalizuvali-pisla-dtp-na-pisohidnomu-perehodi/",
-   "ts": "08:53",
-   "age": 6
-  },
-  {
-   "t": "У Вінниці 27 грудня прощаються з загиблим Володимиром Причтею",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/vinnytsia/1470412-u-vinnici-27-grudna-prosautsa-z-zagiblim-volodimirom-pricteu/",
-   "ts": "08:52",
+   "u": "https://gazeta.ua/articles/world-life/_mogla-nenavmisno-zapustiti-raketu-u-minoboroni-finlyandiyi-vipravdali-ataku-rosiyi/1265069",
+   "ts": "09:36",
    "age": 8
   },
   {
-   "t": "Домашні страви — прямо на позиції: як морпіхам доправляють їжу дронами",
-   "c": "war",
-   "s": "АрміяInform",
-   "u": "https://armyinform.com.ua/2026/12/27/domashni-stravy-%e2%80%94-pryamo-na-pozycziyi-yak-morpiham-dopravlyayut-yizhu-dronamy/",
-   "ts": "08:49",
-   "age": 11
-  },
-  {
-   "t": "Уночі 27 грудня Чернівецьку область атакували російські безпілотники",
-   "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/chernivtsi/1470409-unoci-27-grudna-cernivecku-oblast-atakuvali-rosijski-bezpilotniki/",
-   "ts": "08:48",
-   "age": 11
-  },
-  {
-   "t": "У Коломийській громаді на Франківщині було чутно звуки вибухів",
-   "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/ivano-frankivsk/1470405-u-kolomijskij-gromadi-na-frankivsini-bulo-cutno-zvuki-vibuhiv/",
-   "ts": "08:48",
-   "age": 12
-  },
-  {
-   "t": "Під час авіаудару ізраїльської авіації загинув головний командир \"Хезболли\".",
-   "c": "war",
-   "s": "BBC World",
-   "u": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-   "ts": "08:48",
-   "age": 12
-  },
-  {
-   "t": "Сила префікса «су». Два сценарії для еліт в Україні",
+   "t": "Не вдалося врятувати: унаслідок атаки на Прикарпаття загинув чоловік",
    "c": "ukraine",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/opinion/viyna-v-ukrajini-ta-nova-elita-yaki-vimogi-u-suspilstva-ta-2-sposobi-jih-realizuvati-50668861.html",
-   "ts": "08:47",
-   "age": 13
-  },
-  {
-   "t": "Спалахнули автівки: росіяни вночі атакували дроном Буковину",
-   "c": "war",
    "s": "24 канал",
-   "u": "https://24tv.ua/rosiyani-vnochi-atakuvali-dronom-parking-bukovini-yaki-naslidki_n3233732",
-   "ts": "08:46",
-   "age": 14
+   "u": "https://24tv.ua/prikarpatti-progrimili-vibuhi_n3233727",
+   "ts": "09:33",
+   "age": 12
   },
   {
-   "t": "Ізраїль ліквідував очільника військового крила «Хезболли» в Лівані",
-   "c": "war",
-   "s": "Мілітарний",
-   "u": "https://militarnyi.com/uk/blogs/izrayil-likviduvav-ochilnyka-viyskovoho-kryla-khezbolly-v-livani/",
-   "ts": "08:45",
+   "t": "Їм обіцяли славу за російськомовні хіти, але вони сказали \"ні\": зірки, які обрали Україну",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/ukrayinski-zirki-yaki-nikoli-ne-spivali-rosiyskoyu-hto-voni_n3233697",
+   "ts": "09:30",
    "age": 15
   },
   {
-   "t": "Нічні атаки Росії: у Кривому Розі пошкоджено енергообʼєкт, у Львові пролунали вибухи, у Словʼянську загинула жінка",
-   "c": "economy",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/ukraine/events/rosiyski-ataki-na-ukrajinu-v-nich-z-26-na-27-grudnya-2026-roku-vsi-podrobici-onlayn-50671124.html",
-   "ts": "08:44",
-   "age": 16
+   "t": "На Степана не робіть цього: головні заборони на 27 грудня за народними звичаями",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/shho-ne-mozhna-robiti-stepana-27-grudnya-narodni-traditsiyi_n3227305",
+   "ts": "09:30",
+   "age": 15
   },
   {
-   "t": "Сили оборони відбили одинадцять атак військових РФ на Гуляйпільському напрямку",
+   "t": "Внаслідок падіння БпЛА у Яблунівці на Чернігівщині пошкоджений будинок культури",
    "c": "war",
    "s": "Суспільне",
-   "u": "https://suspilne.media/zaporizhzhia/1470398-sili-oboroni-vidbili-odinadcat-atak-vijskovih-rf-na-gulajpilskomu-napramku-genstab-zsu/",
-   "ts": "08:41",
+   "u": "https://suspilne.media/chernihiv/1470420-vnaslidok-padinna-bpla-u-ablunivci-na-cernigivsini-poskodzenij-budinok-kulturi/",
+   "ts": "09:29",
+   "age": 15
+  },
+  {
+   "t": "Росіяни двома хвилями дронів атакували Кривий Ріг: у місті масштабний блекаут",
+   "c": "economy",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/27/8069582/",
+   "ts": "09:28",
+   "age": 17
+  },
+  {
+   "t": "Скільки релігійних громад на Черкащині не перейшли до ПЦУ — дані аналітики",
+   "c": "ukraine",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/cherkasy/1469877-skilki-religijnih-gromad-na-cerkasini-ne-perejsli-do-pcu-dani-analitiki/",
+   "ts": "09:28",
+   "age": 17
+  },
+  {
+   "t": "Щоб перевірка на блокпосту не закінчилася скандалом: що закон каже про права людей",
+   "c": "war",
+   "s": "24 канал",
+   "u": "https://24tv.ua/perevirka-dokumentiv-blokpostu-shho-oglyadayut-vruchayut-povistki_n3232514",
+   "ts": "09:28",
+   "age": 17
+  },
+  {
+   "t": "\"Негайно припинити погрози\": Китай закликав США не починати військову операцію проти Куби",
+   "c": "war",
+   "s": "24 канал",
+   "u": "https://24tv.ua/kitay-zaklikav-ssha-ne-pochinati-viyskovu-operatsiyu-proti-kubi_n3233753",
+   "ts": "09:27",
+   "age": 17
+  },
+  {
+   "t": "Дев'ятеро людей загинули в тисняві на стадіоні в Камеруні перед концертом Тіакола",
+   "c": "culture",
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+   "ts": "09:26",
    "age": 18
   },
   {
-   "t": "Новий етап «Вівальді», просування біля Великої Новосілки. Фронт на Донеччині та Луганщині 27 грудня 2026 року",
-   "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/donbas/1459605-novij-etap-vivaldi-prosuvanna-bila-velikoi-novosilki-front-na-doneccini-ta-lugansini-27-grudna-2026-roku/",
-   "ts": "08:40",
+   "t": "Рідкісну книгу про Хоббіта, знайдену в Oxfam, продають за 5200 фунтів",
+   "c": "culture",
+   "s": "BBC Culture",
+   "u": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o?at_medium=RSS&at_campaign=rss",
+   "ts": "09:25",
+   "age": 19
+  },
+  {
+   "t": "«Київстар», Vodafone і lifecell анонсували зміни цін на послуги. Що зміниться з 1 січня",
+   "c": "tech",
+   "s": "Dev.ua",
+   "u": "https://dev.ua/news/taryfy-1798355976",
+   "ts": "09:25",
    "age": 20
   },
   {
-   "t": "Відбулося 154 бої: де найважча ситуація на фронті на 27 грудня",
-   "c": "war",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/politics/_vidbulosya-154-boyi-de-najvazhcha-situaciya-na-fronti-na-27-grudnya/1265067",
-   "ts": "08:38",
+   "t": "Планові відключення світла на Житомирщині 27 грудня: графік",
+   "c": "economy",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/zhytomyr/1470371-planovi-vidklucenna-svitla-na-zitomirsini-27-grudna-grafik/",
+   "ts": "09:23",
    "age": 22
   },
   {
-   "t": "Чи може відмова від цифрових екранів зробити життя щасливішим?",
-   "c": "science",
-   "s": "BBC Science",
-   "u": "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo?at_medium=RSS&at_campaign=rss",
-   "ts": "08:38",
+   "t": "Жінка, яка пройшла шлях від банкрутства до допомоги іншим у вирішенні грошових проблем",
+   "c": "economy",
+   "s": "BBC Business",
+   "u": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss",
+   "ts": "09:22",
    "age": 22
   },
   {
-   "t": "В ISW пояснили, чому порушення повітряного простору Фінляндії російською ракетою навряд чи є випадковим",
-   "c": "war",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/world/geopolitics/rosiyska-raketa-porushila-povitryaniy-prostir-finlyandiji-analitiki-isw-poyasnili-metu-rf-50671159.html",
-   "ts": "08:37",
-   "age": 23
+   "t": "Тренер з паркуру допомагає дітям знайти сміливість",
+   "c": "economy",
+   "s": "BBC Business",
+   "u": "https://www.bbc.co.uk/news/articles/cqgllkrpj407o?at_medium=RSS&at_campaign=rss",
+   "ts": "09:20",
+   "age": 24
   },
   {
-   "t": "«Це його слабке місце»: екстренер Джошуа назвав боксера, який може нокаутувати Усика",
-   "c": "sport",
+   "t": "Росія підступно атакувала Одещину: спалахнув склад із харчами",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/ukrayina/rosiia-pidstupno-atakuvala-odeshchynu-spalakhnuv-sklad-iz-kharchamy-foto-3253739.html",
+   "ts": "09:18",
+   "age": 26
+  },
+  {
+   "t": "Лагман, кебаб і пахлава. NV називає популярні вітчизняні ресторани кримськотатарської кухні й вивчає їхні меню",
+   "c": "ukraine",
    "s": "NV",
-   "u": "https://sport.nv.ua/ukr/boxing/usik-proti-benavidesa-robert-garsiya-ociniv-shansi-u-boyu-pershoji-vazhkoji-vagi-50671160.html",
-   "ts": "08:33",
+   "u": "https://nv.ua/ukr/food/restaurants/restorani-krimskotatarskoji-kuhni-nv-nazvav-populyarni-zakladi-kiyeva-lvova-ta-odesi-50662283.html",
+   "ts": "09:18",
    "age": 27
   },
   {
-   "t": "1768-й день війни. Хроніка подій в Одесі та на Одещині",
+   "t": "Нова схема Менкс може платити землевласникам за допомогу природі",
+   "c": "science",
+   "s": "BBC Science",
+   "u": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko?at_medium=RSS&at_campaign=rss",
+   "ts": "09:17",
+   "age": 27
+  },
+  {
+   "t": "Чому Шейх Хасіна хоче повернутися до Бангладеш, незважаючи на смертний вирок",
    "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/odesa/1470392-1768-j-den-vijni-hronika-podij-v-odesi-ta-na-odesini/",
-   "ts": "08:30",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss",
+   "ts": "09:17",
+   "age": 28
+  },
+  {
+   "t": "Головний храм православного світу збудували за рекородний термін",
+   "c": "ukraine",
+   "s": "Gazeta.ua",
+   "u": "https://gazeta.ua/articles/history/_golovnij-hram-pravoslavnogo-svitu-zbuduvali-za-rekorodnij-termin/1064689",
+   "ts": "09:15",
+   "age": 29
+  },
+  {
+   "t": "Картина нерадісна. Промисловість РФ просідає, а розрив між багатими й бідними регіонами вже не заховати — статистика",
+   "c": "economy",
+   "s": "NV",
+   "u": "https://biz.nv.ua/ukr/economics/kriza-v-rf-b-ye-po-zavodah-restoranah-i-gamancyah-a-byudzhetniy-deficit-zagrozhuye-spadom-u-2027mu-50671143.html",
+   "ts": "09:15",
    "age": 30
   },
   {
-   "t": "На Дніпропетровщині 27 грудня діють погодинні графіки відключень світла",
-   "c": "economy",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/dnipro/1470406-na-dnipropetrovsini-27-grudna-diut-pogodinni-grafiki-vidklucen-svitla/",
-   "ts": "08:29",
+   "t": "Бобри та їх дитинча створюють нове водно-болотне середовище існування",
+   "c": "science",
+   "s": "BBC Science",
+   "u": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo?at_medium=RSS&at_campaign=rss",
+   "ts": "09:14",
+   "age": 30
+  },
+  {
+   "t": "Перший удар з червня: Ізраїль ліквідував головного військового командира \"Хезболли\"",
+   "c": "war",
+   "s": "24 канал",
+   "u": "https://24tv.ua/izrayil-likviduvav-golovnogo-viyskovogo-komandira-hezbolli-bilal_n3233746",
+   "ts": "09:14",
+   "age": 30
+  },
+  {
+   "t": "Президент Фінляндії визнав занепокоєння Росії безпекою у Балтійському морі",
+   "c": "politics",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/27/8069581/",
+   "ts": "09:14",
    "age": 31
   },
   {
-   "t": "Якою буде погода на Закарпатті 27 грудня",
-   "c": "society",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/uzhhorod/1470397-akou-bude-pogoda-na-zakarpatti-27-grudna/",
-   "ts": "08:28",
-   "age": 31
+   "t": "ШІ, який поміститься на комп’ютері. Японія випустила відкриту модель на 8,6 млрд параметрів, яка займає всього 5,5 ГБ",
+   "c": "tech",
+   "s": "Dev.ua",
+   "u": "https://dev.ua/news/yaponiia-1798355114",
+   "ts": "09:13",
+   "age": 32
   },
   {
-   "t": "На Харківщині через російські атаки загинули троє людей, ще двом знадобилась медична допомога",
+   "t": "Наркодиспансер приєднають до психілікарні: які зміни чекають на медзаклади Полтавщини 2027-го",
    "c": "health",
    "s": "Суспільне",
-   "u": "https://suspilne.media/kharkiv/1470404-na-harkivsini-cerez-rosijski-ataki-zaginuli-troe-ludej-se-dvom-znadobilas-medicna-dopomoga/",
-   "ts": "08:28",
+   "u": "https://suspilne.media/poltava/1469143-narkodispanser-priednaut-do-psihilikarni-aki-zmini-cekaut-na-medzakladi-poltavsini-2027-go/",
+   "ts": "09:12",
    "age": 32
   },
   {
-   "t": "Росія атакувала Україну 229 дронами: є влучання та падіння на понад 30 локаціях – ПС",
+   "t": "На Сумщині за добу 45 обстрілів: у Сумській громаді зруйновано будинок",
    "c": "war",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/27/8069577/",
-   "ts": "08:28",
-   "age": 32
-  },
-  {
-   "t": "Послання Зеленського для Путіна: Стубб розкрив деталі таємної розмови з Кремлем",
-   "c": "politics",
-   "s": "24 канал",
-   "u": "https://24tv.ua/zelenskiy-peredav-putinu-dva-poslannya-cherez-stubba-pro-shho_n3233725",
-   "ts": "08:25",
-   "age": 35
-  },
-  {
-   "t": "Що читають топменеджери. Андрій Коболєв, ексглава Нафтогазу України, рекомендує улюблені книжки, зокрема фантастику і любовну лірику",
-   "c": "economy",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/books/knigi-2026-eksglava-naftogazu-kobolyev-nazvav-ulyubleni-vidannya-dlya-biznesu-ta-vidpochinku-50662282.html",
-   "ts": "08:25",
-   "age": 35
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sumy/1470419-na-sumsini-za-dobu-45-obstriliv-u-sumskij-gromadi-zrujnovano-budinok/",
+   "ts": "09:10",
+   "age": 34
   }
  ]
 };
