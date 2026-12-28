@@ -1,22 +1,22 @@
 {
  "ok": true,
- "updated": "09:02, 27.12.2026",
- "count24": 4,
+ "updated": "12:21, 28.12.2026",
+ "count24": 7,
  "items": [
   {
-   "t": "Orlando Health підтверджує збій, спричинений кібератакою ARTEX на основі штучного інтелекту",
-   "s": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
-  },
-  {
-   "t": "Coinbase підтверджує експлойт на Різдво після виведення 80 мільйонів доларів криптовалюти",
-   "s": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
-  },
-  {
-   "t": "Nexi Breach розкриває дані карток приблизно з 42 000 транзакцій, включаючи деякі CVV",
+   "t": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
    "s": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
+   "u": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
+  },
+  {
+   "t": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "s": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+  },
+  {
+   "t": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+   "s": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
   }
  ],
  "note": "Моніторинг BleepingComputer · The Hacker News · без ключів."

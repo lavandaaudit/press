@@ -1,13 +1,13 @@
 {
  "ok": true,
- "updated": "09:01, 27.12.2026",
+ "updated": "12:20, 28.12.2026",
  "season": "2026/27",
  "table": [
   {
    "rank": 1,
    "team": "Арсенал",
-   "played": 16,
-   "pts": 37
+   "played": 17,
+   "pts": 38
   },
   {
    "rank": 2,
@@ -42,19 +42,19 @@
  ],
  "news": [
   {
-   "t": "Грівз, яка переслідує історію, розкриває, що «не хотіла знову грати» перед чемпіонатом світу",
+   "t": "South Africa lead England by 180 at lunch after Bedingham ton LIVE!",
    "s": "Sky Sports",
-   "u": "https://www.skysports.com/darts/news/12040/13627534/beau-greaves-reveals-she-didnt-want-to-play-again-before-world-darts-championship-as-she-chases-history"
+   "u": "https://www.skysports.com/cricket/live-blog/12040/13627989/south-africa-vs-england-second-test-day-three-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion"
   },
   {
-   "t": "Халл останнє: Якірович пропускає прес-конференцію через хворобу",
+   "t": "Highlights: Littler wins battle of the showboaters!",
    "s": "Sky Sports",
-   "u": "https://www.skysports.com/football/live-blog/12040/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights"
+   "u": "https://www.skysports.com/watch/video/13627975/highlights-littler-wins-battle-of-the-showboaters-beats-scott-williams-4-2"
   },
   {
-   "t": "Доннарумма може «потрібно відпочити» після останньої помилки, визнає Мареска",
+   "t": "McLaren 'all in' on keeping Mercedes as engine supplier in 2030",
    "s": "Sky Sports",
-   "u": "https://www.skysports.com/football/news/12040/13627751/gianluigi-donnarumma-man-city-goalkeeper-could-be-taken-out-of-team-for-a-break-after-newcastle-error-says-enzo-maresca"
+   "u": "https://www.skysports.com/f1/news/12040/13621248/mclaren-chief-zak-brown-all-in-on-keeping-mercedes-as-engine-supplier-if-f1-rules-reduce-power-unit-customers-in-2030"
   }
  ]
 }

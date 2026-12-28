@@ -1,8 +1,13 @@
 {
  "ok": true,
- "updated": "09:02, 27.12.2026",
- "count24": 2,
+ "updated": "12:21, 28.12.2026",
+ "count24": 3,
  "items": [
+  {
+   "t": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "s": "TechCrunch AI",
+   "u": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+  },
   {
    "t": "На захист антикапіталістичних поетів агентів ШІ OpenAI",
    "s": "TechCrunch AI",
@@ -12,11 +17,6 @@
    "t": "Популярний додаток для справ Things тепер працює з ChatGPT і Claude",
    "s": "TechCrunch AI",
    "u": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
-  },
-  {
-   "t": "Всередині Anthropic агенти штучного інтелекту керують шоу, а люди намагаються їх наздогнати",
-   "s": "TechCrunch AI",
-   "u": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
   }
  ],
  "note": "Моніторинг TechCrunch AI · VentureBeat AI · без ключів."
