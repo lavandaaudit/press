@@ -1,247 +1,247 @@
 window.IBONARIUM_TICKER = {
- "updatedAt": "2026-12-28T07:58:06+02:00",
+ "updatedAt": "2026-12-28T12:18:30+02:00",
  "feedsOk": 40,
  "feedsTotal": 55,
  "items": [
   {
-   "t": "«Розвідником» став несправний дрон. Біля Малої Токмачки і Роботиного вдалося зупинити спробу штурму росіян із танками і бронетехнікою — відео",
+   "t": "Кремль стверджує, що різдвяне перемир'я «відбулося», хоча Україна нарахувала 7383 порушення Росією за 48 годин. Наступна пауза починається 30 грудня",
+   "c": "politics",
+   "s": "Euromaidan Press",
+   "u": "https://euromaidanpress.com/2026/12/28/kremlin-claims-christmas-truce-took-place-though-ukraine-counted-7383-russian-violations-in-48-hours-next-pause-starts-30-december/",
+   "ts": "12:16",
+   "age": 1
+  },
+  {
+   "t": "Дозволи на розриття і штрафи: як працює нова інспекція з благоустрою в Миколаєві",
+   "c": "ukraine",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/mykolaiv/1469292-dozvoli-na-rozritta-i-strafi-ak-pracue-nova-inspekcia-z-blagoustrou-v-mikolaevi/",
+   "ts": "12:16",
+   "age": 1
+  },
+  {
+   "t": "Щонайменше одна ракета влучила у завод «Электродеталь» у Карачеві",
    "c": "war",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/ukraine/events/rosiyani-namagalisya-shturmuvati-z-tankami-malu-tokmachku-zirvano-nastup-bilya-robotinogo-video-50671283.html",
-   "ts": "07:53",
+   "s": "Мілітарний",
+   "u": "https://militarnyi.com/uk/news/shchonaymenshe-odna-raketa-vluchyla-u-zavod-elektrodetal-u-karachevi/",
+   "ts": "12:16",
+   "age": 1
+  },
+  {
+   "t": "У Надвірнянській громаді на Франківщині оголосили дні жалоби за загиблими внаслідок атаки РФ Михайлом Кисляком",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/ivano-frankivsk/1470743-u-nadvirnanskij-gromadi-na-frankivsini-ogolosili-dni-zalobi-za-zagiblimi-vnaslidok-ataki-rf-mihajlom-kislakom/",
+   "ts": "12:15",
+   "age": 2
+  },
+  {
+   "t": "Максимальний реалізм: дронарі 422-го полку та екіпажі транспорту 128-ї бригади відпрацювали ураження техніки та уникнення виявлення",
+   "c": "war",
+   "s": "АрміяInform",
+   "u": "https://armyinform.com.ua/2026/12/28/maksymalnyj-realizm-dronari-422-go-polku-ta-ekipazhi-transportu-128-yi-brygady-vidpraczyuvaly-urazhennya-tehniky-ta-unyknennya-vyyavlennya/",
+   "ts": "12:13",
+   "age": 4
+  },
+  {
+   "t": "Хабар у 22 мільйони євро: ВАКС засудив екснардепа Микитася до 6 років ув'язнення",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/sprava-mikitasya-eksnardep-otrimav-6-rokiv-vyaznitsi-za-sprobu_n3234302",
+   "ts": "12:13",
+   "age": 4
+  },
+  {
+   "t": "Чи буде новий уряд Сербії протистояти Росії?",
+   "c": "politics",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
+   "ts": "12:13",
    "age": 5
   },
   {
-   "t": "Сікорський про інцидент з дроном: це не залишиться без відповіді",
-   "c": "eupo",
-   "s": "Європейська правда",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/28/7252894/",
-   "ts": "07:51",
-   "age": 7
+   "t": "Помер патрульний з Черкащини, який отримав травми внаслідок ДТП у Києві",
+   "c": "health",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/cherkasy/1470747-pomer-patrulnij-z-cerkasini-akij-otrimav-travmi-vnaslidok-dtp-u-kievi/",
+   "ts": "12:12",
+   "age": 6
   },
   {
-   "t": "Рівненські синоптики дали прогноз погоди на 28 грудня",
-   "c": "ukraine",
+   "t": "Чому США вдарили по Кубі і що ми наразі знаємо?",
+   "c": "war",
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+   "ts": "12:11",
+   "age": 6
+  },
+  {
+   "t": "Окупанти використали зображення викрадених з Херсона картин у пропагандистській акції в Генічеську",
+   "c": "economy",
    "s": "Суспільне",
-   "u": "https://suspilne.media/rivne/1470456-rivnenski-sinoptiki-dali-prognoz-pogodi-na-28-grudna/",
-   "ts": "07:50",
+   "u": "https://suspilne.media/kherson/1470735-okupanti-vikoristali-zobrazenna-vikradenih-z-hersona-kartin-u-propagandistskij-akcii-v-genicesku/",
+   "ts": "12:10",
    "age": 8
   },
   {
-   "t": "Квест, щоб скасувати вимирання",
-   "c": "science",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html",
-   "ts": "07:48",
+   "t": "Майже рік вважали зниклим безвісти: у боях загинув військовий з Буковини Ігор Гуляк",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/chernivtsi/1470742-majze-rik-vvazali-zniklim-bezvisti-u-boah-zaginuv-vijskovij-z-bukovini-igor-gulak/",
+   "ts": "12:09",
    "age": 9
   },
   {
-   "t": "Малої Токмачки не дісталися: всього один БПЛА випадково зірвав масований накат ворожої техніки",
-   "c": "war",
-   "s": "АрміяInform",
-   "u": "https://armyinform.com.ua/2026/12/28/maloyi-tokmachky-ne-distalysya-vsogo-odyn-bpla-vypadkovo-zirvav-masovanyj-nakat-vorozhoyi-tehniky/",
-   "ts": "07:47",
+   "t": "У Гагарінському парку Сімферополя встановили платні новорічні атракціони",
+   "c": "economy",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/crimea/1470745-u-gagarinskomu-parku-simferopola-vstanovili-platni-novoricni-atrakcioni-cns/",
+   "ts": "12:08",
+   "age": 9
+  },
+  {
+   "t": "Можлива ожеледиця: якою буде погода у Києві та області",
+   "c": "society",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kyiv/1470722-mozliva-ozeledica-akou-bude-pogoda-u-kievi-ta-oblasti/",
+   "ts": "12:08",
+   "age": 9
+  },
+  {
+   "t": "Путін зганьбився наказом канонізувати Суворова: Польща лютує – що зробить із Кремлем",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/putin-kanonizuye-kata-suvorova-polshha-gotuyetsya-provchiti-rosiyu_n3234223",
+   "ts": "12:08",
    "age": 10
   },
   {
-   "t": "У Києві прогриміли вибухи: столицю атакують БпЛА",
-   "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/kiyevi-progrimili-vibuhi-stolitsyu-atakuyut-bpla_n3234094",
-   "ts": "07:47",
+   "t": "У Кременчуці після атаки на багатоповерхівку надійшло понад 153 звернення про пошкодження",
+   "c": "ukraine",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/poltava/1470738-u-kremencuci-pisla-ataki-na-bagatopoverhivku-nadijslo-ponad-153-zvernenna-pro-poskodzenna/",
+   "ts": "12:07",
+   "age": 10
+  },
+  {
+   "t": "Розробник випустив безкоштовну гру UA Roots про Україну для українських дітей за кордоном",
+   "c": "tech",
+   "s": "Dev.ua",
+   "u": "https://dev.ua/news/ua-roots-1798451915",
+   "ts": "12:07",
    "age": 11
   },
   {
-   "t": "Кремль відмовився від постійного припинення вогню з Україною - Лавров",
-   "c": "war",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/politics/_kreml-vidmovilasya-vid-postijnogo-pripinennya-vognyu-z-ukrayinoyu-lavrov/1265108",
-   "ts": "07:45",
-   "age": 13
+   "t": "У справі Мади Маср в Єгипті судять за свободу преси",
+   "c": "society",
+   "s": "DW",
+   "u": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-all-1573-xml-mrss",
+   "ts": "12:07",
+   "age": 11
   },
   {
-   "t": "Три райони Дніпропетровщини потерпали від атак армії РФ: знищені оселі, пошкоджені підприємство та енергооб'єкт",
-   "c": "economy",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/dnipro/1470626-tri-rajoni-dnipropetrovsini-poterpali-vid-atak-armii-rf-zniseni-oseli-poskodzeni-pidpriemstvo-ta-energoobekt/",
-   "ts": "07:43",
+   "t": "Стилус повертається? Складані смартфони Samsung Galaxy Fold 9 можуть знову отримати підтримку S Pen",
+   "c": "tech",
+   "s": "NV",
+   "u": "https://techno.nv.ua/ukr/popscience/samsung-galaxy-fold-9-povernennya-pidtrimki-s-pen-i-novi-funkciji-stilusa-50671340.html",
+   "ts": "12:06",
+   "age": 12
+  },
+  {
+   "t": "Збита над Фінляндією ракета, ймовірно, була російською: Зеленський поговорив зі Стуббом",
+   "c": "war",
+   "s": "24 канал",
+   "u": "https://24tv.ua/rosiyska-raketa-finlyandiyi-zelenskiy-pogovoriv-zi-stubbom-pro_n3234289",
+   "ts": "12:04",
    "age": 14
   },
   {
-   "t": "Канадський телекомунікаційний гігант Rogers оприлюднив другу витоку даних у 2026 році",
-   "c": "cyber",
-   "s": "SecurityWeek",
-   "u": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
-   "ts": "07:41",
+   "t": "Тварини, які привернули увагу у 2026 році",
+   "c": "world",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/2026/12/28/us/animal-deaths-fiona-hippo-punch-monkey.html",
+   "ts": "12:03",
+   "age": 14
+  },
+  {
+   "t": "Огляд книги: Луї-Фердинанд Селін «Лондон».",
+   "c": "books",
+   "s": "NYT Books",
+   "u": "https://www.nytimes.com/2026/12/28/books/review/louis-ferdinand-celine-london.html",
+   "ts": "12:03",
+   "age": 14
+  },
+  {
+   "t": "Операція США проти Куби: Трамп заявив про авіаудари по виробництву безпілотників і ракет у Гавані, залучення наземних військ не буде — онлайн",
+   "c": "war",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/world/geopolitics/kuba-zaznala-udaru-ssha-vsi-detali-pro-operaciyu-yaki-cili-shcho-znishcheno-foto-i-video-onlayn-50671303.html",
+   "ts": "12:03",
+   "age": 15
+  },
+  {
+   "t": "Навушники за картоплю. Як у РФ економлять на п’ятому році війни попри звіти Росстату",
+   "c": "economy",
+   "s": "NV",
+   "u": "https://biz.nv.ua/ukr/economics/u-rf-vchetvero-chastishe-shukayut-jizhu-v-rozstrochku-ta-zdayut-metal-na-tli-zayav-rosstatu-pro-dohodi-50671351.html",
+   "ts": "12:03",
+   "age": 15
+  },
+  {
+   "t": "На Мальдівах дозволили туристам святкувати Різдво та Новий рік після критики США",
+   "c": "ukraine",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/culture/1470726-na-maldivah-dozvolili-turistam-svatkuvati-rizdvo-ta-novij-rik-pisla-kritiki-ssa/",
+   "ts": "12:02",
+   "age": 15
+  },
+  {
+   "t": "Здивуйте сестер епічними подорожами – п’ять чудових історій, які ми почули цього року",
+   "c": "health",
+   "s": "BBC Health",
+   "u": "https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro?at_medium=RSS&at_campaign=rss",
+   "ts": "12:02",
+   "age": 15
+  },
+  {
+   "t": "А.І. Зображення знищили соціальний інститут фотографії",
+   "c": "tech",
+   "s": "NYT Technology",
+   "u": "https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html",
+   "ts": "12:02",
+   "age": 15
+  },
+  {
+   "t": "GOPAX частково відновлює криптовалютні депозити та зняття коштів після 52-денної зупинки",
+   "c": "crypto",
+   "s": "Cointelegraph",
+   "u": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": "12:02",
    "age": 16
   },
   {
-   "t": "У Києві через нічну атаку РФ вирували пожежі: є влучання в будівлю та проїзджу частину, без жертв",
-   "c": "war",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/28/8069682/",
-   "ts": "07:39",
-   "age": 19
-  },
-  {
-   "t": "Трагедія на концерті: під час виступу репера загинула 21 людина",
+   "t": "«La Fanciulla del West» Річарда Джонса відкривається в Met Opera напередодні Нового року",
    "c": "culture",
-   "s": "ТСН",
-   "u": "https://tsn.ua/svit/trahediia-na-kontserti-pid-chas-vystupu-repera-zahynula-21-liudyna-3254183.html",
-   "ts": "07:37",
-   "age": 20
+   "s": "NYT Arts",
+   "u": "https://www.nytimes.com/2026/12/28/arts/music/met-opera-richard-jones-fanciulla-del-west.html",
+   "ts": "12:02",
+   "age": 16
   },
   {
-   "t": "Іменини 28 грудня: хто святкує День ангела та найкращі привітання",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/other/imenyny-28-hrudnia-khto-sviatkuye-den-anhela-ta-naykrashchi-pryvitannia-3240003.html",
-   "ts": "07:37",
-   "age": 20
-  },
-  {
-   "t": "Яке церковне свято в Україні 28 грудня",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/other/iake-tserkovne-sviato-v-ukrayini-28-hrudnia-3239959.html",
-   "ts": "07:37",
-   "age": 21
-  },
-  {
-   "t": "Поклада можуть допитати як свідка у справі «Карфаген», президентські вибори в Сербії: новини ранку 28 грудня",
-   "c": "politics",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1470622-poklada-mozut-dopitati-ak-svidka-u-spravi-karfagen-novini-28-grudna/",
-   "ts": "07:35",
-   "age": 22
-  },
-  {
-   "t": "\"Шахеди\" знову б'ють по Україні: тривога лунає у Києві",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/rosiya-atakuye-ukrayinu-reaktivnimi-bpla-de-lunaye-povitryana_n3234017",
-   "ts": "07:33",
-   "age": 25
-  },
-  {
-   "t": "Армія РФ завдала понад 500 ударів по 42 населених пунктах Запорізької області: 4 загиблих, 5 поранених",
+   "t": "У Івано-Франківську та Чернівцях Укрзалізниця запустила Магічні експреси для дітей загиблих та зниклих безвісти військових",
    "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/zaporizhzhia/1470624-armia-rf-zavdala-ponad-500-udariv-po-42-naselenih-punktah-zaporizkoi-oblasti-4-zagiblih-5-poranenih/",
-   "ts": "07:32",
-   "age": 25
-  },
-  {
-   "t": "Німеччина цьогоріч схвалила рекордний обсяг експорту зброї, найбільше",
-   "c": "eupo",
-   "s": "Європейська правда",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/28/7252893/",
-   "ts": "07:32",
-   "age": 26
-  },
-  {
-   "t": "Нічна атака на Київ: рятувальники ліквідували всі пожежі, загиблих і постраждалих немає",
-   "c": "war",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/np/_nichna-ataka-na-kiyiv-ryatuvalniki-likviduvali-vsi-pozhezhi-zagiblih-i-postrazhdalih-nemaye/1265107",
-   "ts": "07:31",
-   "age": 26
-  },
-  {
-   "t": "\"Перемир'я\" під ракетами: як Трамп, Путін і Європа торгувалися за свята у 2022-2026 роках",
-   "c": "war",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/posuti/_peremirya-pid-raketami-yak-tramp-putin-i-evropa-torguvalisya-za-svyata-u-20222026-rokah/1264892",
-   "ts": "07:30",
-   "age": 27
-  },
-  {
-   "t": "Пивоваров розплакався, а Кароль назвали мамою \"позашлюбного сина\": як минув фінал \"Голосу країни-14\"",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/glamur/pyvovarov-rozplakavsia-a-karol-nazvaly-mamoiu-pozashliubnoho-syna-iak-mynuv-final-holosu-krayiny-14-3254131.html",
-   "ts": "07:30",
-   "age": 28
-  },
-  {
-   "t": "Лавров заявив, що Росія продовжуватиме війну, «поки не буде досягнуто домовленостей»",
-   "c": "politics",
    "s": "NV",
-   "u": "https://nv.ua/ukr/world/geopolitics/rosiya-obicyaye-prodovzhuvati-viynu-lavrov-visunuv-umovi-dlya-peregovoriv-50671282.html",
-   "ts": "07:26",
-   "age": 32
+   "u": "https://nv.ua/ukr/socium/magichni-ekspresi-ukrzaliznici-potyagi-v-stili-garri-pottera-dlya-ditey-viyskovih-50671346.html",
+   "ts": "12:02",
+   "age": 16
   },
   {
-   "t": "В Англії у людей віком старше 60 років різко зростає захворювання печінки, пов’язане з алкоголем, що потребує більш госпіталізації",
-   "c": "health",
-   "s": "BBC Health",
-   "u": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss",
-   "ts": "07:25",
-   "age": 32
-  },
-  {
-   "t": "Долар та євро дешевшають перед Новим роком: який курс валют на 28 грудня",
-   "c": "economy",
-   "s": "ТСН",
-   "u": "https://tsn.ua/groshi/dolar-ta-yevro-deshevshaiut-pered-novym-rokom-iakyy-kurs-valiut-na-28-hrudnia-3254179.html",
-   "ts": "07:19",
-   "age": 38
-  },
-  {
-   "t": "Червоне повстання: вболівальники протестують, коли Юнайтед піднімається з нижньої частини таблиці",
-   "c": "society",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/red-rebellion-fans-protest-as-united-climb-off-bottom-of-table?traffic_source=rss",
-   "ts": "07:19",
-   "age": 38
-  },
-  {
-   "t": "Україна вперше вразила ціль у РФ лише власними балістичними ракетами, у Польщі впав дрон «Герань-5». 1769 день війни",
-   "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1470610-ukraina-vperse-vrazila-cil-u-rf-lise-vlasnimi-balisticnimi-raketami-u-polsi-vpav-dron-geran-5-1769-den-vijni/",
-   "ts": "07:16",
-   "age": 41
-  },
-  {
-   "t": "Росіяни атакували Запоріжжя та область понад 530 разів: загинули 4 людини",
-   "c": "ukraine",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/28/8069677/",
-   "ts": "07:15",
-   "age": 43
-  },
-  {
-   "t": "Графіки погодинних вимкнень світла на Дніпропетровщині 28 грудня",
-   "c": "economy",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/dnipro/1470592-grafiki-pogodinnih-vimknen-svitla-na-dnipropetrovsini-28-grudna/",
-   "ts": "07:13",
-   "age": 44
-  },
-  {
-   "t": "Десерт без духовки за 30 хвилин: солоденький \"Сніжок\", від якого не залишається і крихти",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/desert-snizhok-iz-moloka-kokosovoyi-struzhki-bez-vipikannya_n3233774",
-   "ts": "07:10",
-   "age": 48
-  },
-  {
-   "t": "Удари по критичній інфраструктурі, пожежі через атаки РФ. 1769-й день війни: головні події у Херсонській області",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kherson/1470607-udari-po-kriticnij-infrastrukturi-pozezi-cerez-ataki-rf-1769-j-den-vijni-golovni-podii-u-hersonskij-oblasti/",
-   "ts": "07:09",
-   "age": 48
-  },
-  {
-   "t": "У Запоріжжі внаслідок російського удару по житлових будинках загинули троє людей",
-   "c": "ukraine",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/ukraine/events/ataka-na-zaporizhzhya-zagibla-zhinka-lyudi-pid-zavalami-zruynovanogo-budinku-50671274.html",
-   "ts": "07:09",
-   "age": 49
+   "t": "Коли Джим Керрі був Грінчем, свята ставали галюцинаторними",
+   "c": "culture",
+   "s": "NYT Arts",
+   "u": "https://www.nytimes.com/2026/12/28/movies/jim-carrey-grinch-who-stole-christmas.html",
+   "ts": "12:01",
+   "age": 16
   }
  ]
 };
