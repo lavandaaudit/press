@@ -1,247 +1,247 @@
 window.IBONARIUM_TICKER = {
- "updatedAt": "2026-12-28T18:16:54+02:00",
- "feedsOk": 40,
+ "updatedAt": "2026-12-28T23:06:35+02:00",
+ "feedsOk": 39,
  "feedsTotal": 55,
  "items": [
   {
-   "t": "Працюють навіть у січні: на які ярмарки Європи українці ще встигають після Нового року",
+   "t": "Кури перестали нестися взимку: чому світло в курнику краще вмикати саме вранці",
    "c": "ukraine",
    "s": "24 канал",
-   "u": "https://24tv.ua/de-yevropi-pratsyuyut-rizdvyani-yarmarki-sichni-ne-zakrivayutsya_n3234496",
-   "ts": "18:14",
-   "age": 2
-  },
-  {
-   "t": "Замінить традиційні презенти: яку незвичайну квітку дарують на зимові свята",
-   "c": "ukraine",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/science-life/_zaminit-tradicijni-prezenti-yaku-nezvichajnu-kvitku-daruyut-na-zimovi-svyata/1265162",
-   "ts": "18:13",
+   "u": "https://24tv.ua/chomu-kuri-ne-nesutsya-vzimku-yak-nalashtuvati-svitlo-kurniku_n3234782",
+   "ts": "23:03",
    "age": 3
   },
   {
-   "t": "Оновлення в реальному часі: Трамп каже, що Куба становить «пряму» загрозу, оскільки він намагається виправдати атаку",
+   "t": "Незрозуміло, що буде далі для лідерів Куби",
    "c": "politics",
    "s": "NYT World",
-   "u": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-   "ts": "18:12",
-   "age": 4
+   "u": "https://www.nytimes.com/2026/12/28/world/americas/cuba-venezuela-trump-attack.html",
+   "ts": "23:02",
+   "age": 3
   },
   {
-   "t": "Лікарі закликають Rockstar видалити деякі місії з GTA 6",
-   "c": "health",
+   "t": "Легенда боксу застеріг непереможного чемпіона від бою з Усиком",
+   "c": "sport",
    "s": "24 канал",
-   "u": "https://24tv.ua/likarnyani-misiyi-gta-6-oburili-amerikanskih-likariv-nevidkladnoyi_n3234335",
-   "ts": "18:12",
-   "age": 4
-  },
-  {
-   "t": "«Замінений ШІ» та «втома»: які слова року обрали два японські видавництва",
-   "c": "books",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/culture/1470975-zaminenij-si-ta-vtoma-aki-slova-roku-obrali-dva-aponski-vidavnictva/",
-   "ts": "18:11",
+   "u": "https://24tv.ua/usik-benavides-ekschempion-svitu-huan-manuel-markes-vislovivsya_n3234294",
+   "ts": "23:01",
    "age": 5
   },
   {
-   "t": "Ажнюк заявив, що українська The Fourth Law випускає найбільше тепловізійних камер у світі, якщо не рахувати Китай",
-   "c": "tech",
-   "s": "Dev.ua",
-   "u": "https://dev.ua/news/the-fourth-law-vypuskaie-naibilshe-teploviziinykh-kamer-poza-kytaiem-1798473027",
-   "ts": "18:11",
-   "age": 5
-  },
-  {
-   "t": "Удари США по Кубі можуть стати подарунком Росії та Китаю, вважає політолог. Він стверджує, що інтерес України полягає в тому, щоб ця війна швидко закінчилася",
+   "t": "Українські ударні безпілотники FP-1 допомагають один одному знаходити найбезпечніший маршрут польоту",
    "c": "war",
    "s": "Euromaidan Press",
-   "u": "https://euromaidanpress.com/2026/12/28/us-strikes-on-cuba-could-be-gift-to-russia-and-china-political-scientist-says-ukraines-interest-he-argues-is-for-this-war-to-end-fast/",
-   "ts": "18:10",
+   "u": "https://euromaidanpress.com/2026/12/28/fp-1-telemetry/",
+   "ts": "23:00",
+   "age": 5
+  },
+  {
+   "t": "Наконечник мікроскопа фокусує інфрачервоне світло, щоб збудити чадний газ один крок за кроком",
+   "c": "science",
+   "s": "Phys.org",
+   "u": "https://phys.org/news/2026-12-microscope-focuses-infrared-carbon-monoxide.html",
+   "ts": "23:00",
    "age": 6
   },
   {
-   "t": "Як планують відновлювати зруйнований внаслідок обстрілу Кременчука 27 грудня приватний будинок",
-   "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/poltava/1470913-ak-planuut-vidnovluvati-zrujnovanij-vnaslidok-obstrilu-kremencuka-27-grudna-privatnij-budinok/",
-   "ts": "18:09",
+   "t": "Коли музика говорить більше за слова: 5 фільмів із неймовірними саундтреками",
+   "c": "culture",
+   "s": "24 канал",
+   "u": "https://24tv.ua/filmi-neymovirnimi-saundtrekami-pyat-strichok-yaki-varto-podivitisya_n3232868",
+   "ts": "23:00",
+   "age": 6
+  },
+  {
+   "t": "Понеділок нічний клуб",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sounds/play/m0035wcg?at_medium=RSS&at_campaign=rss",
+   "ts": "23:00",
+   "age": 6
+  },
+  {
+   "t": "У містах по всьому світу спалахують протести проти нападу США на Кубу.",
+   "c": "society",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world",
+   "ts": "22:58",
    "age": 7
   },
   {
-   "t": "Ось що світові лідери говорять про удар США по Кубі",
-   "c": "world",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html",
-   "ts": "18:07",
-   "age": 8
-  },
-  {
-   "t": "Армія РФ евакуювала близько 33 людей з Кінбурнської коси: що відомо",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/mykolaiv/1470931-armia-rf-evakuuvala-blizko-33-ludej-z-kinburnskoi-kosi-so-vidomo/",
-   "ts": "18:07",
-   "age": 9
-  },
-  {
-   "t": "В Україні виявили системні проблеми із забезпеченням шкіл автобусами",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/shkilni-avtobusi-ukrayini-viyavili-suttyevi-problemi-iz-zabezpechennyam_n3234300",
-   "ts": "18:07",
-   "age": 9
-  },
-  {
-   "t": "Блискучий Бедінгем залишає Англію, яка потребує історії",
-   "c": "sport",
-   "s": "BBC Sport",
-   "u": "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o?at_medium=RSS&at_campaign=rss",
-   "ts": "18:06",
+   "t": "Aave схвалює до 63 мільйонів доларів для погашення боргу Kelp за використання Ethereum",
+   "c": "crypto",
+   "s": "Cointelegraph",
+   "u": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": "22:56",
    "age": 10
   },
   {
-   "t": "Ікони на ящиках з-під боєприпасів: у Конотопі відкрили військовий храм",
-   "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sumy/1470964-ikoni-na-asikah-z-pid-boepripasiv-u-konotopi-vidkrili-vijskovij-hram/",
-   "ts": "18:05",
-   "age": 11
-  },
-  {
-   "t": "Пол розглядає можливість піти на пенсію після поразки від Думба",
-   "c": "sport",
-   "s": "BBC Sport",
-   "u": "https://www.bbc.co.uk/sport/boxing/articles/cv0llzdjnlz5o?at_medium=RSS&at_campaign=rss",
-   "ts": "18:05",
-   "age": 11
-  },
-  {
-   "t": "Росія хотіла розширити географію продажу нафти у 2026 році, однак щось пішло не так",
-   "c": "economy",
-   "s": "24 канал",
-   "u": "https://24tv.ua/shhe-odin-plan-kremlya-provalivsya-shho-ne-dalo-rozshiriti-eksport_n3234607",
-   "ts": "18:05",
-   "age": 11
-  },
-  {
-   "t": "Мінус 30 млрд кубів. У РФ погрожують перенаправити СПГ з Європи в Азію після ембарго ЄС",
-   "c": "ukraine",
-   "s": "NV",
-   "u": "https://biz.nv.ua/ukr/economics/zaborona-yes-na-rosiyskiy-spg-z-2027-roku-moskva-shukaye-novi-rinki-zbutu-50671505.html",
-   "ts": "18:05",
-   "age": 11
-  },
-  {
-   "t": "Кубинці повідомляють про удари по промисловому майданчику та контейнерному терміналу",
-   "c": "world",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html",
-   "ts": "18:04",
-   "age": 12
-  },
-  {
-   "t": "Операція США проти Куби: після авіаударів Гавана оголосила про розірвання дипломатичних відносин — онлайн",
+   "t": "Чого Трамп хоче на Кубі",
    "c": "politics",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/world/geopolitics/kuba-zaznala-udaru-ssha-vsi-detali-pro-operaciyu-yaki-cili-shcho-znishcheno-foto-i-video-onlayn-50671303.html",
-   "ts": "18:03",
-   "age": 13
-  },
-  {
-   "t": "Матеріал майбутнього. Вчені розробили покриття, що одночасно захищає поверхні від води та вогню",
-   "c": "science",
-   "s": "NV",
-   "u": "https://techno.nv.ua/ukr/popscience/biomimetichne-pokrittya-lyudskoji-shkiri-vidshtovhuye-vodu-y-zahishchaye-vid-vognyu-50671361.html",
-   "ts": "18:03",
-   "age": 13
-  },
-  {
-   "t": "Акції, які найбільше рухаються в понеділок: Nvidia, CoreWeave, Coinbase тощо",
-   "c": "economy",
-   "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/28/stocks-moving-the-most-today-live-updates.html",
-   "ts": "18:02",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html",
+   "ts": "22:52",
    "age": 14
   },
   {
-   "t": "Після поранення став інструктором із такмеду та допомагає людям з інвалідністю: історія Вадима Крикуна з Харкова",
+   "t": "Українців попередили про відключення світла 29 грудня: де ситуація найскладніша",
+   "c": "economy",
+   "s": "ТСН",
+   "u": "https://tsn.ua/ukrayina/ukrayintsiv-poperedyly-pro-vidkliuchennia-svitla-29-hrudnia-de-sytuatsiia-nayskladnisha-3254867.html",
+   "ts": "22:51",
+   "age": 15
+  },
+  {
+   "t": "Самотня Куба, яка перевершує озброєння, має мало можливостей відповісти після ударів США",
    "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kharkiv/1469638-pisla-poranenna-stav-instruktorom-iz-takmedu-ta-dopomagae-ludam-z-invalidnistu-istoria-vadima-krikuna-z-harkova/",
-   "ts": "18:01",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html",
+   "ts": "22:51",
    "age": 15
   },
   {
-   "t": "Віктор Ющенко запросив пса Патрона на Різдво – як вони стали \"родичами\"",
-   "c": "politics",
-   "s": "24 канал",
-   "u": "https://24tv.ua/viktor-yushhenko-priyme-rodinu-donku-psa-patrona-foto-rizdvyanoyi_n3234636",
-   "ts": "18:01",
-   "age": 15
+   "t": "Ось останнє.",
+   "c": "world",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest",
+   "ts": "22:49",
+   "age": 17
   },
   {
-   "t": "Чому США вдарили по Кубі та хто може бути наступним: Трамп і керівництво США дали пресконферецію",
+   "t": "\"Шахеди\" б'ють по Україні, під ударом – залізниця у Вінниці: де зараз небезпека",
    "c": "war",
    "s": "24 канал",
-   "u": "https://24tv.ua/udari-ssha-po-kubi-golovni-zayavi-preskonferentsiyi-trampa-28_n3234559",
-   "ts": "18:01",
-   "age": 15
+   "u": "https://24tv.ua/shahedi-atakuyut-ukrayinu-de-prolitayut-rosiyski-bpla_n3234774",
+   "ts": "22:49",
+   "age": 17
   },
   {
-   "t": "Ностальгія під мандаринки: 5 культових новорічних фільмів 90-х, які варто передивитися",
-   "c": "culture",
-   "s": "24 канал",
-   "u": "https://24tv.ua/amerikanski-rizdvyani-filmi-90-h-yaki-varto-peredivitis-znovu_n3234405",
-   "ts": "18:01",
-   "age": 15
-  },
-  {
-   "t": "«Вас сюди ніхто не запрошував»: мер Лозової посварився з військовими та спричинив хвилю обурення",
+   "t": "Удар просто перед входом до укриття: кількість жертв зростає — усі деталі атаки на одне з міст",
    "c": "war",
    "s": "ТСН",
-   "u": "https://tsn.ua/ukrayina/vas-siudy-nikhto-ne-zaproshuvav-mer-lozovoyi-posvaryvsia-z-viyskovymy-ta-sprychynyv-khvyliu-oburennia-3254735.html",
-   "ts": "18:00",
-   "age": 16
+   "u": "https://tsn.ua/ukrayina/udar-prosto-pered-vkhodom-do-ukryttia-ye-zahybli-ta-poraneni-detali-ataky-3254855.html",
+   "ts": "22:45",
+   "age": 20
   },
   {
-   "t": "Дослідники ідентифікують зміну білка на ранніх стадіях ембріонального розвитку людини",
-   "c": "science",
-   "s": "Phys.org",
-   "u": "https://phys.org/news/2026-12-protein-early-human-embryonic.html",
-   "ts": "18:00",
-   "age": 16
+   "t": "У Вінниці прогриміли потужні вибухи: що відомо про атаку РФ",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/ukrayina/vinnytsiu-skolykhnuly-vybukhy-shcho-vidomo-pro-ataku-rf-3254851.html",
+   "ts": "22:44",
+   "age": 21
   },
   {
-   "t": "Дві туристичні акції зі списку Джоша Брауна дають інвесторам нову можливість купувати в 2027 році",
-   "c": "economy",
-   "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/28/josh-brown-marriott-airbnb-travel-stocks-2027.html",
-   "ts": "18:00",
-   "age": 16
-  },
-  {
-   "t": "Українська балістика знищує цілі в Росії, окупанти масово гинуть під Оріховим і Добропіллям: огляд подій війни 28 грудня",
+   "t": "Мінімум дві атаки за дві доби: чому новий супутник росіян не зупинив українську балістику",
    "c": "war",
    "s": "24 канал",
-   "u": "https://24tv.ua/karta-boyovih-diy-oglyad-podiy-viyni-28-grudnya-boyi-pid-dobropillyam_n3234544",
-   "ts": "18:00",
-   "age": 16
+   "u": "https://24tv.ua/udari-balistiki-po-rosiyi-chomu-noviy-suputnik-rosiyi-ne-zupiniv_n3234799",
+   "ts": "22:43",
+   "age": 22
   },
   {
-   "t": "Де народився переможець \"МастерШеф\" Гліб Солоденков і що подивитись у його місті взимку",
+   "t": "Андерсон пройшов, але мрія Селфа закінчилася",
    "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o?at_medium=RSS&at_campaign=rss",
+   "ts": "22:43",
+   "age": 23
+  },
+  {
+   "t": "Хто є 10 головними цілями у трансферне вікно січня? Вініцій, Нуса, Рашфорд?",
+   "c": "world",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/sports/2026/12/28/who-are-the-top-ten-transfer-targets-in-the-january-transfer-window?traffic_source=rss",
+   "ts": "22:42",
+   "age": 24
+  },
+  {
+   "t": "Місяць і сонце об’єднуються для ще одного масштабного року космічних видовищ у 2027 році",
+   "c": "science",
+   "s": "Phys.org",
+   "u": "https://phys.org/news/2026-12-moon-sun-team-banner-year.html",
+   "ts": "22:40",
+   "age": 26
+  },
+  {
+   "t": "Шовк, мереживо, вільні штани і не тільки: піжамний стиль знову в моді",
+   "c": "ukraine",
    "s": "24 канал",
-   "u": "https://24tv.ua/kuhar-odesi-glib-solodenkov-yakiy-peremig-shou-mastershef-narodivsya_n3234446",
-   "ts": "18:00",
-   "age": 16
+   "u": "https://24tv.ua/pizhamniy-stil-znovu-modi-shho-nositi-shhob-viglyadati-stilno_n3234786",
+   "ts": "22:37",
+   "age": 28
   },
   {
-   "t": "Мессі, Роналду та Марадона. Легенда Мілана не включив Шевченка до найкращої команди в історії",
+   "t": "Росія звільнила зірку пляжного футболу для повернення до Бразилії",
    "c": "sport",
-   "s": "NV",
-   "u": "https://sport.nv.ua/ukr/football/paolo-maldini-nazvav-messi-ronaldu-ta-pele-u-svojiy-zbirniy-usih-chasiv-50671503.html",
-   "ts": "18:00",
-   "age": 16
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html",
+   "ts": "22:37",
+   "age": 29
+  },
+  {
+   "t": "Трамп накинувся на Макрона і висміяв Францію: що розлютило президента США",
+   "c": "eupo",
+   "s": "ТСН",
+   "u": "https://tsn.ua/politika/tramp-nakynuvsia-na-makrona-i-vysmiiav-frantsiiu-shcho-rozliutylo-prezydenta-ssha-3254899.html",
+   "ts": "22:37",
+   "age": 29
+  },
+  {
+   "t": "Коли OpenAI надішле вашу дорожню карту: 5 уроків для засновників ШІ у 2027 році",
+   "c": "ai",
+   "s": "TechCrunch AI",
+   "u": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "ts": "22:33",
+   "age": 33
+  },
+  {
+   "t": "Український ШІ-асистент уже працює для допомоги регіонам - Зеленський",
+   "c": "tech",
+   "s": "Gazeta.ua",
+   "u": "https://gazeta.ua/articles/edu-and-science/_ukrayinskij-siasistent-uzhe-pracyuye-dlya-dopomogi-regionam-zelenskij/1265190",
+   "ts": "22:32",
+   "age": 33
+  },
+  {
+   "t": "До 200 літрів води за добу: як шматочком паперу перевірити, чи підтікає бачок унітаза",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/yak-pereviriti-protikaye-bachok-unitaza-dva-prosti-sposobi-viyaviti_n3234779",
+   "ts": "22:30",
+   "age": 36
+  },
+  {
+   "t": "Дослідження показує, що камери спостереження більше зосереджені на різноманітних спільнотах",
+   "c": "science",
+   "s": "Phys.org",
+   "u": "https://phys.org/news/2026-12-surveillance-cameras-focused-diverse-communities.html",
+   "ts": "22:28",
+   "age": 37
+  },
+  {
+   "t": "Чому США вдарили по Кубі і що ми наразі знаємо?",
+   "c": "war",
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+   "ts": "22:28",
+   "age": 38
+  },
+  {
+   "t": "Мати прикрила сина собою: як дорога з прифронтового села перетворилася на смертельну пастку",
+   "c": "war",
+   "s": "ТСН",
+   "u": "https://tsn.ua/exclusive/maty-prykryla-syna-soboiu-iak-doroha-z-pryfrontovoho-sela-peretvorylasia-na-smertelnu-pastku-3254891.html",
+   "ts": "22:28",
+   "age": 38
+  },
+  {
+   "t": "Шестеро постраждали внаслідок «цілеспрямованого» нападу на храм сикхів у Каліфорнії",
+   "c": "eupo",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss",
+   "ts": "22:28",
+   "age": 38
   }
  ]
 };
