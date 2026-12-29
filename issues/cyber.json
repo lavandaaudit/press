@@ -1,22 +1,22 @@
 {
  "ok": true,
- "updated": "12:21, 28.12.2026",
- "count24": 7,
+ "updated": "10:06, 29.12.2026",
+ "count24": 20,
  "items": [
   {
-   "t": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+   "t": "Halo підтверджує, що хакери використовують Halo2Shell на невиправлених самостійних серверах HaloPSA",
    "s": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
+   "u": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
   },
   {
-   "t": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "t": "Ключі підпису Android і Linux виявлено злам Lantern VPN, для прямого завантаження APK усе ще використовується один",
    "s": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+   "u": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html"
   },
   {
-   "t": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+   "t": "Citrix стверджує, що хакер викрав дані клієнтів у хмарі керування кінцевими точками, а також вимагає ротації облікових даних",
    "s": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+   "u": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
   }
  ],
  "note": "Моніторинг BleepingComputer · The Hacker News · без ключів."

@@ -1,10 +1,15 @@
 {
  "ok": true,
- "updated": "12:21, 28.12.2026",
+ "updated": "10:06, 29.12.2026",
  "count24": 3,
  "items": [
   {
-   "t": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "t": "Коли OpenAI надішле вашу дорожню карту: 5 уроків для засновників ШІ у 2027 році",
+   "s": "TechCrunch AI",
+   "u": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+  },
+  {
+   "t": "Google каже, що додає огорожі, щоб Gemini не послабив криптографію",
    "s": "TechCrunch AI",
    "u": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
   },
@@ -12,11 +17,6 @@
    "t": "На захист антикапіталістичних поетів агентів ШІ OpenAI",
    "s": "TechCrunch AI",
    "u": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
-  },
-  {
-   "t": "Популярний додаток для справ Things тепер працює з ChatGPT і Claude",
-   "s": "TechCrunch AI",
-   "u": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
   }
  ],
  "note": "Моніторинг TechCrunch AI · VentureBeat AI · без ключів."
