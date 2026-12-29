@@ -1,247 +1,247 @@
 window.IBONARIUM_TICKER = {
- "updatedAt": "2026-12-29T19:06:54+02:00",
- "feedsOk": 40,
+ "updatedAt": "2026-12-29T22:57:18+02:00",
+ "feedsOk": 39,
  "feedsTotal": 55,
  "items": [
   {
-   "t": "Moderna виграє апеляцію в США, уникаючи виплати 1,3 мільярда доларів США в рамках врегулювання патенту Arbutus",
-   "c": "economy",
-   "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/29/moderna-wins-us-appeal-in-arbutus-patent-settlement.html",
-   "ts": "19:05",
-   "age": 1
-  },
-  {
-   "t": "Економічна криза охоплює країну: росіяни вперше заощаджують на Новому році",
-   "c": "economy",
+   "t": "Висока ймовірність ракетних ударів: Росія підняла в небо бомбардувальники Ту-160",
+   "c": "war",
    "s": "24 канал",
-   "u": "https://24tv.ua/noviy-rik-rosiyi-chomu-naselennya-zaoshhadzhuye-svyatah_n3235442",
-   "ts": "19:05",
-   "age": 1
-  },
-  {
-   "t": "\"Про що, в біса, вона думала\": у США розкритикували Світоліну",
-   "c": "sport",
-   "s": "24 канал",
-   "u": "https://24tv.ua/elina-svitolina-ukrayinku-rozkritikuvali-podkasti-zirkovogo-tenisista_n3235388",
-   "ts": "19:05",
-   "age": 1
-  },
-  {
-   "t": "Оновлення в реальному часі: світові лідери ставлять під сумнів обґрунтування нападу США на Кубу",
-   "c": "politics",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-   "ts": "19:03",
+   "u": "https://24tv.ua/rosiya-mozhe-atakuvati-ukrayinu-raketami-dronami-shho-vidomo_n3235549",
+   "ts": "22:54",
    "age": 2
   },
   {
-   "t": "«Ризик втрат для нас суттєво зросте»: у 2027 році на Україну чекають реактивні безпілотники, супутники та мільйон російських військ, попереджає голова Безпілотників Мадіар",
+   "t": "Україна часто спростовує представникам США фантазії Росії щодо успіхів на фронті - Буданов",
    "c": "war",
-   "s": "Euromaidan Press",
-   "u": "https://euromaidanpress.com/2026/12/29/the-risk-of-losses-for-us-will-increase-substantially-jet-drones-satellites-and-million-russian-troops-await-ukraine-in-2027-warns-unmanned-forces-chief-madiar/",
-   "ts": "19:03",
-   "age": 3
-  },
-  {
-   "t": "Канадсько-український бізнес-лідер каже, що оборонні зв’язки з Україною можуть відновити роботу канадських заводів. Він називає ще два сектори, на які інвестори не звертають уваги",
-   "c": "war",
-   "s": "Euromaidan Press",
-   "u": "https://euromaidanpress.com/2026/12/29/defense-ties-with-ukraine-could-put-canadas-factories-back-to-work-canadian-ukrainian-business-leader-says-he-names-two-more-sectors-investors-overlook/",
-   "ts": "19:02",
-   "age": 4
-  },
-  {
-   "t": "«Все склалося». Найуспішніша гірськолижниця в історії виграла перший слалом сезону Кубка світу",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1471415-vse-sklalosa-najuspisnisa-girskoliznica-v-istorii-vigrala-persij-slalom-sezonu-kubka-svitu/",
-   "ts": "19:02",
-   "age": 4
-  },
-  {
-   "t": "Чехи зібрали 1,43 млн євро на РСЗВ для української розвідки",
-   "c": "war",
-   "s": "Мілітарний",
-   "u": "https://militarnyi.com/uk/news/chekhy-zibraly-143-mln-yevro-na-rszv-dlia-ukrayinskoyi-rozvidky/",
-   "ts": "19:00",
+   "s": "Gazeta.ua",
+   "u": "https://gazeta.ua/articles/politics/_ukrayina-chasto-sprostovuye-predstavnikam-ssa-fantaziyi-rosiyi-schodo-uspihiv-na-fronti-budanov/1265274",
+   "ts": "22:50",
    "age": 6
   },
   {
-   "t": "Дослідники розробляють 4D-поляризаційну голографію, переосмислюючи оцінку екологічного ризику нанопластику",
-   "c": "science",
-   "s": "Phys.org",
-   "u": "https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html",
-   "ts": "19:00",
-   "age": 6
-  },
-  {
-   "t": "Три класи екстернатом: школярка з Волині встановила національний рекорд",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/lutsk/1471399-tri-klasi-eksternatom-skolarka-z-volini-vstanovila-nacionalnij-rekord/",
-   "ts": "19:00",
-   "age": 6
-  },
-  {
-   "t": "Російська ракета атакує Фінляндію: що задумав Путін і чому реакція Гельсінки та НАТО така млява",
-   "c": "economy",
-   "s": "24 канал",
-   "u": "https://24tv.ua/rosiya-atakuvala-finlyandiyu-raketami-h-101-yak-vidreaguvala_n3235069",
-   "ts": "19:00",
-   "age": 6
-  },
-  {
-   "t": "Італієць Рокко, кіста Каменських і крокодил у басейні: 10 скандалів соцмереж 2026 року",
-   "c": "politics",
-   "s": "24 канал",
-   "u": "https://24tv.ua/nayguchnishi-skandali-sotsmerezhah-2026-italiyets-rokko-krokodil_n3224483",
-   "ts": "19:00",
-   "age": 6
-  },
-  {
-   "t": "All I Want for Christmas Is You очолила різдвяний чарт Billboard Hot 100",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/culture/1471414-all-i-want-christmas-is-you-ocolila-rizdvanij-cart-billboard-hot-100/",
-   "ts": "18:59",
-   "age": 7
-  },
-  {
-   "t": "Клопотенко з дружиною розповіли, що прописали у шлюбному контракті й чому досі не підписали його",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/yevgen-klopotenko-rozpoviv-pro-shlyubniy-kontrakt-iz-druzhinoyu_n3235463",
-   "ts": "18:59",
-   "age": 7
-  },
-  {
-   "t": "За день РФ атакувала Україну 130 безпілотниками: на 17 локаціях є влучання",
+   "t": "Сили оборони заявили про ураження місця пуску російських дронів та ретранслятора MESH-мережі",
    "c": "war",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/29/8069966/",
-   "ts": "18:58",
-   "age": 8
-  },
-  {
-   "t": "Радбез ООН зібрався через удар США по Кубі: головні заяви",
-   "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/udar-ssha-po-kubi-golovni-zayavi-ekstrenogo-zasidannya-radbezu_n3235461",
-   "ts": "18:58",
-   "age": 8
-  },
-  {
-   "t": "Американець у ролі Святого Миколая: як волонтер дарує свято дітям Херсона",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kherson/1471087-amerikanec-u-roli-svatogo-mikolaa-ak-volonter-darue-svato-ditam-hersona/",
-   "ts": "18:57",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/ukraine/events/zsu-urazili-dronoport-u-donecku-ta-retranslyator-na-hersonshchini-50671861.html",
+   "ts": "22:48",
    "age": 9
   },
   {
-   "t": "У Сумах дівчинка віддала свої збереження «Бабусиному подвір'ю»",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sumy/1471412-u-sumah-divcinka-viddala-svoi-zberezenna-babusinomu-podviru/",
-   "ts": "18:57",
-   "age": 9
+   "t": "Втрачені документи на житло: як переселенцям їх відновити",
+   "c": "society",
+   "s": "24 канал",
+   "u": "https://24tv.ua/yak-vpo-vidnoviti-vtracheni-dokumenti-zhitlo_n3235547",
+   "ts": "22:47",
+   "age": 10
   },
   {
-   "t": "Лубінець: Усі українські військовополонені мають отримати в РФ посилки з продуктами та теплими речами",
-   "c": "war",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/29/8069964/",
-   "ts": "18:57",
-   "age": 9
-  },
-  {
-   "t": "«Залишилися без переправ, ніби на острові». Як евакуюються жителі Черкаської громади на Донеччині",
-   "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/donbas/1471250-zalisilisa-bez-pereprav-nibi-na-ostrovi-ak-evakuuutsa-ziteli-cerkaskoi-gromadi-na-doneccini/",
-   "ts": "18:52",
-   "age": 14
-  },
-  {
-   "t": "Біткойн зіткнувся з ризиком падіння на 45 тис. доларів США через зростання дохідності казначейських облігацій США",
-   "c": "crypto",
-   "s": "Cointelegraph",
-   "u": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": "18:52",
-   "age": 14
-  },
-  {
-   "t": "Туристичний потік до Криму впав до найнижчого рівня з 2014 року",
-   "c": "politics",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/crimea/1471426-turisticnij-potik-do-krimu-vpav-do-najnizcogo-rivna-z-2014-roku-asociacia-turoperatoriv-rosii/",
-   "ts": "18:51",
-   "age": 15
-  },
-  {
-   "t": "В Одесі завершили перший етап капітального ремонту Ланжеронівського ліцею",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/odesa/1471422-v-odesi-zaversili-persij-etap-kapitalnogo-remontu-lanzeronivskogo-liceu/",
-   "ts": "18:51",
-   "age": 15
-  },
-  {
-   "t": "Зеленський: У момент, коли ми закриємо небо, Путін програє цю війну",
-   "c": "war",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/29/8069965/",
-   "ts": "18:50",
-   "age": 16
-  },
-  {
-   "t": "Акції падають другий день, оскільки дохідність казначейських облігацій зростає: актуальні оновлення",
+   "t": "Акції падають другий день на тлі зростання доходності довгострокових казначейських облігацій: оновлення в реальному часі",
    "c": "economy",
    "s": "CNBC",
    "u": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
-   "ts": "18:49",
-   "age": 17
+   "ts": "22:46",
+   "age": 10
   },
   {
-   "t": "НРК знищують російські засідки та евакуюють поранених: досвід 58-ї бригади на Харківщині",
-   "c": "war",
-   "s": "АрміяInform",
-   "u": "https://armyinform.com.ua/2026/12/29/nrk-znyshhuyut-rosijski-zasidky-ta-evakuyuyut-poranenyh-dosvid-58-yi-brygady-na-harkivshhyni/",
-   "ts": "18:49",
-   "age": 17
+   "t": "Чому біла людина бореться за збереження чорного карибського острова",
+   "c": "crypto",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-a-white-man-is-fighting-to-keep-a-caribbean-island-black?traffic_source=rss",
+   "ts": "22:45",
+   "age": 11
   },
   {
-   "t": "Як Megaspeed став каналом для мікросхем Nvidia до Китаю",
-   "c": "economy",
-   "s": "NYT Business",
-   "u": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
-   "ts": "18:48",
-   "age": 18
+   "t": "У Private Retreat Meta A.I. Вождь назвав людей «відсталими», яких А.І. Буде витісняти",
+   "c": "tech",
+   "s": "NYT Technology",
+   "u": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+   "ts": "22:43",
+   "age": 13
   },
   {
-   "t": "У Латвії за спробу дати прикордоннику хабар у 50 євро німця оштрафували на 7800 євро",
-   "c": "ukraine",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/29/8069959/",
-   "ts": "18:48",
-   "age": 18
+   "t": "Чому Трамп напав на Кубу зараз?",
+   "c": "world",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
+   "ts": "22:42",
+   "age": 14
   },
   {
-   "t": "Соціальна допомога в Україні: що змінилося за рік",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/stala-sotsialna-pidtrimka-dostupnishoyu-pidsumki-zmin-ukrayini_n3235411",
-   "ts": "18:48",
-   "age": 18
-  },
-  {
-   "t": "Десятки людей загинули під час ударів Саудівської Аравії по портовому місту на Червоному морі в Ємені, кажуть хусити",
+   "t": "Наслідки ударів на Кубі",
    "c": "politics",
    "s": "NYT World",
-   "u": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
-   "ts": "18:47",
+   "u": "https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html",
+   "ts": "22:42",
+   "age": 14
+  },
+  {
+   "t": "В Одесі та області під час повітряної тривоги сталися масові відключення світла",
+   "c": "economy",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/ukraine/events/vidklyuchennya-elektroenergiji-v-odesi-ta-oblasti-masovi-zboji-pid-chas-trivogi-50671862.html",
+   "ts": "22:42",
+   "age": 15
+  },
+  {
+   "t": "США захищають напад на Кубу після різкої критики з боку Китаю та Росії на екстреному засіданні ООН",
+   "c": "world",
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+   "ts": "22:40",
+   "age": 16
+  },
+  {
+   "t": "Щеня Макс I: У Ватикану з'явився новий найкращий друг",
+   "c": "world",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html",
+   "ts": "22:40",
+   "age": 17
+  },
+  {
+   "t": "У Києві сталася кривава бійка біля супермаркету: поліція розкрила подробиці",
+   "c": "health",
+   "s": "ТСН",
+   "u": "https://kyiv.tsn.ua/kyiv/u-kyyevi-stalasia-kryvava-biyka-bilia-supermarketu-politsiia-rozkryla-podrobytsi-3255859.html",
+   "ts": "22:40",
+   "age": 17
+  },
+  {
+   "t": "Шість українських ігристих вин до 500 гривень, які можуть ідеально доповнити новорічний стіл",
+   "c": "ukraine",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/food/drink/ukrajinski-igristi-do-500-griven-yake-shampanske-kupiti-na-noviy-rik-50671341.html",
+   "ts": "22:39",
+   "age": 18
+  },
+  {
+   "t": "Аварійні відключення тривають: яка ситуація зі світлом в Україні буде 30 грудня (графіки)",
+   "c": "economy",
+   "s": "ТСН",
+   "u": "https://tsn.ua/ukrayina/avariyni-vidkliuchennia-tryvaiut-iaka-sytuatsiia-zi-svitlom-v-ukrayini-bude-30-hrudnia-hrafiky-3255831.html",
+   "ts": "22:37",
    "age": 19
+  },
+  {
+   "t": "PaperCut виправляє сім недоліків, які використовувалися в атаках нульового дня",
+   "c": "cyber",
+   "s": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+   "ts": "22:36",
+   "age": 20
+  },
+  {
+   "t": "Російські дрони рухаються в напрямку Заходу України: де є небезпека атаки",
+   "c": "war",
+   "s": "24 канал",
+   "u": "https://24tv.ua/rosiya-atakuye-ukrayinu-dronami-de-fiksuyut-vorozhi-bpla_n3235544",
+   "ts": "22:36",
+   "age": 21
+  },
+  {
+   "t": "Зі спіжарки на святковий стіл. Шість закусок із консервів на Новий рік, які легко приготувати",
+   "c": "economy",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/food/eat/svyatkovi-zakuski-z-konserviv-ideji-prostih-strav-dlya-novogo-roku-50671737.html",
+   "ts": "22:36",
+   "age": 21
+  },
+  {
+   "t": "Ethereum призупинить скорочення атестерів через проблеми безпеки ШІ",
+   "c": "crypto",
+   "s": "Cointelegraph",
+   "u": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": "22:35",
+   "age": 21
+  },
+  {
+   "t": "Темноволосий гість і слово \"кролики\": 5 незвичних новорічних прикмет на щастя",
+   "c": "war",
+   "s": "ТСН",
+   "u": "https://tsn.ua/other/temnovolosyy-hist-i-slovo-krolyky-5-nezvychnykh-novorichnykh-prykmet-na-shchastia-3255855.html",
+   "ts": "22:35",
+   "age": 22
+  },
+  {
+   "t": "Оновлення в реальному часі: Spar США та Куби на зустрічі ООН",
+   "c": "world",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+   "ts": "22:32",
+   "age": 24
+  },
+  {
+   "t": "Один замість десяти: за цим модним жакетом варто полювати вже зараз",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/modni-zhaketi-2027-roku-tse-trendoviy-fason-yakiy-varto-kdodati_n3235262",
+   "ts": "22:30",
+   "age": 27
+  },
+  {
+   "t": "Зіпсують газон, доріжки й подвір'я: які 5 дерев краще не садити біля дому",
+   "c": "politics",
+   "s": "24 канал",
+   "u": "https://24tv.ua/pyat-derev-yaki-ne-varto-saditi-podviryi-chomu-voni-nebezpechni_n3235533",
+   "ts": "22:29",
+   "age": 27
+  },
+  {
+   "t": "Генштаб повідомляє про понад сотню боїв на фронті з початку доби",
+   "c": "war",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/29/8069988/",
+   "ts": "22:29",
+   "age": 28
+  },
+  {
+   "t": "Душ бризкає в різні боки: як прибрати наліт за кілька секунд без оцту та соди",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/yak-pochistiti-dushovu-liyku-vid-nalotu-sposib-bez-zamochuvannya_n3235539",
+   "ts": "22:28",
+   "age": 29
+  },
+  {
+   "t": "Ось останнє.",
+   "c": "politics",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/heres-the-latest",
+   "ts": "22:27",
+   "age": 29
+  },
+  {
+   "t": "Обмеження Starlink ускладнюють роботу українських дронів, але не зупиняють її - Роберт Бровді \"Мадяр\"",
+   "c": "war",
+   "s": "Gazeta.ua",
+   "u": "https://gazeta.ua/articles/politics/_obmezhennya-starlink-uskladnyuyut-robotu-ukrayinskih-droniv-ale-ne-zupinyayut-yiyi-robert-brovdi-madyar/1265273",
+   "ts": "22:26",
+   "age": 30
+  },
+  {
+   "t": "У листопаді у Венеції завершилася «Мистецька олімпіада». Чому американські скульптури все ще там?",
+   "c": "culture",
+   "s": "NYT Arts",
+   "u": "https://www.nytimes.com/2026/12/29/arts/venice-biennale-sculptures-return-us-pavilion.html",
+   "ts": "22:24",
+   "age": 33
+  },
+  {
+   "t": "Зеленський назвав світового політика, якого вважає своїм другом",
+   "c": "culture",
+   "s": "24 канал",
+   "u": "https://24tv.ua/hto-inozemnih-politikiv-ye-drugom-zelenskogo-prezident-nazvav_n3235528",
+   "ts": "22:24",
+   "age": 33
+  },
+  {
+   "t": "Обмін полоненими між РФ та Україною. Буданов пояснив принцип формування списків",
+   "c": "politics",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/ukraine/events/obmin-polonenimi-mizh-ukrajinoyu-ta-rf-budanov-poyasniv-princip-formuvannya-spiskiv-50671860.html",
+   "ts": "22:24",
+   "age": 33
   }
  ]
 };
