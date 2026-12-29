@@ -1,247 +1,247 @@
 window.IBONARIUM_TICKER = {
- "updatedAt": "2026-12-29T15:00:28+02:00",
+ "updatedAt": "2026-12-29T19:06:54+02:00",
  "feedsOk": 40,
  "feedsTotal": 55,
  "items": [
   {
-   "t": "Держкіно створило установу для просування українського кінематографа: що відомо",
-   "c": "culture",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/culture/1471262-derzkino-stvorilo-ustanovu-dla-prosuvanna-ukrainskogo-kinematografa-so-vidomo/",
-   "ts": "14:57",
-   "age": 3
+   "t": "Moderna виграє апеляцію в США, уникаючи виплати 1,3 мільярда доларів США в рамках врегулювання патенту Arbutus",
+   "c": "economy",
+   "s": "CNBC",
+   "u": "https://www.cnbc.com/2026/12/29/moderna-wins-us-appeal-in-arbutus-patent-settlement.html",
+   "ts": "19:05",
+   "age": 1
   },
   {
-   "t": "Ціни на цибулю в Україні: чому популярний овоч різко дорожчає перед святами",
-   "c": "ukraine",
+   "t": "Економічна криза охоплює країну: росіяни вперше заощаджують на Новому році",
+   "c": "economy",
    "s": "24 канал",
-   "u": "https://24tv.ua/tsini-tsibulyu-ukrayini-skilki-koshtuye-kilogram-ovochu-supermarketah_n3235238",
-   "ts": "14:57",
-   "age": 3
+   "u": "https://24tv.ua/noviy-rik-rosiyi-chomu-naselennya-zaoshhadzhuye-svyatah_n3235442",
+   "ts": "19:05",
+   "age": 1
   },
   {
-   "t": "Естонія відправила Україні перші локомотиви",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1471278-estonia-vidpravila-ukraini-persi-lokomotivi/",
-   "ts": "14:56",
-   "age": 3
+   "t": "\"Про що, в біса, вона думала\": у США розкритикували Світоліну",
+   "c": "sport",
+   "s": "24 канал",
+   "u": "https://24tv.ua/elina-svitolina-ukrayinku-rozkritikuvali-podkasti-zirkovogo-tenisista_n3235388",
+   "ts": "19:05",
+   "age": 1
   },
   {
-   "t": "Оновлення в реальному часі: світові лідери зважують відповідь на напад на Кубу, коли ООН готується до зустрічі",
-   "c": "world",
+   "t": "Оновлення в реальному часі: світові лідери ставлять під сумнів обґрунтування нападу США на Кубу",
+   "c": "politics",
    "s": "NYT World",
    "u": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-   "ts": "14:56",
-   "age": 4
+   "ts": "19:03",
+   "age": 2
   },
   {
-   "t": "Ось останнє.",
-   "c": "politics",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/heres-the-latest",
-   "ts": "14:56",
-   "age": 4
-  },
-  {
-   "t": "Більшість кубинців більше хвилюються про щоденне виживання, ніж про подальші напади",
-   "c": "war",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html",
-   "ts": "14:55",
-   "age": 4
-  },
-  {
-   "t": "Дзвінок Путіна Стуббу: чому пояснення щодо ракети у Фінляндії викликали ще більше запитань",
-   "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/raketa-h-101-finlyandiyi-isw-poyasniv-chomu-ne-virit-vipravdannyam_n3235231",
-   "ts": "14:55",
-   "age": 4
-  },
-  {
-   "t": "В Укрпошті розповіли, коли українці отримають першу \"зимову тисячу\"",
-   "c": "ukraine",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/life/_v-ukrposhti-rozpovili-koli-ukrayinci-otrimayut-pershu-zimovu-tisyachu/1265239",
-   "ts": "14:55",
-   "age": 5
-  },
-  {
-   "t": "Зі Святогірської громади евакуювали ще 35 людей протягом двох тижнів — начальник МВА",
-   "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/donbas/1471273-zi-svatogirskoi-gromadi-evakuuvali-se-35-ludej-protagom-dvoh-tizniv-nacalnik-mva/",
-   "ts": "14:54",
-   "age": 5
-  },
-  {
-   "t": "GTA 5 повернулася в GTA 6 – модерам вдалося перенести Лос-Сантос у нову гру",
-   "c": "tech",
-   "s": "24 канал",
-   "u": "https://24tv.ua/los-santos-gta-6-entuziasti-perenesli-kartu-gta-5-novu-gru_n3235054",
-   "ts": "14:54",
-   "age": 6
-  },
-  {
-   "t": "41-річний актор Віталій Салій уперше прокоментував роман з артисткою, яка на 20 років молодша",
-   "c": "culture",
-   "s": "24 канал",
-   "u": "https://24tv.ua/vitaliy-saliy-vpershe-vislovivsya-pro-roman-21-richnoyu-mariyeyu_n3235230",
-   "ts": "14:53",
-   "age": 6
-  },
-  {
-   "t": "Росія отримала четверту за рік партію винищувачів Су-35С",
-   "c": "war",
-   "s": "Мілітарний",
-   "u": "https://militarnyi.com/uk/news/rosiia-otrymala-chetvertu-za-rik-partiiu-vynyshchuvachiv-su-35s/",
-   "ts": "14:53",
-   "age": 6
-  },
-  {
-   "t": "Повідомляється, що Китай збирає американські сої, наближаючись до цільового обсягу закупівель у 25 мільйонів тонн",
-   "c": "economy",
-   "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/29/china-reportedly-scoops-up-us-soybeans-nears-25-million-ton-purchase-target.html",
-   "ts": "14:53",
-   "age": 6
-  },
-  {
-   "t": "Надбавка до пенсії та виплат: хто отримає до трьох тисяч гривень через Укрпошту",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/zimova-tisyacha-2026-hto-otrimaye-viplati-yak-narahuyut-groshi_n3235181",
-   "ts": "14:53",
-   "age": 6
-  },
-  {
-   "t": "Розробник перетворив плату за $20 на 4G-базову станцію для iPhone",
-   "c": "tech",
-   "s": "Dev.ua",
-   "u": "https://dev.ua/news/rozrobnyk-peretvoryv-platu-za-20-na-4g-bazovu-stantsiiu-dlia-iphone-1798547747",
-   "ts": "14:52",
-   "age": 8
-  },
-  {
-   "t": "Великобританія «не може підтримати» удари США по Кубі, каже Бернем",
-   "c": "politics",
-   "s": "BBC Politics",
-   "u": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
-   "ts": "14:51",
-   "age": 8
-  },
-  {
-   "t": "Анонімний подарунок Папі Римському: у Ватикані прихистили цуценя чау-чау",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1471282-anonimnij-podarunok-papi-rimskomu-u-vatikani-prihistili-cucena-cau-cau/",
-   "ts": "14:51",
-   "age": 8
-  },
-  {
-   "t": "«Кривбас» підписав 4-річний контракт з форвардом збірної Панами з футболу",
-   "c": "sport",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1471222-krivbas-pidpisav-4-ricnij-kontrakt-z-forvardom-zbirnoi-panami-z-futbolu/",
-   "ts": "14:50",
-   "age": 10
-  },
-  {
-   "t": "Компанія Lenovo та ЮНЕСКО передали інтерактивні панелі для 10 закладів професійної освіти на Полтавщині й Тернопільщині",
-   "c": "tech",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/life/_kompaniya-lenovo-ta-unesko-peredali-interaktivni-paneli-dlya-10-zakladiv-profesijnoyi-osviti-na-poltavschini-j-ternopilschini/1265237",
-   "ts": "14:48",
-   "age": 11
-  },
-  {
-   "t": "Майже 1,5 млн грн ймовірної шкоди: на Чернігівщині виявили порушення під час проведення санітарної рубки 169 дерев",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/chernihiv/1471244-majze-15-mln-grn-jmovirnoi-skodi-na-cernigivsini-viavili-porusenna-pid-cas-provedenna-sanitarnoi-rubki-169-derev/",
-   "ts": "14:48",
-   "age": 12
-  },
-  {
-   "t": "Їй понад 1000 років: яка найстаріша вулиця Києва",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/volodimirska-vulitsya-kiyiv-de-roztashovana-naystarisha-vulitsya_n3233872",
-   "ts": "14:47",
-   "age": 13
-  },
-  {
-   "t": "\"Фактично на самоті\": ексміністр економіки Словаччини пояснив, чому поїздка Фіцо до Путіна нічого не дала Братиславі",
-   "c": "economy",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/politics/_faktichno-na-samoti-eksministr-ekonomiki-slovachchini-poyasniv-chomu-poyizdka-fico-do-putina-nichogo-ne-dala-bratislavi/1265238",
-   "ts": "14:46",
-   "age": 13
-  },
-  {
-   "t": "Прибутковість казначейських облігацій зростає, оскільки інвестори очікують протоколу ФРС",
-   "c": "economy",
-   "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-   "ts": "14:46",
-   "age": 13
-  },
-  {
-   "t": "Нова помилка ядра Linux \"BunkerBuster\" дозволяє зловмисникам отримати доступ до сервісів, заблокованих правилами брандмауера IPv6",
-   "c": "cyber",
-   "s": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-   "ts": "14:46",
-   "age": 13
-  },
-  {
-   "t": "\"Йому гаплик\": Притула спрогнозував долю Кримського мосту у 2027 році",
-   "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/krimskiy-mist-pid-udarami-pritula-pro-plani-2027-rik_n3234850",
-   "ts": "14:46",
-   "age": 14
-  },
-  {
-   "t": "У 2026 році безпілотники України знищили або поранили понад 401 тисячу російських військових, – Міноборони",
+   "t": "«Ризик втрат для нас суттєво зросте»: у 2027 році на Україну чекають реактивні безпілотники, супутники та мільйон російських військ, попереджає голова Безпілотників Мадіар",
    "c": "war",
    "s": "Euromaidan Press",
-   "u": "https://euromaidanpress.com/2026/12/29/ukraines-drones-killed-or-wounded-over-401000-russian-troops-in-2026-defense-ministry-says/",
-   "ts": "14:45",
+   "u": "https://euromaidanpress.com/2026/12/29/the-risk-of-losses-for-us-will-increase-substantially-jet-drones-satellites-and-million-russian-troops-await-ukraine-in-2027-warns-unmanned-forces-chief-madiar/",
+   "ts": "19:03",
+   "age": 3
+  },
+  {
+   "t": "Канадсько-український бізнес-лідер каже, що оборонні зв’язки з Україною можуть відновити роботу канадських заводів. Він називає ще два сектори, на які інвестори не звертають уваги",
+   "c": "war",
+   "s": "Euromaidan Press",
+   "u": "https://euromaidanpress.com/2026/12/29/defense-ties-with-ukraine-could-put-canadas-factories-back-to-work-canadian-ukrainian-business-leader-says-he-names-two-more-sectors-investors-overlook/",
+   "ts": "19:02",
+   "age": 4
+  },
+  {
+   "t": "«Все склалося». Найуспішніша гірськолижниця в історії виграла перший слалом сезону Кубка світу",
+   "c": "ukraine",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1471415-vse-sklalosa-najuspisnisa-girskoliznica-v-istorii-vigrala-persij-slalom-sezonu-kubka-svitu/",
+   "ts": "19:02",
+   "age": 4
+  },
+  {
+   "t": "Чехи зібрали 1,43 млн євро на РСЗВ для української розвідки",
+   "c": "war",
+   "s": "Мілітарний",
+   "u": "https://militarnyi.com/uk/news/chekhy-zibraly-143-mln-yevro-na-rszv-dlia-ukrayinskoyi-rozvidky/",
+   "ts": "19:00",
+   "age": 6
+  },
+  {
+   "t": "Дослідники розробляють 4D-поляризаційну голографію, переосмислюючи оцінку екологічного ризику нанопластику",
+   "c": "science",
+   "s": "Phys.org",
+   "u": "https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html",
+   "ts": "19:00",
+   "age": 6
+  },
+  {
+   "t": "Три класи екстернатом: школярка з Волині встановила національний рекорд",
+   "c": "ukraine",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/lutsk/1471399-tri-klasi-eksternatom-skolarka-z-volini-vstanovila-nacionalnij-rekord/",
+   "ts": "19:00",
+   "age": 6
+  },
+  {
+   "t": "Російська ракета атакує Фінляндію: що задумав Путін і чому реакція Гельсінки та НАТО така млява",
+   "c": "economy",
+   "s": "24 канал",
+   "u": "https://24tv.ua/rosiya-atakuvala-finlyandiyu-raketami-h-101-yak-vidreaguvala_n3235069",
+   "ts": "19:00",
+   "age": 6
+  },
+  {
+   "t": "Італієць Рокко, кіста Каменських і крокодил у басейні: 10 скандалів соцмереж 2026 року",
+   "c": "politics",
+   "s": "24 канал",
+   "u": "https://24tv.ua/nayguchnishi-skandali-sotsmerezhah-2026-italiyets-rokko-krokodil_n3224483",
+   "ts": "19:00",
+   "age": 6
+  },
+  {
+   "t": "All I Want for Christmas Is You очолила різдвяний чарт Billboard Hot 100",
+   "c": "ukraine",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/culture/1471414-all-i-want-christmas-is-you-ocolila-rizdvanij-cart-billboard-hot-100/",
+   "ts": "18:59",
+   "age": 7
+  },
+  {
+   "t": "Клопотенко з дружиною розповіли, що прописали у шлюбному контракті й чому досі не підписали його",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/yevgen-klopotenko-rozpoviv-pro-shlyubniy-kontrakt-iz-druzhinoyu_n3235463",
+   "ts": "18:59",
+   "age": 7
+  },
+  {
+   "t": "За день РФ атакувала Україну 130 безпілотниками: на 17 локаціях є влучання",
+   "c": "war",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/29/8069966/",
+   "ts": "18:58",
+   "age": 8
+  },
+  {
+   "t": "Радбез ООН зібрався через удар США по Кубі: головні заяви",
+   "c": "war",
+   "s": "24 канал",
+   "u": "https://24tv.ua/udar-ssha-po-kubi-golovni-zayavi-ekstrenogo-zasidannya-radbezu_n3235461",
+   "ts": "18:58",
+   "age": 8
+  },
+  {
+   "t": "Американець у ролі Святого Миколая: як волонтер дарує свято дітям Херсона",
+   "c": "ukraine",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kherson/1471087-amerikanec-u-roli-svatogo-mikolaa-ak-volonter-darue-svato-ditam-hersona/",
+   "ts": "18:57",
+   "age": 9
+  },
+  {
+   "t": "У Сумах дівчинка віддала свої збереження «Бабусиному подвір'ю»",
+   "c": "ukraine",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sumy/1471412-u-sumah-divcinka-viddala-svoi-zberezenna-babusinomu-podviru/",
+   "ts": "18:57",
+   "age": 9
+  },
+  {
+   "t": "Лубінець: Усі українські військовополонені мають отримати в РФ посилки з продуктами та теплими речами",
+   "c": "war",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/29/8069964/",
+   "ts": "18:57",
+   "age": 9
+  },
+  {
+   "t": "«Залишилися без переправ, ніби на острові». Як евакуюються жителі Черкаської громади на Донеччині",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1471250-zalisilisa-bez-pereprav-nibi-na-ostrovi-ak-evakuuutsa-ziteli-cerkaskoi-gromadi-na-doneccini/",
+   "ts": "18:52",
    "age": 14
   },
   {
-   "t": "Renault готує бензинові мотори для своїх електрокарів, щоб збільшити їхній запас ходу",
-   "c": "tech",
-   "s": "24 канал",
-   "u": "https://24tv.ua/auto/renault_hotuie_benzynovi_motory_dlia_svoikh_elektrokariv_shchob_zbilshyty_yikh_zapas_khodu_n79148",
-   "ts": "14:45",
-   "age": 15
+   "t": "Біткойн зіткнувся з ризиком падіння на 45 тис. доларів США через зростання дохідності казначейських облігацій США",
+   "c": "crypto",
+   "s": "Cointelegraph",
+   "u": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": "18:52",
+   "age": 14
   },
   {
-   "t": "Уряд оголосив конкурс на посаду очільника PlayCity. Які вимоги",
-   "c": "tech",
-   "s": "Dev.ua",
-   "u": "https://dev.ua/news/uriad-shukaie-holovu-playcity-1798547754",
-   "ts": "14:45",
-   "age": 15
-  },
-  {
-   "t": "CNN: США не планують захоплювати лідерів Куби за венесуельським сценарієм",
-   "c": "eupo",
-   "s": "Європейська правда",
-   "u": "https://www.eurointegration.com.ua/news/2026/12/29/7253000/",
-   "ts": "14:45",
-   "age": 15
-  },
-  {
-   "t": "Інститут нацпам'яті закликав міськраду демонтувати радянську символіку з меморіалу «Алея Слави» в Одесі",
+   "t": "Туристичний потік до Криму впав до найнижчого рівня з 2014 року",
    "c": "politics",
    "s": "Суспільне",
-   "u": "https://suspilne.media/odesa/1471284-institut-nacpamati-zaklikav-miskradu-demontuvati-radansku-simvoliku-z-memorialu-alea-slavi-v-odesi/",
-   "ts": "14:44",
+   "u": "https://suspilne.media/crimea/1471426-turisticnij-potik-do-krimu-vpav-do-najnizcogo-rivna-z-2014-roku-asociacia-turoperatoriv-rosii/",
+   "ts": "18:51",
    "age": 15
+  },
+  {
+   "t": "В Одесі завершили перший етап капітального ремонту Ланжеронівського ліцею",
+   "c": "ukraine",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/odesa/1471422-v-odesi-zaversili-persij-etap-kapitalnogo-remontu-lanzeronivskogo-liceu/",
+   "ts": "18:51",
+   "age": 15
+  },
+  {
+   "t": "Зеленський: У момент, коли ми закриємо небо, Путін програє цю війну",
+   "c": "war",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/29/8069965/",
+   "ts": "18:50",
+   "age": 16
+  },
+  {
+   "t": "Акції падають другий день, оскільки дохідність казначейських облігацій зростає: актуальні оновлення",
+   "c": "economy",
+   "s": "CNBC",
+   "u": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
+   "ts": "18:49",
+   "age": 17
+  },
+  {
+   "t": "НРК знищують російські засідки та евакуюють поранених: досвід 58-ї бригади на Харківщині",
+   "c": "war",
+   "s": "АрміяInform",
+   "u": "https://armyinform.com.ua/2026/12/29/nrk-znyshhuyut-rosijski-zasidky-ta-evakuyuyut-poranenyh-dosvid-58-yi-brygady-na-harkivshhyni/",
+   "ts": "18:49",
+   "age": 17
+  },
+  {
+   "t": "Як Megaspeed став каналом для мікросхем Nvidia до Китаю",
+   "c": "economy",
+   "s": "NYT Business",
+   "u": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+   "ts": "18:48",
+   "age": 18
+  },
+  {
+   "t": "У Латвії за спробу дати прикордоннику хабар у 50 євро німця оштрафували на 7800 євро",
+   "c": "ukraine",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/29/8069959/",
+   "ts": "18:48",
+   "age": 18
+  },
+  {
+   "t": "Соціальна допомога в Україні: що змінилося за рік",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/stala-sotsialna-pidtrimka-dostupnishoyu-pidsumki-zmin-ukrayini_n3235411",
+   "ts": "18:48",
+   "age": 18
+  },
+  {
+   "t": "Десятки людей загинули під час ударів Саудівської Аравії по портовому місту на Червоному морі в Ємені, кажуть хусити",
+   "c": "politics",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
+   "ts": "18:47",
+   "age": 19
   }
  ]
 };
