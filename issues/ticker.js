@@ -1,247 +1,247 @@
 window.IBONARIUM_TICKER = {
- "updatedAt": "2026-12-30T16:01:00+02:00",
- "feedsOk": 39,
+ "updatedAt": "2026-12-30T19:58:43+02:00",
+ "feedsOk": 40,
  "feedsTotal": 55,
  "items": [
   {
-   "t": "Дослідники виявили, що менші ґрунтові агрегати містять більше мікробної біомаси, але менше некромаси вуглецю",
-   "c": "science",
-   "s": "Phys.org",
-   "u": "https://phys.org/news/2026-12-smaller-soil-aggregates-microbial-biomass.html",
-   "ts": "16:00",
+   "t": "Оля Фреймут приміряла гуцульське вбрання й показала сімейні фото з різдвяного Буковеля",
+   "c": "culture",
+   "s": "24 канал",
+   "u": "https://24tv.ua/olya-freymut-bukoveli-primiryala-gutsulske-vbrannya-novi-foto_n3236223",
+   "ts": "19:58",
    "age": 0
   },
   {
-   "t": "Майк Тайсон несподівано вийшов із заявою про Віталія Кличка",
+   "t": "Воротар бразильського \"Сантоса\" Діогенес Вінісіус загинув разом із сином, матір'ю та нянею під час аварії катера",
    "c": "sport",
-   "s": "24 канал",
-   "u": "https://24tv.ua/mayk-tayson-legendarniy-bokser-otsiniv-karyeru-vitaliya-klichka_n3235888",
-   "ts": "16:00",
-   "age": 1
-  },
-  {
-   "t": "Путін ризикує втратити Крим без масштабного штурму: як Україна може повторити херсонський сценарій",
-   "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/deokupatsiya-krimu-2027-rotsi-shho-dlya-tsogo-robit-ukrayina_n3235766",
-   "ts": "16:00",
-   "age": 1
-  },
-  {
-   "t": "ТВ-програма на Новий рік 2027: що подивитися на українських каналах 31 грудня",
-   "c": "tech",
-   "s": "24 канал",
-   "u": "https://24tv.ua/shho-divitisya-noviy-rik-2027-golovni-filmi-shou-31-grudnya_n3234519",
-   "ts": "16:00",
-   "age": 1
-  },
-  {
-   "t": "Пентагон оголосив конкурс на постачання дешевих перехоплювачів БПЛА для армії США: які вимоги та хто може взяти участь",
-   "c": "tech",
-   "s": "AIN.UA",
-   "u": "https://ain.ua/2026/12/30/pentagon-ogolosiv-konkurs-na-postacannia-desevix-perexopliuvaciv-bpla-dlia-armiyi-ssa-iaki-vimogi-ta-xto-moze-vziati-ucast/",
-   "ts": "16:00",
-   "age": 1
-  },
-  {
-   "t": "Після багатьох років очікування деякі пацієнти з рідкісними захворюваннями отримали перше лікування цього року",
-   "c": "economy",
-   "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html",
-   "ts": "15:58",
-   "age": 2
-  },
-  {
-   "t": "Офіційний сайт Роял Канін: що на ньому знайти та як він допомагає обрати корм",
-   "c": "ukraine",
    "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/science-life/_oficijnij-sajt-royal-kanin-scho-na-nomu-znajti-ta-yak-vin-dopomagaye-obrati-korm/1265339",
-   "ts": "15:58",
-   "age": 2
+   "u": "https://gazeta.ua/articles/sport/_vorotar-brazilskogo-santosa-diogenes-vinisius-zaginuv-razom-iz-sinom-matiryu-ta-nyaneyu-pid-chas-avariyi-katera/1265357",
+   "ts": "19:57",
+   "age": 1
   },
   {
-   "t": "Apache Software Foundation виявляє злом, скидає облікові дані",
-   "c": "cyber",
-   "s": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
-   "ts": "15:58",
-   "age": 2
-  },
-  {
-   "t": "Забудьте про банальні листівки: смішні меми, якими можна привітати з Новим роком",
+   "t": "Ожина вродить удвічі щедріше: американська хитрість, яка змінює розмір ягід",
    "c": "ukraine",
    "s": "24 канал",
-   "u": "https://24tv.ua/privitannya-novim-rokom-2027-memah-smishna-pidbirka_n3235370",
-   "ts": "15:58",
-   "age": 3
-  },
-  {
-   "t": "Трамп провів телефонну розмову з Путіним та цинічно заявив, що Росія хоче миру",
-   "c": "politics",
-   "s": "24 канал",
-   "u": "https://24tv.ua/tramp-proviv-telefonnu-rozmovu-putinim-tsinichno-zayaviv-shho_n3236052",
-   "ts": "15:57",
-   "age": 3
-  },
-  {
-   "t": "У Кремлі відреагували на заяву Франції щодо перехоплення російських ракет над Україною",
-   "c": "war",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/world/geopolitics/nato-obgovoryuye-perehoplennya-rosiyskih-raket-nad-ukrajinoyu-reakciya-kremlya-50672062.html",
-   "ts": "15:57",
+   "u": "https://24tv.ua/yak-viroshhuvati-ozhinu-amerikanskiy-metod-dlya-velikih-sokovitih_n3236152",
+   "ts": "19:53",
    "age": 4
   },
   {
-   "t": "Ф'ючерси на S&P 500 зростають, оскільки ралі Санти коливається, трейдери готуються до хвилин ФРС: оновлення в реальному часі",
-   "c": "economy",
-   "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
-   "ts": "15:55",
-   "age": 5
-  },
-  {
-   "t": "Кара Делевінь оголилася для глянцю та показала модні перевтілення",
-   "c": "ukraine",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/celebrities/_kara-delevin-ogolilasya-dlya-glyancyu-ta-pokazala-modni-perevtilennya/1265330",
-   "ts": "15:54",
-   "age": 6
-  },
-  {
-   "t": "«Хусити Карибського басейну»: чи може Куба загрожувати судноплавству, як стверджують США?",
-   "c": "world",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/30/houthis-of-the-caribbean-could-cuba-threaten-shipping-as-the-us-claims?traffic_source=rss",
-   "ts": "15:51",
-   "age": 9
-  },
-  {
-   "t": "Росіяни атакують дронами, у Києві знову тривога: де зараз найбільша загроза",
-   "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/rosiya-atakuye-ukrayinu-dronami-de-fiksuyut-vorozhi-bpla_n3235544",
-   "ts": "15:51",
-   "age": 10
-  },
-  {
-   "t": "Для сьогоднішніх ударів по Україні Росія використала північнокорейську балістику",
-   "c": "war",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/ukraine/events/ataka-30-grudnya-zelenskiy-zayaviv-shcho-rf-zastosuvala-dlya-udariv-po-ukrajini-balistichni-raketi-kndr-50672076.html",
-   "ts": "15:51",
-   "age": 10
-  },
-  {
-   "t": "В Україні заблокують UAKino — піратський сайт, що обійшов за трафіком ChatGPT. Потенційні збитки лише від трьох фільмів — 6,4 млн грн",
-   "c": "tech",
-   "s": "Dev.ua",
-   "u": "https://dev.ua/news/zablokuvaly-piratskyi-kinoteatr-1798637613",
-   "ts": "15:51",
-   "age": 10
-  },
-  {
-   "t": "Різдвяна гонка-2026: усе, що потрібно знати про знакову подію у біатлоні",
-   "c": "culture",
-   "s": "24 канал",
-   "u": "https://24tv.ua/rizdvyana-gonka-2026-koli-divitis-hto-zmagatimetsya-biatloni_n3234401",
-   "ts": "15:50",
-   "age": 11
-  },
-  {
-   "t": "У Дніпрі росіяни вбили власного агента, який мінував авто військовослужбовців",
-   "c": "war",
-   "s": "АрміяInform",
-   "u": "https://armyinform.com.ua/2026/12/30/u-dnipri-rosiyany-vbyly-vlasnogo-agenta-yakyj-minuvav-avto-vijskovosluzhbovcziv/",
-   "ts": "15:49",
-   "age": 11
-  },
-  {
-   "t": "Співзасновник Zcash прагне зробити докази конфіденційності квантово стійкими за кілька тижнів",
-   "c": "crypto",
-   "s": "Cointelegraph",
-   "u": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": "15:48",
-   "age": 12
-  },
-  {
-   "t": "Прибутковість казначейських облігацій зросла напередодні хвилин ФРС, оскільки трейдери оцінюють січневе підвищення",
-   "c": "economy",
-   "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-   "ts": "15:48",
-   "age": 12
-  },
-  {
-   "t": "У Німеччині більшість опитаних вважає, що \"АдН\" продовжить збільшувати підтримку в 2027",
-   "c": "eupo",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/30/8070106/",
-   "ts": "15:48",
-   "age": 13
-  },
-  {
-   "t": "Спортзал замість кабінету: Буданов показав, як переобладнали кабінет Єрмака",
-   "c": "politics",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/politics/_sportzal-zamist-kabinetu-budanov-pokazav-yak-pereobladnali-kabinet-ermaka/1265336",
-   "ts": "15:47",
-   "age": 13
-  },
-  {
-   "t": "У Святошинському районі Києва стався вибух в офісному центрі, під завалами можуть бути люди",
-   "c": "society",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/30/8070102/",
-   "ts": "15:47",
-   "age": 14
-  },
-  {
-   "t": "Забудьте про каву і матчу. У Франції представили новий напій без кофеїну",
-   "c": "sport",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/food/eat/bitrut-latte-noviy-bezkofejinoviy-napiy-na-osnovi-buryaka-vid-nomie-50672050.html",
-   "ts": "15:46",
-   "age": 15
-  },
-  {
-   "t": "Мільйон роботів для фронту. Україні та Європі вже зараз потрібно готуватися до нових викликів від росії",
-   "c": "war",
-   "s": "NV",
-   "u": "https://biz.nv.ua/ukr/experts/robotizovani-sistemi-na-fronti-v-ukrajini-noviy-etap-viyni-ta-oboroni-50671661.html",
-   "ts": "15:45",
-   "age": 16
-  },
-  {
-   "t": "Берлін поставив під сумнів законність ударів США по Кубі й виступив проти поділу світу на сфери впливу",
-   "c": "eupo",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/30/8070101/",
-   "ts": "15:44",
-   "age": 17
-  },
-  {
-   "t": "\"Голодающєє Поволжя\": звідки взявся цей вислів і чому його говорили за столом",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/golodayushhyeye-povolzhya-shho-oznachaye-visliv-yake-yogo-pohodzhennya_n3235985",
-   "ts": "15:44",
-   "age": 17
-  },
-  {
-   "t": "Акції, які найбільше ростуть у середу: Johnson & Johnson, Okta, NRG тощо",
+   "t": "Акції найбільше ростуть у середу: SpaceX, Okta, United Airlines, Snap тощо",
    "c": "economy",
    "s": "CNBC",
    "u": "https://www.cnbc.com/2026/12/30/stocks-moving-the-most-today-live-updates.html",
-   "ts": "15:42",
+   "ts": "19:51",
+   "age": 7
+  },
+  {
+   "t": "Акції падають третій день через слабкість технологій; Dow слайди 400 балів: Оновлення в реальному часі",
+   "c": "economy",
+   "s": "CNBC",
+   "u": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+   "ts": "19:51",
+   "age": 7
+  },
+  {
+   "t": "Snap заплатить 350 мільйонів доларів і змінить додаток Snapchat через заяви про залежність від соціальних мереж",
+   "c": "economy",
+   "s": "NYT Business",
+   "u": "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html",
+   "ts": "19:51",
+   "age": 7
+  },
+  {
+   "t": "Джуді Денч віддає данину поваги «видатній» захисниці прав усиновлення Філомені Лі",
+   "c": "culture",
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+   "ts": "19:50",
+   "age": 8
+  },
+  {
+   "t": "29 випадків у 16 країнах за рік: як РФ використовує міжнародні спортивні змагання для легітимізації окупації Криму",
+   "c": "ukraine",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/crimea/1471937-29-vipadkiv-u-16-krainah-za-rik-ak-rf-vikoristovue-miznarodni-sportivni-zmaganna-dla-legitimizacii-okupacii-krimu/",
+   "ts": "19:48",
+   "age": 9
+  },
+  {
+   "t": "Росія і Україна завдали смертоносних ударів напередодні новорічного припинення вогню",
+   "c": "ukraine",
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+   "ts": "19:46",
+   "age": 12
+  },
+  {
+   "t": "SpaceX понад рік таємно навчала Grok на відповідях ШІ-моделей Anthropic",
+   "c": "tech",
+   "s": "Dev.ua",
+   "u": "https://dev.ua/news/grok-vykorystuvav-vidpovidi-modelei-anthropic-1798651539",
+   "ts": "19:46",
+   "age": 12
+  },
+  {
+   "t": "З російського полону повернувся житель Рівненщини Сергій Харитонюк",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/rivne/1471923-z-rosijskogo-polonu-povernuvsa-zitel-rivnensini-sergij-haritonuk/",
+   "ts": "19:45",
+   "age": 13
+  },
+  {
+   "t": "\"Ой радуйся, земле\": звільнені з полону українські захисники заспівали колядку",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/obmin-polonenimi-30-grudnya-2026-viyskovopoloneni-ukrayintsi_n3236225",
+   "ts": "19:45",
+   "age": 13
+  },
+  {
+   "t": "11 годин бігу нанівець: китайську чемпіонку позбавили титулу через одну деталь у рюкзаку",
+   "c": "sport",
+   "s": "24 канал",
+   "u": "https://24tv.ua/chen-lin-kitaysku-bigunku-pozbavili-peremogi-cherez-vidsutnist_n3236224",
+   "ts": "19:45",
+   "age": 13
+  },
+  {
+   "t": "19-та ракетна бригада натякнула на застосування ОТРК «Сапсан»",
+   "c": "war",
+   "s": "Мілітарний",
+   "u": "https://militarnyi.com/uk/news/19-ta-raketna-bryhada-natiaknula-na-zastosuvannia-otrk-sapsan/",
+   "ts": "19:44",
+   "age": 14
+  },
+  {
+   "t": "Логнейн побив рекорд Маккоя за календарний рік",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/horse-racing/articles/cr788j5w7g2vo?at_medium=RSS&at_campaign=rss",
+   "ts": "19:43",
+   "age": 15
+  },
+  {
+   "t": "Король Іспанії висуває лідера правих сил на голосування в прем’єр-міністра",
+   "c": "politics",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss",
+   "ts": "19:42",
+   "age": 16
+  },
+  {
+   "t": "Через обстріли енергетики зупинилися метро та електротранспорт Харкова та Дніпра",
+   "c": "economy",
+   "s": "Gazeta.ua",
+   "u": "https://gazeta.ua/articles/regions/_cerez-obstrili-energetiki-zupinilisya-metro-ta-elektrotransport-harkova-ta-dnipra/1265356",
+   "ts": "19:41",
+   "age": 17
+  },
+  {
+   "t": "Сили оборони уразили залізничний міст у районі Генічеська на Херсонщині, через який окупанти возили боєприпаси та пальне",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kherson/1471939-sili-oboroni-urazili-zaliznicnij-mist-u-rajoni-geniceska-na-hersonsini-cerez-akij-okupanti-vozili-boepripasi-ta-palne/",
+   "ts": "19:40",
    "age": 18
   },
   {
-   "t": "Чи згорять невикористані дні відпустки 31 грудня: які правила діють у Польщі, Німеччині та Чехії",
-   "c": "war",
+   "t": "Віншування на Щедрий вечір: старовинні українські побажання господарям і родині",
+   "c": "health",
    "s": "24 канал",
-   "u": "https://24tv.ua/mozhna-perenesti-dni-vidpustki-noviy-rik-pravila-polshhi-nimechchini_n3235903",
-   "ts": "15:42",
+   "u": "https://24tv.ua/teksti-vinshuvannya-ukrayinski-slova-pobazhan-yaki-vimovlyayut_n3235333",
+   "ts": "19:40",
+   "age": 18
+  },
+  {
+   "t": "У 2026 році кількість банкрутств ресторанів досягла рекордного рівня",
+   "c": "economy",
+   "s": "CNBC",
+   "u": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+   "ts": "19:39",
    "age": 19
+  },
+  {
+   "t": "ШІ знайшов коханця Катерини Кухар і показав його фото: балерина прокоментувала",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/glamur/shi-znayshov-kokhantsia-kateryny-kukhar-i-pokazav-yoho-foto-baleryna-prokomentuvala-3256651.html",
+   "ts": "19:38",
+   "age": 20
+  },
+  {
+   "t": "Повідомили про загибель захисника з Черкащини",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/cherkasy/1471734-povidomili-pro-zagibel-zahisnika-z-cerkasini/",
+   "ts": "19:38",
+   "age": 20
+  },
+  {
+   "t": "Довбик у Валенсії: тренер іспанського клубу вперше прокоментував чутки про трансфер українця",
+   "c": "sport",
+   "s": "NV",
+   "u": "https://sport.nv.ua/ukr/football/artem-dovbik-mozhe-pereyti-do-valensiji-peregovori-shchodo-orendi-trivayut-50672162.html",
+   "ts": "19:37",
+   "age": 21
+  },
+  {
+   "t": "Аналіз: Венс і Рубіо йдуть по канату 2028 року після нападу на Кубу",
+   "c": "politics",
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+   "ts": "19:35",
+   "age": 22
+  },
+  {
+   "t": "CISA закликає негайно виправити сім використовуваних уразливостей",
+   "c": "cyber",
+   "s": "SecurityWeek",
+   "u": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+   "ts": "19:34",
+   "age": 24
+  },
+  {
+   "t": "Дні народження та четвертий син. Бійці 111 бригади ТрО провели 186 днів на «нулі» і вийшли до Нового року",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1471774-dni-narodzenna-ta-cetvertij-sin-bijci-111-brigadi-tro-proveli-186-dniv-na-nuli-i-vijsli-do-novogo-roku-video/",
+   "ts": "19:34",
+   "age": 24
+  },
+  {
+   "t": "Росіяни атакували мікроавтобус у Слов’янську: 5 людей поранені",
+   "c": "war",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/30/8070144/",
+   "ts": "19:33",
+   "age": 25
+  },
+  {
+   "t": "Нове пояснення Всесвіту. Астрономи припустили, що загадкові червоні точки — це зорі з чорними дірами всередині",
+   "c": "ukraine",
+   "s": "NV",
+   "u": "https://techno.nv.ua/ukr/popscience/zori-chorni-diri-u-vsesviti-astronomi-rozkrili-prirodu-chervonih-cyatok-50672108.html",
+   "ts": "19:33",
+   "age": 25
+  },
+  {
+   "t": "«Вперше досягли паритету»: в Офісі президента пояснили, чому не повернули азовців 30 грудня",
+   "c": "war",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/ukraine/events/obmin-viyskovopolonenimi-30-grudnya-ukrajina-ta-rf-vpershe-dosyagli-paritetu-shchodo-viyskovopolonenih-50672145.html",
+   "ts": "19:33",
+   "age": 25
+  },
+  {
+   "t": "Сили оборони уразили склади, ремонтний підрозділ і місце скупчення військових РФ на ТОТ Запорізької області",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/zaporizhzhia/1471933-sili-oboroni-urazili-skladi-remontnij-pidrozdil-i-misce-skupcenna-vijskovih-rf-na-tot-zaporizkoi-oblasti/",
+   "ts": "19:31",
+   "age": 26
   }
  ]
 };
