@@ -1,247 +1,247 @@
 window.IBONARIUM_TICKER = {
- "updatedAt": "2026-12-30T04:11:45+02:00",
- "feedsOk": 39,
+ "updatedAt": "2026-12-30T07:59:07+02:00",
+ "feedsOk": 40,
  "feedsTotal": 55,
  "items": [
   {
-   "t": "Google каже, що під час різдвяного злому вкрали передовий код ШІ",
-   "c": "tech",
-   "s": "BBC World",
-   "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-   "ts": "04:07",
-   "age": 4
+   "t": "\"Руку руку миє\": Лавров звинуватив європейський ВПК у заробітку на війні",
+   "c": "eupo",
+   "s": "24 канал",
+   "u": "https://24tv.ua/lavrov-zayaviv-pro-komertsiyniy-interes-yevropi-viyni-proti-ukrayini_n3235609",
+   "ts": "07:57",
+   "age": 2
   },
   {
-   "t": "Одинадцятирічний хлопчик стає головним буддистським лідером Монголії",
-   "c": "world",
-   "s": "BBC World",
-   "u": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-   "ts": "04:07",
-   "age": 4
+   "t": "Унаслідок атаки на Бориспіль загинула людина, постраждалого госпіталізували",
+   "c": "health",
+   "s": "Gazeta.ua",
+   "u": "https://gazeta.ua/articles/np/_unaslidok-ataki-na-borispil-zaginula-lyudina-postrazhdalogo-gospitalizuvali/1265285",
+   "ts": "07:56",
+   "age": 2
   },
   {
-   "t": "Оновлення в реальному часі: Spar США та Куби на зустрічі ООН",
+   "t": "За прикладом Олешків: Буданов розповів про підготовку нової евакуації з окупації",
    "c": "politics",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-   "ts": "04:05",
+   "s": "24 канал",
+   "u": "https://24tv.ua/gumanitarna-operatsiya-budanov-rozkriv-domovlenist-rosiyanami_n3235610",
+   "ts": "07:53",
+   "age": 5
+  },
+  {
+   "t": "Якою буде погода на Закарпатті 30 грудня",
+   "c": "society",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/uzhhorod/1471493-akou-bude-pogoda-na-zakarpatti-30-grudna-2/",
+   "ts": "07:52",
    "age": 6
   },
   {
-   "t": "У Борисполі через російську атаку загинула людина, ще одна травмована",
-   "c": "ukraine",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/30/8070006/",
-   "ts": "04:04",
-   "age": 7
-  },
-  {
-   "t": "Келлі Лорен поділилася спокусливою пляжною зйомкою",
-   "c": "ukraine",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/celebrities/_kelli-loren-podililasya-spokuslivoyu-plyazhnoyu-zjomkoyu/1265278",
-   "ts": "04:02",
-   "age": 9
-  },
-  {
-   "t": "Путін боїться оголошувати мобілізацію, але придумав інший план: кого масово забирають на війну",
+   "t": "«Було 70 людей, залишилось менше десятка»: окупанти у перехопленнях скиглять про свої втрати",
    "c": "war",
-   "s": "ТСН",
-   "u": "https://tsn.ua/ato/putin-boyitsia-oholoshuvaty-mobilizatsiiu-ale-prydumav-inshyy-plan-koho-masovo-zabyraiut-na-viynu-3255935.html",
-   "ts": "04:00",
+   "s": "АрміяInform",
+   "u": "https://armyinform.com.ua/2026/12/30/bulo-70-lyudej-zalyshylos-menshe-desyatka-okupanty-u-perehoplennyah-skyglyat-pro-svoyi-vtraty/",
+   "ts": "07:52",
+   "age": 6
+  },
+  {
+   "t": "Обмін 1400 полоненими відбудеться 30 та 31 грудня, загроза нових ударів РФ до початку перемир'я: новини ранку 30 грудня",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1471502-obmin-1400-polonenimi-vidbudetsa-30-ta-31-grudna-zagroza-novih-udariv-rf-do-pocatku-peremira-novini-ranku-30-grudna/",
+   "ts": "07:48",
    "age": 10
   },
   {
-   "t": "Ворог вдарив по Київській області: є жертва, пошкоджено будинки та підприємство",
+   "t": "Загинули 2025-го: на Полтавщині попрощаються із воїнами Олександром Гребенюком та Володимиром Коваленком",
    "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/obstril-kiyivskoyi-oblasti-30-grudnya-ye-naslidki-borispoli-brovarskomu_n3235583",
-   "ts": "03:59",
-   "age": 12
+   "s": "Суспільне",
+   "u": "https://suspilne.media/poltava/1471316-zaginuli-2025-go-na-poltavsini-poprosautsa-iz-voinami-oleksandrom-grebenukom-ta-volodimirom-kovalenkom/",
+   "ts": "07:45",
+   "age": 14
   },
   {
-   "t": "Ось останнє.",
-   "c": "politics",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/heres-the-latest",
-   "ts": "03:58",
-   "age": 13
-  },
-  {
-   "t": "Генеральний директор Microsoft AI закликає до «повної заборони» самоокупних агентів AI",
+   "t": "КНДР у 2026 році викрала криптовалюти на рекордні майже 7 млрд доларів — розвідка Південної Кореї",
    "c": "crypto",
-   "s": "Cointelegraph",
-   "u": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": "03:54",
-   "age": 17
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1471509-kndr-u-2026-roci-vikrala-kriptovaluti-na-rekordni-majze-7-mlrd-dolariv-rozvidka-pivdennoi-korei/",
+   "ts": "07:44",
+   "age": 14
   },
   {
-   "t": "Ф'ючерси на акції не змінюються, коли Санта-Клаус коливається, трейдери готуються до хвилин ФРС: оновлення в реальному часі",
+   "t": "В Україні сталась велика аварія в об'єднаній енергосистемі: цілі регіони і міста без світла - що відбувається",
    "c": "economy",
-   "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
-   "ts": "03:48",
-   "age": 23
+   "s": "ТСН",
+   "u": "https://tsn.ua/ukrayina/v-ukrayini-stalas-velyka-avariia-v-obyednaniy-enerhosystemi-tsili-rehiony-i-mista-bez-svitla-shcho-vidbuvayetsia-3255979.html",
+   "ts": "07:44",
+   "age": 14
   },
   {
-   "t": "Кібератаки азійських банків призвели до несанкціонованих переказів на суму 20 мільйонів доларів. Що може змінитися в 2027 році",
+   "t": "Кібератаки азійських банків призвели до несанкціонованих переказів на суму 20 мільйонів доларів. Клієнти можуть зіткнутися з довшим очікуванням",
    "c": "economy",
    "s": "CNBC",
    "u": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-   "ts": "03:46",
-   "age": 25
+   "ts": "07:42",
+   "age": 16
   },
   {
-   "t": "Росія вдарила по Київщині: є загиблий, пошкоджені будинки та підприємства",
-   "c": "health",
-   "s": "ТСН",
-   "u": "https://tsn.ua/ukrayina/rosiia-vdaryla-po-kyyivshchyni-ye-zahyblyy-poshkodzeni-budynky-ta-pidpryyemstva-3255955.html",
-   "ts": "03:43",
-   "age": 27
-  },
-  {
-   "t": "Конгрес планує наступного тижня проголосувати за припинення військових дій на Кубі",
-   "c": "war",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
-   "ts": "03:42",
-   "age": 29
-  },
-  {
-   "t": "«Не бачу, щоб хтось знав, як винайти чарівний спосіб». Рахманін про перспективи звільнення з армії військових",
-   "c": "economy",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/ukraine/politics/zvilnennya-z-viyskovoji-sluzhbi-chomu-dosi-ne-uhvalili-rishennya-dlya-tih-hto-sluzhit-davno-50671839.html",
-   "ts": "03:35",
-   "age": 36
-  },
-  {
-   "t": "Негативна реакція Куби дистанціює союзників США та Європи",
-   "c": "world",
-   "s": "BBC World",
-   "u": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
-   "ts": "03:33",
-   "age": 38
-  },
-  {
-   "t": "Висока ймовірність ракетних ударів: Росія підняла в небо Ту-160 та Ту-95МС",
+   "t": "У Севастополі виникла масштабна пожежа після масованої атаки БпЛА",
    "c": "war",
    "s": "24 канал",
-   "u": "https://24tv.ua/rosiya-mozhe-atakuvati-ukrayinu-raketami-dronami-shho-vidomo_n3235549",
-   "ts": "03:33",
-   "age": 38
+   "u": "https://24tv.ua/ataka-sevastopol-30-grudnya-vinikla-masshtabna-pozhezha_n3235604",
+   "ts": "07:42",
+   "age": 16
+  },
+  {
+   "t": "Франція готова розглянути перехоплення російських ракет над Україною",
+   "c": "war",
+   "s": "24 канал",
+   "u": "https://24tv.ua/frantsiya-gotova-obgovoryuvati-perehoplennya-rosiyskih-raket_n3235606",
+   "ts": "07:41",
+   "age": 17
+  },
+  {
+   "t": "Армія РФ атакувала Павлоград та чотири райони Дніпропетровщини: які наслідки",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/dnipro/1471510-armia-rf-atakuvala-pavlograd-ta-cotiri-rajoni-dnipropetrovsini-aki-naslidki/",
+   "ts": "07:41",
+   "age": 17
+  },
+  {
+   "t": "Не лише папірець із шампанським: як правильно загадати бажання на Новий рік, щоб воно здійснилося",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/other/ne-lyshe-papirets-iz-shampanskym-iak-pravylno-zahadaty-bazannia-na-novyy-rik-shchob-vono-zdiysnylosia-3255255.html",
+   "ts": "07:38",
+   "age": 20
+  },
+  {
+   "t": "Іменини 30 грудня: хто святкує День ангела та найкращі привітання",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/other/imenyny-30-hrudnia-khto-sviatkuye-den-anhela-ta-naykrashchi-pryvitannia-3244515.html",
+   "ts": "07:38",
+   "age": 20
+  },
+  {
+   "t": "Яке церковне свято в Україні 30 грудня",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/other/iake-tserkovne-sviato-v-ukrayini-30-hrudnia-3244487.html",
+   "ts": "07:38",
+   "age": 20
   },
   {
    "t": "«Наше зростання повністю змінює розуміння війни». Інтерв'ю з Криволапом про СБС у 2026-му і «скромного хлопця» Мадяра",
    "c": "war",
    "s": "NV",
    "u": "https://nv.ua/ukr/ukraine/events/sili-bezpilotnih-sistem-u-2026-krivolap-pro-uspihi-madyara-deficit-groshey-ukrajinsku-balistiku-50671864.html",
-   "ts": "03:33",
-   "age": 38
+   "ts": "07:34",
+   "age": 25
   },
   {
-   "t": "Нічна атака РФ: по всій Україні оголошували тривогу через зліт МіГ-31К, Київ та область масовано атакували балістикою",
+   "t": "Ф'ючерси на акції дещо підвищуються, коли Санта-Клаус коливається, трейдери готуються до хвилин ФРС: оновлення в реальному часі",
+   "c": "economy",
+   "s": "CNBC",
+   "u": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+   "ts": "07:31",
+   "age": 27
+  },
+  {
+   "t": "Україна і Молдова підписали протоколи про спільний контроль на двох КПП на кордоні",
    "c": "ukraine",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/ukraine/events/nichna-ataka-rf-u-nizci-oblastey-ogolosili-povitryanu-trivogu-cherez-zagrozu-bpla-ta-balistiki-50671868.html",
-   "ts": "03:30",
-   "age": 41
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/30/8070018/",
+   "ts": "07:31",
+   "age": 28
   },
   {
-   "t": "США захищають напад на Кубу після різкої критики з боку Китаю та Росії на екстреному засіданні ООН",
-   "c": "world",
-   "s": "BBC World",
-   "u": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-   "ts": "03:21",
-   "age": 50
+   "t": "\"Цілком цинічний курс дій\": у ЄС пригрозили Росії новими санкціями через удари між перемир'ями",
+   "c": "economy",
+   "s": "Gazeta.ua",
+   "u": "https://gazeta.ua/articles/politics/_cilkom-cinichnij-kurs-dij-u-es-prigrozili-rosiyi-novimi-sankciyami-cherez-udari-mizh-peremiryami/1265283",
+   "ts": "07:30",
+   "age": 28
   },
   {
-   "t": "Туск пообіцяв передати Кремлю докази російського походження БПЛА, який упав у Польщі",
-   "c": "war",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/world/geopolitics/tusk-vidpoviv-na-zayavu-putina-pro-neprichetnist-rosiji-do-padinnya-bpla-v-polshchi-50671877.html",
-   "ts": "03:21",
-   "age": 50
-  },
-  {
-   "t": "Під загрозою атомні електростанції: Росія змінила тактику ударів по Україні",
+   "t": "Як вибрати жир для смаження яєць: коли слід брати масло, а коли оливкову олію",
    "c": "ukraine",
    "s": "ТСН",
-   "u": "https://tsn.ua/ato/pid-zahrozoiu-atomni-elektrostantsiyi-rosiia-zminyla-taktyku-udariv-po-ukrayini-3255947.html",
-   "ts": "03:20",
-   "age": 51
+   "u": "https://tsn.ua/other/iak-vybraty-zyr-dlia-smazennia-iayets-koly-slid-braty-maslo-a-koly-olyvkovu-oliiu-3255743.html",
+   "ts": "07:30",
+   "age": 29
   },
   {
-   "t": "Як магнетизм білих карликів може забезпечити життєдіяльність інопланетян",
-   "c": "science",
-   "s": "Phys.org",
-   "u": "https://phys.org/news/2026-12-white-dwarf-magnetism-power-alien.html",
-   "ts": "03:20",
-   "age": 51
+   "t": "Від Ірини Білик до Леді Гаги: зірки, які стали батьками за допомогою сурогатного материнства",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/glamur/vid-iryny-bilyk-do-ledi-hahy-zirky-iaki-staly-batkamy-za-dopomohoiu-surohatnoho-materynstva-3241311.html",
+   "ts": "07:30",
+   "age": 29
   },
   {
-   "t": "У США заарештували бізнесмена, підозрюваного у зв'язках з венесуельським Ніколасом Мадуро",
-   "c": "world",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
-   "ts": "03:13",
-   "age": 58
+   "t": "Бензин А-95 здешевшав майже на 70 копійок: що відбувається на АЗС України",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/tsini-palne-skilki-koshtuye-benzin-dizel-gaz-zapravkah-okko-wog_n3172282",
+   "ts": "07:30",
+   "age": 29
   },
   {
-   "t": "Жан Рондо прокладає свій власний шлях на клавесині",
-   "c": "culture",
-   "s": "NYT Arts",
-   "u": "https://www.nytimes.com/2026/12/29/arts/music/jean-rondeau-harpsichord-couperin.html",
-   "ts": "03:11",
-   "age": 60
-  },
-  {
-   "t": "Віткофф анонсував обмін ще 1400 полонених між Україною та РФ протягом двох днів",
+   "t": "Масований удар РФ по Україні: блекаути у Кривому Розі, Кропивницькому, частині Одеси, у Борисполі загиблий, здійснено пуски ракет з літаків — онлайн",
    "c": "war",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/30/8070005/",
-   "ts": "03:09",
-   "age": 62
+   "s": "NV",
+   "u": "https://nv.ua/ukr/ukraine/events/nichna-ataka-rf-u-nizci-oblastey-ogolosili-povitryanu-trivogu-cherez-zagrozu-bpla-ta-balistiki-50671868.html",
+   "ts": "07:30",
+   "age": 29
   },
   {
-   "t": "Кінець світу? Чому одні експерти хвилюються, а інші ні",
-   "c": "world",
-   "s": "BBC World",
-   "u": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
-   "ts": "03:03",
-   "age": 67
-  },
-  {
-   "t": "США: винищувачі F-16 зіткнулися на асфальті аеропорту Арізони",
-   "c": "world",
-   "s": "DW",
-   "u": "https://www.dw.com/en/us-f-16-fighter-jets-collide-on-tarmac-of-arizona-airport/a-80317757?maca=en-rss-en-all-1573-xml-mrss",
-   "ts": "03:00",
-   "age": 71
-  },
-  {
-   "t": "Мусульмани в німецькому місті втратять місце для молитви після резолюції AfD",
-   "c": "eupo",
+   "t": "США завдають удару по Кубі в прямому ефірі: Трамп каже, що Рубіо на переговорах з кубинськими лідерами",
+   "c": "politics",
    "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution?traffic_source=rss",
-   "ts": "02:56",
-   "age": 74
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss",
+   "ts": "07:30",
+   "age": 29
   },
   {
-   "t": "Борець за права усиновлення Філомена Лі померла у віці 93 років",
-   "c": "culture",
-   "s": "BBC World",
-   "u": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-   "ts": "02:47",
-   "age": 84
+   "t": "Безоплатна правова допомога для пенсіонерів: хто отримає адвоката та захист у суді",
+   "c": "economy",
+   "s": "24 канал",
+   "u": "https://24tv.ua/bezoplatna-pravnicha-dopomoga-pensioneram-yak-otrimati-pidtrimku_n3235525",
+   "ts": "07:27",
+   "age": 32
   },
   {
-   "t": "«Зберігає надію»: рік пошуку відповідальності за зовнішню політику США",
+   "t": "Gemini під загрозою? Хакери викрали код, пов’язаний з моделями штучного інтелекту від Google",
+   "c": "cyber",
+   "s": "NV",
+   "u": "https://techno.nv.ua/ukr/it-industry/google-pidtverdila-zlom-modeley-gemini-4-hydrogen-i-4-carbon-hakeri-vkrali-kod-50671867.html",
+   "ts": "07:26",
+   "age": 33
+  },
+  {
+   "t": "Окупанти готують наступ на Слов'янськ і Краматорськ: огляд фронту від ISW",
    "c": "war",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss",
-   "ts": "02:45",
-   "age": 86
+   "s": "24 канал",
+   "u": "https://24tv.ua/rosiya-namagayetsya-otochiti-fortechniy-poyas-donechchini-yaki_n3235600",
+   "ts": "07:25",
+   "age": 33
+  },
+  {
+   "t": "Яку мінімальну зарплату платять в Чехії і як зросте сума в 2027 році",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/minimalna-zarplata-chehiyi-2026-skilki-tse-grivnyah-yak-zroste_n3234268",
+   "ts": "07:25",
+   "age": 34
+  },
+  {
+   "t": "У Харкові та області повний блекаут через відключення світла: як працює транспорт",
+   "c": "economy",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kharkiv/1471504-u-harkovi-ta-oblasti-povnij-blkaut-cerez-vidklucenna-svitla-ak-pracue-transport/",
+   "ts": "07:24",
+   "age": 34
   }
  ]
 };
