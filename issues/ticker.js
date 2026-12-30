@@ -1,247 +1,247 @@
 window.IBONARIUM_TICKER = {
- "updatedAt": "2026-12-30T22:39:49+02:00",
+ "updatedAt": "2026-12-31T01:59:30+02:00",
  "feedsOk": 39,
  "feedsTotal": 55,
  "items": [
   {
-   "t": "Кібератака на Еквадор викликає побоювання щодо бурхливого майбутнього хакерів",
+   "t": "Матч дня: найкращі моменти Прем'єр-ліги",
    "c": "sport",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html",
-   "ts": "22:31",
-   "age": 8
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/iplayer/episode/m0035zxm?at_medium=RSS&at_campaign=rss",
+   "ts": "02:06",
+   "age": -7
   },
   {
-   "t": "Буданов розповів, чи знають у Білому домі про порушення з боку Росії в період різдвяного перемир'я",
-   "c": "war",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/politics/_budanov-rozpoviv-chi-znayut-u-bilomu-domi-pro-porushennya-z-boku-rosiyi-v-period-rizdvyanogo-peremirya/1265367",
-   "ts": "22:30",
-   "age": 9
+   "t": "Нік Парк, Ширлі Баллас і Лендо Норріс очолюють список новорічних нагород",
+   "c": "culture",
+   "s": "BBC Culture",
+   "u": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
+   "ts": "01:56",
+   "age": 2
   },
   {
-   "t": "Батько українського футуризму \"спалив Кобзар\": за що радянська влада розстріляла Михайля Семенка",
-   "c": "books",
-   "s": "24 канал",
-   "u": "https://24tv.ua/mihayl-semenko-yak-futurist-kinuv-viklik-tarasu-shevchenku_n3236302",
-   "ts": "22:29",
-   "age": 10
+   "t": "Чудовий Хамфріс виходить у чвертьфінал",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o?at_medium=RSS&at_campaign=rss",
+   "ts": "01:55",
+   "age": 3
   },
   {
-   "t": "У Кремлі кажуть, що нові мирні переговори в Україні можливі в січні",
-   "c": "politics",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
-   "ts": "22:26",
+   "t": "«Він гравець, якого я люблю», – Артета виключає хід Льюїса-Скеллі",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo?at_medium=RSS&at_campaign=rss",
+   "ts": "01:45",
    "age": 13
   },
   {
-   "t": "Пережила дві світові війни й досі грає музику: який вигляд має 116-річна різдвяна ялинка",
-   "c": "culture",
-   "s": "24 канал",
-   "u": "https://24tv.ua/116-richna-rizdvyana-yalinka-yak-viglyadaye-simeyna-relikviya_n3236084",
-   "ts": "22:24",
-   "age": 15
-  },
-  {
-   "t": "Десерт \"Новорічний\" із 400 мілілітрів молока: найніжніший лимонний крем без духовки за 15 хвилин",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/desert-novorichniy-moloka-nizhniy-retsept-za-15-hvilin_n3235954",
-   "ts": "22:24",
-   "age": 15
-  },
-  {
-   "t": "Як пошук безсмертя подарував нам феєрверк",
-   "c": "world",
-   "s": "DW",
-   "u": "https://www.dw.com/en/how-the-quest-for-immortality-gave-us-fireworks/a-80260753?maca=en-rss-en-all-1573-xml-mrss",
-   "ts": "22:24",
-   "age": 15
-  },
-  {
-   "t": "У Києві знайшли спосіб забезпечити людей питною водою під час знеструмлень: подробиці",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://kyiv.tsn.ua/kyiv/u-kyyevi-znayshly-sposib-zabezpechyty-liudey-pytnoiu-vodoiu-pid-chas-znestrumlen-podrobytsi-3256727.html",
-   "ts": "22:23",
-   "age": 16
-  },
-  {
-   "t": "Атака дронів на Україну: вибухи у Запоріжжі, реактивні БпЛА біля Житомира",
-   "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/rosiya-atakuye-ukrayinu-dronami-de-fiksuyut-vorozhi-bpla_n3235544",
-   "ts": "22:23",
-   "age": 16
-  },
-  {
-   "t": "Ізраїль завдав удару по північному Лівану через нібито зброю Хезболли",
-   "c": "war",
-   "s": "DW",
-   "u": "https://www.dw.com/en/israel-strikes-northern-lebanon-over-alleged-hezbollah-weapons/a-80322804?maca=en-rss-en-all-1573-xml-mrss",
-   "ts": "22:22",
-   "age": 17
-  },
-  {
-   "t": "Яскраві візерунки та насичені кольори. Тренди у манікюрі на 2027 рік для коротких і довгих нігтів",
+   "t": "Радить сомельє. Українські вина до святкових страв — від холодцю до десертів",
    "c": "ukraine",
    "s": "NV",
-   "u": "https://life.nv.ua/ukr/krasota-i-moda/trendi-manikyuru-2027-yaki-kolori-ta-vizerunki-obrati-ideji-dlya-korotkih-i-dovgih-nigtiv-foto-50671140.html",
-   "ts": "22:18",
-   "age": 21
-  },
-  {
-   "t": "Ткач назвав екс-правоохоронця, який відповідав за контрспостереження в інтересах Кравченка й Арахамії",
-   "c": "economy",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/ukraine/politics/kontrsposterezhennya-dlya-kravchenka-ta-arahamiji-organizovuvav-vyazmikin-z-grupi-monako-tkach-50672147.html",
-   "ts": "22:16",
+   "u": "https://nv.ua/ukr/food/drink/igor-postoyankin-nazvav-ukrajinski-vina-do-nayposhirenishih-strav-svyatkovogo-stolu-50670453.html",
+   "ts": "01:36",
    "age": 23
   },
   {
-   "t": "Кім Чен Ин пообіцяв Росії подальшу військову підтримку у війні проти України",
+   "t": "Війна в Україні йде під землю: у Reuters розповіли про підземні комплекси ЗСУ",
    "c": "war",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/30/8070161/",
-   "ts": "22:15",
-   "age": 24
-  },
-  {
-   "t": "Смертельно небезпечна розкіш: як напій, що розносив підвали, став головним символом Нового року",
-   "c": "ukraine",
    "s": "24 канал",
-   "u": "https://24tv.ua/diyavolske-vino-chomu-pershe-shampanske-vibuhalo-pogrebah_n3234601",
-   "ts": "22:15",
+   "u": "https://24tv.ua/pidzemni-kompleksi-zsu-reuters-rozpovili-yak-viyna-yde-pid-zemlyu_n3235847",
+   "ts": "01:35",
    "age": 24
   },
   {
-   "t": "Трилер в Англії: воротар забив у компенсований час, але його команда програла в матчі із сімома голами — відео",
-   "c": "sport",
-   "s": "NV",
-   "u": "https://sport.nv.ua/ukr/football/dzheyms-bidl-zabiv-gol-za-birmingem-golkiper-vidznachivsya-v-matchi-z-kardiff-siti-50672191.html",
-   "ts": "22:13",
-   "age": 26
-  },
-  {
-   "t": "Дохідність короткострокових казначейських облігацій знизилася на дюйм, оскільки інвестори оцінюють хвилини ФРС",
+   "t": "Ф'ючерси на акції не змінюються, оскільки трейдери кульгають до останнього торгового дня 2026 року: Оновлення в реальному часі",
    "c": "economy",
    "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-   "ts": "22:12",
-   "age": 26
+   "u": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+   "ts": "01:34",
+   "age": 25
   },
   {
-   "t": "Пілот авіакомпанії FlyDubai постане перед судом за звинуваченнями в тероризмі за напад під час польоту до Тель-Авіва",
-   "c": "world",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
-   "ts": "22:05",
-   "age": 34
+   "t": "В Аргентині за допомогою супутників та алгоритмів знайшли найдавніші сліди людини",
+   "c": "science",
+   "s": "Gazeta.ua",
+   "u": "https://gazeta.ua/articles/history/_v-argentini-za-dopomogoyu-suputnikiv-ta-algoritmiv-znajshli-najdavnishi-slidi-lyudini/1265321",
+   "ts": "01:30",
+   "age": 28
   },
   {
-   "t": "Віншування для дітей на Новий рік: короткі святкові побажання у віршах",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/vinshuvannya-dlya-ditey-noviy-rik-korotki-svyatkovi-pobazhannya_n3235325",
-   "ts": "22:05",
-   "age": 34
+   "t": "Президент Ізраїлю засуджує расизм після нападів на громадян Палестини",
+   "c": "politics",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
+   "ts": "01:29",
+   "age": 30
   },
   {
-   "t": "Zcash наближається до 1 тис. дол. США, прямуючи до послідовних річних прибутків, незважаючи на падіння криптовалюти",
+   "t": "Європа має перестати боятися Путіна: кандидат у президенти Франції виступив із різкою заявою",
+   "c": "war",
+   "s": "ТСН",
+   "u": "https://tsn.ua/svit/yevropa-maye-perestaty-boiatysia-putina-kandydat-u-prezydenty-frantsiyi-vystupyv-iz-rizkoiu-zaiavoiu-3256795.html",
+   "ts": "01:28",
+   "age": 31
+  },
+  {
+   "t": "Американські агентства назвали криптографічні алгоритми під загрозою через досягнення ШІ",
    "c": "crypto",
    "s": "Cointelegraph",
-   "u": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": "22:04",
-   "age": 35
+   "u": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "ts": "01:26",
+   "age": 32
   },
   {
-   "t": "Від Одіссеї до Чорної кулі. Десять найкращих фільмів 2026 року",
-   "c": "culture",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/blogs/shcho-podivitisya-naykrashchi-filmi-2026-roku-na-dumku-eksperta-drami-gorori-animaciya-50672163.html",
-   "ts": "22:03",
-   "age": 36
-  },
-  {
-   "t": "Через рибу ціле селище залишилося без світла: як таке можливо",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/svit/cherez-rybu-tsile-selyshche-zalyshylosia-bez-svitla-iak-take-mozlyvo-video-3256711.html",
-   "ts": "22:02",
-   "age": 37
-  },
-  {
-   "t": "Вгадаєте злочинця раніше за детектива: 5 фільмів 2026 року, які кинуть вам виклик",
-   "c": "culture",
-   "s": "24 канал",
-   "u": "https://24tv.ua/vgadayete-zlochintsya-ranishe-za-detektiva-5-filmiv-2026-roku_n3236279",
-   "ts": "22:02",
-   "age": 37
-  },
-  {
-   "t": "Україна 2026 року відновила експорт зброї та перевищила довоєнні фінансові показники - Клименко",
-   "c": "war",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/economics/_ukrayina-2026-roku-vidnovila-eksport-zbroyi-ta-perevischila-dovoyenni-finansovi-pokazniki-klimenko/1265365",
-   "ts": "22:00",
-   "age": 39
-  },
-  {
-   "t": "Мікроскопічні сліди зубів виявляють змішаний раціон таємничого вимерлого південноафриканського каприна",
-   "c": "science",
-   "s": "Phys.org",
-   "u": "https://phys.org/news/2026-12-microscopic-tooth-reveal-diet-mysterious.html",
-   "ts": "22:00",
-   "age": 39
-  },
-  {
-   "t": "Їх можна переплутати з першого погляду: 5 пар знаменитостей, які схожі як дві краплі води",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/znamenitosti-yaki-shozhi-mizh-soboyu-kogo-plutayut-navit-shanuvalniki_n3236125",
-   "ts": "22:00",
-   "age": 39
-  },
-  {
-   "t": "Ціна грама платини в Україні: скільки коштує метал за курсом НБУ",
-   "c": "economy",
-   "s": "24 канал",
-   "u": "https://24tv.ua/skilki-koshtuye-gram-platini-ukrayini-kurs-nbu-situatsiya-rinku_n3235385",
-   "ts": "22:00",
-   "age": 39
-  },
-  {
-   "t": "Туреччина, яка шукає американські літаки-невидимки, каже, що позбулася російських ракет",
-   "c": "economy",
+   "t": "Трамп забороняє сомалійцям надсилати гроші додому?",
+   "c": "politics",
    "s": "NYT World",
-   "u": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html",
-   "ts": "21:59",
+   "u": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
+   "ts": "01:24",
+   "age": 34
+  },
+  {
+   "t": "Вибраний попереду Уелбека та Естевао - хто такий підліток Челсі Езенвата?",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o?at_medium=RSS&at_campaign=rss",
+   "ts": "01:21",
+   "age": 38
+  },
+  {
+   "t": "Індія створила комісію для перекроювання виборчої карти країни",
+   "c": "politics",
+   "s": "DW",
+   "u": "https://www.dw.com/en/india-sets-up-commission-to-redraw-country-s-electoral-map/a-80323490?maca=en-rss-en-all-1573-xml-mrss",
+   "ts": "01:19",
    "age": 40
   },
   {
-   "t": "У столиці Лівану одна криза перетікає в наступну",
-   "c": "world",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss",
-   "ts": "21:59",
-   "age": 40
+   "t": "«Тихі» індійські фільми, які вплинули на 2026 рік",
+   "c": "culture",
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
+   "ts": "01:17",
+   "age": 41
   },
   {
-   "t": "Донька мера Дніпра Філатова вагітна первістком і показала помітно округлий животик",
+   "t": "Ткач розповів, що через знімальну групу УП Кравченко скасував святкування дня народження у Мадриді",
    "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/glamur/donka-mera-dnipra-filatova-vahitna-pervistkom-i-pokazala-pomitno-okruhlyy-zyvotyk-3256719.html",
-   "ts": "21:59",
-   "age": 40
+   "s": "NV",
+   "u": "https://nv.ua/ukr/ukraine/politics/den-narodzhennya-ruslana-kravchenka-v-madridi-svyatkuvannya-skasuvali-cherez-zhurnalistiv-up-50672166.html",
+   "ts": "01:17",
+   "age": 42
   },
   {
-   "t": "Головний спеціаліст служби безпеки Coinbase про хакерські атаки на Різдво: не було доступу до облікових записів клієнтів",
+   "t": "«Я був розлючений», - Джайсл критикує четвертого арбітра за рішення про вкидання",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/football/videos/ck244317813zo?at_medium=RSS&at_campaign=rss",
+   "ts": "01:15",
+   "age": 44
+  },
+  {
+   "t": "Рум’яна скоринка та ніжне м’ясо. 18 рецептів із птиці на Новий рік",
+   "c": "eupo",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/food/eat/kurka-kachka-indik-na-noviy-rik-naykrashchi-recepti-v-duhovci-ta-na-skovoridci-50474983.html",
+   "ts": "01:15",
+   "age": 44
+  },
+  {
+   "t": "Ця крихітна азіатська країна стане першою, яка почне перевозити туристів на повітряних таксі",
    "c": "economy",
    "s": "CNBC",
-   "u": "https://www.cnbc.com/video/2026/12/30/coinbase-chief-security-officer-on-christmas-day-hacks-there-was-no-access-to-customer-accounts.html",
-   "ts": "21:58",
-   "age": 41
+   "u": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+   "ts": "01:13",
+   "age": 46
+  },
+  {
+   "t": "\"Ліверпуль\" забиває п'ять, відбиваючись, щоб перемогти Віллу з 10 гравців",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o?at_medium=RSS&at_campaign=rss",
+   "ts": "01:10",
+   "age": 48
+  },
+  {
+   "t": "«Я такий щасливий», - хвалить Почеттіно МЮ після перемоги «Сандерленда».",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/football/videos/cmx2258p4dvwo?at_medium=RSS&at_campaign=rss",
+   "ts": "01:08",
+   "age": 51
+  },
+  {
+   "t": "На Херсонщині через російський удар загинув 67-річний чоловік, ще один постраждав",
+   "c": "war",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/31/8070169/",
+   "ts": "01:08",
+   "age": 51
+  },
+  {
+   "t": "Сьогодні відбудеться ще один обмін полоненими: останні новини",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/masshtabniy-obmin-polonenimi-16-grudnya-2026-zayavi-podiyi-skilki_n3227303",
+   "ts": "01:03",
+   "age": 56
+  },
+  {
+   "t": "Зробили неможливе перед святами: ДТЕК повертає графіки у Києві та області",
+   "c": "economy",
+   "s": "24 канал",
+   "u": "https://24tv.ua/grafiki-vidklyuchen-svitla-kiyevi-oblasti-povertayutsya-pislya_n3236336",
+   "ts": "01:02",
+   "age": 57
+  },
+  {
+   "t": "Історичний рекорд вітроенергетики. В Ірландії ВЕС виробили 3906 мегават електроенергії за мить",
+   "c": "economy",
+   "s": "NV",
+   "u": "https://techno.nv.ua/ukr/popscience/vitrovi-elektrostanciji-irlandiji-istorichniy-rekord-generaciji-ta-plani-do-2030-50671904.html",
+   "ts": "01:01",
+   "age": 58
+  },
+  {
+   "t": "Сьюзен Бойл: \"Попереду ще більше - я хочу заспівати тему Джеймса Бонда\"",
+   "c": "culture",
+   "s": "BBC Culture",
+   "u": "https://www.bbc.co.uk/news/articles/c8933pzyr930o?at_medium=RSS&at_campaign=rss",
+   "ts": "01:00",
+   "age": 58
+  },
+  {
+   "t": "«Німеччина тримається разом», — сказав Мерц у новорічному зверненні",
+   "c": "eupo",
+   "s": "DW Німеччина",
+   "u": "https://www.dw.com/en/germany-sticks-together-says-merz-in-new-year-s-address/a-80321570?maca=en-rss-en-ger-1023-xml-mrss",
+   "ts": "01:00",
+   "age": 59
+  },
+  {
+   "t": "Руслан Пономарьов грав матчі чемпіонату світу у вишиванці — фото",
+   "c": "sport",
+   "s": "NV",
+   "u": "https://sport.nv.ua/ukr/other-sport/chempionat-svitu-z-blicu-2026-ruslan-ponomarov-grav-matchi-u-vishivanci-50672208.html",
+   "ts": "00:58",
+   "age": 61
+  },
+  {
+   "t": "На Землі виявили гігантську «дірку» в магнітному щиті: чим вона загрожує людству",
+   "c": "tech",
+   "s": "ТСН",
+   "u": "https://tsn.ua/nauka_it/na-zemli-vyiavyly-hihantsku-dirku-v-mahnitnomu-shchyti-chym-vona-zahrozuye-liudstvu-3256791.html",
+   "ts": "00:57",
+   "age": 62
+  },
+  {
+   "t": "Тренера з крикету відзначено після 30 років служби",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/news/articles/cjx2254y40yzo?at_medium=RSS&at_campaign=rss",
+   "ts": "00:54",
+   "age": 65
   }
  ]
 };
