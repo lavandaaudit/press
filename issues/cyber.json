@@ -1,22 +1,22 @@
 {
  "ok": true,
- "updated": "10:06, 29.12.2026",
- "count24": 20,
+ "updated": "11:51, 30.12.2026",
+ "count24": 19,
  "items": [
   {
-   "t": "Halo підтверджує, що хакери використовують Halo2Shell на невиправлених самостійних серверах HaloPSA",
-   "s": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+   "t": "Coinbase каже, що злом на Різдво не вплинув на кошти клієнтів",
+   "s": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/"
   },
   {
-   "t": "Ключі підпису Android і Linux виявлено злам Lantern VPN, для прямого завантаження APK усе ще використовується один",
-   "s": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html"
+   "t": "Нова помилка ядра BunkerBuster Linux дозволяє зловмисникам обходити брандмауери",
+   "s": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/"
   },
   {
-   "t": "Citrix стверджує, що хакер викрав дані клієнтів у хмарі керування кінцевими точками, а також вимагає ротації облікових даних",
+   "t": "Тисячі iPhone заражені шкідливим програмним забезпеченням, яке зчитує адреси C2, приховані в логотипах брендів",
    "s": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+   "u": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
   }
  ],
  "note": "Моніторинг BleepingComputer · The Hacker News · без ключів."

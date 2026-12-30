@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated": "10:06, 29.12.2026",
+ "updated": "11:51, 30.12.2026",
  "season": "2026/27",
  "table": [
   {
@@ -12,49 +12,49 @@
   {
    "rank": 2,
    "team": "Манчестер Сіті",
-   "played": 17,
-   "pts": 34
+   "played": 18,
+   "pts": 35
   },
   {
    "rank": 3,
    "team": "Брайтон",
-   "played": 17,
-   "pts": 33
+   "played": 18,
+   "pts": 34
   },
   {
    "rank": 4,
+   "team": "Лідс",
+   "played": 18,
+   "pts": 30
+  },
+  {
+   "rank": 5,
    "team": "Ліверпуль",
    "played": 17,
    "pts": 30
   },
   {
-   "rank": 5,
+   "rank": 6,
    "team": "Астон Вілла",
    "played": 17,
    "pts": 28
-  },
-  {
-   "rank": 6,
-   "team": "Лідс",
-   "played": 17,
-   "pts": 27
   }
  ],
  "news": [
   {
-   "t": "Затримки дощу починаються з четвертого дня, оскільки Південна Африка випереджає Англію з перевагою 385. НАЖИВО!",
+   "t": "\"Вкрай близько\" - Гілкс вийшов на 99 у Big Bash!",
    "s": "Sky Sports",
-   "u": "https://www.skysports.com/cricket/live-blog/12040/13628240/south-africa-vs-england-second-test-day-four-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion"
+   "u": "https://www.skysports.com/watch/video/13628600/big-bash-matthew-gilkes-falls-agonislingly-one-short-of-his-century-for-sydney-thunder"
   },
   {
-   "t": "Гіббс грає головну роль, коли «Леви» перемагають «Гігантс» і влаштовують протистояння «Ведмедів».",
+   "t": "Іменинник Леброн Джеймс побив власний тріпл-дабл-рекорд у розіграші Кінгс",
    "s": "Sky Sports",
-   "u": "https://www.skysports.com/nfl/news/12040/13628245/nfl-jahmyr-gibbs-stars-as-detroit-lions-beat-new-york-giants-17-10-to-set-up-nfc-north-showdown-against-chicago-bears"
+   "u": "https://www.skysports.com/watch/video/13628587/philadelphia-76ers-sacramento-kings-nba-highlight"
   },
   {
-   "t": "Чемпіонат світу з дартсу: Літтлер, Грівз очолюють у вівторок R4",
+   "t": "Радукану: У мене немає надто великих очікувань щодо повернення",
    "s": "Sky Sports",
-   "u": "https://www.skysports.com/darts/news/12040/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title"
+   "u": "https://www.skysports.com/tennis/news/12040/13628584/emma-raducanu-says-she-is-managing-her-expectations-ahead-of-latest-return-from-injury-at-united-cup-in-sydney"
   }
  ]
 }
