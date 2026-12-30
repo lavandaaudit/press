@@ -1,247 +1,247 @@
 window.IBONARIUM_TICKER = {
- "updatedAt": "2026-12-30T07:59:07+02:00",
+ "updatedAt": "2026-12-30T11:50:25+02:00",
  "feedsOk": 40,
  "feedsTotal": 55,
  "items": [
   {
-   "t": "\"Руку руку миє\": Лавров звинуватив європейський ВПК у заробітку на війні",
-   "c": "eupo",
-   "s": "24 канал",
-   "u": "https://24tv.ua/lavrov-zayaviv-pro-komertsiyniy-interes-yevropi-viyni-proti-ukrayini_n3235609",
-   "ts": "07:57",
+   "t": "Його чекали четверо онуків: Віктор Кальчишин із Рівненщини повернувся з російського полону",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/rivne/1471638-jogo-cekali-cetvero-onukiv-viktor-kalcisin-iz-rivnensini-povernuvsa-z-rosijskogo-polonu/",
+   "ts": "11:48",
+   "age": 1
+  },
+  {
+   "t": "Викрав у військового 300 тисяч гривень: жителя Дніпра підозрюють у вимаганні з погрозою побиття",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/dnipro/1471634-vikrav-u-vijskovogo-300-tisac-griven-zitela-dnipra-pidozruut-u-vimaganni-z-pogrozou-pobitta/",
+   "ts": "11:47",
    "age": 2
   },
   {
-   "t": "Унаслідок атаки на Бориспіль загинула людина, постраждалого госпіталізували",
+   "t": "Найбільше грошей на освіту, спорт і медицину. В Донецькій області затвердили бюджет-2027",
    "c": "health",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/np/_unaslidok-ataki-na-borispil-zaginula-lyudina-postrazhdalogo-gospitalizuvali/1265285",
-   "ts": "07:56",
-   "age": 2
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1471488-najbilse-grosej-na-osvitu-sport-i-medicinu-v-doneckij-oblasti-zatverdili-budzet-2027/",
+   "ts": "11:46",
+   "age": 4
   },
   {
-   "t": "За прикладом Олешків: Буданов розповів про підготовку нової евакуації з окупації",
-   "c": "politics",
-   "s": "24 канал",
-   "u": "https://24tv.ua/gumanitarna-operatsiya-budanov-rozkriv-domovlenist-rosiyanami_n3235610",
-   "ts": "07:53",
+   "t": "Гонитва на виживання: боєць «Блондин» пережив за кермом MaxxPro вже чотири підриви",
+   "c": "war",
+   "s": "АрміяInform",
+   "u": "https://armyinform.com.ua/2026/12/30/gonytva-na-vyzhyvannya-boyecz-blondyn-perezhyv-za-kermom-maxxpro-vzhe-chotyry-pidryvy/",
+   "ts": "11:45",
+   "age": 4
+  },
+  {
+   "t": "У Кропивницькому було чути вибух: повітряні сили попереджали про російський реактивний дрон",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kropyvnytskiy/1470973-u-kropivnickomu-bulo-cuti-vibuh-povitrani-sili-poperedzali-pro-rosijskij-reaktivnij-dron/",
+   "ts": "11:45",
    "age": 5
   },
   {
-   "t": "Якою буде погода на Закарпатті 30 грудня",
+   "t": "Знайшов роботу в Telegram: у Житомирі правоохоронці затримали 18-річного хлопця, якого підозрюють у збуті психотропів",
    "c": "society",
    "s": "Суспільне",
-   "u": "https://suspilne.media/uzhhorod/1471493-akou-bude-pogoda-na-zakarpatti-30-grudna-2/",
-   "ts": "07:52",
+   "u": "https://suspilne.media/zhytomyr/1471625-znajsov-robotu-v-telegram-u-zitomiri-pravoohoronci-zatrimali-18-ricnogo-hlopca-akogo-pidozruut-u-zbuti-psihotropiv/",
+   "ts": "11:45",
+   "age": 5
+  },
+  {
+   "t": "Вдруге за місяць: морпіхи дроном переправили ще одного жителя окупованих Олешків на Херсонщині",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kherson/1471622-vdruge-za-misac-morpihi-dronom-perepravili-se-odnogo-zitela-okupovanih-oleskiv-na-hersonsini/",
+   "ts": "11:44",
    "age": 6
   },
   {
-   "t": "«Було 70 людей, залишилось менше десятка»: окупанти у перехопленнях скиглять про свої втрати",
+   "t": "Три види канапок, які гості зʼїдають першими",
+   "c": "ukraine",
+   "s": "Gazeta.ua",
+   "u": "https://gazeta.ua/articles/cookery/_tri-vidi-kanapok-yaki-gosti-z-yidayut-pershimi/1265306",
+   "ts": "11:43",
+   "age": 6
+  },
+  {
+   "t": "Вогкість, пліснява та постійний кашель: політв’язня Абдулмеджита Сейтумерова перевели до СІЗО Новочеркаська",
+   "c": "ukraine",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/crimea/1471602-vogkist-plisnava-ta-postijnij-kasel-politvazna-abdulmedzita-sejtumerova-pereveli-do-sizo-novocerkaska/",
+   "ts": "11:43",
+   "age": 7
+  },
+  {
+   "t": "Росія застосувала до 55 ракет, зокрема \"Кинджал\",",
+   "c": "war",
+   "s": "24 канал",
+   "u": "https://24tv.ua/rosiya-zastosuvala-do-56-raket-zokrema-kindzhal-zelenskiy_n3235780",
+   "ts": "11:42",
+   "age": 8
+  },
+  {
+   "t": "Були нові пуски ракет, загроза може тривати протягом дня,",
+   "c": "war",
+   "s": "24 канал",
+   "u": "https://24tv.ua/buli-novi-puski-raket-zagroza-mozhe-trivati-protyagom-dnya-zelenskiy_n3235778",
+   "ts": "11:42",
+   "age": 8
+  },
+  {
+   "t": "Удар по енергосистемі: наслідки російських обстрілів відчули й у Молдові",
+   "c": "economy",
+   "s": "24 канал",
+   "u": "https://24tv.ua/ataki-energetiku-ukrayini-30-grudnya-yak-obstrili-vplinuli-elektropostachannya_n3235742",
+   "ts": "11:40",
+   "age": 9
+  },
+  {
+   "t": "«Важливий для захисту Швеції та наших союзників у НАТО»: Стокгольм запасає свою крайню північ стравами на 12 мільйонів доларів, які зберігаються протягом 25 років",
+   "c": "economy",
+   "s": "Euromaidan Press",
+   "u": "https://euromaidanpress.com/2026/12/30/important-in-the-defense-of-sweden-and-our-allies-in-nato-stockholm-stocks-its-far-north-with-12-million-of-meals-that-keep-for-25-years/",
+   "ts": "11:37",
+   "age": 12
+  },
+  {
+   "t": "Історичний рекорд вітроенергетики. В Ірландії ВЕС виробили 3906 мегават електроенергії за мить",
+   "c": "economy",
+   "s": "NV",
+   "u": "https://techno.nv.ua/ukr/popscience/vitrovi-elektrostanciji-irlandiji-istorichniy-rekord-generaciji-ta-plani-do-2030-50671904.html",
+   "ts": "11:36",
+   "age": 14
+  },
+  {
+   "t": "Олена Кравець розповіла, де служить її чоловік і як десятирічна донька допомагає його батальйону",
+   "c": "war",
+   "s": "Gazeta.ua",
+   "u": "https://gazeta.ua/articles/celebrities/_olena-kravec-rozpovila-de-sluzhit-yiyi-cholovik-i-yak-desyatirichna-donka-dopomagaye-jogo-bataljonu/1265309",
+   "ts": "11:35",
+   "age": 15
+  },
+  {
+   "t": "Перука, лінзи й автівки: ROXOLANA пожартувала про конспірацію чоловіка, якого не показує публіці",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/roxolana-rozpovila-spravdi-prihovuye-cholovika-vid-publiki-video_n3235764",
+   "ts": "11:35",
+   "age": 15
+  },
+  {
+   "t": "Українські ракети, ймовірно, влучили в російську авіабазу, де розміщені плануючі літаки, кажуть монітори",
+   "c": "war",
+   "s": "Euromaidan Press",
+   "u": "https://euromaidanpress.com/2026/12/30/ukrainian-missiles-likely-hit-a-russian-air-base-hosting-glide-bomb-jets-monitors-say/",
+   "ts": "11:34",
+   "age": 15
+  },
+  {
+   "t": "Повернення Радукану впевнене, але очікує «гикавки» після семи місяців відсутності",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/tennis/articles/c98rrkzyvv3do?at_medium=RSS&at_campaign=rss",
+   "ts": "11:34",
+   "age": 15
+  },
+  {
+   "t": "Наслідки удару КАБом по будинку, знеструмлені шахти, блекаути. Головні новини Дніпра та області 30 грудня",
+   "c": "economy",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/dnipro/1471507-golovni-novini-dnipra-ta-oblasti-30-grudna-2/",
+   "ts": "11:34",
+   "age": 15
+  },
+  {
+   "t": "Дощ позбавляє Нової Зеландії шансів на перемогу проти Австралії",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o?at_medium=RSS&at_campaign=rss",
+   "ts": "11:34",
+   "age": 16
+  },
+  {
+   "t": "Artex сіє кіберхаос: керівник розробника розповів, як усе сталося",
+   "c": "tech",
+   "s": "Dev.ua",
+   "u": "https://dev.ua/news/artex-siie-kiberkhaos-1798622337",
+   "ts": "11:33",
+   "age": 17
+  },
+  {
+   "t": "Вечори на хуторі та У ніч на Маланку. У грудні 2027 року на великі екрани вийдуть одразу два святкові фільми",
+   "c": "culture",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/kultura/myuzikl-vechora-na-hutori-bilya-dikanki-nove-prochitannya-u-kino-ta-film-karnaval-u-nich-na-malanku-50671965.html",
+   "ts": "11:32",
+   "age": 18
+  },
+  {
+   "t": "Ірландія надала тимчасовий захист понад 131 тисячі українців",
+   "c": "ukraine",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1471630-irlandia-nadala-timcasovij-zahist-ponad-131-tisaci-ukrainciv/",
+   "ts": "11:31",
+   "age": 18
+  },
+  {
+   "t": "Правосуддя для наступних поколінь, а не тільки покарання: як Україна розслідує воєнні злочини та переслідує відповідальних",
+   "c": "war",
+   "s": "NV",
+   "u": "https://biz.nv.ua/ukr/publications/voyenni-zlochini-v-ukrajini-yak-rozsliduyut-i-chomu-poki-lishe-311-virokiv-50671442.html",
+   "ts": "11:31",
+   "age": 19
+  },
+  {
+   "t": "Гучний обмін у НБА: Голден Стейт віддав легенду клубу за 10-разового учасника Матчу всіх зірок",
+   "c": "sport",
+   "s": "NV",
+   "u": "https://sport.nv.ua/ukr/other-sport/golden-steyt-vorriorz-entoni-devis-perehodit-z-vashington-vizards-50671966.html",
+   "ts": "11:31",
+   "age": 19
+  },
+  {
+   "t": "«Світ визнає наші технології. Проте сильними нас роблять люди»",
    "c": "war",
    "s": "АрміяInform",
-   "u": "https://armyinform.com.ua/2026/12/30/bulo-70-lyudej-zalyshylos-menshe-desyatka-okupanty-u-perehoplennyah-skyglyat-pro-svoyi-vtraty/",
-   "ts": "07:52",
-   "age": 6
+   "u": "https://armyinform.com.ua/2026/12/30/svit-vyznaye-nashi-tehnologiyi-prote-sylnymy-nas-roblyat-lyudy-myhajlo-drapatyj/",
+   "ts": "11:30",
+   "age": 20
   },
   {
-   "t": "Обмін 1400 полоненими відбудеться 30 та 31 грудня, загроза нових ударів РФ до початку перемир'я: новини ранку 30 грудня",
-   "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1471502-obmin-1400-polonenimi-vidbudetsa-30-ta-31-grudna-zagroza-novih-udariv-rf-do-pocatku-peremira-novini-ranku-30-grudna/",
-   "ts": "07:48",
-   "age": 10
-  },
-  {
-   "t": "Загинули 2025-го: на Полтавщині попрощаються із воїнами Олександром Гребенюком та Володимиром Коваленком",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/poltava/1471316-zaginuli-2025-go-na-poltavsini-poprosautsa-iz-voinami-oleksandrom-grebenukom-ta-volodimirom-kovalenkom/",
-   "ts": "07:45",
-   "age": 14
-  },
-  {
-   "t": "КНДР у 2026 році викрала криптовалюти на рекордні майже 7 млрд доларів — розвідка Південної Кореї",
-   "c": "crypto",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1471509-kndr-u-2026-roci-vikrala-kriptovaluti-na-rekordni-majze-7-mlrd-dolariv-rozvidka-pivdennoi-korei/",
-   "ts": "07:44",
-   "age": 14
-  },
-  {
-   "t": "В Україні сталась велика аварія в об'єднаній енергосистемі: цілі регіони і міста без світла - що відбувається",
+   "t": "Від \"Тихої Нави\" до \"Парочки слідчих\": 10 найобговорюваніших українських серіалів 2026 року",
    "c": "economy",
-   "s": "ТСН",
-   "u": "https://tsn.ua/ukrayina/v-ukrayini-stalas-velyka-avariia-v-obyednaniy-enerhosystemi-tsili-rehiony-i-mista-bez-svitla-shcho-vidbuvayetsia-3255979.html",
-   "ts": "07:44",
-   "age": 14
-  },
-  {
-   "t": "Кібератаки азійських банків призвели до несанкціонованих переказів на суму 20 мільйонів доларів. Клієнти можуть зіткнутися з довшим очікуванням",
-   "c": "economy",
-   "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-   "ts": "07:42",
-   "age": 16
-  },
-  {
-   "t": "У Севастополі виникла масштабна пожежа після масованої атаки БпЛА",
-   "c": "war",
    "s": "24 канал",
-   "u": "https://24tv.ua/ataka-sevastopol-30-grudnya-vinikla-masshtabna-pozhezha_n3235604",
-   "ts": "07:42",
-   "age": 16
-  },
-  {
-   "t": "Франція готова розглянути перехоплення російських ракет над Україною",
-   "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/frantsiya-gotova-obgovoryuvati-perehoplennya-rosiyskih-raket_n3235606",
-   "ts": "07:41",
-   "age": 17
-  },
-  {
-   "t": "Армія РФ атакувала Павлоград та чотири райони Дніпропетровщини: які наслідки",
-   "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/dnipro/1471510-armia-rf-atakuvala-pavlograd-ta-cotiri-rajoni-dnipropetrovsini-aki-naslidki/",
-   "ts": "07:41",
-   "age": 17
-  },
-  {
-   "t": "Не лише папірець із шампанським: як правильно загадати бажання на Новий рік, щоб воно здійснилося",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/other/ne-lyshe-papirets-iz-shampanskym-iak-pravylno-zahadaty-bazannia-na-novyy-rik-shchob-vono-zdiysnylosia-3255255.html",
-   "ts": "07:38",
+   "u": "https://24tv.ua/naykrashhi-ukrayinski-seriali-2026-roku-reytingi-syuzheti-vidguki_n3228224",
+   "ts": "11:30",
    "age": 20
   },
   {
-   "t": "Іменини 30 грудня: хто святкує День ангела та найкращі привітання",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/other/imenyny-30-hrudnia-khto-sviatkuye-den-anhela-ta-naykrashchi-pryvitannia-3244515.html",
-   "ts": "07:38",
-   "age": 20
-  },
-  {
-   "t": "Яке церковне свято в Україні 30 грудня",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/other/iake-tserkovne-sviato-v-ukrayini-30-hrudnia-3244487.html",
-   "ts": "07:38",
-   "age": 20
-  },
-  {
-   "t": "«Наше зростання повністю змінює розуміння війни». Інтерв'ю з Криволапом про СБС у 2026-му і «скромного хлопця» Мадяра",
-   "c": "war",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/ukraine/events/sili-bezpilotnih-sistem-u-2026-krivolap-pro-uspihi-madyara-deficit-groshey-ukrajinsku-balistiku-50671864.html",
-   "ts": "07:34",
-   "age": 25
-  },
-  {
-   "t": "Ф'ючерси на акції дещо підвищуються, коли Санта-Клаус коливається, трейдери готуються до хвилин ФРС: оновлення в реальному часі",
-   "c": "economy",
-   "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
-   "ts": "07:31",
-   "age": 27
-  },
-  {
-   "t": "Україна і Молдова підписали протоколи про спільний контроль на двох КПП на кордоні",
+   "t": "Після ударів по Кубі Рубіо заявив, що США прагнуть демократичних змін на острові",
    "c": "ukraine",
    "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/30/8070018/",
-   "ts": "07:31",
-   "age": 28
+   "u": "https://www.pravda.com.ua/news/2026/12/30/8070051/",
+   "ts": "11:29",
+   "age": 21
   },
   {
-   "t": "\"Цілком цинічний курс дій\": у ЄС пригрозили Росії новими санкціями через удари між перемир'ями",
-   "c": "economy",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/politics/_cilkom-cinichnij-kurs-dij-u-es-prigrozili-rosiyi-novimi-sankciyami-cherez-udari-mizh-peremiryami/1265283",
-   "ts": "07:30",
-   "age": 28
-  },
-  {
-   "t": "Як вибрати жир для смаження яєць: коли слід брати масло, а коли оливкову олію",
+   "t": "Росія залишає Київ і дев'ять українських областей в режимі аварійного відключення в день перемир'я",
    "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/other/iak-vybraty-zyr-dlia-smazennia-iayets-koly-slid-braty-maslo-a-koly-olyvkovu-oliiu-3255743.html",
-   "ts": "07:30",
-   "age": 29
+   "s": "Euromaidan Press",
+   "u": "https://euromaidanpress.com/2026/12/30/russia-leaves-kyiv-and-nine-ukrainian-oblasts-under-emergency-outages-on-the-day-its-truce-is-due/",
+   "ts": "11:28",
+   "age": 22
   },
   {
-   "t": "Від Ірини Білик до Леді Гаги: зірки, які стали батьками за допомогою сурогатного материнства",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/glamur/vid-iryny-bilyk-do-ledi-hahy-zirky-iaki-staly-batkamy-za-dopomohoiu-surohatnoho-materynstva-3241311.html",
-   "ts": "07:30",
-   "age": 29
-  },
-  {
-   "t": "Бензин А-95 здешевшав майже на 70 копійок: що відбувається на АЗС України",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/tsini-palne-skilki-koshtuye-benzin-dizel-gaz-zapravkah-okko-wog_n3172282",
-   "ts": "07:30",
-   "age": 29
-  },
-  {
-   "t": "Масований удар РФ по Україні: блекаути у Кривому Розі, Кропивницькому, частині Одеси, у Борисполі загиблий, здійснено пуски ракет з літаків — онлайн",
-   "c": "war",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/ukraine/events/nichna-ataka-rf-u-nizci-oblastey-ogolosili-povitryanu-trivogu-cherez-zagrozu-bpla-ta-balistiki-50671868.html",
-   "ts": "07:30",
-   "age": 29
-  },
-  {
-   "t": "США завдають удару по Кубі в прямому ефірі: Трамп каже, що Рубіо на переговорах з кубинськими лідерами",
+   "t": "Буданов розповів, як познайомився із дружиною Маріанною, і назвав причини їхніх сварок",
    "c": "politics",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss",
-   "ts": "07:30",
-   "age": 29
-  },
-  {
-   "t": "Безоплатна правова допомога для пенсіонерів: хто отримає адвоката та захист у суді",
-   "c": "economy",
-   "s": "24 канал",
-   "u": "https://24tv.ua/bezoplatna-pravnicha-dopomoga-pensioneram-yak-otrimati-pidtrimku_n3235525",
-   "ts": "07:27",
-   "age": 32
-  },
-  {
-   "t": "Gemini під загрозою? Хакери викрали код, пов’язаний з моделями штучного інтелекту від Google",
-   "c": "cyber",
    "s": "NV",
-   "u": "https://techno.nv.ua/ukr/it-industry/google-pidtverdila-zlom-modeley-gemini-4-hydrogen-i-4-carbon-hakeri-vkrali-kod-50671867.html",
-   "ts": "07:26",
-   "age": 33
-  },
-  {
-   "t": "Окупанти готують наступ на Слов'янськ і Краматорськ: огляд фронту від ISW",
-   "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/rosiya-namagayetsya-otochiti-fortechniy-poyas-donechchini-yaki_n3235600",
-   "ts": "07:25",
-   "age": 33
-  },
-  {
-   "t": "Яку мінімальну зарплату платять в Чехії і як зросте сума в 2027 році",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/minimalna-zarplata-chehiyi-2026-skilki-tse-grivnyah-yak-zroste_n3234268",
-   "ts": "07:25",
-   "age": 34
-  },
-  {
-   "t": "У Харкові та області повний блекаут через відключення світла: як працює транспорт",
-   "c": "economy",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kharkiv/1471504-u-harkovi-ta-oblasti-povnij-blkaut-cerez-vidklucenna-svitla-ak-pracue-transport/",
-   "ts": "07:24",
-   "age": 34
+   "u": "https://life.nv.ua/ukr/znamenitosti/kirilo-budanov-rozpoviv-yak-poznayomivsya-iz-druzhinoyu-mariannoyu-zustrich-stalasya-u-pojizdi-detali-50671961.html",
+   "ts": "11:28",
+   "age": 22
   }
  ]
 };
