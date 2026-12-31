@@ -1,247 +1,247 @@
 window.IBONARIUM_TICKER = {
- "updatedAt": "2026-12-31T09:15:37+02:00",
- "feedsOk": 39,
+ "updatedAt": "2026-12-31T11:14:53+02:00",
+ "feedsOk": 40,
  "feedsTotal": 55,
  "items": [
   {
-   "t": "Ялинку у Куп'янську встановили за допомогою важкого бомбера «Nemesis»: як готувалися до операції",
-   "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kharkiv/1472052-kupiansk-yalynka-bomber-nemesis-101-bryhada-pidhotovka/",
-   "ts": "09:13",
-   "age": 2
-  },
-  {
-   "t": "Сили оборони відбили дві атаки військових РФ на Гуляйпільському напрямку",
-   "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/zaporizhzhia/1472030-sili-oboroni-vidbili-dvi-ataki-vijskovih-rf-na-gulajpilskomu-napramku-genstab-zsu/",
-   "ts": "09:13",
-   "age": 2
-  },
-  {
-   "t": "Привітання зі святом Маланки 2026 – гарні листівки та проза, щоб потішити всіх",
+   "t": "З 1 січня в Україні зростуть зарплати педагогів",
    "c": "ukraine",
    "s": "24 канал",
-   "u": "https://24tv.ua/zi-svyatom-malanki-2026-garni-kartinki-privitannya-svoyimi-slovami_n3235140",
-   "ts": "09:13",
-   "age": 2
+   "u": "https://24tv.ua/zarplata-vchitelya-1-sichnya-2027-roku-naskilki-pidvishhat-okladi_n3236485",
+   "ts": "11:13",
+   "age": 1
   },
   {
-   "t": "На Тернопільщині анулювали посвідчення громадських інспекторів з охорони довкілля",
+   "t": "Свято ще не закінчилося: 5 атмосферних ідей, куди піти у Львові з 1 по 3 січня",
    "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/ternopil/1471907-na-ternopilsini-anuluvali-posvidcenna-gromadskih-inspektoriv-z-ohoroni-dovkilla/",
-   "ts": "09:12",
+   "s": "24 канал",
+   "u": "https://24tv.ua/kudi-piti-lvovi-1-3-sichnya-2027-roku-tsikavi-podiyi-kontserti_n3235296",
+   "ts": "11:11",
    "age": 3
   },
   {
-   "t": "Сім поранених за добу у громаді. Росіяни атакували у Слов'янську бус, який возив на роботу медиків та комунальників",
+   "t": "В Україні триває новорічне перемир'я після масованого обстрілу: чи є порушення з боку Росії",
+   "c": "war",
+   "s": "24 канал",
+   "u": "https://24tv.ua/peremirya-ukrayini-noviy-rik-rizdvo-2026-2027-shho-kazhut-rosiyi_n3224909",
+   "ts": "11:10",
+   "age": 4
+  },
+  {
+   "t": "Провідний фахівець Microsoft заявив, що «зав’язав із софтом», бо ШІ забрав у професії задоволення",
+   "c": "tech",
+   "s": "Dev.ua",
+   "u": "https://dev.ua/news/chomu-providnyi-fakhivets-microsoft-zaviazav-iz-softom-1798706471",
+   "ts": "11:10",
+   "age": 4
+  },
+  {
+   "t": "У Харкові затримали офіцера бригади «Ахіллес», якого підозрюють у передачі даних про ЗСУ спецслужбам РФ",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kharkiv/1472124-u-harkovi-zatrimali-oficera-brigadi-ahilles-akogo-pidozruut-u-peredaci-danih-pro-zsu-specsluzbam-rf/",
+   "ts": "11:08",
+   "age": 6
+  },
+  {
+   "t": "Зеленський відзначив державними нагородами медиків Донеччини та Луганщини: серед нагороджених є загиблий парамедик",
    "c": "health",
    "s": "Суспільне",
-   "u": "https://suspilne.media/donbas/1472044-sim-poranenih-za-dobu-u-gromadi-rosiani-atakuvali-u-slovansku-bus-akij-voziv-na-robotu-medikiv-ta-komunalnikiv/",
-   "ts": "09:09",
-   "age": 6
-  },
-  {
-   "t": "Майже 70% німців не вірять, що війна в Україні закінчиться у 2027 році",
-   "c": "war",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/31/8070182/",
-   "ts": "09:09",
-   "age": 6
-  },
-  {
-   "t": "«Енергетики наново перезібрали систему». У Кривому Розі повернули графіки відключень після блекауту, ситуацію стабілізували",
-   "c": "economy",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/ukraine/events/blekaut-kriviy-rig-situaciyu-stabilizuvali-u-misti-diyut-grafiki-vidklyuchen-svitla-50672229.html",
-   "ts": "09:07",
+   "u": "https://suspilne.media/donbas/1472085-zelenskij-vidznaciv-derzavnimi-nagorodami-medikiv-doneccini-ta-lugansini-sered-nagorodzenih-e-zagiblij-paramedik/",
+   "ts": "11:06",
    "age": 8
   },
   {
-   "t": "Повністю не замінить. Французький конкурент Starlink продав Україні всі свої доступні потужності OneWeb",
-   "c": "eupo",
-   "s": "NV",
-   "u": "https://techno.nv.ua/ukr/innovations/suputnikoviy-internet-eutelsat-oneweb-ukrajina-vikupila-potuzhnosti-shukaye-alternativu-starlink-50672227.html",
-   "ts": "09:05",
-   "age": 10
-  },
-  {
-   "t": "1772-й день війни. Хроніка подій в Одесі та на Одещині",
+   "t": "Вибух в офісному центрі в Києві: триває розбір завалів",
    "c": "ukraine",
    "s": "Суспільне",
-   "u": "https://suspilne.media/odesa/1472045-1772-j-den-vijni-hronika-podij-v-odesi-ta-na-odesini/",
-   "ts": "09:04",
+   "u": "https://suspilne.media/kyiv/1471787-vibuh-v-ofisnomu-centri-v-kievi-trivae-rozbir-zavaliv/",
+   "ts": "11:05",
+   "age": 9
+  },
+  {
+   "t": "Кремль затягує мирні переговори: Арахамія розкрив задум Росії",
+   "c": "eupo",
+   "s": "24 канал",
+   "u": "https://24tv.ua/arahamiya-poyasniv-chomu-kreml-mozhe-zatyaguvati-peregovori_n3236486",
+   "ts": "11:05",
+   "age": 9
+  },
+  {
+   "t": "Не золото чи пшениця: яка сировина найбільше подорожчала у 2026 році",
+   "c": "war",
+   "s": "24 канал",
+   "u": "https://24tv.ua/yaka-sirovina-naybilshe-podorozhchala-2026-rotsi-onovleniy-reyting_n3236424",
+   "ts": "11:05",
+   "age": 9
+  },
+  {
+   "t": "Новорічне звернення Зеленського 2027 року: де та коли дивитись",
+   "c": "politics",
+   "s": "24 канал",
+   "u": "https://24tv.ua/novorichne-zvernennya-zelenskogo-2027-koli-de-divitisya-onlayn_n3236251",
+   "ts": "11:05",
+   "age": 9
+  },
+  {
+   "t": "Військові розкрили подробиці щодо запуску ракет, який в Мережі підхопили як «пуски балістики Сапсан»",
+   "c": "war",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/ukraine/events/ce-ne-raketi-sapsan-viyskovi-nadali-roz-yasnennya-shchodo-opublikovanogo-video-50672264.html",
+   "ts": "11:05",
+   "age": 9
+  },
+  {
+   "t": "Не потребує злітно-посадкової смуги. Китайський електричний літак перевіз 400 кг вантажу без пілота",
+   "c": "ukraine",
+   "s": "NV",
+   "u": "https://techno.nv.ua/ukr/innovations/elektrichniy-vantazhniy-litak-v2000cg-carryall-publichniy-polit-u-gonkongu-50672213.html",
+   "ts": "11:04",
    "age": 10
   },
   {
-   "t": "У зіркового футболіста Баварії та збірної Німеччини відібрали водійські права",
-   "c": "sport",
+   "t": "Мінус 60 брендів, але охоплення зберігаються: Як блекаути 2026 року вплинули на телеперегляд і рекламний ринок",
+   "c": "economy",
    "s": "NV",
-   "u": "https://sport.nv.ua/ukr/football/lennart-karl-vtrativ-vodiyske-posvidchennya-pivzahisnik-bavariji-porushiv-shvidkisniy-rezhim-50672232.html",
-   "ts": "09:03",
+   "u": "https://biz.nv.ua/ukr/sviy-biznes/blekauti-i-telepereglyad-v-ukrajini-yak-vidklyuchennya-zminili-rinok-i-povedinku-glyadachiv-2026-50672094.html",
+   "ts": "11:04",
+   "age": 10
+  },
+  {
+   "t": "Чому проста цифра обманює: що ми побачили в 70 тисячах заяв на бюджет в ІТ",
+   "c": "tech",
+   "s": "Dev.ua",
+   "u": "https://dev.ua/news/chomu-prosta-tsyfra-obmaniuie-shcho-my-pobachyly-v-70-tysiachakh-zaiav-na-biudzhet-v-it-1798707822",
+   "ts": "11:04",
+   "age": 10
+  },
+  {
+   "t": "За рік кава на Закарпатті подорожчала на 12,4%,",
+   "c": "economy",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/uzhhorod/1472115-za-rik-kava-na-zakarpatti-podorozcala-na-124-opendatabot/",
+   "ts": "11:03",
+   "age": 11
+  },
+  {
+   "t": "Фіктивний діагноз для виїзду за кордон за $17 000: жителя Кривого Рогу підозрюють у ще одному злочині",
+   "c": "health",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/dnipro/1472050-fiktivnij-diagnoz-dla-viizdu-za-kordon-za-17-000-zitela-krivogo-rogu-pidozruut-u-se-odnomu-zlocini/",
+   "ts": "11:03",
+   "age": 11
+  },
+  {
+   "t": "Вогонь охопив 40 квадратних метрів: на Тернопільщині горіла господарська будівля",
+   "c": "society",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/ternopil/1472092-vogon-ohopiv-40-kvadratnih-metriv-na-ternopilsini-gorila-gospodarska-budivla/",
+   "ts": "11:02",
    "age": 12
   },
   {
-   "t": "«За ними стоїть історія болю і травми»: як у ТМО на Волині допомагають відновлюватися військовим і цивільним",
-   "c": "health",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/lutsk/1471714-za-nimi-stoit-istoria-bolu-i-travmi-ak-u-tmo-na-volini-dopomagaut-vidnovluvatisa-vijskovim-i-civilnim/",
-   "ts": "09:02",
+   "t": "ЦРУ вважає, що кубинські дрони не здатні долетіти до материкової частини США,",
+   "c": "war",
+   "s": "24 канал",
+   "u": "https://24tv.ua/kubinski-droni-ne-doletyat-do-ssha-shho-zyasuvalo-tsru-pro-viyskovi_n3236481",
+   "ts": "11:02",
+   "age": 12
+  },
+  {
+   "t": "Донька мера Дніпра Бориса Філатова вперше стане мамою – її вагітною сфотографувала мама",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/katerina-filatova-vagitna-pervistkom-donka-mera-dnipra-pokazala_n3236474",
+   "ts": "11:01",
    "age": 13
   },
   {
-   "t": "Щонайменше 63 українських політв’язня не отримали медичної допомоги в російській неволі",
-   "c": "health",
+   "t": "У Луцьку визволили 8-річну дівчинку, яка застрягла між стовбурами дерев",
+   "c": "ukraine",
    "s": "Суспільне",
-   "u": "https://suspilne.media/crimea/1472033-sonajmense-63-ukrainskih-politvazna-ne-otrimali-medicnoi-dopomogi-v-rosijskij-nevoli-kpg/",
-   "ts": "09:02",
-   "age": 13
-  },
-  {
-   "t": "До десяти градусів тепла: погода на Кіровоградщині 31 грудня та у перший день нового року",
-   "c": "society",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kropyvnytskiy/1471722-do-desati-gradusiv-tepla-pogoda-na-kirovogradsini-31-grudna-ta-u-persij-den-novogo-roku/",
-   "ts": "09:01",
-   "age": 13
-  },
-  {
-   "t": "В Україні запустили «Світло-Секретар 24/7» — сервіс для блекаутів, який працює офлайн. Він інформує, де є світло, вода й Starlink, навіть коли немає інтернету, і допомагає бізнесам",
-   "c": "tech",
-   "s": "Dev.ua",
-   "u": "https://dev.ua/news/svitlo-sekretar-1798699428",
-   "ts": "09:01",
+   "u": "https://suspilne.media/lutsk/1472110-u-lucku-vizvolili-8-ricnu-divcinku-aka-zastragla-miz-stovburami-derev/",
+   "ts": "11:00",
    "age": 14
   },
   {
-   "t": "Газ для Німеччини: коли поставки з Азербайджану вийдуть на максимум",
-   "c": "economy",
-   "s": "24 канал",
-   "u": "https://24tv.ua/postachannya-gazu-do-nimechchini-koli-import-iz-azerbaydzhanu_n3236377",
-   "ts": "09:00",
-   "age": 14
-  },
-  {
-   "t": "До початку дії новорічного перемирʼя війська РФ атакували три прикордонні громади на Чернігівщині",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/chernihiv/1472048-do-pocatku-dii-novoricnogo-peremira-vijska-rf-atakuvali-tri-prikordonni-gromadi-na-cernigivsini/",
-   "ts": "09:00",
-   "age": 15
-  },
-  {
-   "t": "Робот \"Дроїд\" із кулеметом Browning зупинив прорив росіян на Харківщині: воїни ЗСУ ошелешили історією",
-   "c": "war",
-   "s": "ТСН",
-   "u": "https://tsn.ua/exclusive/robot-droyid-iz-kulemetom-browning-zupynyv-proryv-rosiian-na-kharkivshchyni-voyiny-zsu-osheleshyly-istoriyeiu-3255491.html",
-   "ts": "09:00",
-   "age": 15
-  },
-  {
-   "t": "1 січня: яке свято — державне, церковне, міжнародне",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/other/1-sichnia-iake-sviato-derzavne-tserkovne-miznarodne-3246051.html",
-   "ts": "09:00",
-   "age": 15
-  },
-  {
-   "t": "Вигулювали собаку, а знайшли мільйони доларів під ногами: як подружжя натрапило на скарб",
-   "c": "economy",
-   "s": "ТСН",
-   "u": "https://tsn.ua/tsikavinki/vyhuliuvaly-sobaku-a-znayshly-milyony-dolariv-pid-nohamy-iak-podruzzia-natrapylo-na-skarb-3234843.html",
-   "ts": "09:00",
-   "age": 15
-  },
-  {
-   "t": "Їх може вивчити кожен: добірка красивих старовинних щедрівок",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/starovinni-shhedrivki-naykrashhi-teksti-ukrayinskih-pisen-shhedriy_n3234244",
-   "ts": "09:00",
-   "age": 15
-  },
-  {
-   "t": "Роберт Гарсія назвав чотирьох боксерів, які зараз сильніші за Усика",
-   "c": "sport",
-   "s": "NV",
-   "u": "https://sport.nv.ua/ukr/boxing/robert-garsiya-nazvav-top-5-bokseriv-svitu-usik-lishe-p-yatiy-u-reytingu-50672234.html",
-   "ts": "09:00",
-   "age": 15
-  },
-  {
-   "t": "Бензин за місяць подешевшав до 7 грн/л: скільки коштує пальне на АЗС 31 грудня",
-   "c": "economy",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/avto/_benzin-za-misyac-podeshevshav-do-7-grnl-skilki-koshtuye-palne-na-azs-31-grudnya/1265380",
-   "ts": "08:58",
-   "age": 16
-  },
-  {
-   "t": "Більше двох років неволі: з російського полону повернувся воїн Андрій Хлус із Гребінківської ТГ",
-   "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/poltava/1472040-bilse-dvoh-rokiv-nevoli-z-rosijskogo-polonu-povernuvsa-voin-andrij-hlus-iz-grebinkivskoi-tg/",
-   "ts": "08:58",
-   "age": 17
-  },
-  {
-   "t": "Рівненські синоптики дали прогноз погоди на останній день 2026 року",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/rivne/1472049-rivnenski-sinoptiki-dali-prognoz-pogodi-na-ostannij-den-2026-roku/",
-   "ts": "08:58",
-   "age": 17
-  },
-  {
-   "t": "Ралі чи американські гірки? Що може покращити чи зламати ринки у 2027 році.",
+   "t": "Ралі чи американські гірки? Що може сприяти чи зламувати ринки у 2027 році.",
    "c": "economy",
    "s": "NYT Business",
    "u": "https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html",
-   "ts": "08:57",
-   "age": 18
+   "ts": "11:00",
+   "age": 14
   },
   {
-   "t": "Кабо-Верде, Антонеллі, Валькірії тощо: шість найкращих спортивних моментів 2026 року",
-   "c": "sport",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/sports/2026/12/31/antonelli-cape-verde-valkyries-sawe-olympics-top-moments-2026?traffic_source=rss",
-   "ts": "08:56",
-   "age": 19
+   "t": "Щоб українці не відчули полегшення у свята: в ISW пояснили, чому Росія б'є перед перемир'ями та одразу після них",
+   "c": "war",
+   "s": "Gazeta.ua",
+   "u": "https://gazeta.ua/articles/np/_sob-ukrayinci-ne-vidchuli-polegshennya-u-svyata-v-isw-poyasnili-chomu-rosiya-bye-pered-peremiryami-ta-odrazu-pislya-nih/1265399",
+   "ts": "11:00",
+   "age": 14
   },
   {
-   "t": "У Туреччині автобус з туристами впав в ущелину: 23 загиблих",
-   "c": "ukraine",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/31/8070181/",
-   "ts": "08:54",
-   "age": 21
-  },
-  {
-   "t": "Трамп підписав указ про заборону грошових переказів до Сомалі з або через США",
-   "c": "economy",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us?traffic_source=rss",
-   "ts": "08:53",
-   "age": 22
-  },
-  {
-   "t": "Рекордна кількість опадів і літня спека, погода в NI у 2026 році",
-   "c": "science",
-   "s": "BBC Science",
-   "u": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o?at_medium=RSS&at_campaign=rss",
-   "ts": "08:52",
-   "age": 22
-  },
-  {
-   "t": "\"Коли він йшов до нього — йшов убити\": дружина вбитого на Виноградарі киянина розповіла нові деталі нападу",
+   "t": "Президент Куби обіцяє ніколи \"не ставати на коліна\" перед США",
    "c": "politics",
-   "s": "ТСН",
-   "u": "https://kyiv.tsn.ua/kyiv/koly-vin-yshov-do-nyoho-yshov-ubyty-druzyna-vbytoho-na-vynohradari-kyianyna-rozpovila-novi-detali-napadu-3256855.html",
-   "ts": "08:51",
-   "age": 24
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/31/8070212/",
+   "ts": "11:00",
+   "age": 14
+  },
+  {
+   "t": "Окупований Крим у 2026 році: удари по логістиці, енергетична криза та спад туризму",
+   "c": "economy",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/crimea/1471023-okupovanij-krim-u-2026-roci-udari-po-logistici-energeticna-kriza-ta-spad-turizmu/",
+   "ts": "11:00",
+   "age": 14
+  },
+  {
+   "t": "Дві пари двійнят, після полону у військо, «супертрава» для опалення: топісторії з Буковини, які дивилися цьогоріч",
+   "c": "ukraine",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/chernivtsi/1471664-dvi-pari-dvijnat-pisla-polonu-u-vijsko-supertrava-dla-opalenna-topistorii-z-bukovini-aki-divilisa-cogoric/",
+   "ts": "11:00",
+   "age": 14
+  },
+  {
+   "t": "Скандали 2026 року в Україні: Єрмак, Тимошенко, Кім та історії, що підірвали соцмережі",
+   "c": "politics",
+   "s": "24 канал",
+   "u": "https://24tv.ua/guchni-skandali-2026-roku-ukrayini-politika-koruptsiya-sotsmerezhi_n3235791",
+   "ts": "11:00",
+   "age": 14
+  },
+  {
+   "t": "Усик утримує унікальний титул, яким володіло лише обмежене коло боксерів",
+   "c": "sport",
+   "s": "24 канал",
+   "u": "https://24tv.ua/usik-zberigaye-zvannya-yake-za-tri-desyatilittya-zdobuli-lishe_n3235232",
+   "ts": "11:00",
+   "age": 14
+  },
+  {
+   "t": "«Мексика-2027». Усик натякнув на великий бій",
+   "c": "sport",
+   "s": "NV",
+   "u": "https://sport.nv.ua/ukr/boxing/oleksandr-usik-biy-iz-benavidesom-u-meksici-u-2027-roci-50672266.html",
+   "ts": "11:00",
+   "age": 14
+  },
+  {
+   "t": "Другий етап обміну з РФ. Колони з українськими полоненими прибули до Нової Гути, на кордон приїхав Лубінець — держЗМІ Білорусі",
+   "c": "war",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/world/countries/drugiy-etap-obminu-z-rf-do-gomelya-pribuli-dva-litaki-z-ukrajinskimi-viyskovopolonenimi-derzhzmi-bilorusi-50672219.html",
+   "ts": "11:00",
+   "age": 14
+  },
+  {
+   "t": "Майже два роки неволі: з російського полону звільнили військового Ігоря Пономарченка із Миргорода",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/poltava/1472082-majze-dva-roki-nevoli-z-rosijskogo-polonu-zvilnili-vijskovogo-igora-ponomarcenka-iz-mirgoroda/",
+   "ts": "10:59",
+   "age": 15
   }
  ]
 };
