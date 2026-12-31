@@ -1,13 +1,13 @@
 {
  "ok": true,
- "updated": "11:51, 30.12.2026",
+ "updated": "09:16, 31.12.2026",
  "season": "2026/27",
  "table": [
   {
    "rank": 1,
    "team": "Арсенал",
-   "played": 17,
-   "pts": 38
+   "played": 18,
+   "pts": 41
   },
   {
    "rank": 2,
@@ -23,38 +23,38 @@
   },
   {
    "rank": 4,
+   "team": "Ліверпуль",
+   "played": 18,
+   "pts": 33
+  },
+  {
+   "rank": 5,
    "team": "Лідс",
    "played": 18,
    "pts": 30
   },
   {
-   "rank": 5,
-   "team": "Ліверпуль",
-   "played": 17,
-   "pts": 30
-  },
-  {
    "rank": 6,
-   "team": "Астон Вілла",
-   "played": 17,
-   "pts": 28
+   "team": "Брентфорд",
+   "played": 18,
+   "pts": 29
   }
  ],
  "news": [
   {
-   "t": "\"Вкрай близько\" - Гілкс вийшов на 99 у Big Bash!",
+   "t": "Арчер вийшов? Розкрита блешня в? Як виглядатиме атака Англії в фінальному тесті?",
    "s": "Sky Sports",
-   "u": "https://www.skysports.com/watch/video/13628600/big-bash-matthew-gilkes-falls-agonislingly-one-short-of-his-century-for-sydney-thunder"
+   "u": "https://www.skysports.com/cricket/news/12040/13628607/england-in-south-africa-jofra-archer-out-liam-patterson-white-in-how-might-tourists-line-up-for-deciding-cape-town-test"
   },
   {
-   "t": "Іменинник Леброн Джеймс побив власний тріпл-дабл-рекорд у розіграші Кінгс",
+   "t": "Мазервелл утримав Абердін після червоної картки Федінгера, щоб заробити очко",
    "s": "Sky Sports",
-   "u": "https://www.skysports.com/watch/video/13628587/philadelphia-76ers-sacramento-kings-nba-highlight"
+   "u": "https://www.skysports.com/football/aberdeen-vs-motherwell/report/558453"
   },
   {
-   "t": "Радукану: У мене немає надто великих очікувань щодо повернення",
+   "t": "Як закінчити 2026 рік! Джойс перемагає Чісналла в ТРИЛЕРІ «Союзник Паллі»!",
    "s": "Sky Sports",
-   "u": "https://www.skysports.com/tennis/news/12040/13628584/emma-raducanu-says-she-is-managing-her-expectations-ahead-of-latest-return-from-injury-at-united-cup-in-sydney"
+   "u": "https://www.skysports.com/watch/video/13628806/what-a-way-to-end-2026-ryan-joyce-beats-dave-chisnall-in-ally-pally-thriller"
   }
  ]
 }

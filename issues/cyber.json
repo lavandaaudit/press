@@ -1,22 +1,22 @@
 {
  "ok": true,
- "updated": "11:51, 30.12.2026",
- "count24": 19,
+ "updated": "09:16, 31.12.2026",
+ "count24": 15,
  "items": [
   {
-   "t": "Coinbase каже, що злом на Різдво не вплинув на кошти клієнтів",
-   "s": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/"
-  },
-  {
-   "t": "Нова помилка ядра BunkerBuster Linux дозволяє зловмисникам обходити брандмауери",
-   "s": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/"
-  },
-  {
-   "t": "Тисячі iPhone заражені шкідливим програмним забезпеченням, яке зчитує адреси C2, приховані в логотипах брендів",
+   "t": "Zoho підтверджує, що хакери вкрали дані клієнтів після того, як зламали облікові записи двох співробітників",
    "s": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
+   "u": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+  },
+  {
+   "t": "Хакери з підтримкою штучного інтелекту зловживали HaloPSA Ticket API за кілька тижнів до розкриття Halo2Shell",
+   "s": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
+  },
+  {
+   "t": "У фішингових електронних листах Princess Cruises використовуються реальні дані про бронювання клієнтів",
+   "s": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
   }
  ],
  "note": "Моніторинг BleepingComputer · The Hacker News · без ключів."
