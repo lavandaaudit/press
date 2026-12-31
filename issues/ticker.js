@@ -1,247 +1,247 @@
 window.IBONARIUM_TICKER = {
- "updatedAt": "2026-12-31T03:37:45+02:00",
- "feedsOk": 40,
+ "updatedAt": "2026-12-31T09:15:37+02:00",
+ "feedsOk": 39,
  "feedsTotal": 55,
  "items": [
   {
-   "t": "Парад троянд у Каліфорнії вперше перенесли через нестримний шторм",
-   "c": "society",
-   "s": "BBC World",
-   "u": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-   "ts": "03:34",
+   "t": "Ялинку у Куп'янську встановили за допомогою важкого бомбера «Nemesis»: як готувалися до операції",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kharkiv/1472052-kupiansk-yalynka-bomber-nemesis-101-bryhada-pidhotovka/",
+   "ts": "09:13",
+   "age": 2
+  },
+  {
+   "t": "Сили оборони відбили дві атаки військових РФ на Гуляйпільському напрямку",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/zaporizhzhia/1472030-sili-oboroni-vidbili-dvi-ataki-vijskovih-rf-na-gulajpilskomu-napramku-genstab-zsu/",
+   "ts": "09:13",
+   "age": 2
+  },
+  {
+   "t": "Привітання зі святом Маланки 2026 – гарні листівки та проза, щоб потішити всіх",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/zi-svyatom-malanki-2026-garni-kartinki-privitannya-svoyimi-slovami_n3235140",
+   "ts": "09:13",
+   "age": 2
+  },
+  {
+   "t": "На Тернопільщині анулювали посвідчення громадських інспекторів з охорони довкілля",
+   "c": "ukraine",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/ternopil/1471907-na-ternopilsini-anuluvali-posvidcenna-gromadskih-inspektoriv-z-ohoroni-dovkilla/",
+   "ts": "09:12",
    "age": 3
   },
   {
-   "t": "Франція зазнала «безпрецедентної» хвилі кібератак на основі штучного інтелекту — прем’єр-міністр",
-   "c": "cyber",
-   "s": "DW",
-   "u": "https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519?maca=en-rss-en-all-1573-xml-mrss",
-   "ts": "03:31",
+   "t": "Сім поранених за добу у громаді. Росіяни атакували у Слов'янську бус, який возив на роботу медиків та комунальників",
+   "c": "health",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1472044-sim-poranenih-za-dobu-u-gromadi-rosiani-atakuvali-u-slovansku-bus-akij-voziv-na-robotu-medikiv-ta-komunalnikiv/",
+   "ts": "09:09",
    "age": 6
   },
   {
-   "t": "\"Він йшов до нього убити\": дружина загиблого на Виноградарі розповіла шокуючі деталі нападу",
-   "c": "health",
-   "s": "24 канал",
-   "u": "https://24tv.ua/vbivstvo-volodimira-yereshhenka-kiyevi-druzhina-rozpovila-shokuyuchi_n3235682",
-   "ts": "03:29",
+   "t": "Майже 70% німців не вірять, що війна в Україні закінчиться у 2027 році",
+   "c": "war",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/31/8070182/",
+   "ts": "09:09",
+   "age": 6
+  },
+  {
+   "t": "«Енергетики наново перезібрали систему». У Кривому Розі повернули графіки відключень після блекауту, ситуацію стабілізували",
+   "c": "economy",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/ukraine/events/blekaut-kriviy-rig-situaciyu-stabilizuvali-u-misti-diyut-grafiki-vidklyuchen-svitla-50672229.html",
+   "ts": "09:07",
    "age": 8
   },
   {
-   "t": "Що я почув про Київ та українців від російського політолога",
-   "c": "ukraine",
+   "t": "Повністю не замінить. Французький конкурент Starlink продав Україні всі свої доступні потужності OneWeb",
+   "c": "eupo",
    "s": "NV",
-   "u": "https://nv.ua/ukr/opinion/shcho-dumayut-rosiyani-pro-ukrajinciv-igor-semivolos-podilivsya-pochutim-vid-politologa-z-rf-50671786.html",
-   "ts": "03:24",
+   "u": "https://techno.nv.ua/ukr/innovations/suputnikoviy-internet-eutelsat-oneweb-ukrajina-vikupila-potuzhnosti-shukaye-alternativu-starlink-50672227.html",
+   "ts": "09:05",
+   "age": 10
+  },
+  {
+   "t": "1772-й день війни. Хроніка подій в Одесі та на Одещині",
+   "c": "ukraine",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/odesa/1472045-1772-j-den-vijni-hronika-podij-v-odesi-ta-na-odesini/",
+   "ts": "09:04",
+   "age": 10
+  },
+  {
+   "t": "У зіркового футболіста Баварії та збірної Німеччини відібрали водійські права",
+   "c": "sport",
+   "s": "NV",
+   "u": "https://sport.nv.ua/ukr/football/lennart-karl-vtrativ-vodiyske-posvidchennya-pivzahisnik-bavariji-porushiv-shvidkisniy-rezhim-50672232.html",
+   "ts": "09:03",
+   "age": 12
+  },
+  {
+   "t": "«За ними стоїть історія болю і травми»: як у ТМО на Волині допомагають відновлюватися військовим і цивільним",
+   "c": "health",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/lutsk/1471714-za-nimi-stoit-istoria-bolu-i-travmi-ak-u-tmo-na-volini-dopomagaut-vidnovluvatisa-vijskovim-i-civilnim/",
+   "ts": "09:02",
    "age": 13
   },
   {
-   "t": "Дослідження виявило інвазивні рослини, які можуть посилити лісові пожежі в Чилі",
-   "c": "science",
-   "s": "Phys.org",
-   "u": "https://phys.org/news/2026-12-invasive-wildfires-chile.html",
-   "ts": "03:20",
+   "t": "Щонайменше 63 українських політв’язня не отримали медичної допомоги в російській неволі",
+   "c": "health",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/crimea/1472033-sonajmense-63-ukrainskih-politvazna-ne-otrimali-medicnoi-dopomogi-v-rosijskij-nevoli-kpg/",
+   "ts": "09:02",
+   "age": 13
+  },
+  {
+   "t": "До десяти градусів тепла: погода на Кіровоградщині 31 грудня та у перший день нового року",
+   "c": "society",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kropyvnytskiy/1471722-do-desati-gradusiv-tepla-pogoda-na-kirovogradsini-31-grudna-ta-u-persij-den-novogo-roku/",
+   "ts": "09:01",
+   "age": 13
+  },
+  {
+   "t": "В Україні запустили «Світло-Секретар 24/7» — сервіс для блекаутів, який працює офлайн. Він інформує, де є світло, вода й Starlink, навіть коли немає інтернету, і допомагає бізнесам",
+   "c": "tech",
+   "s": "Dev.ua",
+   "u": "https://dev.ua/news/svitlo-sekretar-1798699428",
+   "ts": "09:01",
+   "age": 14
+  },
+  {
+   "t": "Газ для Німеччини: коли поставки з Азербайджану вийдуть на максимум",
+   "c": "economy",
+   "s": "24 канал",
+   "u": "https://24tv.ua/postachannya-gazu-do-nimechchini-koli-import-iz-azerbaydzhanu_n3236377",
+   "ts": "09:00",
+   "age": 14
+  },
+  {
+   "t": "До початку дії новорічного перемирʼя війська РФ атакували три прикордонні громади на Чернігівщині",
+   "c": "ukraine",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/chernihiv/1472048-do-pocatku-dii-novoricnogo-peremira-vijska-rf-atakuvali-tri-prikordonni-gromadi-na-cernigivsini/",
+   "ts": "09:00",
+   "age": 15
+  },
+  {
+   "t": "Робот \"Дроїд\" із кулеметом Browning зупинив прорив росіян на Харківщині: воїни ЗСУ ошелешили історією",
+   "c": "war",
+   "s": "ТСН",
+   "u": "https://tsn.ua/exclusive/robot-droyid-iz-kulemetom-browning-zupynyv-proryv-rosiian-na-kharkivshchyni-voyiny-zsu-osheleshyly-istoriyeiu-3255491.html",
+   "ts": "09:00",
+   "age": 15
+  },
+  {
+   "t": "1 січня: яке свято — державне, церковне, міжнародне",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/other/1-sichnia-iake-sviato-derzavne-tserkovne-miznarodne-3246051.html",
+   "ts": "09:00",
+   "age": 15
+  },
+  {
+   "t": "Вигулювали собаку, а знайшли мільйони доларів під ногами: як подружжя натрапило на скарб",
+   "c": "economy",
+   "s": "ТСН",
+   "u": "https://tsn.ua/tsikavinki/vyhuliuvaly-sobaku-a-znayshly-milyony-dolariv-pid-nohamy-iak-podruzzia-natrapylo-na-skarb-3234843.html",
+   "ts": "09:00",
+   "age": 15
+  },
+  {
+   "t": "Їх може вивчити кожен: добірка красивих старовинних щедрівок",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/starovinni-shhedrivki-naykrashhi-teksti-ukrayinskih-pisen-shhedriy_n3234244",
+   "ts": "09:00",
+   "age": 15
+  },
+  {
+   "t": "Роберт Гарсія назвав чотирьох боксерів, які зараз сильніші за Усика",
+   "c": "sport",
+   "s": "NV",
+   "u": "https://sport.nv.ua/ukr/boxing/robert-garsiya-nazvav-top-5-bokseriv-svitu-usik-lishe-p-yatiy-u-reytingu-50672234.html",
+   "ts": "09:00",
+   "age": 15
+  },
+  {
+   "t": "Бензин за місяць подешевшав до 7 грн/л: скільки коштує пальне на АЗС 31 грудня",
+   "c": "economy",
+   "s": "Gazeta.ua",
+   "u": "https://gazeta.ua/articles/avto/_benzin-za-misyac-podeshevshav-do-7-grnl-skilki-koshtuye-palne-na-azs-31-grudnya/1265380",
+   "ts": "08:58",
+   "age": 16
+  },
+  {
+   "t": "Більше двох років неволі: з російського полону повернувся воїн Андрій Хлус із Гребінківської ТГ",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/poltava/1472040-bilse-dvoh-rokiv-nevoli-z-rosijskogo-polonu-povernuvsa-voin-andrij-hlus-iz-grebinkivskoi-tg/",
+   "ts": "08:58",
    "age": 17
   },
   {
-   "t": "Чи може їжа, яку ми їмо, покращити наш настрій?",
-   "c": "health",
-   "s": "BBC Health",
-   "u": "https://www.bbc.co.uk/news/articles/cwddd7l337pqo?at_medium=RSS&at_campaign=rss",
-   "ts": "03:18",
+   "t": "Рівненські синоптики дали прогноз погоди на останній день 2026 року",
+   "c": "ukraine",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/rivne/1472049-rivnenski-sinoptiki-dali-prognoz-pogodi-na-ostannij-den-2026-roku/",
+   "ts": "08:58",
+   "age": 17
+  },
+  {
+   "t": "Ралі чи американські гірки? Що може покращити чи зламати ринки у 2027 році.",
+   "c": "economy",
+   "s": "NYT Business",
+   "u": "https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html",
+   "ts": "08:57",
+   "age": 18
+  },
+  {
+   "t": "Кабо-Верде, Антонеллі, Валькірії тощо: шість найкращих спортивних моментів 2026 року",
+   "c": "sport",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/sports/2026/12/31/antonelli-cape-verde-valkyries-sawe-olympics-top-moments-2026?traffic_source=rss",
+   "ts": "08:56",
    "age": 19
   },
   {
-   "t": "Бішоп каже, що більше 30 християн обезголовлені в Мозамбіку",
-   "c": "world",
-   "s": "BBC World",
-   "u": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-   "ts": "03:16",
+   "t": "У Туреччині автобус з туристами впав в ущелину: 23 загиблих",
+   "c": "ukraine",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/31/8070181/",
+   "ts": "08:54",
    "age": 21
   },
   {
-   "t": "Хакери з підтримкою штучного інтелекту зловживали HaloPSA Ticket API за кілька тижнів до розкриття Halo2Shell",
-   "c": "cyber",
-   "s": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-   "ts": "03:14",
-   "age": 23
-  },
-  {
-   "t": "«Президент США в паніці, в істериці». Як Трамп навчився поганого в Путіна та що після Куби зміниться для України — інтерв'ю з Несвітайловим",
-   "c": "politics",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/world/geopolitics/operaciya-ssha-proti-kubi-chogo-tramp-navchivsya-v-putina-ta-yaki-naslidki-dlya-ukrajini-50672079.html",
-   "ts": "03:06",
-   "age": 31
-  },
-  {
-   "t": "Момент розсувних дверей – чи встане тепер справжній Ліверпуль?",
-   "c": "sport",
-   "s": "BBC Sport",
-   "u": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss",
-   "ts": "02:58",
-   "age": 39
-  },
-  {
-   "t": "Білий дім надіслав офіційне повідомлення до Конгресу щодо ударів по Кубі",
-   "c": "war",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/31/8070170/",
-   "ts": "02:55",
-   "age": 42
-  },
-  {
-   "t": "Ізраїльський безпілотник завдав удару по сирійському пасажирському автобусу на півночі Лівану",
-   "c": "war",
+   "t": "Трамп підписав указ про заборону грошових переказів до Сомалі з або через США",
+   "c": "economy",
    "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
-   "ts": "02:45",
-   "age": 52
+   "u": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us?traffic_source=rss",
+   "ts": "08:53",
+   "age": 22
   },
   {
-   "t": "Ф'ючерси на акції не змінюються, оскільки трейдери кульгають до останнього торгового дня 2026 року: Оновлення в реальному часі",
-   "c": "economy",
-   "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
-   "ts": "02:44",
-   "age": 53
-  },
-  {
-   "t": "«Цілковитий цинізм»: Німеччина жорстко відреагувала на удари Росії по енергетиці України",
-   "c": "economy",
-   "s": "ТСН",
-   "u": "https://tsn.ua/politika/tsilkovytyy-tsynizm-nimechchyna-zorstko-vidreahuvala-na-udary-rosiyi-po-enerhetytsi-ukrayiny-3256803.html",
-   "ts": "02:41",
-   "age": 56
-  },
-  {
-   "t": "Оператор Al Jazeera загинув під час удару безпілотника по готелі на сході Судану",
-   "c": "war",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
-   "ts": "02:40",
-   "age": 56
-  },
-  {
-   "t": "Де і коли дивитися новорічне звернення Зеленського — п’яте за час повномасштабної війни",
-   "c": "politics",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/ukraine/politics/privitannya-volodimira-zelenskogo-na-noviy-rik-2027-koli-ta-de-divitisya-promovu-50672030.html",
-   "ts": "02:40",
-   "age": 57
-  },
-  {
-   "t": "Морпіхи вдруге евакуювали людину дроном з окупованих Олешок: що відомо про порятунок",
-   "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/morpihi-vdruge-evakuyuvali-lyudinu-dronom-oleshok-shho-vidomo_n3235793",
-   "ts": "02:37",
-   "age": 60
-  },
-  {
-   "t": "Керівник компанії-власника Gucci вибачився за те, що назвав її клієнтів «дійними коровами»",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1472009-kerivnik-kompanii-vlasnika-gucci-vibacivsa-za-te-so-nazvav-ii-klientiv-dijnimi-korovami/",
-   "ts": "02:35",
-   "age": 62
-  },
-  {
-   "t": "Масштаби наших атак по Росії зросли більше ніж у 10 тисяч разів з 2023 року — авіаексперт",
-   "c": "ukraine",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/world/geopolitics/ukrajinski-ataki-dronami-na-rosiyu-zrostannya-u-10-tisyach-raziv-z-2023-roku-50672090.html",
-   "ts": "02:32",
-   "age": 65
-  },
-  {
-   "t": "Інформаційний бюлетень Inside India: Найгірше падіння золота з 2013 року ставить під загрозу бурхливу кредитну індустрію Індії",
-   "c": "economy",
-   "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
-   "ts": "02:24",
-   "age": 73
-  },
-  {
-   "t": "Лука де Мео, генеральний директор Kering, вибачається за те, що сказав, що клієнтів доїли, «як корів»",
-   "c": "economy",
-   "s": "NYT Business",
-   "u": "https://www.nytimes.com/2026/12/30/style/luca-de-meo-kering-gucci-customers.html",
-   "ts": "02:23",
-   "age": 74
-  },
-  {
-   "t": "Суддя відхиляє рішення Google, Meta та TikTok щодо блокування обмежень у Каліфорнії",
-   "c": "tech",
-   "s": "NYT Technology",
-   "u": "https://www.nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html",
-   "ts": "02:21",
-   "age": 76
-  },
-  {
-   "t": "Не з порожніми руками. Ідеї страв, які можна приготувати до спільного столу, коли йдете в гості на свято",
-   "c": "ukraine",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/food/eat/shcho-prinesti-na-rizdvo-ta-noviy-rik-ideji-strav-i-poradi-dlya-svyatkovogo-stolu-50669246.html",
-   "ts": "02:15",
-   "age": 82
-  },
-  {
-   "t": "«Війна дорожчає». Виробник дронів — про три головні речі, що змінили в 2026-му БпЛА на фронті й тих, хто їх робить у тилу",
-   "c": "war",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/ukraine/events/opk-ukrajini-2026-direktor-reactive-drone-pro-3-golovni-zmini-v-bpla-i-chim-zaminyuyut-starlink-50671687.html",
-   "ts": "02:14",
-   "age": 83
-  },
-  {
-   "t": "Рекордний прибережний шлях Англії зазнає зміни маршруту в битві з морем",
+   "t": "Рекордна кількість опадів і літня спека, погода в NI у 2026 році",
    "c": "science",
    "s": "BBC Science",
-   "u": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
-   "ts": "02:10",
-   "age": 86
+   "u": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o?at_medium=RSS&at_campaign=rss",
+   "ts": "08:52",
+   "age": 22
   },
   {
-   "t": "Хто став командою тижня в Прем'єр-лізі Троя?",
-   "c": "sport",
-   "s": "BBC Sport",
-   "u": "https://www.bbc.co.uk/sport/football/articles/cmq55wzx0vgyo?at_medium=RSS&at_campaign=rss",
-   "ts": "02:09",
-   "age": 88
-  },
-  {
-   "t": "Чому плани МЮ на січень залежать від майбутнього Решфорда",
-   "c": "sport",
-   "s": "BBC Sport",
-   "u": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss",
-   "ts": "02:08",
-   "age": 88
-  },
-  {
-   "t": "Зростання витрат і побоювання знеструмлення: боротьба за те, щоб у Британії не ввімкнули світло",
-   "c": "economy",
-   "s": "BBC Business",
-   "u": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
-   "ts": "02:07",
-   "age": 90
-  },
-  {
-   "t": "Голкіпер, чи арбітр незрозумілий – видалення дивної червоної картки Данді на Ibrox",
-   "c": "sport",
-   "s": "BBC Sport",
-   "u": "https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo?at_medium=RSS&at_campaign=rss",
-   "ts": "02:06",
-   "age": 91
-  },
-  {
-   "t": "Чому Гадаріф має значення у війні в Судані?",
-   "c": "economy",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
-   "ts": "02:06",
-   "age": 91
+   "t": "\"Коли він йшов до нього — йшов убити\": дружина вбитого на Виноградарі киянина розповіла нові деталі нападу",
+   "c": "politics",
+   "s": "ТСН",
+   "u": "https://kyiv.tsn.ua/kyiv/koly-vin-yshov-do-nyoho-yshov-ubyty-druzyna-vbytoho-na-vynohradari-kyianyna-rozpovila-novi-detali-napadu-3256855.html",
+   "ts": "08:51",
+   "age": 24
   }
  ]
 };
