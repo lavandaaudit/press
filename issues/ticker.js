@@ -1,247 +1,247 @@
 window.IBONARIUM_TICKER = {
- "updatedAt": "2026-12-31T19:48:31+02:00",
+ "updatedAt": "2027-01-01T00:09:31+02:00",
  "feedsOk": 40,
  "feedsTotal": 55,
  "items": [
   {
-   "t": "Зустріти 2027 рік двічі за годину: де в Європі достатньо просто перейти площу пішки",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/zustriti-noviy-2027-rik-todi-znovu-povernutisya-2026-de-ye-take_n3236906",
-   "ts": "19:47",
-   "age": 1
-  },
-  {
-   "t": "Думав, що спілкується з дівчиною: командир \"Ахіллесу\" розповів деталі вербування офіцера своєї бригади",
-   "c": "tech",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/np/_dumav-scho-spilkuyetsya-z-divchinoyu-komandir-ahillesu-rozpoviv-detali-verbuvannya-oficera-svoyeyi-brigadi/1265442",
-   "ts": "19:46",
-   "age": 2
-  },
-  {
-   "t": "Стрибун з трампліна Марусяк вдруге поспіль не подолав кваліфікацію на Турне чотирьох трамплінів",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1472352-stribun-z-tramplina-marusak-vdruge-pospil-ne-podolav-kvalifikaciu-na-turne-cotiroh-trampliniv/",
-   "ts": "19:46",
-   "age": 2
-  },
-  {
-   "t": "В мережі показали нову електричну Škoda Octavia Combi 2029 року: що в ній жахливого",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/auto/v_merezhi_pokazaly_novu_elektrychnu_koda_octavia_combi_2029_roku_n79113",
-   "ts": "19:45",
+   "t": "Новий рік 2027: святкування в усьому світі",
+   "c": "world",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
+   "ts": "00:06",
    "age": 3
   },
   {
-   "t": "Акції найбільше піднялися у четвер: Freeport-McMoRan, ConocoPhillips, United Airlines тощо",
-   "c": "economy",
-   "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html",
-   "ts": "19:44",
-   "age": 4
-  },
-  {
-   "t": "У музеї на Тернопільщині діє виставка вінтажних ялинкових прикрас",
-   "c": "books",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/ternopil/1472319-u-muzei-na-ternopilsini-die-vistavka-vintaznih-alinkovih-prikras/",
-   "ts": "19:43",
-   "age": 5
-  },
-  {
-   "t": "Яку картоплю посадити 2027 року: п’ять урожайних сортів для українських городників",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/other/iaku-kartopliu-posadyty-2027-roku-piat-urozaynykh-sortiv-kartopli-dlia-ukrayinskykh-horodnykiv-3257371.html",
-   "ts": "19:42",
-   "age": 6
-  },
-  {
-   "t": "Ці чотири кольори треба одягнути в Новорічну ніч, аби не сполохати успіх",
-   "c": "ukraine",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/life/_ulyublenci-vognyanoyi-kozi-ci-chotiri-kolori-treba-odyagnuti-u-novorichnu-rich-abi-ne-spolohati-uspih/1265093",
-   "ts": "19:40",
-   "age": 7
-  },
-  {
-   "t": "Каліфорнійські шторми змусили затримати Парад троянд, оскільки це найгірше, що ще не відбулося",
-   "c": "science",
-   "s": "Phys.org",
-   "u": "https://phys.org/news/2026-12-california-storms-rose-parade-delay.html",
-   "ts": "19:40",
-   "age": 8
-  },
-  {
-   "t": "ТЦК не приймають документи, а Резерв+ немає: як ще можна оформити відстрочку",
-   "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/vidstrochka-vid-mobilizatsiyi-cherez-ttsk-ne-nadayetsya-hto-mozhe_n3231206",
-   "ts": "19:40",
-   "age": 8
-  },
-  {
-   "t": "Хассетт каже, що кіберризики знизилися, навіть якщо АНБ закликає до швидшого оновлення безпеки",
-   "c": "economy",
-   "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
-   "ts": "19:37",
-   "age": 10
-  },
-  {
-   "t": "Зеленський звільнив директора ДБР Олексія Сухачова",
+   "t": "Новорічне вітання Володимира Зеленського: повний текст звернення",
    "c": "politics",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1472357-zelenskij-zvilniv-direktora-dbr-oleksia-suhacova/",
-   "ts": "19:37",
+   "s": "24 канал",
+   "u": "https://24tv.ua/privitannya-volodimira-zelenskogo-novim-rokom-2027-povniy-tekst_n3236973",
+   "ts": "00:01",
+   "age": 8
+  },
+  {
+   "t": "Зеленський сказав, чим уже Україна перемагає Росію",
+   "c": "economy",
+   "s": "24 канал",
+   "u": "https://24tv.ua/novorichne-zvernennya-zelenskogo-2026-shho-skazav-prezident-pro_n3236965",
+   "ts": "00:00",
+   "age": 9
+  },
+  {
+   "t": "Трамп підвищує мита на канадські автомобілі, знову розпалюючи торгову війну",
+   "c": "economy",
+   "s": "NYT Business",
+   "u": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
+   "ts": "23:58",
    "age": 11
   },
   {
-   "t": "З Нікополя евакуювали 71-річну жінку з деменцією: донька з Бельгії розповіла про труднощі з організацією допомоги",
-   "c": "health",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/dnipro/1472349-z-nikopola-evakuuvali-71-ricnu-zinku-z-demencieu-donka-z-belgii-rozpovila-pro-trudnosi-z-organizacieu-dopomogi/",
-   "ts": "19:36",
-   "age": 12
-  },
-  {
-   "t": "«Зробив мені подарунок на Новий рік». Мати Володимира Гулича — про звільнення сина з полону",
-   "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/ivano-frankivsk/1472342-zrobiv-meni-podarunok-na-novij-rik-mati-volodimira-gulica-pro-zvilnenna-sina-z-polonu/",
-   "ts": "19:35",
-   "age": 12
-  },
-  {
-   "t": "Не лише огірковий розсіл: що може допомогти шлунку після новорічного застілля",
+   "t": "Зеленський: За рік з полону повернулись 3 тисячі 738 українців, а за весь час – понад 11 тисяч",
    "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/zdorovya/ne-lyshe-ohirkovyy-rozsil-shcho-moze-dopomohty-shlunku-pislia-novorichnoho-zastillia-3253403.html",
-   "ts": "19:34",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/31/8070301/",
+   "ts": "23:55",
    "age": 14
   },
   {
-   "t": "Dow впав на 500 пунктів під час останньої сесії, приріст S&P 500 у 2026 році знизився до менш ніж 6%: оновлення в реальному часі",
-   "c": "economy",
-   "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
-   "ts": "19:33",
-   "age": 15
-  },
-  {
-   "t": "В Україні триває новорічне перемир'я: чи є порушення з боку Росії",
+   "t": "Україна домовляється з американцями про 100 нових F-16",
    "c": "politics",
-   "s": "24 канал",
-   "u": "https://24tv.ua/peremirya-ukrayini-noviy-rik-rizdvo-2026-2027-shho-kazhut-rosiyi_n3224909",
-   "ts": "19:33",
-   "age": 15
-  },
-  {
-   "t": "Біткойн бореться за 50 тисяч доларів, оскільки акції США падають під час останньої торгової сесії 2026 року",
-   "c": "crypto",
-   "s": "Cointelegraph",
-   "u": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "ts": "19:32",
-   "age": 16
-  },
-  {
-   "t": "Пільгова вислуга та доплати: кому з військових належить більша надбавка і як її отримати",
-   "c": "war",
-   "s": "АрміяInform",
-   "u": "https://armyinform.com.ua/2026/12/31/koly-vijskovym-rahuyut-misyacz-sluzhby-za-try-roz%e2%80%99yasnennya-minoborony/",
-   "ts": "19:31",
-   "age": 16
-  },
-  {
-   "t": "Пряме залізничне сполучення Кропивницького з Києвом: чому Укрзалізниця замінила один потяг на інший",
-   "c": "ukraine",
    "s": "Суспільне",
-   "u": "https://suspilne.media/kropyvnytskiy/1472326-prame-zaliznicne-spolucenna-kropivnickogo-z-kievom-comu-ukrzaliznica-zaminila-odin-potag-na-insij/",
-   "ts": "19:31",
-   "age": 17
+   "u": "https://suspilne.media/1472385-ukraina-domovlaetsa-z-amerikancami-pro-100-novih-f-16-zelenskij/",
+   "ts": "23:52",
+   "age": 16
   },
   {
-   "t": "Розлучення зірок 2026: Світоліна, Кухар, Зюбіна та інші знаменитості, які розірвали шлюб цього року",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/glamur/rozluchennia-zirok-2026-svitolina-kukhar-ziubina-ta-inshi-znamenytosti-iaki-rozirvaly-shliub-tsyoho-roku-3249279.html",
-   "ts": "19:30",
-   "age": 17
-  },
-  {
-   "t": "Амазонські «індіанські хліби» виявилися давньою їжею, яку закопували в землю",
-   "c": "science",
-   "s": "24 канал",
-   "u": "https://24tv.ua/starodavniy-hlib-amazoniyi-viyavivsya-yizheyu-yaku-zberigali_n3236816",
-   "ts": "19:30",
-   "age": 18
-  },
-  {
-   "t": "Зухвалий акцент 2027 року: Зендея запустила тренд на незвичний аксесуар для обличчя",
+   "t": "Постраждала від мит ​​США, автомобільна промисловість Канади зіткнулася з новою торговельною загрозою",
    "c": "economy",
-   "s": "24 канал",
-   "u": "https://24tv.ua/zendeya-pokazala-golovniy-byuti-trend-2027-yak-nositi-kiltse_n3236639",
-   "ts": "19:30",
-   "age": 18
-  },
-  {
-   "t": "Штучний інтелект може давати небезпечні поради: науковці виявили тривожну закономірність",
-   "c": "ai",
-   "s": "ТСН",
-   "u": "https://tsn.ua/nauka_it/shtuchnyy-intelekt-moze-davaty-nebezpechni-porady-naukovtsi-vyiavyly-tryvoznu-zakonomirnist-3257367.html",
-   "ts": "19:29",
-   "age": 18
-  },
-  {
-   "t": "У 2026 році з Херсонської громади евакуювали 5251 людину",
-   "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kherson/1472353-u-2026-roci-z-hersonskoi-gromadi-evakuuvali-5251-ludinu-mva/",
-   "ts": "19:29",
-   "age": 18
-  },
-  {
-   "t": "Україна та Росія попередньо домовилися про обмін полоненими 500 на 500",
-   "c": "ukraine",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/politics/_ukrayina-ta-rosiya-poperedno-domovilisya-pro-obmin-polonenimi-500-na-500/1265441",
-   "ts": "19:29",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+   "ts": "23:49",
    "age": 19
   },
   {
-   "t": "«Безпековий ризик для України». Державна таємниця продається за BMW або лижі в Буковелі — розмова NV з Каленюк",
-   "c": "ukraine",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/ukraine/politics/sbu-zlivaye-dani-detektiviv-nabu-a-konverti-v-radi-ydut-cherez-arahamiyu-rozmova-nv-z-kalenyuk-50672038.html",
-   "ts": "19:28",
+   "t": "Президент: У 2026 році ЗСУ звільнили 60 населених пунктів і 1200 квадратних кілометрів",
+   "c": "war",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/31/8070303/",
+   "ts": "23:49",
    "age": 20
   },
   {
-   "t": "На техніці за кошти від антикорупційних справ українські підрозділи збили 716 російських БпЛА",
-   "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1472343-na-tehnici-za-kosti-vid-antikorupcijnih-sprav-ukrainski-pidrozdili-zbili-716-rosijskih-bpla-sap/",
-   "ts": "19:24",
+   "t": "Трамп каже, що США працюють над тим, щоб вивезти з Куби американців, які опинилися в безвиході",
+   "c": "politics",
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+   "ts": "23:46",
    "age": 23
   },
   {
-   "t": "Війська РФ убили двох своїх бійців FPV-дроном під час спроби здатися в полон — офіцер 20-го корпусу",
-   "c": "war",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/ukraine/events/viyska-rf-vbivayut-svojih-fpv-dron-znishchiv-dezertiriv-pri-sprobi-zdatisya-50672406.html",
-   "ts": "19:24",
+   "t": "Зеленський привітав українців з Новим роком: Україна хоче миру, але для цього треба бути ще сильнішим",
+   "c": "politics",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/31/8070300/",
+   "ts": "23:45",
    "age": 24
   },
   {
-   "t": "Українські військові відкинули росіян на Харківщині: де стало вільно від ворога (мапа)",
-   "c": "war",
+   "t": "Акції закінчили 2026 рік із 4-денною серією втрат, скоротивши зростання S&P 500 за рік до 6%",
+   "c": "economy",
+   "s": "CNBC",
+   "u": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+   "ts": "23:43",
+   "age": 26
+  },
+  {
+   "t": "Зуби скажуть \"дякую\": учені назвали сік, корисний проти карієсу",
+   "c": "health",
    "s": "ТСН",
-   "u": "https://tsn.ua/ukrayina/ukrayinski-viyskovi-vidkynuly-rosiian-na-kharkivshchyni-de-zaraz-vilno-vid-voroha-mapa-3257359.html",
-   "ts": "19:23",
-   "age": 24
+   "u": "https://tsn.ua/zdorovya/zuby-skazut-diakuiu-ucheni-nazvaly-sik-korysnyy-proty-kariyesu-3253391.html",
+   "ts": "23:36",
+   "age": 33
+  },
+  {
+   "t": "«Ciao 2026. Hola 2027»: Довбик заінтригував дописом у соцмережах на тлі чуток про перехід до нового клубу",
+   "c": "ukraine",
+   "s": "NV",
+   "u": "https://sport.nv.ua/ukr/football/artem-dovbik-natyaknuv-na-perehid-do-valensiji-peregovori-z-romoyu-50672427.html",
+   "ts": "23:28",
+   "age": 41
+  },
+  {
+   "t": "Під час оголошеного перемир'я 31 грудня в Краматорській громаді є поранений внаслідок обстрілу",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1472384-pid-cas-ogolosenogo-peremira-31-grudna-v-kramatorskij-gromadi-e-poranenij-vnaslidok-obstrilu/",
+   "ts": "23:25",
+   "age": 44
+  },
+  {
+   "t": "Україна знешкодила 85% усіх російських безпілотників за час повномасштабної війни лише у 2026 році",
+   "c": "war",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/ukraine/events/sili-oboroni-ukrajini-zneshkodili-ponad-561-tisyachu-rosiyskih-bpla-u-2026-roci-50672428.html",
+   "ts": "23:23",
+   "age": 46
+  },
+  {
+   "t": "Прикрасили шевронами бригади: військові встановили дроном ялинку на вежі у Куп'янську",
+   "c": "war",
+   "s": "24 канал",
+   "u": "https://24tv.ua/viyskovi-vstanovili-dronom-yalinku-vezhi-kupyansku-foto_n3236399",
+   "ts": "23:21",
+   "age": 48
+  },
+  {
+   "t": "Трамп запропонував керівника EPA Лі Зелдіна виконуючим обов'язки посла в ООН",
+   "c": "economy",
+   "s": "CNBC",
+   "u": "https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html",
+   "ts": "23:18",
+   "age": 50
+  },
+  {
+   "t": "FAA укладає угоду щодо потенційної частки в компанії Air Space Intelligence, що займається штучним інтелектом",
+   "c": "economy",
+   "s": "CNBC",
+   "u": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+   "ts": "23:18",
+   "age": 51
+  },
+  {
+   "t": "Коли весілля чи діти?: як відповідати на незручні запитання за святковим столом, щоб не пересваритися",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/other/koly-vesillia-chy-dity-iak-vidpovidaty-na-nezruchni-zapytannia-za-sviatkovym-stolom-shchob-ne-peresvarytysia-3255499.html",
+   "ts": "23:18",
+   "age": 51
+  },
+  {
+   "t": "Усик готовий залишити надважку вагу заради одного суперника",
+   "c": "sport",
+   "s": "24 канал",
+   "u": "https://24tv.ua/usik-benavides-chomu-ukrayinets-pogodivsya-tsey-poyedinok_n3235945",
+   "ts": "23:16",
+   "age": 53
+  },
+  {
+   "t": "Нацбанк встановив курс валют на 1 січня",
+   "c": "economy",
+   "s": "Gazeta.ua",
+   "u": "https://gazeta.ua/articles/economics/_nacbank-vstanoviv-kurs-valyut-na-1-sichnya/1265421",
+   "ts": "23:14",
+   "age": 55
+  },
+  {
+   "t": "Кубинці кажуть ВВС у Гавані, що хочуть покращення життя, але сумніваються, чи допоможуть удари США",
+   "c": "war",
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+   "ts": "23:12",
+   "age": 57
+  },
+  {
+   "t": "Бойовики \"Ісламської держави\" обезголовили 34 католиків у Мозамбіку",
+   "c": "world",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html",
+   "ts": "23:10",
+   "age": 59
+  },
+  {
+   "t": "Цитрусове дерево на власному підвіконні: як виростити лимон з однієї кісточки",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/yak-virostiti-limon-iz-kistochki-vdoma-prosti-poradi_n3236879",
+   "ts": "23:10",
+   "age": 59
+  },
+  {
+   "t": "\"Найважчий рік для кубинців\", - повідомляє ВВС з Гавани",
+   "c": "world",
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+   "ts": "23:09",
+   "age": 60
+  },
+  {
+   "t": "Фондові інвестори пережили 2026 рік, але мало хто з їхніх ранніх припущень",
+   "c": "economy",
+   "s": "NYT Business",
+   "u": "https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html",
+   "ts": "23:08",
+   "age": 61
+  },
+  {
+   "t": "Стрибок цін на нафту служить нагадуванням про економічні втрати від війни в Ірані",
+   "c": "economy",
+   "s": "NYT Business",
+   "u": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
+   "ts": "23:06",
+   "age": 63
+  },
+  {
+   "t": "\"Ронні О'Салліван із гонок\" Логнейн завершує рекордний рік із п'ятіркою",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/horse-racing/articles/c52eewygdg4wo?at_medium=RSS&at_campaign=rss",
+   "ts": "23:02",
+   "age": 67
+  },
+  {
+   "t": "Пакистан: десятки вбитих, коли белуджські повстанці обстріляли військовий пост",
+   "c": "war",
+   "s": "DW",
+   "u": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-all-1573-xml-mrss",
+   "ts": "23:01",
+   "age": 68
+  },
+  {
+   "t": "У Харкові під час режиму припинення вогню росіяни з дрона поцілили по легковику: загинув юнак",
+   "c": "war",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2026/12/31/8070302/",
+   "ts": "23:00",
+   "age": 69
   }
  ]
 };
