@@ -1,15 +1,167 @@
 window.IBONARIUM_TICKER = {
- "updatedAt": "2027-01-01T00:09:31+02:00",
- "feedsOk": 40,
+ "updatedAt": "2027-01-01T01:25:44+02:00",
+ "feedsOk": 39,
  "feedsTotal": 55,
  "items": [
   {
-   "t": "Новий рік 2027: святкування в усьому світі",
-   "c": "world",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
-   "ts": "00:06",
+   "t": "Трамп підвищив тарифи на автомобілі США щодо Канади через ескалацію торгової війни",
+   "c": "economy",
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+   "ts": "01:21",
    "age": 3
+  },
+  {
+   "t": "Автомобільна промисловість Канади, яка вже постраждала від тарифів США, щойно отримала новий удар",
+   "c": "economy",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+   "ts": "01:06",
+   "age": 19
+  },
+  {
+   "t": "Трамп підвищить тарифи на канадські автомобілі, знову розпалюючи торгову війну",
+   "c": "economy",
+   "s": "NYT Business",
+   "u": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
+   "ts": "00:58",
+   "age": 26
+  },
+  {
+   "t": "Що відомо про Вероніку Оран: історія переможниці \"Голосу країни-14\", яка зворушила глядачів",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/veronika-oran-biografiya-peremozhtsya-golosu-krayini-2026-divitis_n3234955",
+   "ts": "00:57",
+   "age": 28
+  },
+  {
+   "t": "Зеленський заявив про звільнення 1200 кв. км української території у 2026 році",
+   "c": "war",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/ukraine/events/zelenskiy-zayaviv-shcho-ukrajina-zvilnila-1200-kv-km-teritoriji-ta-mayzhe-60-naselenih-punktiv-u-2026-50672435.html",
+   "ts": "00:57",
+   "age": 28
+  },
+  {
+   "t": "Тепер саме Україна вирішує, чи буде на Красній площі парад 9 травня,",
+   "c": "war",
+   "s": "24 канал",
+   "u": "https://24tv.ua/zvernennya-zelenskogo-novorichnomu-zvernenni-2026-ukrayina-teper_n3236968",
+   "ts": "00:47",
+   "age": 38
+  },
+  {
+   "t": "Зеленський заявив, що Україна вийшла на фінішну пряму до вступу в ЄС",
+   "c": "politics",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/world/geopolitics/vstup-do-yes-ukrajina-vidkrila-vsi-peregovorni-klasteri-y-nablizilas-do-zavershennya-etapu-50672434.html",
+   "ts": "00:46",
+   "age": 39
+  },
+  {
+   "t": "Глядачі зробили вибір: хто переміг у 14 сезоні \"Голосу країни\"",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/golos-krayini-14-sezon-hto-peremig-shho-vidomo_n3234943",
+   "ts": "00:38",
+   "age": 47
+  },
+  {
+   "t": "Яким буде твій 2027 рік — швидкий святковий тест",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/other/novorichnyy-test-iaki-skhody-ty-oberesh-i-shcho-tse-kaze-pro-tviy-2027-y-3256943.html",
+   "ts": "00:37",
+   "age": 48
+  },
+  {
+   "t": "Алекса Коллінз поділилася гарячими фото в святковому образі",
+   "c": "ukraine",
+   "s": "Gazeta.ua",
+   "u": "https://gazeta.ua/articles/celebrities/_aleksa-kollinz-garyachimi-foto-v-svyatkovomu-obrazi/1265406",
+   "ts": "00:35",
+   "age": 49
+  },
+  {
+   "t": "Трамп призначив керівника EPA Лі Зелдіна виконуючим обов'язки посла США в ООН",
+   "c": "world",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
+   "ts": "00:27",
+   "age": 57
+  },
+  {
+   "t": "«Навіть поранена Україна — все одно левиця»: повний текст новорічного звернення Зеленського",
+   "c": "politics",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/ukraine/events/privitannya-volodimira-zelenskogo-z-novim-rokom-2027-povniy-tekst-onlayn-novini-ukrajini-50672433.html",
+   "ts": "00:17",
+   "age": 68
+  },
+  {
+   "t": "Не рятуйте залишки святкового столу: яка помилка зі зберіганням страв загрожує отруєнням",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/other/ne-riatuyte-zalyshky-sviatkovoho-stolu-iaka-pomylka-zi-zberihanniam-strav-zahrozuye-otruyenniam-3253983.html",
+   "ts": "00:08",
+   "age": 77
+  },
+  {
+   "t": "Україна планує регулярно застосовувати власні балістичні ракети у 2027 році",
+   "c": "war",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/ukraine/events/ukrajinska-balistichna-raketa-2026-vrazhaye-cili-voroga-skoro-regulyarne-zastosuvannya-50672432.html",
+   "ts": "00:06",
+   "age": 79
+  },
+  {
+   "t": "Яке церковне свято в Україні 1 січня",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/other/iake-tserkovne-sviato-v-ukrayini-1-sichnia-3246135.html",
+   "ts": "00:05",
+   "age": 80
+  },
+  {
+   "t": "Україна у 2026 році повернула з російського полону 3738 громадян, загалом за час війни — понад 11 тисяч",
+   "c": "politics",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/ukraine/events/obmini-polonenimi-zvilneno-3738-ukrajinciv-u-2026-roci-11-745-za-chas-viyni-50672430.html",
+   "ts": "00:04",
+   "age": 81
+  },
+  {
+   "t": "Україна отримає Gripen у лютому: Зеленський заявив про переговори щодо закупівлі 100 F-16",
+   "c": "politics",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/ukraine/events/gripen-i-f-16-dlya-ukrajini-zelenskiy-anonsuvav-postachannya-vinishchuvachiv-u-2027-50672431.html",
+   "ts": "00:03",
+   "age": 82
+  },
+  {
+   "t": "Феєрверки, дрони та дзвони під час святкування Нового року по всьому світу",
+   "c": "war",
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+   "ts": "00:01",
+   "age": 84
+  },
+  {
+   "t": "Новорічне звернення Зеленського: що сказав президент українському народові",
+   "c": "war",
+   "s": "ТСН",
+   "u": "https://tsn.ua/ukrayina/novorichne-zvernennia-zelenskoho-shcho-skazav-prezydent-ukrayinskomu-narodovi-3257283.html",
+   "ts": "00:01",
+   "age": 84
+  },
+  {
+   "t": "Іменини 1 січня: хто святкує День ангела та найкращі привітання",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/other/imenyny-1-sichnia-khto-sviatkuye-den-anhela-ta-naykrashchi-pryvitannia-3246259.html",
+   "ts": "00:01",
+   "age": 84
   },
   {
    "t": "Новорічне вітання Володимира Зеленського: повний текст звернення",
@@ -17,7 +169,7 @@ window.IBONARIUM_TICKER = {
    "s": "24 канал",
    "u": "https://24tv.ua/privitannya-volodimira-zelenskogo-novim-rokom-2027-povniy-tekst_n3236973",
    "ts": "00:01",
-   "age": 8
+   "age": 84
   },
   {
    "t": "Зеленський сказав, чим уже Україна перемагає Росію",
@@ -25,15 +177,23 @@ window.IBONARIUM_TICKER = {
    "s": "24 канал",
    "u": "https://24tv.ua/novorichne-zvernennya-zelenskogo-2026-shho-skazav-prezident-pro_n3236965",
    "ts": "00:00",
-   "age": 9
+   "age": 85
   },
   {
-   "t": "Трамп підвищує мита на канадські автомобілі, знову розпалюючи торгову війну",
-   "c": "economy",
-   "s": "NYT Business",
-   "u": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
-   "ts": "23:58",
-   "age": 11
+   "t": "Привітання з Обрізанням Господнім 2027: душевні побажання, картинки та листівки",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/other/pryvitannia-z-obrizanniam-hospodnim-2027-dushevni-pobazannia-kartynky-ta-lystivky-3244187.html",
+   "ts": "00:00",
+   "age": 85
+  },
+  {
+   "t": "З Днем ангела Василя: оригінальні привітання з іменинами у віршах, листівках і картинках",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/ukrayina/z-dnem-angela-vasilya-originalni-privitannya-z-imeninami-u-virshah-listivkah-i-kartinkah-1952332.html",
+   "ts": "00:00",
+   "age": 85
   },
   {
    "t": "Зеленський: За рік з полону повернулись 3 тисячі 738 українців, а за весь час – понад 11 тисяч",
@@ -41,23 +201,15 @@ window.IBONARIUM_TICKER = {
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/31/8070301/",
    "ts": "23:55",
-   "age": 14
+   "age": 90
   },
   {
-   "t": "Україна домовляється з американцями про 100 нових F-16",
-   "c": "politics",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1472385-ukraina-domovlaetsa-z-amerikancami-pro-100-novih-f-16-zelenskij/",
+   "t": "Як назвати дівчинку 2027 року: чотири імені, що б’ють рекорди популярності у світі",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/other/iak-nazvaty-divchynku-2027-roku-chotyry-imeni-shcho-biut-rekordy-populiarnosti-u-sviti-3255447.html",
    "ts": "23:52",
-   "age": 16
-  },
-  {
-   "t": "Постраждала від мит ​​США, автомобільна промисловість Канади зіткнулася з новою торговельною загрозою",
-   "c": "economy",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
-   "ts": "23:49",
-   "age": 19
+   "age": 93
   },
   {
    "t": "Президент: У 2026 році ЗСУ звільнили 60 населених пунктів і 1200 квадратних кілометрів",
@@ -65,15 +217,15 @@ window.IBONARIUM_TICKER = {
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/31/8070303/",
    "ts": "23:49",
-   "age": 20
+   "age": 96
   },
   {
-   "t": "Трамп каже, що США працюють над тим, щоб вивезти з Куби американців, які опинилися в безвиході",
+   "t": "Трамп каже, що США працюють над тим, щоб вивезти американців, які опинилися в безвиході, з Куби",
    "c": "politics",
    "s": "BBC World",
    "u": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
    "ts": "23:46",
-   "age": 23
+   "age": 99
   },
   {
    "t": "Зеленський привітав українців з Новим роком: Україна хоче миру, але для цього треба бути ще сильнішим",
@@ -81,15 +233,7 @@ window.IBONARIUM_TICKER = {
    "s": "Українська правда",
    "u": "https://www.pravda.com.ua/news/2026/12/31/8070300/",
    "ts": "23:45",
-   "age": 24
-  },
-  {
-   "t": "Акції закінчили 2026 рік із 4-денною серією втрат, скоротивши зростання S&P 500 за рік до 6%",
-   "c": "economy",
-   "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
-   "ts": "23:43",
-   "age": 26
+   "age": 100
   },
   {
    "t": "Зуби скажуть \"дякую\": учені назвали сік, корисний проти карієсу",
@@ -97,151 +241,7 @@ window.IBONARIUM_TICKER = {
    "s": "ТСН",
    "u": "https://tsn.ua/zdorovya/zuby-skazut-diakuiu-ucheni-nazvaly-sik-korysnyy-proty-kariyesu-3253391.html",
    "ts": "23:36",
-   "age": 33
-  },
-  {
-   "t": "«Ciao 2026. Hola 2027»: Довбик заінтригував дописом у соцмережах на тлі чуток про перехід до нового клубу",
-   "c": "ukraine",
-   "s": "NV",
-   "u": "https://sport.nv.ua/ukr/football/artem-dovbik-natyaknuv-na-perehid-do-valensiji-peregovori-z-romoyu-50672427.html",
-   "ts": "23:28",
-   "age": 41
-  },
-  {
-   "t": "Під час оголошеного перемир'я 31 грудня в Краматорській громаді є поранений внаслідок обстрілу",
-   "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/donbas/1472384-pid-cas-ogolosenogo-peremira-31-grudna-v-kramatorskij-gromadi-e-poranenij-vnaslidok-obstrilu/",
-   "ts": "23:25",
-   "age": 44
-  },
-  {
-   "t": "Україна знешкодила 85% усіх російських безпілотників за час повномасштабної війни лише у 2026 році",
-   "c": "war",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/ukraine/events/sili-oboroni-ukrajini-zneshkodili-ponad-561-tisyachu-rosiyskih-bpla-u-2026-roci-50672428.html",
-   "ts": "23:23",
-   "age": 46
-  },
-  {
-   "t": "Прикрасили шевронами бригади: військові встановили дроном ялинку на вежі у Куп'янську",
-   "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/viyskovi-vstanovili-dronom-yalinku-vezhi-kupyansku-foto_n3236399",
-   "ts": "23:21",
-   "age": 48
-  },
-  {
-   "t": "Трамп запропонував керівника EPA Лі Зелдіна виконуючим обов'язки посла в ООН",
-   "c": "economy",
-   "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html",
-   "ts": "23:18",
-   "age": 50
-  },
-  {
-   "t": "FAA укладає угоду щодо потенційної частки в компанії Air Space Intelligence, що займається штучним інтелектом",
-   "c": "economy",
-   "s": "CNBC",
-   "u": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
-   "ts": "23:18",
-   "age": 51
-  },
-  {
-   "t": "Коли весілля чи діти?: як відповідати на незручні запитання за святковим столом, щоб не пересваритися",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/other/koly-vesillia-chy-dity-iak-vidpovidaty-na-nezruchni-zapytannia-za-sviatkovym-stolom-shchob-ne-peresvarytysia-3255499.html",
-   "ts": "23:18",
-   "age": 51
-  },
-  {
-   "t": "Усик готовий залишити надважку вагу заради одного суперника",
-   "c": "sport",
-   "s": "24 канал",
-   "u": "https://24tv.ua/usik-benavides-chomu-ukrayinets-pogodivsya-tsey-poyedinok_n3235945",
-   "ts": "23:16",
-   "age": 53
-  },
-  {
-   "t": "Нацбанк встановив курс валют на 1 січня",
-   "c": "economy",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/economics/_nacbank-vstanoviv-kurs-valyut-na-1-sichnya/1265421",
-   "ts": "23:14",
-   "age": 55
-  },
-  {
-   "t": "Кубинці кажуть ВВС у Гавані, що хочуть покращення життя, але сумніваються, чи допоможуть удари США",
-   "c": "war",
-   "s": "BBC World",
-   "u": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-   "ts": "23:12",
-   "age": 57
-  },
-  {
-   "t": "Бойовики \"Ісламської держави\" обезголовили 34 католиків у Мозамбіку",
-   "c": "world",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html",
-   "ts": "23:10",
-   "age": 59
-  },
-  {
-   "t": "Цитрусове дерево на власному підвіконні: як виростити лимон з однієї кісточки",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/yak-virostiti-limon-iz-kistochki-vdoma-prosti-poradi_n3236879",
-   "ts": "23:10",
-   "age": 59
-  },
-  {
-   "t": "\"Найважчий рік для кубинців\", - повідомляє ВВС з Гавани",
-   "c": "world",
-   "s": "BBC World",
-   "u": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-   "ts": "23:09",
-   "age": 60
-  },
-  {
-   "t": "Фондові інвестори пережили 2026 рік, але мало хто з їхніх ранніх припущень",
-   "c": "economy",
-   "s": "NYT Business",
-   "u": "https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html",
-   "ts": "23:08",
-   "age": 61
-  },
-  {
-   "t": "Стрибок цін на нафту служить нагадуванням про економічні втрати від війни в Ірані",
-   "c": "economy",
-   "s": "NYT Business",
-   "u": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
-   "ts": "23:06",
-   "age": 63
-  },
-  {
-   "t": "\"Ронні О'Салліван із гонок\" Логнейн завершує рекордний рік із п'ятіркою",
-   "c": "sport",
-   "s": "BBC Sport",
-   "u": "https://www.bbc.co.uk/sport/horse-racing/articles/c52eewygdg4wo?at_medium=RSS&at_campaign=rss",
-   "ts": "23:02",
-   "age": 67
-  },
-  {
-   "t": "Пакистан: десятки вбитих, коли белуджські повстанці обстріляли військовий пост",
-   "c": "war",
-   "s": "DW",
-   "u": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-all-1573-xml-mrss",
-   "ts": "23:01",
-   "age": 68
-  },
-  {
-   "t": "У Харкові під час режиму припинення вогню росіяни з дрона поцілили по легковику: загинув юнак",
-   "c": "war",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2026/12/31/8070302/",
-   "ts": "23:00",
-   "age": 69
+   "age": 109
   }
  ]
 };
