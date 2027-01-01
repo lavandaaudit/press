@@ -1,247 +1,247 @@
 window.IBONARIUM_TICKER = {
- "updatedAt": "2027-01-01T05:11:35+02:00",
- "feedsOk": 39,
+ "updatedAt": "2027-01-01T08:31:41+02:00",
+ "feedsOk": 40,
  "feedsTotal": 55,
  "items": [
   {
-   "t": "Найкращі привітання з Новим роком 2027 – листівки та проза для гарного настрою",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/novim-rokom-2027-kartinki-privitannya-svoyimi-slovami-ukrayinskoyu_n3235861",
-   "ts": "05:02",
-   "age": 9
+   "t": "Луї Перес, співзасновник Los Lobos, помер у віці 73 років",
+   "c": "culture",
+   "s": "NYT Arts",
+   "u": "https://www.nytimes.com/2026/12/31/arts/music/louie-perez-dead.html",
+   "ts": "08:29",
+   "age": 2
   },
   {
-   "t": "\"Я побачив, як закінчиться війна\": Робертсон про Мадяра та майбутнє Росії",
-   "c": "economy",
+   "t": "Захворюваність на Covid-19 та кількість госпіталізацій у Києві зросли",
+   "c": "health",
+   "s": "Gazeta.ua",
+   "u": "https://gazeta.ua/articles/health/_zahvoryuvanist-na-covid19-ta-kilkist-gospitalizacij-u-kiyevi-zrosli/1265461",
+   "ts": "08:29",
+   "age": 2
+  },
+  {
+   "t": "Безпека у Чорному морі: у Стамбулі відбудуться переговори за участі України, Туреччини, Румунії та Болгарії",
+   "c": "politics",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1472397-bezpeka-u-cornomu-mori-u-stambuli-vidbudutsa-peregovori-za-ucasti-ukraini-tureccini-rumunii-ta-bolgarii/",
+   "ts": "08:25",
+   "age": 6
+  },
+  {
+   "t": "Переплавили на гроші чи сховали у церкві: куди зник вінець короля Русі Данила",
+   "c": "eupo",
    "s": "24 канал",
-   "u": "https://24tv.ua/udari-madyara-po-rosiyi-prognoz-robertsona-2027-rik_n3236769",
-   "ts": "05:01",
+   "u": "https://24tv.ua/kudi-znikla-korona-danila-romanovicha-tayemnitsya-vintsya-korolya_n3236991",
+   "ts": "08:25",
+   "age": 6
+  },
+  {
+   "t": "Якою може бути погода 1 січня на Рівненщині",
+   "c": "society",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/rivne/1472398-akou-moze-buti-pogoda-1-sicna-na-rivnensini/",
+   "ts": "08:21",
    "age": 10
   },
   {
-   "t": "Пентагон готується до можливої відповіді Куби: які плани доручили військовим",
+   "t": "На озброєння для Сил оборони України спрямують 1 млрд євро з оборонного кредиту ЄС",
    "c": "war",
-   "s": "ТСН",
-   "u": "https://tsn.ua/svit/pentahon-hotuyetsia-do-mozlyvoyi-vidpovidi-kuby-iaki-plany-doruchyly-viyskovym-3257439.html",
-   "ts": "05:00",
-   "age": 11
+   "s": "АрміяInform",
+   "u": "https://armyinform.com.ua/2027/01/01/na-ozbroyennya-dlya-syl-oborony-ukrayiny-spryamuyut-1-mlrd-yevro-z-oboronnogo-kredytu-yes/",
+   "ts": "08:21",
+   "age": 10
   },
   {
-   "t": "Торнадо обрушився на Лос-Анджелес, коли потужний шторм перевернув святкування Нового року в Каліфорнії",
-   "c": "world",
-   "s": "BBC World",
-   "u": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-   "ts": "04:52",
+   "t": "Наступного тижня у Туреччині відбудуться переговори України, Румунії та Болгарії щодо безпеки у Чорному морі",
+   "c": "war",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/world/geopolitics/bezpeka-v-chornomu-mori-zustrich-komanduvachiv-vms-chotiroh-krajin-u-zaplanovana-stambuli-50672446.html",
+   "ts": "08:21",
+   "age": 10
+  },
+  {
+   "t": "У Генштабі розкрили втрати ворога на перший день 2027 року",
+   "c": "war",
+   "s": "24 канал",
+   "u": "https://24tv.ua/vtrati-rosiyi-1-sichnya-2027-roku-skilki-okupantiv-likviduvali_n3236996",
+   "ts": "08:19",
+   "age": 12
+  },
+  {
+   "t": "На Донеччині через російські атаки загинули 3 людей, ще 6 поранені",
+   "c": "ukraine",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2027/01/01/8070316/",
+   "ts": "08:19",
+   "age": 12
+  },
+  {
+   "t": "Чи можете ви мати право на оплату електроенергії в розмірі 100 фунтів стерлінгів?",
+   "c": "economy",
+   "s": "BBC Business",
+   "u": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_medium=RSS&at_campaign=rss",
+   "ts": "08:18",
+   "age": 13
+  },
+  {
+   "t": "Російські війська обстріляли 12 населених пунктів Херсонщини: четверо поранених",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kherson/1472392-rosijski-vijska-obstrilali-12-naselenih-punktiv-hersonsini-cetvero-poranenih/",
+   "ts": "08:14",
+   "age": 16
+  },
+  {
+   "t": "2026 рік на Харківщині у 40 фотографіях",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kharkiv/1471130-2026-rik-na-harkivsini-u-40-fotografiah/",
+   "ts": "08:14",
+   "age": 17
+  },
+  {
+   "t": "50 кіз і господар на війні: як родина на Полтавщині варить крафтовий сир та утримує козину ферму",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/poltava/1472008-50-kiz-i-gospodar-na-vijni-ak-rodina-na-poltavsini-varit-kraftovij-sir-ta-utrimue-kozinu-fermu/",
+   "ts": "08:12",
    "age": 19
   },
   {
-   "t": "Кім Чен Ин закликає Кубу «захистити свій суверенітет» після ударів США",
+   "t": "США знову бомбардують Іран?: що відомо про нічні вибухи",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/svit/ssha-znovu-bombarduiut-iran-shcho-vidomo-pro-nichni-vybukhy-3257463.html",
+   "ts": "08:11",
+   "age": 19
+  },
+  {
+   "t": "Під час святкової тиші Росія накопичує дрони з європейських деталей - Юсов",
    "c": "war",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
-   "ts": "04:47",
+   "s": "Gazeta.ua",
+   "u": "https://gazeta.ua/articles/np/_pid-chas-svyatkovoyi-tishi-rosiya-nakopichuye-droni-z-yevropejskih-detalej-usov/1265381",
+   "ts": "08:10",
+   "age": 21
+  },
+  {
+   "t": "Перший день року. Головні новини Донецької та Луганської областей 1 січня 2027 року",
+   "c": "war",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/donbas/1472375-persij-den-roku-golovni-novini-doneckoi-ta-luganskoi-oblastej-1-sicna-2027-roku/",
+   "ts": "08:10",
+   "age": 21
+  },
+  {
+   "t": "«Гравці зникли в тумані». Як футбольний коментатор обманював нацистів під час новорічного матчу в Шотландії",
+   "c": "sport",
+   "s": "NV",
+   "u": "https://sport.nv.ua/ukr/football/gibernian-garts-yak-komentator-vigaduvav-podiji-matchu-pid-chas-drugoji-svitovoji-viyni-50672142.html",
+   "ts": "08:10",
+   "age": 21
+  },
+  {
+   "t": "Як зберегти бульбашки у шампанському: три правила виноробів",
+   "c": "war",
+   "s": "ТСН",
+   "u": "https://tsn.ua/other/iak-zberehty-bulbashky-u-shampanskomu-try-pravyla-vynorobiv-3249795.html",
+   "ts": "08:09",
+   "age": 22
+  },
+  {
+   "t": "РФ порушила \"новорічне перемир'я\" понад 5700 разів, загинули 6 цивільних, 15 постраждали",
+   "c": "war",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2027/01/01/8070315/",
+   "ts": "08:07",
    "age": 24
   },
   {
-   "t": "Сім'ї Гази живуть у жахливих умовах, коли світ зустрічає Новий рік",
-   "c": "world",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
-   "ts": "04:45",
+   "t": "Змінили графік відключення електрики для Кіровоградщини на 1 січня",
+   "c": "economy",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kropyvnytskiy/1472382-zminili-grafik-vidklucenna-elektriki-dla-kirovogradsini-na-1-sicna/",
+   "ts": "08:06",
    "age": 25
   },
   {
-   "t": "Парад троянд у Каліфорнії вперше перенесли через нестримний шторм",
-   "c": "world",
-   "s": "BBC World",
-   "u": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-   "ts": "04:43",
+   "t": "Якою буде погода на Закарпатті 1 січня",
+   "c": "ukraine",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/uzhhorod/1472387-akou-bude-pogoda-na-zakarpatti-1-sicna/",
+   "ts": "08:03",
    "age": 28
   },
   {
-   "t": "«Є важливіші справи, ніж сперечатися про історію». Підсумки 2026-го та виклики 2027-го для України і Польщі — інтерв'ю з Едвіном Бендиком",
+   "t": "Полегшення після свят. Варіанти сніданків від похмілля, які полегшать стан та просто добре смакуватимуть",
    "c": "ukraine",
    "s": "NV",
-   "u": "https://nv.ua/ukr/world/geopolitics/polsko-ukrajinski-vidnosini-demarshi-ta-skandali-2026-roku-i-prognoz-na-2027-y-50672205.html",
-   "ts": "04:43",
-   "age": 28
-  },
-  {
-   "t": "Без кабіни та без людей. Sandvik показала робота-бурильника, який сам міняє деталі й слухається ШІ",
-   "c": "ukraine",
-   "s": "NV",
-   "u": "https://techno.nv.ua/ukr/innovations/revolyuciya-u-girnichiy-spravi-kompaniya-sandvik-pokazala-mashinu-yaka-pracyuye-bez-yedinoji-lyudini-50672246.html",
-   "ts": "04:42",
+   "u": "https://nv.ua/ukr/food/eat/jizha-pri-pohmilli-produkti-yaki-dopomagayut-polegshiti-simptomi-ta-pidtrimati-organizm-50668652.html",
+   "ts": "08:02",
    "age": 29
   },
   {
-   "t": "Росіяни вже \"верещать\": чи готова Європа збивати ворожі цілі над Україною у 2027",
-   "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/zbittya-rosiyskih-droniv-nad-ukrayinoyu-bude-tse-robiti-yevropa_n3236536",
-   "ts": "04:41",
+   "t": "Порушення під час «перемир'я», вироки колаборантам, евакуація. 1773-й день війни: головні події у Херсонській області",
+   "c": "ukraine",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kherson/1472393-porusenna-pid-cas-peremira-viroki-kolaborantam-evakuacia-1773-j-den-vijni-golovni-podii-u-hersonskij-oblasti/",
+   "ts": "08:01",
    "age": 30
   },
   {
-   "t": "Трамп підвищить тарифи на канадські автомобілі, знову розпалюючи торгову війну",
-   "c": "economy",
-   "s": "NYT Business",
-   "u": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
-   "ts": "04:39",
+   "t": "Путін вітає військові зусилля, оскільки росіяни бажають миру",
+   "c": "war",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
+   "ts": "08:01",
+   "age": 30
+  },
+  {
+   "t": "«Диволіс», «Діти крові та кісток», «Вервульф» і сімейне кіно: фільми січня",
+   "c": "culture",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/culture/1471751-divolis-diti-krovi-ta-kistok-vervulf-i-simejne-kino-filmi-sicna/",
+   "ts": "08:00",
    "age": 31
   },
   {
-   "t": "На півдні Ірану повідомили про вибухи: США заперечують нові удари",
-   "c": "war",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/world/geopolitics/vibuhi-na-pivdni-iranu-vlada-zaperechuye-ataki-ssha-chutki-u-zmi-50672439.html",
-   "ts": "04:19",
-   "age": 52
-  },
-  {
-   "t": "Трамп ініціює антикомуністичний закон часів холодної війни, спрямований на зв’язки з Кубою",
-   "c": "war",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
-   "ts": "04:18",
-   "age": 53
-  },
-  {
-   "t": "Російська ракета могла долетіти до Швеції: Крістерссон заявив про готовність її збити",
-   "c": "war",
-   "s": "ТСН",
-   "u": "https://tsn.ua/politika/rosiyska-raketa-mohla-doletity-do-shvetsiyi-kristersson-zaiavyv-pro-hotovnist-yiyi-zbyty-3257435.html",
-   "ts": "04:16",
-   "age": 55
-  },
-  {
-   "t": "1 січня 1995 – розгром у Грозному: як чеченці загнали російські колони у бетонні мішки смерті",
-   "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/rozgrom-groznomu-1995-yak-chechentsi-znishhili-rosiyski-koloni_n3236984",
-   "ts": "04:06",
-   "age": 64
-  },
-  {
-   "t": "ThreatsDay: витік даних ФБР, виправлення записів OpenSSH, програми-вимагачі, які запускаються штучним інтелектом, і ще 17 історій",
-   "c": "cyber",
-   "s": "The Hacker News",
-   "u": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
-   "ts": "04:03",
-   "age": 68
-  },
-  {
-   "t": "Ліза Коваленко у спокусливій білизні позувала на тлі нічного міста: фото",
-   "c": "culture",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/celebrities/_liza-kovalenko-u-spokuslivij-bilizni-pozuvala-na-tli-nichnogo-mista-foto/1265409",
-   "ts": "04:00",
-   "age": 70
-  },
-  {
-   "t": "Іран погрожує США «болісною» війною на Близькому Сході, Трамп розглядає нові удари",
-   "c": "war",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/world/geopolitics/iran-pogrozhuye-rozshiriti-viynu-na-blizkomu-shodi-ssha-obmirkovuyut-udari-50672438.html",
-   "ts": "03:59",
-   "age": 72
-  },
-  {
-   "t": "Щонайменше 60 людей загинули після того, як лавина поховала село Кашмір",
-   "c": "politics",
-   "s": "BBC World",
-   "u": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-   "ts": "03:43",
-   "age": 88
-  },
-  {
-   "t": "Чому ваше похмілля може бути особливо поганим - і спробуйте обмінятися їжею сьогодні",
-   "c": "health",
-   "s": "BBC Health",
-   "u": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
-   "ts": "03:43",
-   "age": 88
-  },
-  {
-   "t": "Під час \"новорічного\" перемир'я армія США зафіксувала активність на лінії зіткнення, але не далекобійні удари",
+   "t": "Зірка Мережі, яка бігла з рушником на голові розбомбленим Києвом, розповіла про дивовижні зміни у житті",
    "c": "ukraine",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2027/01/01/8070310/",
-   "ts": "03:43",
-   "age": 88
+   "s": "ТСН",
+   "u": "https://tsn.ua/exclusive/zirka-merezi-iaka-bihla-z-rushnykom-na-holovi-rozbomblenym-kyyevom-rozpovila-pro-dyvovyzni-zminy-u-zytti-3256599.html",
+   "ts": "08:00",
+   "age": 31
   },
   {
-   "t": "Трамп оголосив про 15-відсоткове мито на імпорт міді до США",
-   "c": "economy",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
-   "ts": "03:41",
-   "age": 90
-  },
-  {
-   "t": "Мета А.І. Начальник просить вибачення у колег за коментарі щодо А.І. і людські працівники",
-   "c": "economy",
-   "s": "NYT Business",
-   "u": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
-   "ts": "03:39",
-   "age": 92
-  },
-  {
-   "t": "Чи отримаю я оплату електроенергії в розмірі 100 фунтів стерлінгів і коли я її отримаю?",
-   "c": "economy",
-   "s": "BBC Business",
-   "u": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&at_campaign=rss",
-   "ts": "03:36",
-   "age": 95
-  },
-  {
-   "t": "Чотири речі, на які слід звернути увагу, оскільки ціни на енергію стрімко зростають",
-   "c": "economy",
-   "s": "BBC Business",
-   "u": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
-   "ts": "03:34",
-   "age": 96
-  },
-  {
-   "t": "Нігерія відкликає посла в ООН через слова Куби",
-   "c": "world",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
-   "ts": "03:34",
-   "age": 97
-  },
-  {
-   "t": "Кращі за людей Трампа: експерт пояснив, як лідери Півночі можуть домовитися з Путіним",
-   "c": "culture",
+   "t": "Миколенко проти претендента на Лігу чемпіонів: хто переможе в матчі Лідс",
+   "c": "sport",
    "s": "24 канал",
-   "u": "https://24tv.ua/krashhi-za-lyudey-trampa-ekspert-poyasniv-yak-lideri-pivnochi_n3236740",
-   "ts": "03:24",
-   "age": 107
+   "u": "https://24tv.ua/lids-everton-hto-peremozhe-matchi-za-uchastyu-vitaliya-mikolenka_n3236935",
+   "ts": "08:00",
+   "age": 31
   },
   {
-   "t": "Актора Кіфера Сазерленда звинувачують у ймовірному нападі на водія Uber",
-   "c": "war",
-   "s": "BBC World",
-   "u": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-   "ts": "03:08",
-   "age": 122
+   "t": "Дощитиме майже всюди: прогноз погоди на перші дні січня",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/prognoz-pogodi-ukrayini-1-3-sichnya-2027-de-obitsyayut-doshhi_n3236919",
+   "ts": "08:00",
+   "age": 31
   },
   {
-   "t": "У новорічних посланнях європейські лідери звертаються до війни, економічних викликів",
-   "c": "economy",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
-   "ts": "03:05",
-   "age": 125
+   "t": "Мінімальна зарплата з 1 січня 2027: скільки реально отримають українці",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/minimalna-zarplata-ukrayini-skilki-zaberut-podatki-shho-dadut_n3232703",
+   "ts": "08:00",
+   "age": 31
   },
   {
-   "t": "Ставки на удар Куби: що ми знаємо",
-   "c": "economy",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
-   "ts": "02:58",
-   "age": 133
+   "t": "Туреччина: ЛГБТК+ спільнота під тиском очікує гіршого у 2027 році",
+   "c": "eupo",
+   "s": "DW Євросоюз",
+   "u": "https://www.dw.com/en/turkey-lgbtq-community-under-pressure-expects-worse-in-2027/a-80066324?maca=en-rss-en-eu-2092-xml-mrss",
+   "ts": "08:00",
+   "age": 31
   }
  ]
 };
