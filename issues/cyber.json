@@ -1,22 +1,22 @@
 {
  "ok": true,
- "updated": "09:16, 31.12.2026",
- "count24": 15,
+ "updated": "13:49, 01.01.2027",
+ "count24": 13,
  "items": [
   {
-   "t": "Zoho підтверджує, що хакери вкрали дані клієнтів після того, як зламали облікові записи двох співробітників",
+   "t": "Автономне пентестування на основі штучного інтелекту в 2027 році: чому доказ експлойту перевищує кількість вразливостей",
    "s": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+   "u": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html"
   },
   {
-   "t": "Хакери з підтримкою штучного інтелекту зловживали HaloPSA Ticket API за кілька тижнів до розкриття Halo2Shell",
+   "t": "Власні агенти штучного інтелекту ProjectDiscovery вставляють код для викрадення облікових даних у шаблони ядер",
    "s": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
+   "u": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
   },
   {
-   "t": "У фішингових електронних листах Princess Cruises використовуються реальні дані про бронювання клієнтів",
-   "s": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
+   "t": "Foxit підтверджує злом консолі адміністратора та закликає користувачів Microsoft Entra відкликати секрети програми",
+   "s": "The Hacker News",
+   "u": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
   }
  ],
  "note": "Моніторинг BleepingComputer · The Hacker News · без ключів."
