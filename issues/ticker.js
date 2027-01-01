@@ -1,247 +1,247 @@
 window.IBONARIUM_TICKER = {
- "updatedAt": "2027-01-01T13:47:35+02:00",
- "feedsOk": 40,
+ "updatedAt": "2027-01-01T17:44:42+02:00",
+ "feedsOk": 39,
  "feedsTotal": 55,
  "items": [
   {
-   "t": "Туман й до 10 градусів тепла: якою буде погода 2 січня у Чернівецькій області",
-   "c": "society",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/chernivtsi/1472501-tuman-j-do-10-gradusiv-tepla-akou-bude-pogoda-2-sicna-u-cerniveckij-oblasti/",
-   "ts": "13:45",
-   "age": 2
-  },
-  {
-   "t": "ЦНАПи, спорт та спеціальний автомобіль: які зміни для ветеранів на Полтавщині 2027-го",
+   "t": "Замість сценарію – консоль: режисер екранізації Elden Ring змушує акторів дивитися, як він грає",
    "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/poltava/1461403-cnapi-sport-ta-specialnij-avtomobil-aki-zmini-dla-veteraniv-na-poltavsini-2027-go/",
-   "ts": "13:44",
-   "age": 3
+   "s": "24 канал",
+   "u": "https://24tv.ua/ekranizatsiya-elden-ring-yde-za-planom-rezhiser-aleks-garlend_n3237114",
+   "ts": "17:43",
+   "age": 1
   },
   {
-   "t": "Окупанти щомісяця втрачають на 10 тисяч людей більше, аніж мобілізують",
+   "t": "Росіяни інсценували евакуацію \"пораненого\", щоб звинуватити ЗСУ в порушенні перемир'я",
    "c": "war",
-   "s": "АрміяInform",
-   "u": "https://armyinform.com.ua/2027/01/01/okupanty-shhomisyaczya-vtrachayut-na-10-tysyach-lyudej-bilshe-anizh-mobilizuyut-prezydent/",
-   "ts": "13:44",
-   "age": 3
-  },
-  {
-   "t": "Новорічна ніч: як світ зустрів 2027 рік",
-   "c": "world",
-   "s": "DW",
-   "u": "https://www.dw.com/en/new-year-s-eve-how-the-world-ushered-in-2027/live-80324032?maca=en-rss-en-all-1573-xml-mrss",
-   "ts": "13:43",
+   "s": "24 канал",
+   "u": "https://24tv.ua/okupanti-zganbilisya-postanovkoyu-pro-porushennya-peremirya_n3237234",
+   "ts": "17:40",
    "age": 4
   },
   {
-   "t": "У Чернігівському районі виявили сказ у лисиці",
-   "c": "politics",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/chernihiv/1472476-u-cernigivskomu-rajoni-viavili-skaz-u-lisici/",
-   "ts": "13:41",
+   "t": "Доплата до пенсій: хто отримає 20% надбавки до виплат з 1 січня 2027 року",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/girska-doplata-2027-yak-otrimati-nadbavku-do-pensiyi-viplat-1_n3234829",
+   "ts": "17:40",
+   "age": 4
+  },
+  {
+   "t": "Салати після новорічного застілля: скільки днів можна їсти олів'є, крабовий та інші страви",
+   "c": "war",
+   "s": "Gazeta.ua",
+   "u": "https://gazeta.ua/articles/cookery/_salati-pislya-novorichnogo-zastillya-skilki-dniv-mozhna-yisti-olivye-krabovij-ta-inshi-stravi/1265511",
+   "ts": "17:39",
    "age": 5
   },
   {
-   "t": "Втрачають 52 тис., мобілізують 42 тис.: Зеленський заявив, що російська армія почала скорочуватися",
-   "c": "economy",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/np/_vtrachayut-52-tis-mobilizuyut-42-tis-zelenskij-zayaviv-scho-rosijska-armiya-pochala-skorochuvatisya/1265489",
-   "ts": "13:40",
+   "t": "США продовжили захист українців до квітня 2027 року: кому не потрібно подавати нові документи",
+   "c": "tech",
+   "s": "24 канал",
+   "u": "https://24tv.ua/ssha-prodovzhili-tps-dlya-ukrayintsiv-do-2027-roku-komu-ne-potribno_n3237204",
+   "ts": "17:37",
    "age": 7
   },
   {
-   "t": "За допомогою ДНК-експертизи підтвердили загибель воїна Сергія Атаманюка з Франківщини",
-   "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/ivano-frankivsk/1472516-za-dopomogou-dnk-ekspertizi-pidtverdili-zagibel-voina-sergia-atamanuka-z-frankivsini/",
-   "ts": "13:39",
-   "age": 7
-  },
-  {
-   "t": "Burrow & Chase надихають Bengals перемогти Ravens",
-   "c": "sport",
-   "s": "BBC Sport",
-   "u": "https://www.bbc.co.uk/sport/american-football/videos/c6x22jye7v7vo?at_medium=RSS&at_campaign=rss",
-   "ts": "13:39",
+   "t": "«Дивиться на мене і розуміє, що вже не вийде»: історія 19-річного штурмовика «Мутного»",
+   "c": "war",
+   "s": "АрміяInform",
+   "u": "https://armyinform.com.ua/2027/01/01/%c2%abdyvytsya-na-mene-i-rozumiye-shho-vzhe-ne-vyjde%c2%bb-istoriya-19-richnogo-shturmovyka-%c2%abmutnogo%c2%bb/",
+   "ts": "17:35",
    "age": 8
   },
   {
-   "t": "Нацбанк випустив колекційний набір банкнот до 30-річчя гривні",
-   "c": "economy",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1472508-nacbank-vipustiv-kolekcijnij-nabir-banknot-do-30-ricca-grivni/",
-   "ts": "13:38",
-   "age": 9
-  },
-  {
-   "t": "З початку нового року військові з Тернополя зможуть отримати компенсацію за відновлення паспорта",
-   "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/ternopil/1472504-z-pocatku-novogo-roku-vijskovi-z-ternopola-zmozut-otrimati-kompensaciu-za-vidnovlenna-pasporta/",
-   "ts": "13:37",
-   "age": 9
-  },
-  {
-   "t": "Під час обміну 700 на 700 з полону повернулися двоє жителів Бериславського району Херсонщини",
+   "t": "Монфіс отримав підтримку після першої публічної заяви",
    "c": "ukraine",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kherson/1472513-pid-cas-obminu-700-na-700-z-polonu-povernulisa-dvoe-ziteliv-berislavskogo-rajonu-hersonsini/",
-   "ts": "13:34",
-   "age": 13
-  },
-  {
-   "t": "Іран проведе переговори з регіональними державами, оскільки Трамп зважує удари",
-   "c": "politics",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
-   "ts": "13:31",
-   "age": 16
-  },
-  {
-   "t": "Наче з бабусиної скрині: яка витончена накидка замінила шарфи взимку 2027",
-   "c": "economy",
    "s": "24 канал",
-   "u": "https://24tv.ua/modniy-trend-zimi-2027-merezhivna-pelerina-shho-nositi-zamist_n3237032",
-   "ts": "13:30",
+   "u": "https://24tv.ua/kolishniy-cholovik-elini-svitolinoyi-yak-monfisa-pidtrimali-pered_n3237217",
+   "ts": "17:34",
+   "age": 10
+  },
+  {
+   "t": "Ротару двічі святкує Різдво, а Могилевська з доньками планує рік: традиції зірок на зимові свята",
+   "c": "books",
+   "s": "ТСН",
+   "u": "https://tsn.ua/glamur/rotaru-dvichi-sviatkuye-rizdvo-a-mohylevska-z-donkamy-planuye-rik-tradytsiyi-zirok-na-zymovi-sviata-3251015.html",
+   "ts": "17:30",
+   "age": 14
+  },
+  {
+   "t": "Рятівні супи на 1 січня: 4 легкі рецепти, які миттєво повертають до життя після застілля",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/ryativni-supi-1-sichnya-4-legki-retsepti-pislya-zastillya_n3237210",
+   "ts": "17:30",
+   "age": 14
+  },
+  {
+   "t": "Лише пауза перед ескалацією: військовий пояснив пастку перемир'я з Росією",
+   "c": "war",
+   "s": "24 канал",
+   "u": "https://24tv.ua/lishe-pauza-pered-eskalatsiyeyu-viyskoviy-poyasniv-pastku-peremirya_n3237189",
+   "ts": "17:29",
+   "age": 15
+  },
+  {
+   "t": "Трамп хоче застосувати антикомуністичний закон 1954 року для боротьби з Кубою",
+   "c": "politics",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/world/geopolitics/tramp-planuye-zastosuvati-zakon-1954-roku-proti-pov-yazanih-iz-kuboyu-organizaciy-50672530.html",
+   "ts": "17:27",
    "age": 17
   },
   {
-   "t": "Автономне пентестування на основі штучного інтелекту в 2027 році: чому доказ експлойту перевищує кількість вразливостей",
-   "c": "cyber",
-   "s": "The Hacker News",
-   "u": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
-   "ts": "13:30",
-   "age": 17
-  },
-  {
-   "t": "Справа про смертельне побиття Володимира Єрещенка: МОН визначить, що таке аморальний проступок керівника школи",
-   "c": "society",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/kyiv/1472491-sprava-pro-smertelne-pobitta-volodimira-eresenka-mon-viznacit-so-take-amoralnij-prostupok-kerivnika-skoli/",
-   "ts": "13:28",
-   "age": 18
-  },
-  {
-   "t": "Сі вразив заявою щодо Тайваню, який Трамп \"приєднав\" до Китаю: що за цим приховано",
+   "t": "Після новорічного караоке зник голос: чому шепотіти ще гірше, ніж говорити",
    "c": "ukraine",
    "s": "ТСН",
-   "u": "https://tsn.ua/politika/si-vrazyv-zaiavoiu-shchodo-tayvaniu-iakyy-tramp-pryyednav-do-kytaiu-shcho-za-tsym-prykhovano-3257651.html",
-   "ts": "13:28",
-   "age": 19
+   "u": "https://tsn.ua/zdorovya/pislia-novorichnoho-karaoke-znyk-holos-chomu-shepotity-shche-hirshe-niz-hovoryty-3257739.html",
+   "ts": "17:24",
+   "age": 20
   },
   {
-   "t": "Зеленський: Росія щомісяця втрачає понад 50 тисяч військових, а мобілізує – понад 40 тисяч",
+   "t": "\"Жодного справжнього припинення вогню\": на півдні росіяни не припиняли штурмів і атак дронами",
    "c": "war",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2027/01/01/8070340/",
-   "ts": "13:28",
-   "age": 19
-  },
-  {
-   "t": "Від Лондона до Гавани. Новий 2027 рік зустріли у світі феєрверками, купаннями та смаженням свині — фоторепортаж",
-   "c": "ukraine",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/world/countries/noviy-rik-2027-zmi-pokazali-yak-svyatkuvali-u-sviti-zokrema-u-kiyevi-ta-gavani-50672484.html",
-   "ts": "13:28",
-   "age": 19
-  },
-  {
-   "t": "Мандарини, солодощі та листівки на позиції: нашим бійцям було чим зустрічати Новий рік",
-   "c": "war",
-   "s": "АрміяInform",
-   "u": "https://armyinform.com.ua/2027/01/01/mandaryny-solodoshhi-ta-lystivky-na-pozycziyi-nashym-bijczyam-bulo-chym-zustrichaty-novyj-rik/",
-   "ts": "13:26",
-   "age": 21
-  },
-  {
-   "t": "Чи працює програма Зимова підтримка з 1 січня і хто може отримати 1000 грн",
-   "c": "tech",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/ukraine/events/zimova-pidtrimka-1000-grn-z-1-sichnya-2027-kogo-ohopit-pidtrimka-ta-yak-vidbuvatimutsya-viplati-50672358.html",
-   "ts": "13:25",
+   "s": "24 канал",
+   "u": "https://24tv.ua/rosiyani-prodovzhuvali-obstrili-shturmi-pid-chas-novorichnogo_n3237228",
+   "ts": "17:22",
    "age": 22
   },
   {
-   "t": "Уже не 19 січня: коли українці святкуватимуть Водохреще 2027 року",
-   "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/other/uze-ne-19-sichnia-koly-ukrayintsi-sviatkuvatymut-vodokhreshche-2027-roku-3228283.html",
-   "ts": "13:23",
-   "age": 24
+   "t": "Сибіга поділився очікуваннями від головування Литви у Раді Євросоюзу",
+   "c": "eupo",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/news/2027/01/01/8070369/",
+   "ts": "17:22",
+   "age": 22
   },
   {
-   "t": "Формують ударні кулаки: Денисюк пояснив, що роблять росіяни під прикриттям перемир'я",
+   "t": "Біле пластикове підвіконня вже не в моді: три стильні альтернативи, які зроблять інтер’єр дорожчим на вигляд",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/other/bile-plastykove-pidvikonnia-vze-ne-v-modi-try-stylni-alternatyvy-iaki-zrobliat-interyer-dorozchym-na-vyhliad-3251851.html",
+   "ts": "17:21",
+   "age": 23
+  },
+  {
+   "t": "Кримський міст зазнав кілька хвиль атак ракетами та БпЛА: у якому він стані",
    "c": "war",
    "s": "24 канал",
-   "u": "https://24tv.ua/formuyut-udarni-kulaki-shho-roblyat-rosiyani-pid-chas-peremirya_n3237097",
-   "ts": "13:23",
+   "u": "https://24tv.ua/udar-po-krimskomu-mostu-16112026-shho-zaraz-vidbuvayetsya-krimskomu_n3181369",
+   "ts": "17:20",
    "age": 24
   },
   {
-   "t": "Коли святкують Новий рік: чому дата припадає на 1 січня та як виникло свято",
+   "t": "На сімейному святі. Арнольд Шварценеггер зустрівся з колишньою дружиною Марією Шрайвер",
    "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/tsikavinki/koly-sviatkuiut-novyy-rik-chomu-data-prypadaye-na-1-sichnia-ta-iak-vynyklo-sviato-3216751.html",
-   "ts": "13:22",
+   "s": "NV",
+   "u": "https://life.nv.ua/ukr/znamenitosti/arnold-shvarcenegger-vozz-yednavsya-z-ditmi-ta-kolishnoyu-druzhinoyu-mariyeyu-shrayver-na-simeynomu-svyati-50672523.html",
+   "ts": "17:19",
    "age": 25
   },
   {
-   "t": "Власні агенти штучного інтелекту ProjectDiscovery вставляють код для крадіжки облікових даних у шаблони ядер",
-   "c": "cyber",
-   "s": "The Hacker News",
-   "u": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
-   "ts": "13:20",
-   "age": 27
+   "t": "ByteDance, власниця TikTok, розробила віртуальний світ, де роботи вчаться діяти в реальності",
+   "c": "tech",
+   "s": "AIN.UA",
+   "u": "https://ain.ua/2026/12/31/kompaniia-vlasnik-tiktok-rozrobiv-virtualnii-svit-de-roboti-vcatsia-diiati-v-realnosti/",
+   "ts": "17:18",
+   "age": 26
   },
   {
-   "t": "На фронті загинув закарпатець Владислав Плешинець",
-   "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/uzhhorod/1472514-na-fronti-zaginuv-zakarpatec-vladislav-plesinec/",
-   "ts": "13:20",
-   "age": 27
-  },
-  {
-   "t": "На Тернопільщині першою у новорічну ніч народилася дівчинка",
-   "c": "health",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/ternopil/1472509-persou-na-ternopilsini-u-novoricnu-nic-narodilasa-divcinka/",
-   "ts": "13:20",
-   "age": 27
-  },
-  {
-   "t": "Легенди збірної Бразилії Роналдо і Роберто Карлос разом володітимуть клубом",
-   "c": "sport",
+   "t": "Забудьте про одну люстру: як оновити кімнату світлом без дорогого ремонту",
+   "c": "ukraine",
    "s": "24 канал",
-   "u": "https://24tv.ua/ronaldo-roberto-karlos-kupili-futbolniy-klub-braziliyi_n3237079",
-   "ts": "13:20",
-   "age": 27
+   "u": "https://24tv.ua/osvitlennya-kimnati-yak-vidmovitisya-vid-odniyeyi-lyustri-zrobiti_n3237230",
+   "ts": "17:17",
+   "age": 26
   },
   {
-   "t": "Більше енергії з кожного метра: як новітні панелі LONGi монетизують промислові СЕС. Кейс ETL GROUP на 2,41 МВт",
-   "c": "economy",
-   "s": "NV",
-   "u": "https://biz.nv.ua/ukr/markets/vidklyuchennya-svitla-yak-sonyachni-paneli-longi-ta-keys-etl-group-okupayutsya-za-2-roki-50666813.html",
-   "ts": "13:20",
-   "age": 27
-  },
-  {
-   "t": "Штучний інтелект прискорив розмінування України у п'ять разів – як це працює",
-   "c": "ai",
-   "s": "24 канал",
-   "u": "https://24tv.ua/shi-dlya-poshuku-min-ukrayini-yak-pratsyuyut-tehnologiyi-halo_n3237096",
-   "ts": "13:19",
-   "age": 27
-  },
-  {
-   "t": "Оля Цибульська в розкішному образі влаштувала вінтажну фотосесію",
+   "t": "Ксенія Мішина знялася топлес у пишній білій спідниці: ефектні кадри",
    "c": "ukraine",
    "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/celebrities/_olya-cibulska-v-rozkishnomu-obrazi-vlashtuvala-vintazhnu-fotosesiyu/1265488",
-   "ts": "13:19",
-   "age": 28
+   "u": "https://gazeta.ua/articles/celebrities/_kseniya-mishina-znyalasya-toples-u-pishnij-bilij-spidnici-efektni-kadri/1265515",
+   "ts": "17:15",
+   "age": 29
+  },
+  {
+   "t": "Дедлайн 5 січня: якому бізнесу загрожує втрата критичності та бронювання працівників",
+   "c": "war",
+   "s": "24 канал",
+   "u": "https://24tv.ua/bronyuvannya-pratsivnikiv-do-5-sichnya-hto-rizikuye-vtratiti_n3236843",
+   "ts": "17:15",
+   "age": 29
+  },
+  {
+   "t": "Трамп може ввести війська ще до однієї країни: що відомо",
+   "c": "war",
+   "s": "ТСН",
+   "u": "https://tsn.ua/svit/tramp-moze-vvesty-viyska-shche-do-odniyeyi-krayiny-shcho-vidomo-3257731.html",
+   "ts": "17:13",
+   "age": 31
+  },
+  {
+   "t": "Земля опинилася на найближчій відстані до Сонця за цілий рік: чому не стає тепліше",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/zblizhennya-zemli-iz-sontsem-koli-planeta-proyde-perigeliy-chomu_n3236458",
+   "ts": "17:12",
+   "age": 32
+  },
+  {
+   "t": "Моя версія новорічного звернення",
+   "c": "sport",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/opinion/prognoz-po-viyni-na-2027-krimskiy-mist-bude-zruynovaniy-ukrajinska-balistika-nishchitime-rosiyu-50672528.html",
+   "ts": "17:12",
+   "age": 32
+  },
+  {
+   "t": "«Начмед» рятував життя у ЗСУ, а нині продовжує захищати Україну в підрозділі поліції на Краматорському напрямку",
+   "c": "war",
+   "s": "АрміяInform",
+   "u": "https://armyinform.com.ua/2027/01/01/nachmed-ryatuvav-zhyttya-u-zsu-a-nyni-prodovzhuye-zahyshhaty-ukrayinu-v-pidrozdili-policziyi-na-kramatorskomu-napryamku/",
+   "ts": "17:11",
+   "age": 33
+  },
+  {
+   "t": "Який салат найважчий для застілля: відповідь здивує",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/food/iakyy-salat-nayvazchyy-dlia-zastillia-vidpovid-zdyvuye-3254743.html",
+   "ts": "17:08",
+   "age": 35
+  },
+  {
+   "t": "7 речей, які варто зробити 1 січня, щоб новий рік був успішним",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/other/7-rechey-iaki-varto-zrobyty-1-sichnia-shchob-novyy-rik-buv-uspishnym-3257143.html",
+   "ts": "17:06",
+   "age": 38
+  },
+  {
+   "t": "Відвідайте цей собор в Іспанії: там майже 600 років зберігається Святий Грааль",
+   "c": "science",
+   "s": "24 канал",
+   "u": "https://24tv.ua/de-zberigayetsya-svyatiy-graal-istoriya-de-pobachiti-chashu-isusa_n3237222",
+   "ts": "17:05",
+   "age": 39
+  },
+  {
+   "t": "Це — найбільша мрія Кремля: ексміністр оборони України розповів про плани Путіна",
+   "c": "war",
+   "s": "ТСН",
+   "u": "https://tsn.ua/svit/tse-naybilsha-mriia-kremlia-eksministr-oborony-ukrayiny-rozpoviv-pro-platy-putina-3257727.html",
+   "ts": "17:01",
+   "age": 42
+  },
+  {
+   "t": "Це 4 найбажаніші дизайни манікюру у 2027 році: модно і стильно",
+   "c": "economy",
+   "s": "24 канал",
+   "u": "https://24tv.ua/modniy-manikyur-2027-4-dizayni-yaki-vi-zahochete-obrati-prosto_n3237101",
+   "ts": "17:00",
+   "age": 44
   }
  ]
 };
