@@ -1,22 +1,22 @@
 {
  "ok": true,
- "updated": "13:49, 01.01.2027",
- "count24": 13,
+ "updated": "11:35, 02.01.2027",
+ "count24": 5,
  "items": [
+  {
+   "t": "Новий набір експлойтів d0wnp0ur націлений на користувачів iOS 27 через зламані веб-сайти без взаємодії з користувачем",
+   "s": "The Hacker News",
+   "u": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
+  },
+  {
+   "t": "Новий набір експлойтів для iOS «d0wnp0ur» націлений на iPhone для крадіжки сеансових файлів cookie",
+   "s": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
+  },
   {
    "t": "Автономне пентестування на основі штучного інтелекту в 2027 році: чому доказ експлойту перевищує кількість вразливостей",
    "s": "The Hacker News",
    "u": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html"
-  },
-  {
-   "t": "Власні агенти штучного інтелекту ProjectDiscovery вставляють код для викрадення облікових даних у шаблони ядер",
-   "s": "The Hacker News",
-   "u": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
-  },
-  {
-   "t": "Foxit підтверджує злом консолі адміністратора та закликає користувачів Microsoft Entra відкликати секрети програми",
-   "s": "The Hacker News",
-   "u": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
   }
  ],
  "note": "Моніторинг BleepingComputer · The Hacker News · без ключів."

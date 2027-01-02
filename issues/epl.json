@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated": "13:49, 01.01.2027",
+ "updated": "11:35, 02.01.2027",
  "season": "2026/27",
  "table": [
   {
@@ -23,15 +23,15 @@
   },
   {
    "rank": 4,
-   "team": "Ліверпуль",
-   "played": 18,
+   "team": "Лідс",
+   "played": 19,
    "pts": 33
   },
   {
    "rank": 5,
-   "team": "Лідс",
+   "team": "Ліверпуль",
    "played": 18,
-   "pts": 30
+   "pts": 33
   },
   {
    "rank": 6,
@@ -42,19 +42,19 @@
  ],
  "news": [
   {
-   "t": "Перед Чемпіонатом світу з регбі 2027 року Англія прийматиме Ірландію, Францію та Італію",
+   "t": "Індію закликали дати Суоряванші, 15, тестовий дебют проти Австралії",
    "s": "Sky Sports",
-   "u": "https://www.skysports.com/rugby-union/news/12040/13629058/england-to-host-ireland-france-and-italy-at-twickenhams-allianz-stadium-this-year-ahead-of-2027-rugby-world-cup"
+   "u": "https://www.skysports.com/cricket/news/12040/13629301/india-urged-to-give-vaibhav-sooryavanshi-15-test-debut-vs-australia-with-greg-chappell-saying-he-could-win-match-on-his-own"
   },
   {
-   "t": "«Бенгалс» здобули титул чемпіона АФК «Північ», оскільки «Чейз» домінує над «Воронами».",
+   "t": "Радукану повертається до перемоги, коли Великобританія перемагає Францію на United Cup",
    "s": "Sky Sports",
-   "u": "https://www.skysports.com/nfl/news/12040/13629032/nfl-cincinnati-bengals-win-afc-north-as-jamarr-chase-and-joe-burrow-star-in-overtime-win-over-baltimore-ravens"
+   "u": "https://www.skysports.com/tennis/news/12040/13629276/emma-raducanu-makes-winning-return-for-great-britain-at-united-cup-before-arthur-fery-earns-6-0-6-0-victory"
   },
   {
-   "t": "Коли команди Формули-1 випустять 2027 автомобілі та лівреї?",
+   "t": "\"Кадр з турніру!\" - Блиск Радукану піднімає команду Великобританії на ноги!",
    "s": "Sky Sports",
-   "u": "https://www.skysports.com/f1/news/12040/13625328/f1-2027-car-and-livery-launch-dates-and-schedule-for-new-formula-1-season-including-f1-the-show-in-milan"
+   "u": "https://www.skysports.com/watch/video/13629294/united-cup-emma-raducanus-brilliant-shot-gets-team-gb-on-their-feet"
   }
  ]
 }
