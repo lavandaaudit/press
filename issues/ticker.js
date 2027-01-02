@@ -1,247 +1,247 @@
 window.IBONARIUM_TICKER = {
- "updatedAt": "2027-01-02T05:18:43+02:00",
- "feedsOk": 39,
+ "updatedAt": "2027-01-02T11:33:43+02:00",
+ "feedsOk": 40,
  "feedsTotal": 55,
  "items": [
   {
-   "t": "Помер Стюарт Бренд, творець «Каталогу всієї Землі».",
-   "c": "books",
-   "s": "NYT Books",
-   "u": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
-   "ts": "05:13",
-   "age": 4
+   "t": "Південна Корея може повернути обмеження цін на пальне через удари по Ірану",
+   "c": "economy",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1472746-pivdenna-korea-moze-povernuti-obmezenna-cin-na-palne-cerez-udari-po-iranu/",
+   "ts": "11:32",
+   "age": 1
   },
   {
-   "t": "Новий голова Комітету Сенату у справах збройних сил критикує страйки.",
-   "c": "politics",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-incoming-chair-of-the-senate-armed-forces-committee-criticizes-the-strikes",
-   "ts": "05:12",
-   "age": 6
+   "t": "На Волині власники елітних авто сплатили понад 6 млн грн транспортного податку",
+   "c": "economy",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/lutsk/1472738-na-volini-vlasniki-elitnih-avto-splatili-ponad-6-mln-grn-transportnogo-podatku/",
+   "ts": "11:32",
+   "age": 1
   },
   {
-   "t": "Трамп заявив, що проведе прес-конференцію в суботу вранці.",
-   "c": "world",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/trump-to-hold-a-news-conference-saturday-morning",
-   "ts": "05:11",
+   "t": "Трамп каже, що США завдали нових авіаударів по Ірану, оскільки Тегеран відповідає за це",
+   "c": "economy",
+   "s": "CNBC",
+   "u": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+   "ts": "11:28",
+   "age": 5
+  },
+  {
+   "t": "Найбільше кукурудзи: аграрії Київщини за минулий рік зібрали майже 4,7 млн тонн урожаю",
+   "c": "ukraine",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/kyiv/1472730-najbilse-kukurudzi-agrarii-kiivsini-za-minulij-rik-zibrali-majze-47-mln-tonn-urozau/",
+   "ts": "11:28",
+   "age": 5
+  },
+  {
+   "t": "«Його заохочують попросити піти» — зрив, коли клуби націлюються на вашого зіркового гравця",
+   "c": "sport",
+   "s": "BBC Sport",
+   "u": "https://www.bbc.co.uk/sport/football/articles/cvlyy45gxr77o?at_medium=RSS&at_campaign=rss",
+   "ts": "11:26",
    "age": 7
   },
   {
-   "t": "48 годин без масштабних далекобійних ударів: США підбили підсумки перемир’я між Україною та РФ",
+   "t": "\"Росіяни роблять із Донеччиною все, що захочуть\": як провалена логістика підводить фронт",
+   "c": "war",
+   "s": "Українська правда",
+   "u": "https://www.pravda.com.ua/columns/2027/01/02/8070428/",
+   "ts": "11:25",
+   "age": 8
+  },
+  {
+   "t": "Росія знову тероризує Україну дронами: де зараз небезпечно",
+   "c": "war",
+   "s": "24 канал",
+   "u": "https://24tv.ua/karta-trivog-ukrayini-2-sichnya-2027-de-buli-vibuhi-shho-vidomo_n3237371",
+   "ts": "11:25",
+   "age": 8
+  },
+  {
+   "t": "Нові критерії бронювання для IT-компаній досі розробляють. Що кажуть у «Дія.City»?",
+   "c": "tech",
+   "s": "Dev.ua",
+   "u": "https://dev.ua/news/kryterii-broniuvannia-dosi-rozrobliaiut-1798881221",
+   "ts": "11:25",
+   "age": 8
+  },
+  {
+   "t": "Чоловіча естафета на Кубку світу з біатлону в Поклюці: пряма трансляція першої гонки 2027 року",
+   "c": "ukraine",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1472739-colovica-estafeta-na-kubku-svitu-z-biatlonu-v-pokluci-prama-translacia-persoi-gonki-2027-roku/",
+   "ts": "11:24",
+   "age": 8
+  },
+  {
+   "t": "Притягують успіх та гармонію: 4 чоловічі імені, які принесуть удачу у 2027 році",
+   "c": "ukraine",
+   "s": "24 канал",
+   "u": "https://24tv.ua/cholovichi-imena-2027-rotsi-yaki-varianti-prinesut-udachu-yak_n3236586",
+   "ts": "11:24",
+   "age": 9
+  },
+  {
+   "t": "Оновлення в реальному часі: Іран застосовує заходи у відповідь після широкомасштабних американсько-ізраїльських ударів",
+   "c": "war",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes",
+   "ts": "11:23",
+   "age": 10
+  },
+  {
+   "t": "З полону РФ звільнили миколаївського солдата Олега Рачинського",
+   "c": "ukraine",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/mykolaiv/1472736-z-polonu-rf-zvilnili-mikolaivskogo-soldata-olega-racinskogo/",
+   "ts": "11:22",
+   "age": 11
+  },
+  {
+   "t": "В’ячеслав Кравцов розповів, чому у фіналі Холостяк 15 попрощався з обома фіналістками",
+   "c": "ukraine",
+   "s": "NV",
+   "u": "https://life.nv.ua/ukr/znamenitosti/v-yacheslav-kravcov-poyasniv-chomu-u-finali-holostyak-poproshchavsya-z-tetyanoyu-bevz-i-lyubov-yu-konate-50672596.html",
+   "ts": "11:22",
+   "age": 11
+  },
+  {
+   "t": "Що буде, якщо в Німеччині заборонити партію AfD",
+   "c": "eupo",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/opinion/alternativa-dlya-nimechchini-nebezpechna-istorik-rozpoviv-shcho-bude-yakshcho-partiyu-zaboronyat-50672168.html",
+   "ts": "11:21",
+   "age": 12
+  },
+  {
+   "t": "США призупинили підтримку безпечного проходу суден через Ормузьку протоку",
    "c": "war",
    "s": "NV",
-   "u": "https://nv.ua/ukr/ukraine/events/novorichne-peremir-ya-mizh-ukrajinoyu-ta-rosiyeyu-zavershilosya-eucom-pidsumuvali-pidsumki-50672570.html",
-   "ts": "05:05",
+   "u": "https://nv.ua/ukr/world/geopolitics/prohid-cherez-ormuzku-protoku-prizupineno-ssha-zupinili-garantiji-bezpeki-sudnoplavstva-50672599.html",
+   "ts": "11:20",
    "age": 13
   },
   {
-   "t": "«Ми доберемося до них будь-де. Шукаємо креативні варіанти. Нехай будуть до цього готові». Розмова із Загороднюком про війну у 2027-му",
-   "c": "war",
+   "t": "Новини Німеччини: промисловість очікує різкого зростання продажів електромобілів",
+   "c": "eupo",
+   "s": "DW",
+   "u": "https://www.dw.com/en/germany-news-industry-expects-surge-in-electric-vehicle-sales/live-80334754?maca=en-rss-en-all-1573-xml-mrss",
+   "ts": "11:20",
+   "age": 13
+  },
+  {
+   "t": "150 тисяч проб посліду в морозильнику. Як дивна лабораторія в Честері рятує рідкісних тварин світу",
+   "c": "science",
    "s": "NV",
-   "u": "https://nv.ua/ukr/ukraine/events/ukrajinska-balistika-starlink-rol-kitayu-ta-perspektivi-viyni-prognoz-zagorodnyuka-na-2027-50672557.html",
-   "ts": "05:03",
+   "u": "https://techno.nv.ua/ukr/popscience/doslidzhennya-fekaliy-tvarin-ryatuvannya-znikayuchih-vidiv-u-chesterskomu-zooparku-50672278.html",
+   "ts": "11:18",
    "age": 15
   },
   {
-   "t": "У Мережі з’явився допис про Третю світову війну на тлі ударів по Ірану: що відомо",
+   "t": "Айлін, Ервін та Мія: у пологових Черкас назвали популярні імена малюків, які народилися в грудні",
    "c": "ukraine",
-   "s": "ТСН",
-   "u": "https://tsn.ua/svit/u-merezi-ziavyvsia-dopys-pro-tretiu-svitovu-viynu-na-tli-udariv-po-iranu-shcho-vidomo-3257903.html",
-   "ts": "05:00",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/cherkasy/1472731-ajlin-ervin-ta-mia-u-pologovih-cerkas-nazvali-popularni-imena-malukiv-aki-narodilisa-v-grudni/",
+   "ts": "11:17",
+   "age": 16
+  },
+  {
+   "t": "Названо ризиковану страву з морепродуктів, яку король Чарльз сьогодні вже не наважився б скуштувати",
+   "c": "ukraine",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/food/eat/korol-charlz-yak-zminivsya-yogo-racion-z-1995-roku-ta-riziki-menyu-v-irlandiji-50671891.html",
+   "ts": "11:15",
    "age": 18
   },
   {
-   "t": "Брайтон – Манчестер Юнайтед: Прем’єр-ліга – команди, прогноз, склади",
-   "c": "world",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
-   "ts": "04:43",
-   "age": 35
-  },
-  {
-   "t": "У Києві пролунали вибухи: столицю атакували реактивні БпЛА",
-   "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/vibuhi-kiyevi-2-sichnya-shho-vidomo-pro-ataku-reaktivnih-bpla_n3237406",
-   "ts": "04:43",
-   "age": 35
-  },
-  {
-   "t": "Прихована мобілізація та зникнення чоловіків: Братчук розкрив, звідки Росія поповнює армію",
-   "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/prihovana-mobilizatsiya-rosiyi-bratchuk-rozkriv-yak-kreml-popovnyuye_n3236938",
-   "ts": "04:30",
-   "age": 48
-  },
-  {
-   "t": "У Києві двічі за ніч після \"новорічного\" перемир'я оголошували тривогу: в столиці лунали вибухи",
-   "c": "war",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2027/01/02/8070408/",
-   "ts": "04:28",
-   "age": 50
-  },
-  {
-   "t": "Критики кажуть, що літературний журнал Роксани Гей видалив роботи, позначені як такі, що використовують штучний інтелект",
-   "c": "books",
-   "s": "NYT Books",
-   "u": "https://www.nytimes.com/2027/01/01/books/roxane-gay-rumpus-ai-writing-removal.html",
-   "ts": "04:23",
-   "age": 55
-  },
-  {
-   "t": "США скинули «матір усіх бомб» на базу КВІР в Ірані",
-   "c": "war",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/world/geopolitics/ssha-zastosuvali-gbu-43-b-moab-potuzhna-aviabomba-vikoristana-pri-udarah-po-iranu-50672568.html",
-   "ts": "04:18",
-   "age": 60
-  },
-  {
-   "t": "Удар по бункеру Хаменеї, гучна заява Айзенкота та імпічмент Трампу: про що пишуть світові ЗМІ",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/nova-ataka-po-iranu-shho-pishut-svitovi-zmi-pro-trampa-izrayil_n3237404",
-   "ts": "04:17",
-   "age": 61
-  },
-  {
-   "t": "Мчить у повітрі на 200 км/год. Китай створив фантастичну машину без жодного колеса",
-   "c": "ukraine",
-   "s": "NV",
-   "u": "https://techno.nv.ua/ukr/innovations/misyachniy-transport-na-magnitniy-levitaciji-kitayski-inzheneri-protestuvali-prototip-50672241.html",
-   "ts": "04:09",
-   "age": 69
-  },
-  {
-   "t": "Айзенкот ізраїльтянам: готуйтеся до «важких днів» війни з Іраном",
-   "c": "war",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-eisenkot-warning.html",
-   "ts": "04:08",
-   "age": 69
-  },
-  {
-   "t": "У Балаклії на Харківщині росіяни вдарили по цивільному підприємтсву: виникла пожежа",
-   "c": "ukraine",
-   "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2027/01/02/8070409/",
-   "ts": "04:08",
-   "age": 70
-  },
-  {
-   "t": "Українська блогерка посвітила стрункою фігурою в бікіні: фото",
-   "c": "culture",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/celebrities/_ukrayinska-blogerka-posvitila-strunkoyu-figuroyu-v-bikini-foto/1265522",
-   "ts": "04:06",
-   "age": 71
-  },
-  {
-   "t": "Франція хвилюється через «безпрецедентний» шторм «Ерік», який залишив без світла 550 000 людей",
+   "t": "У Канаді запустили контрпетицію у відповідь на заклик не допомагати \"корумпованій\" Україні",
    "c": "eupo",
-   "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
-   "ts": "04:06",
-   "age": 72
+   "s": "Європейська правда",
+   "u": "https://www.eurointegration.com.ua/news/2027/01/2/7253170/",
+   "ts": "11:15",
+   "age": 18
   },
   {
-   "t": "Кханна закликає ввести статті щодо імпічменту Трампа.",
-   "c": "world",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khanna-calls-for-impeachment-articles-against-trump",
-   "ts": "03:54",
-   "age": 84
-  },
-  {
-   "t": "Кілька годин тому фактичний лідер Саудівської Аравії намагався перешкодити Трампу відновити масштабні удари.",
-   "c": "world",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/hours-ago-the-de-facto-saudi-leader-tried-to-stop-trump-from-resuming-major-strikes",
-   "ts": "03:54",
-   "age": 84
-  },
-  {
-   "t": "Поліція та вибухотехнічні групи обшукують місця в Ізраїлі.",
-   "c": "society",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/police-and-bomb-disposal-teams-scour-sites-in-israel",
-   "ts": "03:53",
-   "age": 85
-  },
-  {
-   "t": "Всередині найбільшого українського контрнаступу року",
-   "c": "ukraine",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
-   "ts": "03:53",
-   "age": 85
-  },
-  {
-   "t": "Прем’єр-міністр Лівану закликає «переважати розум».",
+   "t": "Іран готував замахи на Трампа, членів його родини й уряду: у розвідці викрили плани КВІР",
    "c": "politics",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/lebanons-prime-minister-calls-for-reason-to-prevail",
-   "ts": "03:53",
-   "age": 85
+   "s": "24 канал",
+   "u": "https://24tv.ua/rozvidka-ssha-rozkrila-plani-iranu-vbiti-trampa-chleniv-uryadu_n3237479",
+   "ts": "11:13",
+   "age": 20
   },
   {
-   "t": "Новий набір експлойтів d0wnp0ur націлений на користувачів iOS 27 через зламані веб-сайти без взаємодії з користувачем",
-   "c": "cyber",
-   "s": "The Hacker News",
-   "u": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
-   "ts": "03:52",
-   "age": 85
-  },
-  {
-   "t": "Кувейт заявляє, що перехоплює ракетні атаки з боку Ірану.",
+   "t": "Навіть під бій курантів лізли на смерть: дронарі СБС уразили 585 окупантів за дві доби",
    "c": "war",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
-   "ts": "03:52",
-   "age": 86
+   "s": "АрміяInform",
+   "u": "https://armyinform.com.ua/2027/01/02/navit-pid-bij-kurantiv-lizly-na-smert-dronari-sbs-urazyly-585-okupantiv-za-dvi-doby/",
+   "ts": "11:11",
+   "age": 22
   },
   {
-   "t": "Центральне командування США повідомляє, що удари по Корпусу вартових Ісламської революції Ірану тривають.",
-   "c": "world",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/us-central-command-says-strikes-against-irans-islamic-revolutionary-guard-corps-are-ongoing",
-   "ts": "03:51",
-   "age": 87
+   "t": "В Одесі гримлять вибухи",
+   "c": "ukraine",
+   "s": "ТСН",
+   "u": "https://tsn.ua/ukrayina/v-odesi-hrymliat-vybukhy-3258015.html",
+   "ts": "11:10",
+   "age": 23
   },
   {
-   "t": "Хегсет каже, що дані розвідки свідчать про «ненаситний апетит Ірану до терору».",
-   "c": "world",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/hegseth-says-intelligence-shows-irans-insatiable-appetite-for-terror",
-   "ts": "03:50",
-   "age": 88
+   "t": "Скільки кави можна випивати на день і яка її користь: лікарі дали остаточну відповідь",
+   "c": "health",
+   "s": "ТСН",
+   "u": "https://tsn.ua/other/skilky-kavy-mozna-vypyvaty-na-den-i-iaka-yiyi-koryst-likari-daly-ostatochnu-vidpovid-3257531.html",
+   "ts": "11:10",
+   "age": 23
   },
   {
-   "t": "Саудівська Аравія закликає до деескалації.",
-   "c": "world",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/saudi-arabia-urges-de-escalation",
-   "ts": "03:50",
-   "age": 88
+   "t": "Що врятує економіку України від глибокого спаду — макропрогноз на 2027 рік",
+   "c": "economy",
+   "s": "NV",
+   "u": "https://biz.nv.ua/ukr/economics/ekonomika-ukrajini-2027-prognoz-vvp-inflyaciji-ta-kursu-dolara-tri-scenariji-50671178.html",
+   "ts": "11:10",
+   "age": 23
   },
   {
-   "t": "Після поспішного вступу у війну почалися нові страйки.",
+   "t": "Смертельна ДТП за участі посадовця ОВА Мізіка і подружжя: що розповіли адвокати обох сторін",
+   "c": "ukraine",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/poltava/1472006-smertelna-dtp-za-ucasti-posadovca-ova-mizika-i-podruzza-so-rozpovili-advokati-oboh-storin/",
+   "ts": "11:05",
+   "age": 28
+  },
+  {
+   "t": "Побачимо це на стелах заправок: Пендзин попередив про наслідки війни з Іраном для України",
+   "c": "economy",
+   "s": "24 канал",
+   "u": "https://24tv.ua/viyna-ssha-proti-iranu-2027-rotsi-yak-zminyatsya-tsini-palne_n3237458",
+   "ts": "11:04",
+   "age": 29
+  },
+  {
+   "t": "Іран обіцяє військову відповідь після нових нападів США та Ізраїлю на ключових посадових осіб",
    "c": "war",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/renewed-strikes-follow-a-rushed-entry-into-war",
-   "ts": "03:50",
-   "age": 88
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss",
+   "ts": "11:03",
+   "age": 30
   },
   {
-   "t": "Йорданія каже, що їй загрожує ракетний удар.",
-   "c": "war",
-   "s": "NYT World",
-   "u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jordan-says-it-is-facing-a-missile-attack",
-   "ts": "03:49",
-   "age": 89
+   "t": "Чотири українські тенісистки отримали перших суперниць на турнірі WTA в Брисбені: хто з ким зіграє",
+   "c": "sport",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/sport/1472548-cotiri-ukrainski-tenisistki-otrimali-persih-supernic-na-turniri-wta-v-brisbeni-hto-z-kim-zigrae/",
+   "ts": "11:01",
+   "age": 31
+  },
+  {
+   "t": "Чотири прості звички допоможуть подовжити життя вашого павербанка",
+   "c": "economy",
+   "s": "24 канал",
+   "u": "https://24tv.ua/yak-podovzhiti-zhittya-paverbanka-pravila-zaryadzhannya-zberigannya_n3234153",
+   "ts": "11:01",
+   "age": 32
   }
  ]
 };
