@@ -1,247 +1,247 @@
 window.IBONARIUM_TICKER = {
- "updatedAt": "2027-01-02T00:06:23+02:00",
+ "updatedAt": "2027-01-02T03:36:33+02:00",
  "feedsOk": 40,
  "feedsTotal": 55,
  "items": [
   {
-   "t": "Завершилось новорічне перемир'я, США вже обговорюють з Україною та РФ нові обміни. 1774 день війни",
+   "t": "Дипломатичний шлях з Іраном на цьому етапі вичерпано",
    "c": "war",
    "s": "Суспільне",
-   "u": "https://suspilne.media/1472664-zaversilos-novoricne-peremira-ssa-vze-obgovoruut-z-ukrainou-ta-rf-novi-obmini-1774-den-vijni/",
-   "ts": "00:00",
-   "age": 6
+   "u": "https://suspilne.media/1472675-diplomaticnij-slah-z-iranom-na-comu-etapi-vicerpano-ajzenkot/",
+   "ts": "03:33",
+   "age": 2
   },
   {
-   "t": "Віталій Миколенко пропустить наступний матч АПЛ через перебір жовтих карток",
-   "c": "sport",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1472665-vitalij-mikolenko-propustit-nastupnij-matc-apl-cerez-perebir-zovtih-kartok/",
-   "ts": "23:59",
-   "age": 6
+   "t": "Новий голова Комітету Сенату зі збройних сил критикує страйки.",
+   "c": "war",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-incoming-chair-of-the-senate-armed-forces-committee-criticizes-the-strikes",
+   "ts": "03:33",
+   "age": 2
   },
   {
-   "t": "Податок за \"зайві\" метри зріс: скільки доведеться платити у 2027 році",
+   "t": "\"Скрізь дістають наші пазурі\": Братчук пояснив, як Україна відрізає Крим від Росії",
    "c": "economy",
    "s": "24 канал",
-   "u": "https://24tv.ua/podatok-neruhomist-2027-rotsi-skilki-platiti-za-zhitlo_n3237379",
-   "ts": "23:55",
+   "u": "https://24tv.ua/izolyatsiya-krimu-udari-po-logistitsi-rosiyi-bratchuk-poyasniv_n3236933",
+   "ts": "03:33",
+   "age": 3
+  },
+  {
+   "t": "Демократи погрожують припинити фінансування через війну.",
+   "c": "war",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/democrats-threaten-to-withhold-funding-over-war",
+   "ts": "03:31",
+   "age": 4
+  },
+  {
+   "t": "Державний департамент підвищує ОАЕ порада для подорожей до рівня 4, «не подорожувати».",
+   "c": "world",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/state-department-raises-uae-travel-advisory-to-level-4-do-not-travel",
+   "ts": "03:30",
+   "age": 5
+  },
+  {
+   "t": "Хегсет каже, що дані розвідки свідчать про «ненаситний апетит Ірану до терору».",
+   "c": "world",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/hegseth-says-intelligence-shows-irans-insatiable-appetite-for-terror",
+   "ts": "03:29",
+   "age": 7
+  },
+  {
+   "t": "В іранських ЗМІ починають з’являтися повідомлення про загиблих і поранених.",
+   "c": "world",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/reports-of-deaths-and-injuries-begin-to-surface-in-iranian-media",
+   "ts": "03:25",
    "age": 10
   },
   {
-   "t": "США завдали удару по військових об'єктах на Кубі: останні заяви Білого дому та світу",
+   "t": "Йорданія каже, що їй загрожує ракетний удар.",
    "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/ssha-zavdali-udaru-po-kubi-28-grudnya-2026-shho-zaraz-vidomo_n3234167",
-   "ts": "23:55",
-   "age": 11
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jordan-says-it-is-facing-a-missile-attack",
+   "ts": "03:24",
+   "age": 12
   },
   {
-   "t": "Військові розкрили деталі зачистки прикордонної Гоптівки",
+   "t": "Військове командування Іраку повідомляє про напади на сайти, що належать ополченцям, пов’язаним з Іраном.",
    "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/goptivka-ne-bula-vtrachena-58-brigadi-rozpovili-pro-zachistku_n3237378",
-   "ts": "23:53",
-   "age": 13
-  },
-  {
-   "t": "Моя найкраща подруга тричі намагалася стати моєю сурогатною матір’ю після того, як рак залишив мене безплідним",
-   "c": "health",
-   "s": "BBC Health",
-   "u": "https://www.bbc.co.uk/news/articles/cqe9kepynk38o?at_medium=RSS&at_campaign=rss",
-   "ts": "23:49",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran",
+   "ts": "03:20",
    "age": 16
   },
   {
-   "t": "Rose Bowl вперше зупинився через торнадо та проливний дощ, який обрушився на Лос-Анджелес",
-   "c": "world",
-   "s": "BBC World",
-   "u": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-   "ts": "23:48",
+   "t": "Критики стверджують, що літературний журнал Роксани Гей видалив твори, позначені як такі, що використовують штучний інтелект",
+   "c": "books",
+   "s": "NYT Books",
+   "u": "https://www.nytimes.com/2027/01/01/books/roxane-gay-rumpus-ai-writing-removal.html",
+   "ts": "03:19",
    "age": 17
   },
   {
-   "t": "Продажі квитків у кіно досягли максимуму за 7 років. Але свято може бути коротким.",
-   "c": "economy",
-   "s": "NYT Business",
-   "u": "https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html",
-   "ts": "23:45",
-   "age": 20
+   "t": "Після поспішного вступу у війну почалися нові страйки.",
+   "c": "war",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/renewed-strikes-follow-a-rushed-entry-into-war",
+   "ts": "03:18",
+   "age": 17
   },
   {
-   "t": "\"Шахеди\", які розрізають метал: \"Флеш\" попередив про нову загрозу",
-   "c": "economy",
-   "s": "ТСН",
-   "u": "https://tsn.ua/ato/shakhedy-iaki-rozrizaiut-metal-flesh-poperedyv-pro-novu-zahrozu-3257843.html",
-   "ts": "23:43",
+   "t": "Міндіч, Дука, Тимошенко і крокодил. Топ-10 найгучніших корупційних скандалів 2026 року",
+   "c": "society",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/ukraine/politics/korupciyni-skandali-2026-10-nayguchnishih-rozsliduvan-nabu-ta-sap-50672238.html",
+   "ts": "03:18",
+   "age": 18
+  },
+  {
+   "t": "Ще одне сонячне затемнення? П’ять небесних яскравих моментів, яких варто очікувати у 2027 році",
+   "c": "science",
+   "s": "BBC Science",
+   "u": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss",
+   "ts": "03:17",
+   "age": 19
+  },
+  {
+   "t": "Саудівська Аравія закликає до деескалації.",
+   "c": "world",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/saudi-arabia-urges-de-escalation",
+   "ts": "03:14",
    "age": 22
   },
   {
-   "t": "Кремлівські куранти замовкли: росіяни заговорили про лихе передвістя",
-   "c": "ukraine",
+   "t": "Рада безпеки Ірану намагається заспокоїти своїх громадян.",
+   "c": "world",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/irans-security-council-tries-to-reassure-its-citizens",
+   "ts": "03:12",
+   "age": 23
+  },
+  {
+   "t": "Авіаудари по Тегерану спрямовані проти вищого керівництва Ірану",
+   "c": "war",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-leaders.html",
+   "ts": "03:10",
+   "age": 25
+  },
+  {
+   "t": "Кунс називає удари по Ірану «безрозсудною ескалацією».",
+   "c": "world",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/coons-calls-strikes-reckless-escalation",
+   "ts": "03:10",
+   "age": 26
+  },
+  {
+   "t": "Трамп заявив, що США завдали авіаударів по Ірану",
+   "c": "economy",
+   "s": "CNBC",
+   "u": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+   "ts": "03:10",
+   "age": 26
+  },
+  {
+   "t": "Протестувальник бризкає червоною фарбою на картину Ван Гога «Зоряна ніч» у MoMA",
+   "c": "culture",
+   "s": "NYT Arts",
+   "u": "https://www.nytimes.com/2027/01/01/arts/starry-night-paint-protest-moma.html",
+   "ts": "03:08",
+   "age": 27
+  },
+  {
+   "t": "Прем'єр-міністр Лівану закликає «переважати розум».",
+   "c": "politics",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/lebanons-prime-minister-calls-for-reason-to-prevail",
+   "ts": "03:07",
+   "age": 29
+  },
+  {
+   "t": "Каліфорнія постраждала від раптової повені на Новий рік",
+   "c": "world",
+   "s": "Al Jazeera",
+   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+   "ts": "03:07",
+   "age": 29
+  },
+  {
+   "t": "Чи зможе FP-9 дістати до Москви: у Fire Point розповіли про підготовку ракети до бойового застосування",
+   "c": "war",
    "s": "ТСН",
-   "u": "https://tsn.ua/svit/kremlivski-kuranty-zamovkly-rosiiany-zahovoryly-pro-lykhe-peredvistia-3257839.html",
-   "ts": "23:41",
-   "age": 24
+   "u": "https://tsn.ua/zbroya/chy-zmoze-fp-9-distaty-do-moskvy-u-fire-point-rozpovily-pro-pidhotovku-rakety-do-boyovoho-zastosuvannia-3257891.html",
+   "ts": "03:06",
+   "age": 29
   },
   {
-   "t": "Нищівні втрати від дронів ЗСУ: у США заявили, що КНДР модернізує власні безпілотники",
-   "c": "tech",
-   "s": "24 канал",
-   "u": "https://24tv.ua/nishhivni-vtrati-vid-droniv-zsu-ssha-zayavili-shho-kndr-modernizuye_n3237376",
-   "ts": "23:34",
-   "age": 31
-  },
-  {
-   "t": "У Євросоюзі почала діяти повна заборона на імпорт російського скрапленого газу",
-   "c": "eupo",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/1472663-u-evrosouzi-pocala-diati-povna-zaborona-na-import-rosijskogo-skraplenogo-gazu/",
-   "ts": "23:34",
-   "age": 32
-  },
-  {
-   "t": "Луцький салат із сухариками та яєчними млинцями: швидка й легка заміна олів'є після свят",
-   "c": "ukraine",
-   "s": "24 канал",
-   "u": "https://24tv.ua/lutskiy-salat-iz-suharikami-yayechnimi-mlintsyami-prostiy-retsept_n3237288",
-   "ts": "23:33",
+   "t": "Центральне командування США повідомляє, що удари по Корпусу вартових Ісламської революції Ірану тривають.",
+   "c": "world",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/us-central-command-says-strikes-against-irans-islamic-revolutionary-guard-corps-are-ongoing",
+   "ts": "03:03",
    "age": 33
   },
   {
-   "t": "Атаки РФ попри новорічне «перемирʼя». Фронт на Донеччині та Луганщині 2 січня 2027 року",
-   "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/donbas/1472402-ataki-rf-popri-novoricne-peremira-front-na-doneccini-ta-lugansini-2-sicna-2027-roku/",
-   "ts": "23:31",
-   "age": 34
+   "t": "Іран закрив свій повітряний простір.",
+   "c": "world",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/flights-are-suspended-at-tehrans-main-international-airport",
+   "ts": "03:01",
+   "age": 35
   },
   {
-   "t": "Французька поліція розслідує новорічний вибух, у результаті якого постраждали десятки людей",
-   "c": "eupo",
+   "t": "Ізраїль і США розпочали спільну військову операцію проти Ірану",
+   "c": "war",
+   "s": "NV",
+   "u": "https://nv.ua/ukr/world/geopolitics/izrajil-ta-ssha-zavdali-udariv-po-iranu-spilna-viyskova-operaciya-trivaye-50672564.html",
+   "ts": "02:56",
+   "age": 40
+  },
+  {
+   "t": "Сім’ї гори Елгон в Уганді борються за збереження своєї землі",
+   "c": "politics",
    "s": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
-   "ts": "23:27",
-   "age": 38
+   "u": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
+   "ts": "02:55",
+   "age": 41
   },
   {
-   "t": "Валерій Войтовський з Вінниччини повернувся з російського полону",
-   "c": "war",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/vinnytsia/1472662-valerij-vojtovskij-z-vinniccini-povernuvsa-z-rosijskogo-polonu/",
-   "ts": "23:24",
+   "t": "Поліція та вибухотехнічні групи обшукують місця в Ізраїлі.",
+   "c": "society",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/police-and-bomb-disposal-teams-scour-sites-in-israel",
+   "ts": "02:53",
    "age": 42
   },
   {
-   "t": "Риба \"на Шубу\" 15 років лякала шведський флот: неймовірні факти про оселедця",
-   "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/yak-oseledets-15-rokiv-lyakav-shvedskiy-flot-zamist-pidvodnih_n3237297",
-   "ts": "23:23",
-   "age": 43
-  },
-  {
-   "t": "Шкода, що не раніше. П’ять уроків, які я засвоїв цього року",
-   "c": "ukraine",
-   "s": "NV",
-   "u": "https://nv.ua/ukr/blogs/yak-pokrashchiti-svoye-zhittya-5-porad-avtora-bestselera-vitonchene-mistectvo-zabivati-na-vse-50672333.html",
-   "ts": "23:21",
-   "age": 45
-  },
-  {
-   "t": "У Кабміні пропонують повернути обов'язковий техогляд для вживаних авто з-за кордону",
-   "c": "politics",
-   "s": "Gazeta.ua",
-   "u": "https://gazeta.ua/articles/avto/_u-kabmini-proponuyut-povernuti-obovyazkovij-tehoglyad-dlya-vzhivanih-avto-zza-kordonu/1265539",
-   "ts": "23:20",
-   "age": 45
-  },
-  {
-   "t": "Двічі на \"Холостяку\" та невдалий шлюб: цікаві факти про Діану Зотову",
+   "t": "Влучання у дев'ятиповерхівку: ворог атакував житловий масив у Сумах",
    "c": "ukraine",
    "s": "24 канал",
-   "u": "https://24tv.ua/diana-zotova-holostyak-biografiya-divchini-stosunki-iz-kravtsovim_n3235674",
-   "ts": "23:15",
-   "age": 51
+   "u": "https://24tv.ua/vibuhi-sumah-201-vorog-atakuvav-zhitloviy-masiv-vluchiv-bagatopoverhivku_n3237401",
+   "ts": "02:49",
+   "age": 47
   },
   {
-   "t": "Бій, на який чекали фанати боксу: чому Кличко та Джошуа не провели реванш",
-   "c": "sport",
-   "s": "24 канал",
-   "u": "https://24tv.ua/klichko-dzhoshua-revansh-chomu-ne-vidbuvsya-drugiy-biy_n3236270",
-   "ts": "23:12",
-   "age": 54
+   "t": "Кілька годин тому фактичний лідер Саудівської Аравії намагався перешкодити Трампу відновити масштабні удари.",
+   "c": "world",
+   "s": "NYT World",
+   "u": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/hours-ago-the-de-facto-saudi-leader-tried-to-stop-trump-from-resuming-major-strikes",
+   "ts": "02:47",
+   "age": 49
   },
   {
-   "t": "Перед завершенням \"перемир'я\" у Києві та низці областей оголошували тривогу через загрозу балістики",
+   "t": "В армії США назвали новорічне перемир'я в Україні кроком до завершення війни",
    "c": "war",
    "s": "Українська правда",
-   "u": "https://www.pravda.com.ua/news/2027/01/01/8070402/",
-   "ts": "23:11",
-   "age": 55
-  },
-  {
-   "t": "Другий етап \"перемир'я\" завершено: Росія одразу запустила балістику, летять \"Шахеди\"",
-   "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/karta-trivog-ukrayini-2-sichnya-2027-de-buli-vibuhi-shho-vidomo_n3237371",
-   "ts": "23:08",
-   "age": 58
-  },
-  {
-   "t": "Не минуло й хвилини після перемир’я: в Україні оголосили ракетну небезпеку",
-   "c": "war",
-   "s": "ТСН",
-   "u": "https://tsn.ua/ukrayina/v-ukrayini-raketna-nebezpeka-u-pershu-khvylynu-pislia-peremyria-kudy-letiat-rakety-3257831.html",
-   "ts": "23:06",
-   "age": 59
-  },
-  {
-   "t": "Зізнався у почуттях і подарував каблучку. Стало відомо, з ким з учасниць шоу Холостяк 15 В’ячеслав Кравцов побудував стосунки після фіналу",
-   "c": "ukraine",
-   "s": "NV",
-   "u": "https://life.nv.ua/ukr/znamenitosti/holostyak-postshou-v-yacheslav-kravcov-i-diana-zotova-buduyut-stosunki-pislya-finalu-y-dosi-razom-foto-50672551.html",
-   "ts": "23:06",
-   "age": 60
-  },
-  {
-   "t": "Померла письменниця, яка створила бітника та лесбійського детектива",
-   "c": "books",
-   "s": "NYT Books",
-   "u": "https://www.nytimes.com/2027/01/01/books/sandra-scoppettone-dead.html",
-   "ts": "23:04",
-   "age": 62
-  },
-  {
-   "t": "Поки не почалась деменція. Нейробіологи назвали 8 простих хобі, які реально тренують мозок",
-   "c": "science",
-   "s": "NV",
-   "u": "https://techno.nv.ua/ukr/medicine/hobi-dlya-mozku-visim-prostih-zanyat-shcho-zmicnyuyut-kognitivne-zdorov-ya-poradi-vchenih-50672262.html",
-   "ts": "23:03",
-   "age": 63
-  },
-  {
-   "t": "Велика Британія відкликає персонал посольства з Ірану, оскільки Трамп зважує серйозні військові удари",
-   "c": "economy",
-   "s": "CNBC",
-   "u": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
-   "ts": "23:01",
-   "age": 64
-  },
-  {
-   "t": "«Аль-Наср» Кріштіану Роналду перервав рекордну світову серію: команда вперше за 104 матчі не забила в чемпіонаті",
-   "c": "sport",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/sport/1472658-al-nasr-kristianu-ronaldu-perervav-rekordnu-svitovu-seriu-komanda-vperse-za-104-matci-ne-zabila-v-cempionati/",
-   "ts": "23:01",
-   "age": 65
-  },
-  {
-   "t": "\"Нашкодив скрізь, де міг\": військовий пояснив, як новий Конгрес обмежить вплив Трампа",
-   "c": "war",
-   "s": "24 канал",
-   "u": "https://24tv.ua/nashkodiv-skriz-de-mig-viyskoviy-poyasniv-yak-noviy-kongres-obmezhit_n3237327",
-   "ts": "23:01",
-   "age": 65
+   "u": "https://www.pravda.com.ua/news/2027/01/02/8070407/",
+   "ts": "02:47",
+   "age": 49
   }
  ]
 };
